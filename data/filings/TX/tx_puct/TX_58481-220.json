@@ -1,0 +1,65 @@
+{
+ "id": "TX:58481-220",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "filing",
+ "docket": "58481",
+ "title": "11/29/2026 | Nicholas Littlejohn | COM | Public Comment of Nicholas Littlejohn on Large Load Interconnection Standards and Cost-Causation",
+ "filed": "2026-11-29",
+ "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58481&itemNumber=220",
+ "fetch": [
+  {
+   "tx_item": [
+    "58481",
+    "220"
+   ]
+  }
+ ],
+ "collected_at": "2026-11-29T14:11:11Z",
+ "run_id": "2026-11-29-1345",
+ "keywords": [
+  "batch zero",
+  "behind-the-meter",
+  "co-located",
+  "co-location",
+  "collateral",
+  "curtailment",
+  "data center",
+  "emergency",
+  "firm load shed",
+  "hyperscale",
+  "interconnection",
+  "large load",
+  "large-load",
+  "load forecast",
+  "load interconnection",
+  "queue"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/58481_220_1705315.ZIP",
+   "name": null,
+   "bytes": 130671,
+   "sha256": "ac9e374d973a89aebe5788bebef85e047f59daddc1962373f81d73e79d40e63a",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Public Comment of Nicholas Littlejohn on Large Load Interconnection Standards.pdf ===\nPUBLIC UTILITY COMMISSION OF TEXAS — CENTRAL RECORDS\nPublic Comment of Nicholas Littlejohn\n Filing Field           Filing Information\n Control Numbers        Project No. 58481 (Large Load Interconnection Standards, PURA § 37.0561 / 16\n                        TAC § 25.194) and Project No. 58480 (Large Load Forecasting Criteria, 16 TAC §\n                        25.370)\n Open Meeting Reference December 17, 2026 (9:30 AM CST)\n Filing Party           Nicholas Littlejohn — Austin, TX 78704\n Contact Information    Phone: 512-669-5401 | Email: nicklittlejohn@gmail.com\n Date                   November 29, 2026\n\nIntroduction\nAs a Texas electric ratepayer in Austin (78704), I am submitting public comment ahead of the\nDecember 10, 2026 ERCOT Batch Zero reports and the December 17, 2026 Public Utility Commission\nof Texas Open Meeting regarding ERCOT large-load interconnection standards and Senate Bill 6\nimplementation.\nWith hundreds of gigawatts of proposed data center load in the ERCOT queue and developers racing\nto lock in Batch Zero status and energization approvals ahead of the January 19, 2027 gubernatorial\ntransition, the Commission must adopt strict, enforceable guardrails before lifting any energization\npause or approving Batch Zero classifications.\nKey Guardrails Needed for Large Loads\n1. Enforce Strict Upfront Cost-Causation & Binding Financial Collateral: Continuous,\n   multi-hundred-megawatt computing loads drive billions of dollars in new transmission and\n   substation upgrades. Large-load applicants must fund 100% of their dedicated transmission and\n   interconnection facilities upfront—backed by non-refundable financial collateral and binding\n   clawback provisions—so residential ratepayers never pay for stranded or speculative\n   infrastructure.\n2. Mandate Automatic Curtailment & Load-Shed Participation During Grid\n   Emergencies: Inflexible industrial computing facilities must not be protected at the expense of\n   Texas households during extreme weather or Energy Emergency Alerts (EEAs). The PUCT should\n   require all large loads (75 MW and above, as well as co-located or phased facilities) to participate\n   in mandatory automatic curtailment and rely on on-site backup systems during grid emergencies\n   before any residential firm load is shed.\n\n\n\nPublic Comment of Nicholas Littlejohn — PUCT Project Nos. 58481 & 58480                        Page 1 of 2\n\f3. Enforce Voltage/Frequency Ride-Through & Ramp-Rate Protections: Simultaneous\n   tripping or rapid power swings from hyperscale computing campuses threaten bulk-power\n   stability across ERCOT. The Commission should require strict voltage and frequency ride-through\n   compliance, verified dynamic modeling, and enforceable ramp-rate caps prior to granting\n   approval to energize.\n4. Prevent Co-Location & Phasing Loopholes: Developers frequently segment campuses into\n   sub-75 MW phases or co-locate with behind-the-meter generation to bypass full large-load\n   scrutiny. ERCOT and the PUCT must aggregate adjacent phases and require full reliability and\n   community-impact verification before granting energization rights.\n5. Require Transparent Water & Energy Disclosures Prior to Approval: Before granting\n   interconnection or energization milestones, applicants should disclose projected peak and average\n   water demand, cooling technology (prohibiting potable evaporative cooling where water-stressed),\n   and on-site generation/emissions profiles so regional water and grid planners can evaluate\n   cumulative impacts.\nExecutive Summary — Nicholas Littlejohn (Project Nos. 58481 &\n58480)\n       100% Upfront Cost-Causation: Require large-load applicants to fund 100% of dedicated\n       transmission and interconnection upgrades upfront, backed by non-refundable financial\n       collateral and clawback rules.\n       Mandatory Emergency Curtailment: Require large loads (75 MW+) to participate in\n       automatic curtailment and use backup generation during grid emergencies ahead of residential\n       firm load shed.\n       Ride-Through & Ramp-Rate Rules: Mandate verified voltage/frequency ride-through\n       compliance, dynamic modeling, and ramp-rate limits before energization.\n       No Phasing or Co-Location Loopholes: Aggregate adjacent or phased campus loads and\n       co-located generation so projects cannot evade full large-load rules.\n       Pre-Approval Water & Resource Transparency: Require clear water-use, cooling, and\n       generation disclosures ahead of Batch Zero and energization decisions.\nSubmitted by:\nNicholas Littlejohn\nAustin, TX 78704\n512-669-5401\nnicklittlejohn@gmail.com\n\n\n\n\nPublic Comment of Nicholas Littlejohn — PUCT Project Nos. 58481 & 58480                     Page 2 of 2\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/58481_220_1705316.PDF",
+   "name": null,
+   "bytes": 367967,
+   "sha256": "13f13be1dc3889c4e71e4cd33ece1ff67f4995e2d4b926f127a3b55a53721227",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 3,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-11-29 01:46:50 AM\n\nControl Number - 58481\n\nItem Number - 220\n\fPUBLIC UTILITY COMMISSION OF TEXAS - CENTRAL RECORDS\n\nPublic Comment of Nicholas Littlejohn\n    Filing Field                       Filing Information\n\n    Control Numbers                    Project No. 58481 (Large Load Interconnection Standards, PURA § 37·0561 / 16\n                                       TAC § 25·194) and Project No. 5848o (Large Load Forecasting Criteria, 16 TAC §\n                                  1 25.370)\n\n    Open Meeting Reference             December 17, 2026 (9:30 AM CST)\nE   Filing Party\n                                  I-   Nicholas Littlejohn - Austin, TX 78704\nr Contact Information             1 Phone: 512-669-Aol I Email: nicklittlejohn@gmail.com\nk                                 I-\n    Date                               November 29,2026\nI                                 I\n\n\n\nIntroduction\nAs a Texas electric ratepayer in Austin (78704), I am submitting public comment ahead of the\nDecember 10, 2026 ERCOT Batch Zero reports and the December 17, 2026 Public Utility Commission\nof Texas Open Meeting regarding ERCOT large-load interconnection standards and Senate Bill 6\nimplementation.\n\nWith hundreds of gigawatts of proposed data center load in the ERCOT queue and developers racing\nto lock in Batch Zero status and energization approvals ahead of the January 19,2027 gubernatorial\ntransition, the Commission must adopt strict, enforceable guardrails before lifting any energization\npause or approving Batch Zero classifications.\n\n\nKey Guardrails Needed for Large Loads\n    1. Enforce Strict Upfront Cost-Causation & Binding Financial Collateral: Continuous,\n     multi-hundred-megawatt computing loads drive billions of dollars in new transmission and\n     substation upgrades. Large-load applicants must fund 100% of their dedicated transmission and\n     interconnection facilities upfront-backed by non-refundable financial collateral and binding\n     clawback provisions-so residential ratepayers never pay for stranded or speculative\n     infrastructure.\n\n    2. Mandate Automatic Curtailment & Load-Shed Participation During Grid\n     Emergencies: Inflexible industrial computing facilities must not be protected at the expense of\n     Texas households during extreme weather or Energy Emergency Alerts (EEAs). The PUCT should\n     require alllarge loads (75 MW and above, as well as co-located or phased facilities) to participate\n     in mandatory automatic curtailment and rely on on-site backup systems during grid emergencies\n     before any residential firm load is shed.\n\n\n\n\nPublic Comment of Nicholas littlejohn - PUCT Project Nos. 58481 & 58480                                       Page lof 2\n\f3. Enforce Voltage/Frequency Ride-Through & Ramp-Rate Protections: Simultaneous\n   tripping or rapid power swings from hyperscale computing campuses threaten bulk-power\n   stability across ERCOT. The Commission should require strict voltage and frequency ride-through\n   compliance, verified dynamic modeling, and enforceable ramp-rate caps prior to granting\n   approval to energize.\n\n4. Prevent Co-Location & Phasing Loopholes: Developers frequently segment campuses into\n   sub-75 MW phases or co-locate with behind-the-meter generation to bypass fulllarge-load\n   scrutiny. ERCOT and the PUCT must aggregate adjacent phases and require full reliability and\n   community-impact verification before granting energization rights.\n\n5. Require Transparent Water & Energy Disclosures Prior to Approval: Before granting\n   interconnection or energization milestones, applicants should disclose projected peak and average\n   water demand, cooling technology (prohibiting potable evaporative cooling where water-stressed),\n   and on-site generation/emissions profiles so regional water and grid planners can evaluate\n   cumulative impacts.\n\nExecutive Summary - Nicholas Littlejohn (Project Nos. 58481 &\n58480)\n    • 100% Upfront Cost-Causation: Require large-load applicants to fund 100% of dedicated\n      transmission and interconnection upgrades upfront, backed by non-refundable financial\n      collateral and clawback rules.\n    • Mandatory Emergency Curtailment: Require large loads (75 MW+) to participate in\n      automatic curtailment and use backup generation during grid emergencies ahead of residential\n      firm load shed.\n    • Ride-Through & Ramp-Rate Rules: Mandate verified voltage/frequency ride-through\n       compliance, dynamic modeling, and ramp-rate limits before energization.\n    • No Phasing or Co-Location Loopholes: Aggregate adjacent or phased campus loads and\n       co-located generation so projects cannot evade fulllarge-load rules.\n    • Pre-Approval Water & Resource Transparency: Require clear water-use, cooling, and\n      generation disclosures ahead of Batch Zero and energization decisions.\n\n\nSubmitted by:\nNicholas Littlejohn\nAustin, TX 78704\n512-669-5401\nnicklittlejohn@gmail.com\n\n\n\n\nPublic Comment of Nicholas littlejohn - PUCT Project Nos. 58481 & 58480                      Page 2 of 2\n\f"
+  }
+ ]
+}

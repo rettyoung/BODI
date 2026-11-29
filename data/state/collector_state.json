@@ -11110,7 +11110,8 @@
   "FR:2026-24273": "2026-11-28",
   "FR:2026-24229": "2026-11-28",
   "AZ:472920": "2026-11-28",
-  "AZ:472918": "2026-11-28"
+  "AZ:472918": "2026-11-28",
+  "TX:58481-220": "2026-11-29"
  },
  "sources": {
   "ferc": {
@@ -11122,7 +11123,7 @@
   "federal_register": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "edgar": {
@@ -21555,13 +21556,13 @@
     },
     "ciks_date": "2026-11"
    },
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "tx_puct": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "az_acc": {
@@ -21570,22 +21571,22 @@
     "az_docs_route": "docket/{did}"
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "ga_psc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "la_lpsc": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "data": {},
    "last_ok": "2026-11-28",
-   "last_error": null
+   "last_error": "robots.txt disallows https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketSearch (robots.txt 503 (unreachable => disallow))"
   },
   "ok_occ": {
-   "consecutive_failures": 3,
+   "consecutive_failures": 0,
    "data": {
     "case_format": "2026-000031",
     "rejected": [
@@ -21735,19 +21736,19 @@
      "21793648": "CASE PUD 2026-000046 ENTRY NO. 115 FILED IN OCC COURT CLERK'S OFFICE ON 11/20/2026 - PAGE 1 OF 6 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) "
     }
    },
-   "last_ok": "2026-11-25",
-   "last_error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='public.occ.ok.gov', port=443): Read timed out. (read timeout=60)\"))"
+   "last_ok": "2026-11-29",
+   "last_error": null
   },
   "ks_kcc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "nm_prc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "mo_efis": {
@@ -22484,37 +22485,37 @@
      "ET-2027-0153": "110830"
     }
    },
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "al_psc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "watch_pages": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "rss": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "ir_decks": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "mirrors": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-11-28",
+   "last_ok": "2026-11-29",
    "last_error": null
   },
   "eia": {
@@ -22524,25 +22525,25 @@
     "last_period": "2026-09"
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "congress": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "openstates": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "courtlistener": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "queues": {
    "consecutive_failures": 0,
@@ -24442,13 +24443,13 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "legistar": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "courts_state": {
    "consecutive_failures": 0,
@@ -24474,7 +24475,7 @@
     ]
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "agendas": {
    "consecutive_failures": 0,
@@ -24709,7 +24710,7 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "ercot_large_load": {
    "consecutive_failures": 0,
@@ -24733,25 +24734,25 @@
     "ercot_api_large_load_products": []
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "nyiso_icap": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "nrc_adams": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "ferc_forms": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "ferc_eqr": {
    "consecutive_failures": 0,
@@ -24762,13 +24763,13 @@
     ]
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "studies": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "regulations_gov": {
    "consecutive_failures": 0,
@@ -24786,7 +24787,7 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   }
  },
  "baselined": [
@@ -24794,8 +24795,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 73,
- "last_run": "2026-11-28T14:04:30Z",
+ "runs": 74,
+ "last_run": "2026-11-29T14:14:05Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -27366,8 +27367,8 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "AZ:472920": 1,
-   "AZ:472918": 1
+   "AZ:472920": 2,
+   "AZ:472918": 2
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -27678,9 +27679,9 @@
   }
  },
  "last_full_run": {
-  "run_id": "2026-11-28-1334",
-  "started": "2026-11-28T13:34:30Z",
-  "finished": "2026-11-28T14:04:30Z",
+  "run_id": "2026-11-29-1345",
+  "started": "2026-11-29T13:45:33Z",
+  "finished": "2026-11-29T14:14:05Z",
   "event": "schedule",
   "cron": "43 4 * * *"
  }
