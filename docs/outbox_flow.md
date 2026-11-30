@@ -12,11 +12,13 @@ flow owned by Rett sends it. Claude never holds the recipient address.
 3. Action: **Office 365 Outlook — Send an email (V2)**.
    - To: your own address (typed here, by you).
    - Subject (expression): `replace(triggerOutputs()?['headers']?['x-ms-file-name'], '.html', '')`
-   - Body (expression): `base64ToString(triggerBody()?['$content'])`
+   - Body: the trigger's **File content** (expression `triggerBody()`). OneDrive passes .html files as text, so do NOT base64-decode it.
    - Advanced: Importance Normal. The V2 body is HTML by default.
 4. Save. Test: copy any brief HTML into the outbox folder; the email arrives within a few minutes.
 
 ## Notes
+- Filenames are ASCII ("—" and "·" become "-"): the subject expression reads x-ms-file-name, which garbles non-ASCII characters.
+- Built 2026-11-30 as "Utility Tracker brief" under rett.young@blueowl.com; first delivery succeeded 11:03 PT.
 - The trigger fires only for files created after the flow exists.
 - If the flow's connection expires, Power Automate emails a failure notice; the brief is still in the outbox.
 - The brief record carries `"email": {"delivered_to_outbox": true, "file": ..., "subject": ...}`.
