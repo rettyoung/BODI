@@ -1,0 +1,41 @@
+{
+ "id": "NRC:ML26329A059",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000331",
+ "title": "Duane Arnold (NextEra restart): Email from NEDA RE-Duane Arnold Groundwater Monitoring 11.16.2026 [['E-Mail']]",
+ "filed": "2026-11-30",
+ "entity": [
+  "Preferred Licensing Services"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2632/ML26329A059.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2632/ML26329A059.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Duane Arnold (NextEra restart)",
+  "accession": "ML26329A059",
+  "document_date": "2026-11-16"
+ },
+ "collected_at": "2026-11-30T16:26:31Z",
+ "run_id": "2026-11-30-1609",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2632/ML26329A059.pdf",
+   "name": null,
+   "bytes": 104244,
+   "sha256": "75a4b26149147c5ce4b3010cc5ba711282c6cba8151d6e24e70805c275c51f24",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 1,
+   "truncated": false,
+   "text": "From:            Davis, James\nTo:              Kim Conway; Kevin Folk\nSubject:         [External_Sender] Groundwater Reporting\nDate:            Monday, November 16, 2026 2:25:06 PM\n\n\n\nKim,\nSorry for the late response. Here's the answer to your question on AREOR reporting for groundwater.\n\nQ: We were reviewing the 2025 operating and effluent reports for DAEC to reflect any\nupdates that are relevant to include in the final EA for the restart, and noticed that the\nresults for groundwater only included drinking water samples. Do you know if additional\nGroundwater Protection Program samples were collected during this period, and whether\nthis information is available elsewhere?\n\nA: The DAEC began reporting groundwater sampling results in response to the 2016 detection of\ntritium in shallow ground water. Although the tritium remained on the site property (did not become\nan effluent), DAEC continued to report sample results annually in the AREOR while mitigating actions\nwere being taken. As a result of the mitigating actions, the tritium concentration has steadily\ndecreased and in recent years has consistently been below the LLD. Since the tritium plume has\nbeen successfully mitigated, DAEC has ceased including the groundwater sample data in the\nAREOR. DAEC will continue the sampling groundwater as part of its voluntary monitoring program\nand resume reporting if any sustained activity is detected.\n\nLet me know if you have any follow-up questions.\n\nMike Davis\nDuane Arnold Licensing Project Manager\nPreferred Licensing Services, Inc.\nMobile: 319.491.5122\n\f"
+  }
+ ]
+}

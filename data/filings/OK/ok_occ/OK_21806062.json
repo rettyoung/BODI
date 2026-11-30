@@ -1,0 +1,40 @@
+{
+ "id": "OK:21806062",
+ "jur": "OK",
+ "source": "ok_occ",
+ "kind": "filing",
+ "docket": "PUD2026-000046",
+ "title": "OCC PUD2026-000046 document PUD2026-000046_120_Notice_of_Withdrawal_of_Counsel_filed_on_behalf_of_OKLAHOMA_GAS_AND_ELECTRI (0 pages - 101 KB): CASE PUD 2026-000046 ENTRY NO. 120 FILED IN OCC COURT CLERK'S OFFICE ON 11/29/2026 - PAGE 1 OF 1 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN T",
+ "filed": null,
+ "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21806062&dbid=0&repo=OCC",
+ "fetch": [
+  {
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21806062&dbid=0&repo=OCC"
+  }
+ ],
+ "meta": {
+  "entryId": 21806062,
+  "pages": "0 pages - 101 KB ",
+  "case_match": "page1"
+ },
+ "collected_at": "2026-11-30T16:37:07Z",
+ "run_id": "2026-11-30-1609",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21806062&dbid=0&repo=OCC",
+   "name": null,
+   "bytes": 103075,
+   "sha256": "b97b72cc2dcaba09a0d8ecec92c96e8b33ade9c50740ba82f4876ab8fd97ec66",
+   "ctype": "application/octet-stream",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 1,
+   "truncated": false,
+   "text": "CASE PUD 2026-000046 ENTRY NO. 120 FILED IN OCC COURT CLERK'S OFFICE ON 11/29/2026 - PAGE 1 OF 1\n\n\n\n\n           BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA\n\n         IN THE MATTER OF THE APPLICATION OF                     )\n         OKLAHOMA GAS AND ELECTRIC COMPANY                       )\n         FOR AN ORDER OF THE COMMISSION                          )\n         APPROVING ITS NEW EXTRA LARGE LOAD                      )\n         TARIFF AND TERMS AND CONDITIONS OF                      )     CASE NO. PUD2026-000046\n         SERVICE FOR EXTRA LARGE LOAD                            )\n         CUSTOMERS AND A REGULATORY ASSET TO                     )\n         RECOVER COSTS ASSOCIATED WITH                           )\n         PORTFOLIO OPTIMIZATION SOFTWARE                         )\n\n                                NOTICE OF WITHDRAWAL OF COUNSEL\n\n                COMES NOW Kenneth A. Tillotson, and hereby submits this Notice of Withdrawal as\n         counsel for Oklahoma Gas and Electric Company. Oklahoma Gas and Electric Company will\n         continue to be represented by its other counsel of record.\n\n\n                                                     Respectfully Submitted,\n\n\n                                                      /s/ Kenneth A. Tillotson\n                                                     Kenneth A. Tillotson, OBA #19237\n                                                     Thompson Tillotson PLLC\n                                                     P.O. Box 54632\n                                                     Oklahoma City, OK 73154\n                                                     kenneth@ttfirm.com\n                                                     Telephone (405) 213-1000\n\n\n                                CERTIFICATE OF ELECTRONIC SERVICE\n                The undersigned hereby certifies that on November 29, 2026, a true and correct copy of\n         the above and foregoing was electronically served via the Electronic Case Filing System to those\n         on the Official Electronic Case Filing Service List.\n\n\n                                                      /s/ Kenneth A. Tillotson\n                                                     Kenneth A. Tillotson\n\f"
+  }
+ ]
+}
