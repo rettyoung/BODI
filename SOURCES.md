@@ -28,7 +28,7 @@ court lists), because the general keyword list is too loose there.
 
 | Source | What it gives | Process | Depth | Notes |
 |---|---|---|---|---|
-| FERC eLibrary (JSON API) | Every filing in watched dockets + keyword search across all filings | C | Full text | 15 watched dockets incl. EL25-49, EL26-67…72, RM26-4, AD24-11. Downloads via `DownloadP8File`. |
+| FERC eLibrary (JSON API) | Every filing in watched dockets + keyword search across all filings | C | Full text | 15 watched dockets incl. EL25-49, EL26-67…72, RM26-4, AD24-11. Downloads via `DownloadP8File`. **Since 2026-11-12 the search API answers the collector with HTTP 403 (a refusal, not an outage; no FERC notice).** While it does, the Sweep queues FERC for the manual pass (`states.FERC` in `manual_queue.json`: watched dockets, a date-range search for new filings by term and watched party, and the eSubscription filings it could only record as Reported) and tries each eSubscription notice's own document link once by WebFetch (sweep.md 5.5, 6.3a; 2026-11-30). The adapter keeps running and the queue entry drops once it reads FERC again. |
 | FERC news & Commission meeting pages | Orders, Commission actions, press | C | Full text | Page watcher. |
 | **FERC Form 1 / 3-Q / 714** (eCollection XBRL feed) — *new 3 Oct* | Annual and quarterly financial filings of the tracked utilities' operating companies; RTO and planning-area Form 714 (hourly load and 10-year load forecast) | C | Metadata + link to FERC's HTML rendering | Keyless `ecollection.ferc.gov/api/rssfeed` (newest ~650 filings). Filers matched on entity aliases + `ferc_form_filers`. The Sweep reads a rendering only when it carries a new load forecast or large-customer figure. |
 | **FERC Electric Quarterly Reports** (contracts) — *new 3 Oct* | New wholesale contracts whose counterparty is a hyperscaler or data-center developer (Google Energy, Amazon Energy, Microsoft Energy, Meta, …): seller, product, price terms, term, delivery BA | C | Derived dataset (quarterly) | Read from Catalyst Cooperative's PUDL build of FERC EQR (public S3 parquet, ~3 MB a quarter), compared with the previous quarter. *Reported* until confirmed against FERC's own EQR. Counterparty list: `eqr_counterparties`. |
@@ -76,7 +76,7 @@ court lists), because the general keyword list is too loose there.
 | OH | PUCO DIS | M + S fallback | Full text (M) | Firewall rejects automated clients. Fallback: Ohio Consumers' Counsel filings (C, mirror). |
 | WV | PSC WebDocket | M + S fallback | Full text (M) | 403 to automated clients. WebDocket's own text layer (ViewText) is the best source when reached by M. |
 | NV | PUCN (`puc.nv.gov`, `pucweb1`) | M + S fallback | Metadata (no text layer on any document) | robots.txt disallows all bots. |
-| FERC | see 1a | C | Full text | |
+| FERC | see 1a | C (+ M while eLibrary refuses the collector, since 2026-11-30) | Full text | |
 
 ### 1d. Courts — *expanded 3 Oct*
 
@@ -176,6 +176,7 @@ these is bypassed; the alternative is listed.
 
 | Source | How it refuses (checked 2–4 Oct 2026) | Covered instead by |
 |---|---|---|
+| FERC eLibrary search API (since 2026-11-12) | HTTP 403 to the collector | Manual pass (`states.FERC`, added 2026-11-30); eSubscription mail, with each notice's document link tried once by WebFetch; newsletters (Reported) |
 | VA SCC, SC PSC, IL ICC, OH PUCO, NC NCUC, WV PSC, NV PUCN | robots.txt, CAPTCHA, Cloudflare, firewall, 403 | Manual pass (dockets + new cases) and the cloud fallbacks in §1c |
 | AZ document hosts | Certificate hostname mismatch; robots.txt | Collector listings + manual pass |
 | Texas courts of appeals — `search.txcourts.gov` (TAMES) | robots.txt disallows crawlers | CourtListener state-court query; Supreme Court of Texas pages |

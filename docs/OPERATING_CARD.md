@@ -69,5 +69,5 @@ reference into a session.
 
 ## Open items (§18)
 Arizona XHLF (C-03, manual pass); Virginia CIAC docket number; C-07 backfill draining 25 a run in strict mode (since 2026-01-01; 355 passing of 1,886 on 7 Nov, ~14 Sweeps; C-08 done);
-seven blocked commissions via the Friday manual pass; IR disclosures via the IR ledger (`claude/IR_REACH_DESIGN.md`, 9 Nov; OGE deck only via the manual pass); NYISO ICAP monthly via manual pass. Optional decisions:
+seven blocked commissions via the Friday manual pass; FERC eLibrary via the manual pass while it refuses the collector (HTTP 403 since 2026-11-12; `states.FERC`, 2026-11-30); IR disclosures via the IR ledger (`claude/IR_REACH_DESIGN.md`, 9 Nov; OGE deck only via the manual pass); NYISO ICAP monthly via manual pass. Optional decisions:
 recipients after burn-in, S&P RRA licence, Blue Owl branding, the Brief's main model.

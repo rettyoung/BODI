@@ -461,7 +461,7 @@ ERCOT large-load 900, EQR 900, state courts 900, NM 900, Open States 600, Legist
 
 | Source | Route | Working method and status |
 |---|---|---|
-| FERC | C | eLibrary JSON API (`POST elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch`; `File/DownloadP8File`; `Docket/GetSingleDocketSheet`). Working. |
+| FERC | C | eLibrary JSON API (`POST elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch`; `File/DownloadP8File`; `Docket/GetSingleDocketSheet`). **Since 2026-11-12 the search API answers the collector with HTTP 403 (a refusal, not an outage; no FERC notice).** While it does, the Sweep queues FERC for the manual pass (`states.FERC` in `manual_queue.json`: watched dockets, a date-range search for new filings by term and watched party, and the eSubscription filings it could only record as Reported) and tries each eSubscription notice's own document link once by WebFetch (sweep.md 5.5, 6.3a; 2026-11-30). The adapter keeps running and the queue entry drops once it reads FERC again. |
 | Federal Register | C | API with agency + term filters. Working. |
 | SEC EDGAR | C | Declared UA opens it. 8-K (2.02, 7.01, 8.01, 1.01, 2.01), 10-Q, 10-K, 40-F, 6-K. CIKs: Fortis 0001666175, TXNM 0001108426, Oncor 0001193311, Nevada Power 0000071180. Working. |
 | TX PUCT | C | Interchange filing lists; documents `interchange.puc.texas.gov/Documents/{ctrl}_{item}_{id}.PDF/ZIP`; watches 58317, 58481, 59142, 58000, 58482. **Document links were silently missed until 3 Oct** (the site switched to absolute links); fixed, and the nightly enrichment back-fills text for the candidates and backfill items that lacked it. Interchange intermittently answers a document link with a small HTML page instead of the file (WebFetch sees a 402 on ~1 in 3 files; the collector gets HTTP 200 and the page — 152 `.ZIP`s on 3–5 Oct, all the same 1,208-byte page, mostly 59475 and 58482). Since 5 Oct those are `not_document` and re-fetched on later nights (§3, Collector). |
@@ -561,6 +561,7 @@ route**.
 | **NC NCUC** `starw1` | Cloudflare challenge | Manual pass; WebSearch `site:starw1.ncuc.gov` harvests GUIDs that open via `ViewFile.aspx`; NCUC mail; NCUC main-site PDFs; Duke EDGAR | As OH |
 | **WV PSC** | HTTP 403 to automated clients | Manual pass (`ViewText.cfm`); ApCo/AEP EDGAR; WV governor page (C) | As OH |
 | **NV PUCN** | robots disallows all; no text layer | Manual pass (metadata ceiling); NV Energy/BHE disclosures on EDGAR (Nevada Power 10-Q/10-K) | S&P RRA |
+| FERC eLibrary search API | HTTP 403 to the collector since 2026-11-12 | Manual pass (`states.FERC`, 2026-11-30); eSubscription mail (each notice's document link tried once by WebFetch); newsletters, Reported | Recheck nightly (the adapter keeps running) |
 | PA PUC | Runners blocked (TLS + 5xx robots) | **WebFetch works** — Sweep route 6.1 | — |
 | AZ document hosts | `docket.images.azcc.gov` robots; `images.edocket.azcc.gov` certificate hostname mismatch | Listings by the collector; documents via the manual pass (queued by the Sweep) | Recheck weekly — if the ACC fixes its certificate, the collector reads them again automatically |
 | IR pages: Southern | Incapsula | EDGAR earnings lane + IR ledger; deck PDF on s27.q4cdn.com opens to WebFetch | — |
@@ -840,6 +841,7 @@ tables; (8) direct state bill trackers.
 | Gap | Filled by |
 |---|---|
 | Seven blocked commissions (VA, SC, IL, OH, NC, WV, NV) | Manual pass weekly (dockets + new cases), cloud fallbacks between passes; S&P RRA if licensed |
+| FERC eLibrary (refuses the collector since 2026-11-12) | Manual pass `states.FERC` while the refusal lasts (2026-11-30); eSubscription mail; newsletters (Reported) |
 | Nevada document content (no text layer) | Manual pass: text copies from the filer, FERC, SEC or intervenors (can be Verified when it is the same document from the filer, FERC or SEC); otherwise visual reading (Reported). Options: a public-records request to the PUCN for the documents as filed (filers usually submit searchable PDFs); S&P RRA |
 | Docket history before 3 Oct for collector states | Sweep C-07, strict screen (filed since 2026-01-01; 355 of 1,886 items pass, 7 Nov) |
 | Arizona documents (ACC PDF host certificate mismatch) | Manual pass requests queued by the Sweep; automatic again if the certificate is fixed |

@@ -7,7 +7,9 @@ description: "Run the Grid Docket manual pass on this computer: read new filings
 
 The weekly report is fully automated in the cloud. Six state commissions (Virginia, North Carolina,
 South Carolina, Illinois, Ohio, West Virginia) refuse automated clients, Nevada's documents have no text
-layer, and a few pages elsewhere sit behind hosts the cloud cannot open. This pass reads those in a real
+layer, and a few pages elsewhere sit behind hosts the cloud cannot open. **FERC's eLibrary joins them while
+it refuses the collector** (HTTP 403 on its search API since 2026-11-12; added 2026-11-30): the queue then carries
+a `FERC` entry, worked like a state. This pass reads those in a real
 browser on Rett's computer, **while he is present**, and drops the results in OneDrive. The Monday Sweep
 picks them up automatically. Run it as often or as rarely as wanted: every run catches up from the last
 one by itself, retries whatever an earlier run could not read, and is safe to repeat or abandon midway.
@@ -154,6 +156,13 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
      `edocket.azcc.gov` and use the document link that page itself presents.
    - If the queue has no `extra_pages`, add the **always-on items** at the end of this file. Read New Mexico
      documents only when the queue has an NM entry (the cloud collects them again since 3 Oct 2026).
+   - **FERC (added 2026-11-30).** Work FERC only when the queue has a `states.FERC` entry — the Sweep writes one
+     while eLibrary refuses the collector and drops it once the collector reads FERC again. Treat it as a
+     state: `FERC` in file names, `state`, `new_cases_since` and carry-forward entries (state file
+     `manual_<run_id>_FERC.json`), the same 10-minute time box, and its own `new_cases_since` in
+     `pass_state.json` (start from the queue's `new_cases_since`, else 2026-11-12). Its `requests` are mostly
+     accession numbers from FERC eSubscription notices that the cloud could only record as Reported: read those
+     first. Method in the portal notes ("FERC eLibrary").
    - Read `state.json` → `ACCESS_METHOD_FINDINGS` for each portal's working method (including any
      `new_case_route` an earlier run recorded), and the portal notes at the end of this file.
 2. **Open the browser.** Use the built-in browser pane (read its skill first). If it is unavailable, use
@@ -570,6 +579,23 @@ Manifest `manual_<run_id>.json`:
   with the same-origin path). Exhibits are labelled only "Exhibit": take the API rows with `isExhibit` or
   description "Exhibit", then read each one's first page for its exhibit number (step 4c).
 - **NYISO ICAP:** the page's CSP blocks pdf.js; read documents visually.
+- **FERC eLibrary (added 2026-11-30; not yet tried in the browser pane — the first run records what works in
+  `new_case_route` and the state file's notes).** `elibrary.ferc.gov` is a single-page app; no sign-in.
+  Docket sheet: `https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=<EL26-68>` (list the
+  sub-dockets too: -000, -001 …). One filing's files: `/eLibrary/filelist?accession_num=<YYYYMMDD-NNNN>`;
+  open the PDF from that list (most FERC filings have a text layer → pdf.js, so they can be Verified).
+  Cheapest route: watch the calls the page itself makes (`read_network_requests`) — the collector used
+  `POST /eLibraryWebAPI/api/Search/AdvancedSearch` and `Docket/GetSingleDocketSheet` — and repeat that same
+  call in the page with the body the page sent, returning only accession number, date, filer, description and
+  docket. **New filings across all dockets** (the step-4b equivalent, and what the cloud lost): Advanced
+  Search, filed-date range from FERC's new-case since-date, electric dockets, once per term in
+  `new_case_terms` ("large load", "co-location", "data center" …) and once per watched party as filer
+  (Microsoft, Google, Amazon, Meta, Data Center Coalition, Constellation, Vistra, Talen …). Keep only on-beat
+  filings; a new EL/ER/RM/AD/PL docket on the beat goes in `new_cases`. Use the accession number as
+  `native_id` and give the full docket with sub-docket. Skip motions to intervene, notices of intervention,
+  appearances, service lists and comments by individuals. If eLibrary turns Rett's browser away too (a 403
+  page or a challenge), the CAPTCHA rule applies: ask Rett, else record `site_down` or `captcha` and move on —
+  never retry through another route.
 
 ## Fallback lists (used only if manual_queue.json is missing, and as a floor otherwise)
 
@@ -581,6 +607,8 @@ Dockets:
 - OH: 24-0508-EL-ATA, 25-0392-EL-AIR, 26-0113-EL-ATA
 - NC: E-7 Sub 1329, E-2 Sub 1380, E-100 Sub 190
 - NV: 20-08014 (no text layer: alternate copies or visual read)
+- FERC — only when the queue has a `states.FERC` entry: EL25-49, EL26-67, EL26-68, EL26-69, EL26-70, EL26-71,
+  EL26-72, ER27-526, ER26-3515, ER26-3650, ER27-25, EL27-7, RM26-4, AD24-11
 
 New-case terms: data center, large load, large customer, hyperscale, special contract, economic development
 rate, transmission cost allocation, certificate of public convenience (generation or 500 kV), co-location,
