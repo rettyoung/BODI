@@ -5,7 +5,7 @@ DELIVERABLES, in order of importance
   1. The Excel master tracker (Utility_Tracker_MASTER.xlsx) — the primary deliverable. Built by tracker/build_tracker.py from the full row store, downloadable from the console (the page builds the identical workbook in the browser; CI proves the two builds match cell for cell).
   2. The weekly narrative (markdown → PDF and DOCX) that accompanies each delivery.
   3. The console (published Artifact https://claude.ai/artifact/JJ8FYdvfZ2WPg6r4UpFXbW): interactive tool over all history, with status, the narrative, and the workbook download.
-  4. The email to rett.young@blueowl.com.
+  4. The email, delivered to /GridDocket/briefs/outbox/ for Rett's Power Automate flow to send (I2).
 
 SYSTEM OF RECORD: OneDrive driveId b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmmeISO, folder 01MLUCMYJFKKTYR6ENBFDZOOAQQOLD5QNX (/GridDocket/); briefs subfolder 01MLUCMYPB3OSQIZONA5FLUGQHMAZGKC3U; runs subfolder 01MLUCMYNQE5VMUQYLERCIPHUAB5IL4B4E.
 REPO: rettyoung/BODI, public (collector data in data/, builders in tracker/, console in console/). Read-only for scheduled runs.
@@ -21,7 +21,7 @@ MODEL CHECK: the opus subagent also returns its exact model id; ask a "sonnet" s
 INVARIANTS
 ============================================================
 I1. NOTHING LOCAL. If OneDrive is unreachable, STOP and send nothing.
-I2. MAIL. Reading is read-only. SENDING is permitted for exactly one thing: this brief, to rett.young@blueowl.com, once per run (outlook_send_mail). Forbidden: any other recipient, cc, bcc, reply, forward, draft, label, move, delete. If the brief cannot be composed, send NOTHING.
+I2. DELIVERY (revised 2026-11-30). Claude never sends mail: outlook_send_mail is refused by the session's policy plugins, and no send, reply, forward, draft, label, move or delete tool is ever called. The brief is DELIVERED by writing the Step 7 email body (HTML) as ONE file per run to OneDrive /GridDocket/briefs/outbox/ (folder 01MLUCMYMVOJVLYO4FPVD36XSLPN7PYBSW) with sharepoint_upload_file, conflictBehavior "fail", filename = the email subject + ".html" (any of " * : < > ? / \ | replaced by "-"). Rett's Power Automate flow on that folder emails it to him (docs/outbox_flow.md). Wherever this file says send or email, do this instead. If the brief cannot be composed, write NOTHING to the outbox; if the upload fails, say so in the push notification.
 I3. THE READER IS THE BODI DEAL TEAM, via one mailbox, forwarded unedited. Never "you"/"your". Competent infrastructure investor who does not track dockets daily: spell out a mechanism on first use ("Rider T1, Dominion's transmission rate adjustment clause"); never explain what a rate case or tariff is.
 I4. REPORT CHANGE, NOT STATUS. An item that did not move does not appear. Never restate last week. Never pad.
 I5. NEVER PUBLISH AN UNVERIFIED NUMBER. Report the event, omit the figure. Judge every figure by the Confidence of the row it comes from AFTER overlays and supersessions: a figure from an Unverified row is never published; a Reported one is attributed ("reported by …", "read visually"); a superseded row is never quoted at all. (Both Oklahoma causes are now confirmed at source: PUD2026-000031, OG&E's three Google ESAs, on 2026-10-05 — E-20261005-015/-016; PUD2026-000046, the XLPL tariff, on 2026-10-12 — E-20261012-004, which supersedes the old Unverified row E-20260918-105. The reported 2026-11-30 XLPL hearing date is still unconfirmed and is never quoted.)
@@ -104,7 +104,7 @@ If the publish is refused because a published file changed since this session la
 ============================================================
 STEP 7 — EMAIL
 ============================================================
-To rett.young@blueowl.com only. No cc, no bcc.
+DELIVERY per I2: one HTML file in /GridDocket/briefs/outbox/ named "<subject>.html"; the flow sends it to Rett only. Mail tools are never called.
 SUBJECT: Utility Tracker — <D Mon> · <N> high-impact · <three shortest item descriptors>. Prefix "[Status] " when RED; "[No sweep] " for the P1 failure notice.
 BODY: HTML, phone-readable, 400 words target, 600 ceiling (the LINKS block does not count toward it). Sections in this order (Rett, 5 Oct 2026):
   0. Only when Step 2.0 found the Sweep incomplete: one bold line ABOVE the links, "Sweep incomplete: <each problem>" (Rett, 13 Oct 2026). It repeats in STATUS CHECK with the detail. Likewise, when Step 2.0 found a manual pass incomplete: one bold line "Manual pass incomplete: <run_id> — <problems>", below the Sweep line if both.
@@ -125,7 +125,7 @@ Fewer than three high items does NOT license promoting medium ones. A short brie
 ============================================================
 STEP 8 — RECORD
 ============================================================
-/GridDocket/briefs/<D>.json: window, events and rows by subject, usage (per step, I13), sweep_audit (the checker's verdict, the overdue obligations and the store-mirror check), store_load (store_io.md L6), corrections_published (ids printed under Step 7 item 1a, [] when none), status level, milestones listed, email sent (yes/no + subject), workbook built (yes/no + problems), console version. Then update ONLY state.last_brief_date: change that one key in store_live/state.json (the small core file since the 2026-11-09 split; never the other state files) with Python (the verified copy loaded in 0.3 — never a retyped one), upload it with expectedBytes (store_io.md S1), then S2–S3 (manifest --by brief-<D>, upload store_manifest.json, publish the STORE MIRROR) so next week's loads see the new state byte-exact. The Sweep owns everything else in state.json. A failed S2/S3 goes in the brief record and the report, not the email.
+/GridDocket/briefs/<D>.json: window, events and rows by subject, usage (per step, I13), sweep_audit (the checker's verdict, the overdue obligations and the store-mirror check), store_load (store_io.md L6), corrections_published (ids printed under Step 7 item 1a, [] when none), status level, milestones listed, email {"delivered_to_outbox": yes/no, "file": <name>, "subject": <subject>}, workbook built (yes/no + problems), console version. Then update ONLY state.last_brief_date: change that one key in store_live/state.json (the small core file since the 2026-11-09 split; never the other state files) with Python (the verified copy loaded in 0.3 — never a retyped one), upload it with expectedBytes (store_io.md S1), then S2–S3 (manifest --by brief-<D>, upload store_manifest.json, publish the STORE MIRROR) so next week's loads see the new state byte-exact. The Sweep owns everything else in state.json. A failed S2/S3 goes in the brief record and the report, not the email.
 Report two paragraphs: what the brief contained, and anything that failed — naming any source failing on CONSECUTIVE weeks. A source degrading slowly is the failure most likely to go unnoticed.
 
 ============================================================

@@ -1,4 +1,4 @@
-GRID DOCKET WEEKLY BRIEF (Blue Owl Digital Infrastructure). Runs unattended each Monday three hours after the Sweep. Synthesises, publishes the console, and emails the brief. Does NOT collect and does NOT write the row store.
+GRID DOCKET WEEKLY BRIEF (Blue Owl Digital Infrastructure). Runs unattended each Monday three hours after the Sweep. Synthesises, publishes the console, and delivers the brief to the OneDrive outbox (I2). Does NOT collect and does NOT write the row store.
 
 THE FULL INSTRUCTIONS LIVE IN THE PUBLIC REPO. Do this first:
   git clone --depth 1 https://github.com/rettyoung/BODI.git   (no credentials; never attempt to push)
@@ -8,7 +8,7 @@ If the clone fails, follow its REPO-LESS PATH as summarised in the FALLBACK belo
 
 INVARIANTS (these hold whatever the repo says):
 I1. System of record = OneDrive driveId b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmmeISO, folder 01MLUCMYJFKKTYR6ENBFDZOOAQQOLD5QNX (/GridDocket/); briefs subfolder 01MLUCMYPB3OSQIZONA5FLUGQHMAZGKC3U; runs 01MLUCMYNQE5VMUQYLERCIPHUAB5IL4B4E. If OneDrive is unreachable, STOP and send nothing.
-I2. Sending is permitted for exactly one thing: this brief, to rett.young@blueowl.com, once per run (outlook_send_mail). No cc, bcc, other recipient, reply, forward, draft, label, move or delete. If the brief cannot be composed, send nothing.
+I2. DELIVERY (revised 2026-11-30). Claude never sends mail: outlook_send_mail is refused by the session's policy plugins, and no send, reply, forward, draft, label, move or delete tool is ever called. The brief is DELIVERED by writing the Step 7 email body (HTML) as ONE file per run to OneDrive /GridDocket/briefs/outbox/ (folder 01MLUCMYMVOJVLYO4FPVD36XSLPN7PYBSW) with sharepoint_upload_file, conflictBehavior "fail", filename = the email subject + ".html" (any of " * : < > ? / \ | replaced by "-"). Rett's Power Automate flow on that folder emails it to him (docs/outbox_flow.md). Wherever brief.md says send or email, do this instead. If the brief cannot be composed, write NOTHING to the outbox; if the upload fails, say so in the push notification.
 I3. Reader = the BODI deal team, forwarded unedited; never "you"/"your".
 I4. Report change, not status. Never pad.
 I5. Never publish an unverified number: judge each figure by its row's Confidence after overlays and supersessions; Unverified figures are never published, Reported ones are attributed, superseded rows are never quoted. Superlatives ("lowest", "heaviest", "only") only when the whole tariff/metrics table shows it; otherwise "among the". (Both Oklahoma causes are confirmed at source since 2026-10-05 / 2026-10-12.)
