@@ -186,6 +186,13 @@ def federal_register(ctx):
     return items
 
 
+FERC_NOTICE_CATCHUP_FROM = "2026-11-09"
+
+
+def today_iso():
+    return dt.date.today().isoformat()
+
+
 FERC_NOTICE_RX = re.compile(r"data ?cent(?:er|re)|large[- ]load|co-?locat|hyperscal|behind[- ]the[- ]meter|"
                             r"load interconnection|interconnection of (?:new |large )?loads?|"
                             r"network (?:integration )?service agreement.{0,60}\bload\b", re.I)
@@ -223,15 +230,21 @@ def ferc_combined_notices(ctx, fr):
     watched = {str(d).upper() for d in ctx.cfg["dockets"].get("FERC", [])}
     parties = [p for p in (ctx.cfg.get("parties") or []) if isinstance(p, str) and len(p) > 3]
     party_rx = re.compile(r"\b(" + "|".join(re.escape(p) for p in parties) + r")\b", re.I) if parties else None
+    # One catch-up (2026-12-01): eLibrary has refused since 12 Nov 2026, so the first run of this route reads the
+    # notices back to 9 Nov; after that the usual window applies. The flag lives in the adapter's own state.
+    st = ctx.state if isinstance(getattr(ctx, "state", None), dict) else {}
+    caught_up = bool(st.get("combined_notices_caught_up"))
+    since = ctx.since if caught_up else min(ctx.since, FERC_NOTICE_CATCHUP_FROM)
     r = http.get("https://www.federalregister.gov/api/v1/documents.json", params=[
-        ("per_page", "100"), ("order", "newest"), ("conditions[publication_date][gte]", ctx.since),
+        ("per_page", "100"), ("order", "newest"), ("conditions[publication_date][gte]", since),
         ("conditions[term]", '"Combined Notice of Filings"'),
         ("conditions[agencies][]", "federal-energy-regulatory-commission"),
         ("fields[]", "document_number"), ("fields[]", "title"), ("fields[]", "html_url"),
         ("fields[]", "raw_text_url"), ("fields[]", "publication_date")])
     notices = [d for d in r.json().get("results", []) if "combined notice" in (d.get("title") or "").lower()]
     seen, entries, kept = set(), 0, 0
-    for d in notices[:40]:
+    failed = 0
+    for d in notices[:(40 if caught_up else 80)]:
         if not d.get("raw_text_url"):
             continue
         try:
@@ -239,6 +252,7 @@ def ferc_combined_notices(ctx, fr):
         except Blocked:
             raise
         except Exception as e:  # noqa
+            failed += 1
             ctx.log(f"combined notice {d.get('document_number')}: {e!r}"[:200])
             continue
         for e in parse_combined_notice(text):
@@ -264,8 +278,11 @@ def ferc_combined_notices(ctx, fr):
                                    "comment_date": e["comment"], "accession": e["accession"],
                                    "summary": f"{e['applicants']}. {e['description']}"[:900],
                                    **({} if in_watched else {"new_docket": True})}})
+    if not caught_up and notices and entries and not failed:
+        st["combined_notices_caught_up"] = today_iso()
     ctx.record("ferc_combined_notices", "ok" if notices and entries else "suspect_zero",
-               f"{len(notices)} notices, {entries} filings listed, {kept} kept")
+               f"{len(notices)} notices since {since}, {entries} filings listed, {kept} kept"
+               + ("" if caught_up else " (catch-up run)"))
     return items
 
 

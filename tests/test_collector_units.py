@@ -126,7 +126,7 @@ class _Http:
 
 class _Ctx:
     def __init__(self, cfg, http, since="2026-11-20"):
-        self.cfg, self.http, self.since, self.sub, self.notes = cfg, http, since, {}, []
+        self.cfg, self.http, self.since, self.sub, self.notes, self.state = cfg, http, since, {}, [], {}
 
     def record(self, sid, status, note=""):
         self.sub[sid] = {"status": status, "note": note}
@@ -304,7 +304,13 @@ def test_ferc_combined_notice_entries_are_parsed_and_filtered_to_the_beat():
                                                          ("FERC:20261120-5140", "party Amazon Data Services")], out
     assert out[0]["kind"] == "filing" and "new_docket" not in out[0]["meta"] and out[1]["meta"]["new_docket"] is True
     assert out[1]["docket"] == "ER27-610" and out[1]["fetch"] == [] and out[1]["url"].endswith("accession_num=20261120-5140")
-    assert "1 notices, 4 filings listed, 2 kept" in ctx.sub["ferc_combined_notices"]["note"], "a gas docket is not on the beat"
+    note = ctx.sub["ferc_combined_notices"]["note"]
+    assert "1 notices since 2026-11-09, 4 filings listed, 2 kept (catch-up run)" in note, note   # a gas docket is not on the beat
+    assert ctx.state.get("combined_notices_caught_up"), "the catch-up is done once"
+    assert dict(ctx.http.calls[0][1])["conditions[publication_date][gte]"] == "2026-11-09"
+    A.ferc_combined_notices(ctx, {})
+    assert dict(ctx.http.calls[-2][1])["conditions[publication_date][gte]"] == "2026-11-20", "then the usual window"
+    assert "(catch-up run)" not in ctx.sub["ferc_combined_notices"]["note"]
 
 
 if __name__ == "__main__":
