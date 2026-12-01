@@ -1,0 +1,44 @@
+{
+ "id": "NRC:ML26335A122",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000331",
+ "title": "Duane Arnold (NextEra restart): Notice of Closed Meeting with NextEra Energy Duane Arnold, LLC 12/11/2026 [['Meeting Notice', 'Meeting Agenda']]",
+ "filed": "2026-12-01",
+ "entity": [
+  "NRC/NRR"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2633/ML26335A122.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2633/ML26335A122.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Duane Arnold (NextEra restart)",
+  "accession": "ML26335A122",
+  "document_date": "2026-12-01"
+ },
+ "collected_at": "2026-12-01T20:26:01Z",
+ "run_id": "2026-12-01-2012",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2633/ML26335A122.pdf",
+   "name": null,
+   "bytes": 106538,
+   "sha256": "01b3c4145bfed2d7623b32ce233437f7b2be95d432c2519417725046688e4871",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 3,
+   "truncated": false,
+   "text": "                                CLOSED MEETING ANNOUNCEMENT\n\nTitle:                  Notice of Closed Meeting with NextEra Energy Duane Arnold, LLC\n\nDate(s) and Time(s):\n                         December 11, 2026, 01:00 PM to 02:00 PM\n\n\nLocation:               NRC One White Flint North\n                        11555 Rockville Pike\n                        Rockville MD\n\nCategory:               This is a closed meeting. Contains trade secrets and commercial or financial\n                        information (proprietary information).Indicates that the administrative burden\n                        associated with public attendance at the meeting could interfere with NRC staff's\n                        execution of its safety and regulatory responsibilities, such as when the meeting\n                        is an integral part of the execution of the NRC inspection program.Indicates that\n                        the administrative burden associated with public attendance at the meeting could\n                        interfere with NRC staff's execution of its safety and regulatory responsibilities,\n                        such as when the meeting is an integral part of the execution of the NRC\n                        inspection program.\n\nPurpose:                The purpose of this closed meeting is for NextEra Energy Duane Arnold, LLC\n                        (NextEra) and Framatome to discuss with the U.S. Nuclear Regulatory\n                        Commission (NRC) staff a planned license amendment request to use\n                        Framatome ATRIUM 11 Fuel at the Duane Arnold Energy Center. Specifically, the\n                        meeting will focus on the methodology for analyzing inadvertent initiation of the\n                        High-Pressure Coolant Injection system.\n\nContact(s):\n                         Brent Ballard\n                         301-415-0680\n                         Brent.Ballard@nrc.gov\n\n                         Justin Poole\n                         301-415-2048\n                         Justin.Poole@nrc.gov\n\n\nParticipants:\n                         NRC                                      External\n                         Nuclear Reactor Regulation               Framatome\n                                                                  NextEra Energy Duane Arnold, LLC\n\nDocket No:\n                         05000331\n\n\nIf you need a reasonable accommodation due to a disability to participate in this meeting or need meeting\nmaterials in another format (e.g. braille, large print), please email\nReasonable_Accommodations.Resource@nrc.gov. Determinations on requests for reasonable\naccommodation will be made on a case-by-case basis and the agency may choose between which\neffective accommodations to provide. At least ten (10) days advance notice is recommended in order for a\nrequest to be processed and implemented if approved. However, every effort will be made to address any\nreasonable accommodations requests received with less notice.\n\fIf you have difficulty understanding and/or communicating in English, free language assistance or other\naids and services may be available, upon request. Please email lepresources@nrc.gov. Determinations\non requests will be made on a case-by-case basis. At least ten (10) days advance notice is recommended\nin order for a request to be processed and implemented if approved. However, every effort will be made to\naddress any reasonable accommodations requests received with less notice.\n\f                       CLOSED MEETING AGENDA\n\n       Notice of Closed Meeting with NextEra Energy Duane Arnold, LLC\n\n                 December 11, 2026, 01:00 PM to 02:00 PM\n\n                         NRC One White Flint North\n                           11555 Rockville Pike\n                              Rockville MD\n\n\n   Time                            Topic                          Speaker\n\n1:00-1:05pm                    Introductions               NRC/NextEra/Framatome\n\n1:05-1:40pm                     Presentation                 NextEra/Framatome\n\n1:40-2:00pm                     Discussion                 NRC/NextEra/Framatome\n\n   2:00                      Meeting Adjourned                      NRC\n\f"
+  }
+ ],
+ "enriched_at": "2026-12-01T20:43:33Z"
+}

@@ -11622,7 +11622,10 @@
   "RSS:utilitydive:https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985/": "2026-12-01",
   "RSS:rtoinsider://www.rtoinsider.com/?p=152437": "2026-12-01",
   "RSS:canary:https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports": "2026-12-01",
-  "RSS:canary:https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results": "2026-12-01"
+  "RSS:canary:https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results": "2026-12-01",
+  "NRC:ML26335A122": "2026-12-01",
+  "PAGE:gov_ga:https://gov.georgia.gov/press-releases/2026-12-01/advisory-gov-and-first-lady-kemp-host-2026-capitol-christmas-tree": "2026-12-01",
+  "PAGE:gov_al:https://governor.alabama.gov/newsroom/2026/12/governor-ivey-receives-final-report-from-commission-on-screen-based-instruction/": "2026-12-01"
  },
  "sources": {
   "ferc": {
@@ -25205,8 +25208,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 78,
- "last_run": "2026-12-01T19:34:53Z",
+ "runs": 79,
+ "last_run": "2026-12-01T20:43:33Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -26611,6 +26614,7 @@
    "NRC:ML26321A448",
    "NRC:ML26321A449",
    "NRC:ML26328A001",
+   "NRC:ML26335A122",
    "OK:21732952",
    "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A101626-02",
    "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A111726-01",
@@ -27787,7 +27791,7 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "AZ:473011": 1
+   "AZ:473011": 2
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -28098,17 +28102,17 @@
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-01-1903",
-  "started": "2026-12-01T19:03:19Z",
-  "finished": "2026-12-01T19:34:53Z",
+  "run_id": "2026-12-01-2012",
+  "started": "2026-12-01T20:12:35Z",
+  "finished": "2026-12-01T20:43:33Z",
   "event": "push",
   "cron": null
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 3,
-  "rss/nrc_news": 2
+  "watch_pages/ferc_news": 4
  },
  "yield_failures": {
-  "AZ": 2
+  "AZ": 2,
+  "US-Federal": 1
  }
 }
