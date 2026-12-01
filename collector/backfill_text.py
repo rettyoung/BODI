@@ -112,7 +112,7 @@ def shortlist_new(parties, done):
     for f in sorted(glob.glob(os.path.join(DATA, "candidates", "*.jsonl")))[-21:]:
         for line in open(f):
             it = json.loads(line)
-            if it.get("filing") and it["id"] not in done and it.get("source") not in ("watch_pages", "rss", "mirrors") \
+            if it.get("filing") and it["id"] not in done and str(it.get("source") or "").split(":")[0] not in ("watch_pages", "rss", "mirrors") \
                     and not _has_text(it):
                 it["_candidate"] = True
                 out.append((0, it.get("filed") or "", it))

@@ -326,6 +326,7 @@ def _ercot_api(ctx):
             ctx.record("ercot:public_api", "error", "token request returned no id_token")
             return []
         hdr = {"Authorization": f"Bearer {tok}", "Ocp-Apim-Subscription-Key": key}
+        ctx.ercot_hdr = hdr   # run.fetch_docs downloads the archive document with the same session (never stored)
         # the product catalogue is paged: follow _links.next, else ?page=N, until no new products appear
         prods, seen_ids, url = [], set(), "https://api.ercot.com/api/public-reports"
         for page in range(1, 30):
@@ -351,7 +352,9 @@ def _ercot_api(ctx):
                               "docket": emil, "title": f"ERCOT {p.get('name') or emil} ({a.get('postDatetime', '')[:10]})",
                               "filed": (a.get("postDatetime") or "")[:10] or None,
                               "url": f"https://www.ercot.com/mp/data-products/data-product-details?id={emil}",
-                              "fetch": [], "meta": {"rto": "ERCOT", "emil": emil, "api_doc": did, "postprocess": "ercot_ll_table",
+                              "fetch": [{"ercot_api": f"https://api.ercot.com/api/public-reports/archive/{emil}?download={did}",
+                                         "name": f"{emil}_{did}"}] if did else [],
+                              "meta": {"rto": "ERCOT", "emil": emil, "api_doc": did, "postprocess": "ercot_ll_table",
                                                      "api_download": f"https://api.ercot.com/api/public-reports/archive/{emil}?download={did}"}})
         ctx.record("ercot:public_api", "ok", f"{len(hits)} large-load products among {len(prods)} in the catalogue")
     except Exception as e:

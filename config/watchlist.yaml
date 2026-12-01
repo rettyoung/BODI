@@ -139,7 +139,8 @@ federal_register:
 # verify=true means the URL is seeded from knowledge and is checked on first run; failures show in health.
 watch_pages:
   - {id: grda_board,   jur: OK,   url: "https://www.grda.com/leadership/board-meeting-agenda-minutes/", link: "agenda|minutes|board", render: true}
-  - {id: ks_minutes,   jur: KS,   url: "https://www.kcc.ks.gov/commission-activity/meeting-minutes", link: "\\.pdf"}
+  # ks_minutes removed 2026-11-30: that page fills its list by script from minutesIndex.php, so a plain read found
+  # no links on any night; the ks_kcc adapter reads minutesIndex.php directly and is the one source for KCC minutes.
   - {id: la_news,      jur: LA,   url: "https://lpsc.louisiana.gov/", link: "\\.pdf|DocumentDetails"}
   - {id: ferc_news,    jur: FERC, url: "https://www.ferc.gov/news-events/news", link: "/news-events/news/", verify: true}
   - {id: nerc_news,    jur: US-Federal, url: "https://www.nerc.com/news/Pages/default.aspx", link: "news|\\.pdf", verify: true}
@@ -158,7 +159,10 @@ watch_pages:
   - {id: gov_ga, jur: GA, url: "https://gov.georgia.gov/press-releases", link: "press-releases/", verify: true}
   - {id: gov_pa, jur: PA, url: "https://www.pa.gov/governor/newsroom", link: "newsroom", verify: true}
   - {id: gov_oh, jur: OH, url: "https://governor.ohio.gov/media/news-and-media", link: "news-and-media/", verify: true, render: true}
-  - {id: gov_la, jur: LA, url: "https://gov.louisiana.gov/news/", link: "/news/", verify: true, render: true}
+  # gov_la: the list is filled by script after load (items are /news/<number>); the first run that checked for an
+  # empty list (30 Nov) found none after 4 s, so this page waits longer. gov_oh answered the collector with an error
+  # page the same night while a desktop browser got the list: watch the nightly health line before changing it.
+  - {id: gov_la, jur: LA, url: "https://gov.louisiana.gov/news/", link: "/news/\\d+", verify: true, render: true, wait_ms: 10000}
   - {id: gov_nc, jur: NC, url: "https://governor.nc.gov/news/press-releases", link: "press-releases/", verify: true}
   - {id: puct_news, jur: TX, url: "https://www.puc.texas.gov/agency/resources/pubs/news/", link: "\\.pdf|news", verify: true}
 
@@ -226,7 +230,7 @@ rss:
   - {id: meta_news, fetch_link: true, entity: Meta, url: "https://about.fb.com/news/feed/", text_filter: "\\b\\d[\\d,.]*\\s*(GW|MW|gigawatts?|megawatts?)\\b|power purchase agreement|\\bPPAs?\\b|nuclear|small modular|geothermal|electric(ity)? (utility|grid|rates?|supply|demand)|utility (company|commission|partner|bills?|rates?)|grid (connection|capacity|interconnection|upgrades?)|transmission (lines?|upgrades?)|substation|ratepayers?|pay (our|its|their) (own|full) (way|share)|(new|build|building|announc\\w*|invest\\w*)[^.]{0,80}(data ?cent(er|re)s?|datacenters?) (campus|site|project|region)",
      title_filter: "data ?cent|energy|power|grid|electric|nuclear|infrastructure|invest|campus|Hyperion|Prometheus"}
   - {id: utilitydive,  url: "https://www.utilitydive.com/feeds/news/"}
-  - {id: rtoinsider,   url: "https://www.rtoinsider.com/feed/", note: "cross-check only (~10 items)"}
+  - {id: rtoinsider,   url: "https://www.rtoinsider.com/feed/", no_summary: true, note: "cross-check only (~10 items); subscription publication: headline and link only, no feed text is stored"}
   - {id: canary,       url: "https://www.canarymedia.com/feed"}
 
 # Investor events-and-presentations pages (rendered; PDF links harvested, never guessed).
@@ -246,7 +250,7 @@ ir_pages:
   - {issuer: Evergy,        url: "https://investors.evergy.com/events-and-presentations", verify: true, refused_known: "firewall to the runners (403); EDGAR earnings lane + page via WebFetch (ir_ledger)"}
   - {issuer: Exelon,        url: "https://investors.exeloncorp.com/events-and-presentations", verify: true, refused_known: "firewall to the runners (403); deck is 8-K Ex 99.2 (EDGAR earnings lane)"}
   - {issuer: Ameren,        url: "https://amereninvestors.com/news-and-events/events-and-presentations/default.aspx", verify: true}
-  - {issuer: PPL,           url: "https://investors.pplweb.com/events-and-presentations", verify: true}
+  - {issuer: PPL,           url: "https://investors.pplweb.com/events-and-presentations", verify: true, refused_known: "Cloudflare challenge page to the runners (first recorded as such 30 Nov; earlier nights logged 'ok, 0 pdf links'); deck via WebFetch of the page or the 8-K exhibit (ir_ledger)"}
   - {issuer: Pinnacle West, url: "https://www.pinnaclewest.com/investors/events-and-presentations/default.aspx", verify: true}
   - {issuer: Xcel,          url: "https://investors.xcelenergy.com/news-events/events-and-presentations/default.aspx", verify: true}
   - {issuer: OGE Energy,    url: "https://investor.oge.com/events-and-presentations/default.aspx", verify: true, refused_known: "host does not resolve from the runners; EDGAR earnings lane, deck via manual pass (ir_ledger)"}
@@ -271,7 +275,7 @@ ir_ledger:
   - {issuer: Evergy, deck: webfetch, deck_url: "https://investors.evergy.com/events-and-presentations"}
   - {issuer: Exelon, deck: edgar}
   - {issuer: Ameren, deck: ir_page}
-  - {issuer: PPL, deck: ir_page}
+  - {issuer: PPL, deck: webfetch, deck_url: "https://investors.pplweb.com/events-and-presentations"}
   - {issuer: Pinnacle West, deck: ir_page, metrics_as: APS}
   - {issuer: Xcel, deck: ir_page}
   - {issuer: OGE Energy, deck: manual, deck_url: "https://investor.oge.com/events-and-presentations/default.aspx"}

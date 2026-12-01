@@ -249,16 +249,23 @@ def edgar(ctx):
         try:
             r = http.get("https://efts.sec.gov/LATEST/search-index", params={"q": q, "dateRange": "custom",
                          "startdt": ctx.since, "enddt": ctx.today, "forms": "8-K,10-Q,10-K"})
-            for h in r.json().get("hits", {}).get("hits", [])[:40]:
+            all_hits = r.json().get("hits", {}).get("hits", [])
+            if len(all_hits) > 40:
+                ctx.record("full_text:" + q, "ok", f"{len(all_hits)} hits on the first page; the first 40 were read")
+            for h in all_hits[:40]:
                 s = h.get("_source", {})
-                acc = (h.get("_id") or "").split(":")[0]
+                acc, _, fname = (h.get("_id") or "").partition(":")
                 if not acc or f"SEC:{acc}" in have:
                     continue
                 have.add(f"SEC:{acc}")
+                folder = f"https://www.sec.gov/Archives/edgar/data/{int((s.get('ciks') or ['0'])[0])}/{acc.replace('-', '')}/"
+                # the hit names the document that matched (accession:filename), so that document is read; before
+                # 2026-11-30 the item pointed at the filing folder and carried no text
                 items.append({"id": f"SEC:{acc}", "jur": "CORP", "source": "edgar_fts", "kind": "keyword_hit",
                               "docket": None, "title": f"{', '.join(s.get('display_names', [])[:2])} {s.get('form')} — full-text hit {q}",
-                              "filed": s.get("file_date"), "url": f"https://www.sec.gov/Archives/edgar/data/{int((s.get('ciks') or ['0'])[0])}/{acc.replace('-', '')}/",
-                              "entity": ", ".join(s.get("display_names", [])[:2]), "fetch": [],
+                              "filed": s.get("file_date"), "url": folder + fname if fname else folder,
+                              "entity": ", ".join(s.get("display_names", [])[:2]),
+                              "fetch": [{"url": folder + fname}] if re.search(r"\.(htm|html|txt|pdf)$", fname, re.I) else [],
                               "meta": {"query": q, "form": s.get("form")}})
         except Exception as e:
             ctx.log(f"edgar fts {q}: {e!r}")
@@ -352,7 +359,45 @@ def ga_psc(ctx):
                           "entity": ", ".join(c.get("companyName", "") for c in doc.get("companyDetailsVm", [])),
                           "url": f"https://psc.ga.gov/search/facts-document/?documentId={did}",
                           "fetch": [{"ga_document": did}] if doc.get("hasAttachment") else []})
+    items += _ga_new_dockets(ctx)
     return items
+
+
+GA_NEW_QUERIES = ("Georgia Power", "data center", "large load")
+_GA_ROUTINE = re.compile(r"transfer of retail electric service|territorial|lighting|street ?light|pole attachment", re.I)
+
+
+def _ga_new_dockets(ctx):
+    """Dockets opened since the last run that are not on the watch list (2026-11-30). The commission's own site
+    search (psc.ga.gov/search/, the service its search page calls) lists dockets by date for a query; it needs a
+    query, so it is asked for the utility and for the two subject phrases. Routine territorial and lighting
+    matters are left out. A failure here never fails the adapter: the watched dockets were already read."""
+    http, out, seen = ctx.http, [], {str(d) for d in ctx.cfg["dockets"].get("GA", [])}
+    for q in GA_NEW_QUERIES:
+        try:
+            r = http.get("https://psc.ga.gov/search/facts-service/", params={
+                "q": q, "limit": 50, "type": "Docket", "industry": "Electric", "status": "Any", "date": "Past Month",
+                "fromDate": "", "toDate": "", "isPublic": "true", "sortColumn": "DocketDate", "sortDirection": "DESC",
+                "pageNumber": 1, "pageSize": 50})
+            rows = r.json().get("resultsItems", [])
+        except Exception as e:  # noqa
+            ctx.record("new_dockets:" + q, "blocked" if isinstance(e, Blocked) else "error", repr(e)[:200])
+            continue
+        kept = 0
+        for d in rows:
+            num, opened = str(d.get("id") or ""), _d(d.get("docketDate") or d.get("createDate"))
+            title = " — ".join(x.strip() for x in (d.get("title"), d.get("description")) if x and x.strip())
+            if not num or num in seen or d.get("recordType") != "Docket" or not _after(opened, ctx.since) \
+                    or _GA_ROUTINE.search(title):
+                continue
+            seen.add(num)
+            kept += 1
+            out.append({"id": f"GADKT:{num}", "jur": "GA", "source": "ga_psc", "kind": "keyword_hit", "docket": num,
+                        "title": title[:500], "filed": opened, "entity": d.get("companyName"),
+                        "url": f"https://psc.ga.gov/search/facts-docket/?docketId={num}", "fetch": [],
+                        "meta": {"new_docket": True, "status": d.get("status"), "query": q}})
+        ctx.record("new_dockets:" + q, "ok", f"{len(rows)} listed, {kept} new")
+    return out
 
 
 def ga_files(http, document_id):
@@ -387,7 +432,47 @@ def tx_puct(ctx):
                           "fetch": [{"tx_item": [ctrl, item_no]}]})
         if not rows:
             ctx.log(f"tx: no table rows for {ctrl} (page may need JavaScript)")
+    items += _tx_new_dockets(ctx)
     return items
+
+
+_TX_ROUTINE = re.compile(r"POWER GENERATION COMPANY REGISTRATION|RENEWABLE ENERGY CREDIT|RETAIL ELECTRIC PROVIDER|"
+                         r"AGGREGATOR|SELF-GENERATOR|POWER MARKETER|BROKER REGISTRATION|NAME CHANGE|"
+                         r"INTERIM UPDATE OF WHOLESALE TRANSMISSION RATES|DISTRIBUTION COST RECOVERY FACTOR", re.I)
+
+
+def _tx_new_dockets(ctx):
+    """Electric dockets opened since the last run (2026-11-30): the Interchange docket search for filings numbered
+    item 1 (the filing that opens a control number) in the date range. About two a working day; company
+    registrations and the other routine classes are left out, the rest are offered with the opening filing to
+    read. A failure here never fails the adapter."""
+    http, out, seen = ctx.http, [], {str(d) for d in ctx.cfg["dockets"].get("TX", [])}
+    try:
+        since = dt.date.fromisoformat(ctx.since)
+        html = http.get("https://interchange.puc.texas.gov/search/dockets/", params={
+            "UtilityType": "E", "ItemMatch": "Equal", "ItemNumber": 1, "DocumentType": "ALL",
+            "DateFiledFrom": since.strftime("%m/%d/%Y 00:00:00"),
+            "DateFiledTo": dt.date.today().strftime("%m/%d/%Y 00:00:00"), "SortOrder": "Ascending"}).text
+    except Exception as e:  # noqa
+        ctx.record("new_dockets", "blocked" if isinstance(e, Blocked) else "error", repr(e)[:200])
+        return out
+    listed = 0
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
+        m = re.search(r"search/filings/\?ControlNumber=(\d+)", row)
+        cells = [re.sub(r"\s+", " ", html_text(c)).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+        if not m or len(cells) < 4:
+            continue
+        listed += 1
+        ctrl, utility, style = m.group(1), cells[2], cells[3]
+        if ctrl in seen or _TX_ROUTINE.search(style):
+            continue
+        seen.add(ctrl)
+        out.append({"id": f"TXDKT:{ctrl}", "jur": "TX", "source": "tx_puct", "kind": "keyword_hit", "docket": ctrl,
+                    "title": style[:500], "filed": None, "entity": utility,
+                    "url": f"https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber={ctrl}&ItemMatch=0",
+                    "fetch": [{"tx_item": [ctrl, "1"]}], "meta": {"new_docket": True}})
+    ctx.record("new_dockets", "ok" if listed else "suspect_zero", f"{listed} listed, {len(out)} offered")
+    return out
 
 
 def tx_files(http, ctrl, item):
@@ -400,8 +485,6 @@ def tx_files(http, ctrl, item):
 def ks_kcc(ctx):
     http, items = ctx.http, []
     html = http.get("https://www.kcc.ks.gov/minutesIndex.php").text
-    for href, label in re.findall(r"<a href='([^']+minutes_(\d{8})\.pdf)'>", html):
-        pass
     for href, ymd in re.findall(r"href='(/commission_meetings_files/minutes_(\d{8})\.pdf)'", html):
         filed = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:]}"
         if filed < ctx.since:
@@ -781,7 +864,7 @@ def watch_pages(ctx):
     for p in ctx.cfg.get("watch_pages", []):
         try:
             if p.get("render"):
-                html = ctx.render(p["url"])
+                html = ctx.render(p["url"], wait_ms=int(p.get("wait_ms") or 4000))   # wait_ms: lists filled by script
             else:
                 html = http.get(p["url"]).text
         except Blocked as e:
@@ -832,6 +915,8 @@ def rss(ctx):
             summary = re.sub(r"<[^>]+>", " ", e.get("summary") or "")[:800]
             if f.get("title_filter") and not re.search(f["title_filter"], f"{e.get('title') or ''} {summary}", re.I):
                 continue   # busy feeds (court opinions, company newsrooms): only on-topic entries go further
+            if f.get("no_summary"):
+                summary = ""   # a subscription publication: its headline and link are kept, its text is not stored
             meta = {"bkey": "rss:" + f["id"], "rto": f.get("rto"), "summary": summary, "feed": f["id"],
                     "keyword_filter": not f.get("text_filter")}
             if f.get("text_filter"):

@@ -180,6 +180,47 @@ def note_doc_yield(state, health):
 
 
 
+def salvage(tb, adapter_file_names=("adapters.py", "adapters2.py", "adapters3.py")):
+    """What an adapter had gathered when its time budget cut it off: the `items` list of the outermost adapter
+    frame in the traceback. Adapters build one list and return it at the end, so before 2026-11-30 a timeout on
+    the last docket threw away every docket already read."""
+    while tb is not None:
+        f = tb.tb_frame
+        if os.path.basename(f.f_code.co_filename) in adapter_file_names:
+            got = f.f_locals.get("items")
+            if isinstance(got, list):
+                return [x for x in got if isinstance(x, dict) and x.get("id")]
+        tb = tb.tb_next
+    return []
+
+
+AUTO_WATCH = os.path.join(DATA, "state", "auto_watch.json")
+AUTO_WATCH_RX = re.compile(r"data ?cent(er|re)|datacenter|large[- ]load|hyperscal|co-?locat", re.I)
+AUTO_WATCH_MAX = 12   # per jurisdiction; the oldest drops off
+
+
+def auto_watch(cfg, item, phits):
+    """A docket the collector found by itself (meta.new_docket) that names a watched party, or is about large
+    loads on its face, goes on watch from the next run without waiting for a person: data/state/auto_watch.json,
+    merged into the watch list by watchcfg. The Sweep still proposes it for the permanent list. Returns the
+    reason, or None."""
+    meta = item.get("meta") or {}
+    jur, num = item.get("jur"), str(item.get("docket") or "")
+    if not (meta.get("new_docket") and jur and num) or num in {str(x) for x in (cfg.get("dockets") or {}).get(jur, [])}:
+        return None
+    m = AUTO_WATCH_RX.search(f"{item.get('title') or ''}")
+    why = ("party: " + ", ".join(phits[:3])) if phits else (("subject: " + m.group(0).lower()) if m else None)
+    if not why:
+        return None
+    aw = load_json(AUTO_WATCH, {})
+    cur = aw.setdefault(jur, [])
+    if not any(str(e.get("docket")) == num for e in cur):
+        cur.append({"docket": num, "since": today(), "why": why, "title": (item.get("title") or "")[:200], "id": item.get("id")})
+        aw[jur] = cur[-AUTO_WATCH_MAX:]
+        save_json(AUTO_WATCH, aw)
+    return why
+
+
 def fetch_docs(http, item, ctx):
     """Download and extract every document an item points at."""
     docs = []
@@ -199,6 +240,15 @@ def fetch_docs(http, item, ctx):
             elif "nm_document" in spec:
                 r = A.nm_download(http, spec["nm_document"])
                 docs.append(_doc(r.url.split("?")[0] + f"#{spec.get('name') or ''}", r.content, r.headers.get("content-type", ""), spec.get("name")))
+                continue
+            elif "ercot_api" in spec:
+                # ERCOT Public API archive document: needs the signed-in session the adapter opened this run
+                hdr = getattr(ctx, "ercot_hdr", None)
+                if not hdr:
+                    docs.append({"url": spec["ercot_api"], "error": "no ERCOT API session this run"})
+                    continue
+                r = http.get(spec["ercot_api"], headers=hdr)
+                docs.append(_doc(spec["ercot_api"], r.content, r.headers.get("content-type", ""), spec.get("name")))
                 continue
             elif "ferc_file" in spec:
                 r = A.ferc_download(http, spec["ferc_file"])
@@ -296,10 +346,15 @@ def main(only=None):
     k = state["runs"] % len(names) if names else 0
     order = names[k:] + names[:k]
 
-    def checkpoint():
+    last_state_write = [0.0]
+
+    def checkpoint(final=False):
         state["last_run"] = now_utc()
         health["finished"] = now_utc()
-        save_json(STATE, state)
+        # the state file is over a megabyte: write it at most once a minute between adapters, and always at the end
+        if final or time.time() - last_state_write[0] > 60:
+            save_json(STATE, state)
+            last_state_write[0] = time.time()
         if BACKFILL_SINCE:   # never masquerade as the nightly health record
             save_json(os.path.join(DATA, "backfill", f"health_{run_id}.json"), health)
             return
@@ -330,8 +385,18 @@ def main(only=None):
         rec = {"since": ctx.since}
         print(f"{name}: since {ctx.since}", flush=True)
         signal.alarm(int(max(30, min(BUDGETS.get(name, ADAPTER_BUDGET_S), left - 30))))
+        partial = None
         try:
-            items = fn(ctx) or []
+            try:
+                items = fn(ctx) or []
+            except Timeout as te:
+                # keep what the adapter had gathered; undated lists are left out because a half-read list would
+                # be recorded as its baseline
+                items = [] if name in BASELINE_SOURCES else salvage(te.__traceback__)
+                if not items:
+                    raise
+                partial = (f"time budget {BUDGETS.get(name, ADAPTER_BUDGET_S)}s exceeded; "
+                           f"the {len(items)} items gathered before the cut were kept")
             signal.alarm(0)
             # Undated lists (pages, feeds, decks, mirrors): the first time a list is seen, its existing
             # links are the baseline, not news. Tracked per list, so adding a page later never floods.
@@ -389,6 +454,12 @@ def main(only=None):
                 from backfill_text import _hits as _party_hits
                 phits = _party_hits(f"{it.get('title') or ''} {it.get('entity') or ''} "
                                     f"{(docs[0].get('text') or '')[:3000] if docs else ''}", parties) if parties else []
+                if not BACKFILL_SINCE:
+                    why = auto_watch(cfg, it, phits)
+                    if why:
+                        it.setdefault("meta", {})["auto_watched"] = why
+                        health.setdefault("auto_watched", []).append(
+                            {"jur": it.get("jur"), "docket": it.get("docket"), "why": why, "title": (it.get("title") or "")[:160]})
                 if (it.get("meta") or {}).get("keyword_filter") and not hits:
                     continue  # news/mirror link with nothing on-beat
                 tf = (it.get("meta") or {}).get("text_filter")
@@ -431,7 +502,13 @@ def main(only=None):
                     state["baselined"].append(name)
             rec.update(kept=kept, status="ok", subsources=ctx.sub, notes=ctx.notes[-20:], doc_yield=yld)
             health["new_items"] += kept
-            sst.update(consecutive_failures=0, last_error=None, **({} if BACKFILL_SINCE else {"last_ok": today()}))
+            if partial:
+                # the read-from date does not advance, so the next run reads the same window again
+                rec.update(status="PARTIAL", error=partial, salvaged=len(items))
+                sst["consecutive_failures"] = cf + 1
+                sst["last_error"] = "timeout"
+            else:
+                sst.update(consecutive_failures=0, last_error=None, **({} if BACKFILL_SINCE else {"last_ok": today()}))
         except Blocked as e:
             signal.alarm(0)
             rec.update(status="ACCESS_REGRESSION", error=str(e)[:300], subsources=ctx.sub)
@@ -485,7 +562,7 @@ def main(only=None):
     checkpoint()
     if full_run:
         note_doc_yield(state, health)
-        checkpoint()
+    checkpoint(final=True)
     bad = [k for k, v in health["sources"].items() if v.get("status") not in ("ok",)]
     print("DONE new_items", health["new_items"], "docs", health["docs_fetched"], "problem sources:", bad)
 

@@ -27,6 +27,8 @@ on:
         required: false
         default: ''
   push:
+    # main only: a push to a working branch used to start a collection too (the job always checks out main)
+    branches: [main]
     paths:
       - 'collector/run.py'
       - 'collector/adapters.py'
@@ -98,12 +100,20 @@ jobs:
           BACKFILL_SINCE: ${{ github.event.inputs.backfill_since }}
           MAX_DOCS: ${{ github.event.inputs.backfill_since && '450' || '160' }}
         run: python run.py ${{ github.event.inputs.sources }}
+      - name: Retention and status page
+        # trims text from filings older than 120 days (collector/retention.py) and rewrites STATUS.md from the
+        # health files (collector/status_md.py); neither can fail the run
+        if: always() && steps.guard.outputs.skip != 'true' && github.event.inputs.backfill_since == ''
+        run: |
+          python collector/retention.py || true
+          python collector/status_md.py || true
       - name: Commit
         if: always() && steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "griddocket-collector"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
+          git add STATUS.md 2>/dev/null || true
           git commit -q -m "collect $(date -u +%FT%TZ)" || exit 0
           # during a rebase "-X theirs" keeps THIS run's version of a conflicting data file (it is the newer one)
           for i in 1 2 3 4; do
