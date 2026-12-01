@@ -328,6 +328,45 @@ def cmd_ref(a):
     sys.exit(1 if bad else 0)
 
 
+COMMIT_ORDER = ["rows_p*.json", "rows.json", "backfill_done_p*.json", "metrics.json", "tariff_terms_p*.json",
+                "obligations.json", "manual_queue.json", "runs/*.json", "briefs/*.json", "state_tracking.json",
+                "state_reference.json", "state.json"]
+
+
+def cmd_changed(a):
+    """What this run must upload, in the commit order of sweep.md Step 9 (2026-12-01): every store file in the
+    folder whose bytes differ from the manifest it was loaded against (store_manifest.json in the folder, as
+    OneDrive held it), or that the manifest does not list. One line per file:
+      NEW <file> ...      upload with conflictBehavior "fail"
+      CHANGED <file> ...  replace the existing item
+    each with bytes= and contentBase64= ready to pass (store_io.md S0a). Nothing is uploaded here. Run it before
+    `manifest` (which rewrites the manifest to the new state)."""
+    try:
+        old = json.load(open(os.path.join(a.dir, MANIFEST), encoding="utf-8")).get("files", {})
+    except Exception as e:  # noqa
+        print(f"changed: cannot read {MANIFEST} in {a.dir}: {e}", file=sys.stderr)
+        sys.exit(2)
+
+    def rank(rel):
+        for i, pat in enumerate(COMMIT_ORDER):
+            if fnmatch.fnmatch(rel, pat):
+                return i
+        return len(COMMIT_ORDER)
+    out = []
+    for rel in store_files(a.dir):
+        p = os.path.join(a.dir, rel)
+        was = old.get(rel)
+        h = sha16(p)
+        if was and was.get("sha16") == h and was.get("bytes") == os.path.getsize(p):
+            continue
+        b = open(p, "rb").read()
+        out.append((rank(rel), rel, "CHANGED" if was else "NEW", len(b), hashlib.sha256(b).hexdigest(), os.path.abspath(p)))
+    for _, rel, kind, n, hx, ap in sorted(out):
+        print(f"{kind} {rel} bytes={n} contentBase64=sha256:{hx}:{ap}")
+    print(f"changed: {len(out)} of {len(store_files(a.dir))} store files differ from the loaded manifest; "
+          f"then: manifest, upload {MANIFEST}, publish the mirror")
+
+
 def _restore_newline(path, want):
     got = os.path.getsize(path)
     if want is not None and got == want - 1:
@@ -460,6 +499,7 @@ def main():
     p = sp.add_parser("files"); p.add_argument("dir"); p.set_defaults(fn=cmd_files)
     p = sp.add_parser("sizes"); p.add_argument("dir"); p.set_defaults(fn=cmd_sizes)
     p = sp.add_parser("ref"); p.add_argument("files", nargs="+"); p.set_defaults(fn=cmd_ref)
+    p = sp.add_parser("changed"); p.add_argument("dir"); p.set_defaults(fn=cmd_changed)
     p = sp.add_parser("load"); p.add_argument("dir"); p.add_argument("--top"); p.add_argument("--runs")
     p.add_argument("--manual"); p.add_argument("--manifest-text"); p.add_argument("--mirror")
     p.add_argument("--mirror-version"); p.add_argument("--mirror-error"); p.add_argument("--recheck", action="store_true")

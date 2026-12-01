@@ -213,6 +213,43 @@ def test_tracked_states_come_from_the_watch_list():
     assert adapters2.tracked_states({}) == adapters2.TRACKED_STATES
 
 
+def test_watch_page_takes_a_title_from_the_accessible_name_and_honours_known_refusals():
+    class C(_Ctx):
+        last_status = None
+
+        def render(self, url, wait_ms=4000):
+            self.waited = wait_ms
+            if "ohio" in url:
+                self.last_status = 404
+                return "<html>not found</html>"
+            self.last_status = 200
+            return ('<a class="btn" href="/news/5217" aria-label="read more from: \'Governor Announces Data Center Site\'"></a>'
+                    '<a href="/news/5199"><img src="x.png"></a><a href="/feedback">website feedback</a>')
+    cfg = {"watch_pages": [{"id": "gov_la", "jur": "LA", "url": "https://gov.louisiana.gov/news/", "link": "/news/\\d+", "render": True, "wait_ms": 10000},
+                           {"id": "gov_oh", "jur": "OH", "url": "https://governor.ohio.gov/media/news-and-media", "render": True,
+                            "refused_known": "canary search"}]}
+    ctx = C(cfg, _Http(_Resp()))
+    out = A.watch_pages(ctx)
+    assert [(i["url"], i["title"]) for i in out] == [("https://gov.louisiana.gov/news/5217", "Governor Announces Data Center Site")], out
+    assert ctx.sub["gov_la"]["status"] == "ok" and ctx.sub["gov_oh"]["status"] == "refused_known" and "canary search" in ctx.sub["gov_oh"]["note"]
+
+
+def test_robots_wildcard_rules_are_enforced():
+    from common import Robots
+    r = Robots()
+    r.parse(["User-agent: *", "Disallow: /private/", "Disallow: /*.pdf$", "Disallow: /search/*?q=", "Allow: /search/public/*?q=",
+             "", "User-agent: BlueOwl-RegTracker", "Disallow: /only-us/*"])
+    other = "SomeBot/1.0"
+    assert not r.can_fetch(other, "https://h/a.pdf") and r.can_fetch(other, "https://h/a.pdfx")
+    assert not r.can_fetch(other, "https://h/search/x?q=1") and r.can_fetch(other, "https://h/search/public/x?q=1")
+    assert not r.can_fetch(other, "https://h/private/x") and r.can_fetch(other, "https://h/ok")
+    us = "BlueOwl-RegTracker/4.0 (+contact)"
+    assert not r.can_fetch(us, "https://h/only-us/a") and r.can_fetch(us, "https://h/a.pdf"), "our own group replaces the * group"
+    plain = Robots()
+    plain.parse(["User-agent: *", "Disallow: /x/"])
+    assert plain.wild == {} and plain.can_fetch(other, "https://h/y") and not plain.can_fetch(other, "https://h/x/1")
+
+
 if __name__ == "__main__":
     n = 0
     for name, fn in sorted(globals().items()):

@@ -72,6 +72,8 @@ or work around it: apply that script's rules by hand as the task prompt's hand-c
   workbook's four extra sheets, drawn by both builders), `store_sync.py ref` (prints the file reference for an
   upload), `usage.py measure` / `apply` (step sizes counted from files), `brief_input.py --full / --ids-out` and its
   `stale_pipeline` list, `brief_check.py` STALE and TITLE checks.
+- From 0.5.3 (2026-12-01): `store_sync.py changed <dir>` lists the store files a run must upload, in commit
+  order, with their file references.
 - `bodi/prompts/` (from 0.5.2) is a copy of the repo's prompts as they stood when this plugin was built. A run with
   a clone reads the clone's prompts, always. Only when the repository could not be cloned at all: read
   `bodi/prompts/sweep.md` or `brief.md` here and follow it in DEGRADED mode (no collector data; mail, manual drops

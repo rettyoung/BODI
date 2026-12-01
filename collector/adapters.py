@@ -868,14 +868,19 @@ def watch_pages(ctx):
             else:
                 html = http.get(p["url"]).text
         except Blocked as e:
-            ctx.record(p["id"], "blocked", str(e))
+            ctx.record(p["id"], "refused_known" if p.get("refused_known") else "blocked",
+                       str(e)[:160] + (f"; covered by: {p['refused_known']}" if p.get("refused_known") else ""))
             continue
         except Exception as e:
-            ctx.record(p["id"], "error", repr(e)[:200])
+            ctx.record(p["id"], "refused_known" if p.get("refused_known") else "error",
+                       repr(e)[:160] + (f"; covered by: {p['refused_known']}" if p.get("refused_known") else ""))
             continue
         st = getattr(ctx, "last_status", None) if p.get("render") else None
         if st and st >= 400:
-            ctx.record(p["id"], "error", f"HTTP {st} (an error page rendered)")
+            # refused_known: a page that answers this client with an error page while a desktop browser gets the
+            # list. It is still tried every night, so a page that opens again shows up as ok.
+            ctx.record(p["id"], "refused_known" if p.get("refused_known") else "error",
+                       f"HTTP {st} (an error page rendered)" + (f"; covered by: {p['refused_known']}" if p.get("refused_known") else ""))
             continue
         rx = re.compile(p.get("link", "."), re.I)
         links = re.findall(r'<a([^>]+href="([^"#]+)"[^>]*)>(.*?)</a>', html, re.S | re.I)
