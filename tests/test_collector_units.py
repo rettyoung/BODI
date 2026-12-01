@@ -276,6 +276,12 @@ Data Services, Inc. to be effective 1/1/2027.
     Filed Date: 11/20/26.
     Accession Number: 20261120-5141.
     Comment Date: 5 p.m. ET 12/11/26.
+    Docket Numbers: ER10-2835-010.
+    Applicants: Google Energy LLC. [[Page 74552]]
+    Description: Notice of Change in Status of Google Energy LLC.
+    Filed Date: 11/20/26.
+    Accession Number: 20261120-5149.
+    Comment Date: 5 p.m. ET 12/11/26.
     Docket Numbers: CP27-12-000.
     Applicants: A Pipeline Company serving a data center.
     Description: Application for a certificate.
@@ -287,7 +293,8 @@ Data Services, Inc. to be effective 1/1/2027.
 
 def test_ferc_combined_notice_entries_are_parsed_and_filtered_to_the_beat():
     es = A.parse_combined_notice(NOTICE)
-    assert [e["accession"] for e in es] == ["20261120-5123", "20261120-5140", "20261120-5141", "20261120-5150"]
+    assert [e["accession"] for e in es] == ["20261120-5123", "20261120-5140", "20261120-5141", "20261120-5149", "20261120-5150"]
+    assert es[3]["applicants"] == "Google Energy LLC", "page markers are dropped"
     assert es[0]["dockets"] == ["ER26-3515"] and es[0]["filed"] == "2026-11-20" and "Co-Located Load in Docket" in es[0]["description"]
     assert es[2]["dockets"] == ["ER27-611", "ER27-612"] and es[0]["comment"].endswith("12/11/26")
 
@@ -305,7 +312,7 @@ def test_ferc_combined_notice_entries_are_parsed_and_filtered_to_the_beat():
     assert out[0]["kind"] == "filing" and "new_docket" not in out[0]["meta"] and out[1]["meta"]["new_docket"] is True
     assert out[1]["docket"] == "ER27-610" and out[1]["fetch"] == [] and out[1]["url"].endswith("accession_num=20261120-5140")
     note = ctx.sub["ferc_combined_notices"]["note"]
-    assert "1 notices since 2026-11-09, 4 filings listed, 2 kept (catch-up run)" in note, note   # a gas docket is not on the beat
+    assert "1 notices since 2026-11-09, 5 filings listed, 2 kept (catch-up run)" in note, note   # a gas docket and a marketing affiliate's status notice are not on the beat
     assert ctx.state.get("combined_notices_caught_up"), "the catch-up is done once"
     assert dict(ctx.http.calls[0][1])["conditions[publication_date][gte]"] == "2026-11-09"
     A.ferc_combined_notices(ctx, {})

@@ -196,6 +196,8 @@ def today_iso():
 FERC_NOTICE_RX = re.compile(r"data ?cent(?:er|re)|large[- ]load|co-?locat|hyperscal|behind[- ]the[- ]meter|"
                             r"load interconnection|interconnection of (?:new |large )?loads?|"
                             r"network (?:integration )?service agreement.{0,60}\bload\b", re.I)
+_FERC_ROUTINE = re.compile(r"change in status|market[- ]based rate|triennial|category [12] seller|notice of succession|"
+                           r"cancellation of (?:mbr|market)|baseline e?tariff", re.I)
 _FERC_ENTRY = re.compile(r"Docket Numbers?:\s*(?P<dockets>.*?)\s*Applicants?:\s*(?P<applicants>.*?)\s*Description:\s*(?P<desc>.*?)\s*"
                          r"Filed Date:\s*(?P<filed>[\d/]+)\.?\s*Accession Numbers?:\s*(?P<acc>\d{8}-\d{4})\.?"
                          r"(?:\s*Comments? (?:Date|Due):\s*(?P<comment>.*?\d{1,2}/\d{1,2}/\d{2,4}))?", re.S | re.I)
@@ -205,7 +207,8 @@ def parse_combined_notice(text):
     """Entries of a FERC "Combined Notice of Filings" as the Federal Register prints it: one block per filing with
     Docket Numbers, Applicants, Description, Filed Date, Accession Number and Comment Date."""
     out = []
-    for m in _FERC_ENTRY.finditer(re.sub(r"[ \t]*\n[ \t]*", " ", text or "")):
+    text = re.sub(r"\[\[Page \d+\]\]", " ", text or "")     # the Federal Register's page markers fall mid-entry
+    for m in _FERC_ENTRY.finditer(re.sub(r"[ \t]*\n[ \t]*", " ", text)):
         g = {k: re.sub(r"\s+", " ", v or "").strip(" .") for k, v in m.groupdict().items()}
         dockets = sorted({re.sub(r"-\d{3}$", "", d) for d in re.findall(r"[A-Z]{2,3}\d{2}-\d+(?:-\d{3})?", g["dockets"])})
         try:
@@ -264,6 +267,8 @@ def ferc_combined_notices(ctx, fr):
             electric = any(re.match(r"(ER|EL|EC|ES|RM|AD|TX|RR|QM|EG)\d", x) for x in e["dockets"])
             if e["accession"] in seen or not (in_watched or ((party or subject) and electric)):
                 continue
+            if party and not in_watched and not subject and _FERC_ROUTINE.search(e["description"]):
+                continue   # a watched company's power-marketing affiliate keeping its market-rate authority current
             seen.add(e["accession"])
             kept += 1
             why = (f"watched docket {in_watched[0]}" if in_watched else
