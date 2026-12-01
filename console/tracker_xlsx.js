@@ -36,6 +36,21 @@
     return [...m.entries()].map((e, i) => [e[0], e[1], i]).sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(e => e[0]);
   }
 
+  // Same rule as tracker/build_tracker.py row_height(): lines per cell from its column width, 12 points a line,
+  // between 76 and 320. String length is counted in code points, as Python counts it.
+  function rowHeight(vals) {
+    let most = 1;
+    for (let i = 0; i < WIDTHS.length && i < vals.length; i++) {
+      const v = vals[i];
+      if (typeof v !== "string" || !v) continue;
+      const per = Math.max(1, Math.floor(WIDTHS[i] * 1.1));
+      let lines = 0;
+      v.split("\n").forEach(seg => { lines += Math.max(1, Math.ceil(Array.from(seg).length / per)); });
+      most = Math.max(most, lines);
+    }
+    return Math.min(320, Math.max(76, 12 * most + 8));
+  }
+
   function build(ExcelJS, inputRows, asof) {
     const rows = sortRows(inputRows);
     const n = rows.length + 1;
@@ -53,7 +68,8 @@
       const vals = r.slice(0, 26).map((v, i) => (i >= 17 && i < 25) ? ((v === 1 || v === "1") ? 1 : null)
                                                  : (v === undefined || v === "" ? null : v));
       const row = ws.addRow(vals);
-      row.height = 76;
+      row.height = rowHeight(vals);
+      if (typeof vals[25] === "string" && /^https?:\/\//.test(vals[25])) row.getCell(26).value = {text: vals[25], hyperlink: vals[25]};
       for (let ci = 1; ci <= 26; ci++) {
         const c = row.getCell(ci);
         c.font = {name: "Arial", size: 9}; c.alignment = CENTER; c.border = BORDER;

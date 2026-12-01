@@ -511,6 +511,7 @@ tr.det td{background:var(--surface-2);padding:.9rem 1.1rem}
     <div class="fgrp"><div class="fttl">Subject</div><div class="chips" id="f-sub"></div></div>
     <div class="fgrp"><div class="fttl">Jurisdiction</div><div class="chips" id="f-jur"></div></div>
     <div class="fgrp"><div class="fttl">Entity <button type="button" data-exp="f-ent">show all</button></div><div class="chips collapsed" id="f-ent"></div></div>
+    <div class="fgrp"><div class="fttl">Stage</div><div class="chips" id="f-stg"></div></div>
     <div class="fgrp"><div class="fttl">Instrument <button type="button" data-exp="f-ins">show all</button></div><div class="chips collapsed" id="f-ins"></div></div>
     <div class="fgrp"><div class="fttl">Lever</div><div class="chips" id="f-lev"></div></div>
     <div class="fgrp"><div class="fttl">Confidence</div><div class="chips" id="f-con"></div></div>
@@ -563,7 +564,7 @@ const fmtUSD=v=>v>=1e9?'$'+(v/1e9).toFixed(2)+'bn':v>=1e6?'$'+(v/1e6).toFixed(1)
 const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 
 let EV=[],BYID={},NROWS=0,MET=null,TAR=null,PARTS=null,CHG=[],ANN={},COV=null,PARTIES=[],SINCE=null,CUR_P=null;
-const F={mat:new Set(),sub:new Set(),jur:new Set(),ent:new Set(),ins:new Set(),lev:new Set(),con:new Set(),party:new Set()};
+const F={mat:new Set(),sub:new Set(),jur:new Set(),ent:new Set(),ins:new Set(),lev:new Set(),con:new Set(),party:new Set(),stg:new Set()};
 const X={per:'',chg:null,wk:null,matter:null};
 let sortK='date',sortD=-1,open=new Set(),tlAll=false;
 const MP={"High / near-term":'m-h',"Medium / long-term":'m-m'};
@@ -1138,6 +1139,7 @@ function match(e){
   if(F.mat.size&&!F.mat.has(e.mat))return false;
   if(F.sub.size&&!F.sub.has(e.subject))return false;
   if(F.ins.size&&!F.ins.has(e.instrument))return false;
+  if(F.stg.size&&!F.stg.has(e.stage||'Other'))return false;
   if(F.con.size&&!F.con.has(e.conf))return false;
   if(F.jur.size&&!e.ents.some(t=>F.jur.has(t[1])))return false;
   if(F.ent.size&&!e.ents.some(t=>F.ent.has(t[0])))return false;
@@ -1459,6 +1461,9 @@ Promise.all([
   chips('f-jur','jur',tally(e=>[...new Set(e.ents.map(x=>x[1]))]));
   chips('f-ent','ent',tally(e=>[...new Set(e.ents.map(x=>x[0]))]));
   chips('f-ins','ins',tally(e=>[e.instrument]));
+  // Stage is derived from the free-text Status when the data file is built (tracker/rowstore.py stage()); a data
+  // file from an older build has none, and the group is hidden
+  if(EV.some(e=>e.stage))chips('f-stg','stg',tally(e=>[e.stage||'Other']));else $('f-stg').parentElement.style.display='none';
   const lt=tally(e=>e.levers);lt.sort((a,b)=>LEVORDER.indexOf(a[0])-LEVORDER.indexOf(b[0]));
   chips('f-lev','lev',lt);
   chips('f-con','con',tally(e=>[e.conf]));

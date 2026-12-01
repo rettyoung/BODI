@@ -105,6 +105,58 @@ def validate(rows):
     return probs
 
 
+HEADLINE_MAX = 230     # what the workbook's fixed 76-point row shows at the Headline column's width
+GENERIC_URL = re.compile(r"elibrary\.ferc\.gov/eLibrary/search/?$|^https?://[^/]+/?$", re.I)
+STAGES = ["Decided", "In effect", "On appeal", "Pending decision", "In hearing", "Proposed", "Withdrawn or rejected",
+          "Disclosure", "Other"]
+_STAGE_RULES = [
+    ("On appeal", r"\b(appeal|rehearing|reconsideration|petition for review|under review by the court)"),
+    ("Withdrawn or rejected", r"\b(withdrawn|rejected|denied|dismissed|vacated|terminated|superseded|stalled|abeyance|paused|dark since)"),
+    ("In effect", r"\b(in effect|effective\b|took effect|in force|interim basis|live\b)"),
+    ("Decided", r"\b(approved|adopted|final\b|order (issued|entered)|granted|accepted|decided|enacted|signed|published|passed both)"),
+    ("Pending decision", r"\b(awaiting|pending|under advisement|under commission review|recommended (opinion|order|decision)|proposal for decision|briefs? (filed|due)|decision due|order to follow)"),
+    ("In hearing", r"\b(hearing|testimony|discovery|procedural schedule|comments?\b|evidentiary|responses due|contested|in committee|passed (house|senate)|exhibits admitted|stakeholder)"),
+    ("Proposed", r"\b(filed|proposed|application|petition|requested|suspended|notice of|draft|open(ed)?\b|initiated|introduced|proceeding established|active|scheduled|concept|task force|board action)"),
+    ("Disclosure", r"\b(disclos|earnings|reported|quarter|deck|10-q|8-k|presentation|announced|commit(ted|ment))"),
+]
+
+
+def stage(status, appeal=None):
+    """A controlled stage read off the free-text Status column (267 distinct values in 449 live rows on
+    2026-11-30, so the column could not be filtered). The 26 columns are not changed: the stage is derived when
+    a view is built. First matching rule wins; the order puts the later procedural state first."""
+    if str(appeal or "").strip().lower() == "yes":
+        return "On appeal"
+    t = str(status or "")
+    for name, rx in _STAGE_RULES:
+        if re.search(rx, t, re.I):
+            return name
+    return "Other"
+
+
+def warnings(rows, since=None):
+    """Things worth fixing that never block a write (validate() blocks). since = an Event ID date prefix
+    'YYYYMMDD': only rows of events found on or after it are checked, so old rows are not reported every week."""
+    ix = {c: i for i, c in enumerate(COLUMNS)}
+    out = []
+    for n, r in enumerate(rows, start=2):
+        if len(r) != 26:
+            continue
+        eid = str(r[ix["Event ID"]])
+        if since and eid[2:10] < since:
+            continue
+        hl = str(r[ix["Headline"]] or "")
+        if len(hl) > HEADLINE_MAX:
+            out.append(f"{eid}: Headline is {len(hl)} characters; the workbook row shows about {HEADLINE_MAX}")
+        url = str(r[ix["Source URL"]] or "")
+        if GENERIC_URL.search(url):
+            out.append(f"{eid}: Source URL is a search or home page, not the document ({url})")
+        nd = str(r[ix["Next Date"]] or "")
+        if nd and not re.match(r"^\d{4}-\d{2}-\d{2}$", nd):
+            out.append(f"{eid}: Next Date {nd!r} is not a date")
+    return out
+
+
 def sort_rows(rows):
     """(Date, Event ID) descending; rows sharing an Event ID stay adjacent in
     their stored order."""
@@ -122,6 +174,7 @@ def events(rows):
         if eid not in by:
             e = {"id": eid, "date": r[0], "subject": r[4], "venue": r[5], "instrument": r[6],
                  "document": r[7], "headline": r[8], "takeaway": r[9], "status": r[10],
+                 "stage": stage(r[10], r[15]),
                  "nm": r[11], "nd": r[12] or None, "mat": r[13], "conf": r[14], "appeal": r[15],
                  "sup": r[16], "levers": [LEVERS[i] for i in range(8) if r[17 + i] == 1],
                  "url": r[25], "ents": []}
@@ -180,5 +233,8 @@ if __name__ == "__main__":
         if clash:
             probs.append(f"new part reuses existing Event IDs: {clash[:10]}")
     ev = len({r[1] for r in rows})
-    print(json.dumps({"rows": len(rows), "events": ev, "problems": probs[:50], "n_problems": len(probs)}, indent=1))
+    # warnings never change the exit code; with --part they cover only that part's events
+    warn = warnings(rows, since=min((str(r[1])[2:10] for r in extra["data"]), default=None) if extra else None)
+    print(json.dumps({"rows": len(rows), "events": ev, "problems": probs[:50], "n_problems": len(probs),
+                      "warnings": warn[:30], "n_warnings": len(warn)}, indent=1))
     raise SystemExit(1 if probs else 0)
