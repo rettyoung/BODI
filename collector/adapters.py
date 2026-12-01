@@ -177,6 +177,95 @@ def federal_register(ctx):
                           "meta": {"type": d.get("type"), "action": d.get("action"), "abstract": d.get("abstract"),
                                    "comments_close_on": d.get("comments_close_on"), "effective_on": d.get("effective_on"),
                                    "term": term}})
+    try:
+        items += ferc_combined_notices(ctx, fr)
+    except Blocked:
+        raise
+    except Exception as e:  # noqa  (never fails the Federal Register read)
+        ctx.record("ferc_combined_notices", "error", repr(e)[:200])
+    return items
+
+
+FERC_NOTICE_RX = re.compile(r"data ?cent(?:er|re)|large[- ]load|co-?locat|hyperscal|behind[- ]the[- ]meter|"
+                            r"load interconnection|interconnection of (?:new |large )?loads?|"
+                            r"network (?:integration )?service agreement.{0,60}\bload\b", re.I)
+_FERC_ENTRY = re.compile(r"Docket Numbers?:\s*(?P<dockets>.*?)\s*Applicants?:\s*(?P<applicants>.*?)\s*Description:\s*(?P<desc>.*?)\s*"
+                         r"Filed Date:\s*(?P<filed>[\d/]+)\.?\s*Accession Numbers?:\s*(?P<acc>\d{8}-\d{4})\.?"
+                         r"(?:\s*Comments? (?:Date|Due):\s*(?P<comment>.*?\d{1,2}/\d{1,2}/\d{2,4}))?", re.S | re.I)
+
+
+def parse_combined_notice(text):
+    """Entries of a FERC "Combined Notice of Filings" as the Federal Register prints it: one block per filing with
+    Docket Numbers, Applicants, Description, Filed Date, Accession Number and Comment Date."""
+    out = []
+    for m in _FERC_ENTRY.finditer(re.sub(r"[ \t]*\n[ \t]*", " ", text or "")):
+        g = {k: re.sub(r"\s+", " ", v or "").strip(" .") for k, v in m.groupdict().items()}
+        dockets = sorted({re.sub(r"-\d{3}$", "", d) for d in re.findall(r"[A-Z]{2,3}\d{2}-\d+(?:-\d{3})?", g["dockets"])})
+        try:
+            mm, dd, yy = g["filed"].split("/")
+            filed = f"{2000 + int(yy) if int(yy) < 100 else int(yy):04d}-{int(mm):02d}-{int(dd):02d}"
+        except Exception:  # noqa
+            filed = None
+        out.append({"dockets": dockets, "applicants": g["applicants"], "description": g["desc"], "filed": filed,
+                    "accession": g["acc"], "comment": g.get("comment") or None})
+    return out
+
+
+def ferc_combined_notices(ctx, fr):
+    """FERC filings without eLibrary (2026-12-01). eLibrary and www.ferc.gov have refused the collector since
+    12 Nov 2026 and no change is expected. FERC publishes every electric filing it receives in its daily
+    "Combined Notice of Filings", and the Federal Register carries those notices in full a few days later, with
+    each filing's dockets, applicants, description, date and accession number. An entry is kept when it is in a
+    watched docket, names a watched party, or is about large loads on its face. The filing's own text is not
+    here: the item carries the notice entry, and the Sweep asks the manual pass for the document by accession
+    number. Ids are the ferc adapter's (FERC:<accession>), so nothing is doubled if eLibrary opens again."""
+    http, items = ctx.http, []
+    watched = {str(d).upper() for d in ctx.cfg["dockets"].get("FERC", [])}
+    parties = [p for p in (ctx.cfg.get("parties") or []) if isinstance(p, str) and len(p) > 3]
+    party_rx = re.compile(r"\b(" + "|".join(re.escape(p) for p in parties) + r")\b", re.I) if parties else None
+    r = http.get("https://www.federalregister.gov/api/v1/documents.json", params=[
+        ("per_page", "100"), ("order", "newest"), ("conditions[publication_date][gte]", ctx.since),
+        ("conditions[term]", '"Combined Notice of Filings"'),
+        ("conditions[agencies][]", "federal-energy-regulatory-commission"),
+        ("fields[]", "document_number"), ("fields[]", "title"), ("fields[]", "html_url"),
+        ("fields[]", "raw_text_url"), ("fields[]", "publication_date")])
+    notices = [d for d in r.json().get("results", []) if "combined notice" in (d.get("title") or "").lower()]
+    seen, entries, kept = set(), 0, 0
+    for d in notices[:40]:
+        if not d.get("raw_text_url"):
+            continue
+        try:
+            text = http.get(d["raw_text_url"]).text
+        except Blocked:
+            raise
+        except Exception as e:  # noqa
+            ctx.log(f"combined notice {d.get('document_number')}: {e!r}"[:200])
+            continue
+        for e in parse_combined_notice(text):
+            entries += 1
+            hay = f"{e['applicants']} {e['description']}"
+            in_watched = [x for x in e["dockets"] if x.upper() in watched]
+            party = party_rx.search(hay) if party_rx else None
+            subject = FERC_NOTICE_RX.search(hay)
+            electric = any(re.match(r"(ER|EL|EC|ES|RM|AD|TX|RR|QM|EG)\d", x) for x in e["dockets"])
+            if e["accession"] in seen or not (in_watched or ((party or subject) and electric)):
+                continue
+            seen.add(e["accession"])
+            kept += 1
+            why = (f"watched docket {in_watched[0]}" if in_watched else
+                   f"party {party.group(1)}" if party else f"subject {subject.group(0).lower()}")
+            items.append({"id": f"FERC:{e['accession']}", "jur": "FERC", "source": "federal_register",
+                          "kind": "filing" if in_watched else "keyword_hit", "docket": ",".join(e["dockets"])[:400],
+                          "title": f"{e['applicants']}: {e['description']}"[:500], "filed": e["filed"],
+                          "url": f"https://elibrary.ferc.gov/eLibrary/filelist?accession_num={e['accession']}",
+                          "entity": e["applicants"][:300], "fetch": [],
+                          "meta": {"why": why, "via": "combined notice of filings", "notice": d.get("document_number"),
+                                   "notice_url": d.get("html_url"), "notice_published": d.get("publication_date"),
+                                   "comment_date": e["comment"], "accession": e["accession"],
+                                   "summary": f"{e['applicants']}. {e['description']}"[:900],
+                                   **({} if in_watched else {"new_docket": True})}})
+    ctx.record("ferc_combined_notices", "ok" if notices and entries else "suspect_zero",
+               f"{len(notices)} notices, {entries} filings listed, {kept} kept")
     return items
 
 

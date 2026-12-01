@@ -1,5 +1,10 @@
 # Request to FERC Online Support: automated read access to eLibrary and ferc.gov news
 
+**Not sent (1 Dec 2026).** Rett does not expect a request to lift the block, so the tracker now reads FERC
+without eLibrary: the Federal Register's Combined Notices of Filings (collector), FERC's news page and meeting
+summaries (the Sweep's own reader), eSubscription mail, and the Friday manual pass for document text. The draft
+is kept in case that changes.
+
 Draft for Rett to send from his own mailbox (Claude does not send mail). Address: `FERCOnlineSupport@ferc.gov`
 (eLibrary and eSubscription help desk; telephone 866-208-3676; check both on ferc.gov before sending). Fill in
 the bracketed telephone line, and attach nothing.
