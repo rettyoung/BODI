@@ -1,0 +1,207 @@
+{
+ "adapter": "ga_psc",
+ "since": "2026-06-01",
+ "items": 26,
+ "sample": [
+  {
+   "id": "GA:229498",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "55378",
+   "title": "DKT 55378 Q2 2026 STF-PIA-20-9 Data Request Response",
+   "filed": "2026-11-18",
+   "entity": "Georgia Power Company",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=229498",
+   "fetch": [
+    {
+     "ga_document": 229498
+    }
+   ]
+  },
+  {
+   "id": "GA:229481",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "55378",
+   "title": "DKT 55378 Large Load Economic Development Report for Q3 2026",
+   "filed": "2026-11-16",
+   "entity": "Georgia Power Company",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=229481",
+   "fetch": [
+    {
+     "ga_document": 229481
+    }
+   ]
+  },
+  {
+   "id": "GA:227753",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "55378",
+   "title": "DKT 55378 Lg Load Econ Dev Report Q2 2026 PD",
+   "filed": "2026-08-17",
+   "entity": "Georgia Power Company",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=227753",
+   "fetch": [
+    {
+     "ga_document": 227753
+    }
+   ]
+  },
+  {
+   "id": "GA:227316",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "55378",
+   "title": "DKT 55378_STF-PIA-21 PD Data Request Responses",
+   "filed": "2026-07-23",
+   "entity": "Georgia Power Company",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=227316",
+   "fetch": [
+    {
+     "ga_document": 227316
+    }
+   ]
+  },
+  {
+   "id": "GA:226977",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "55378",
+   "title": "Data Request from Commission Staff (STF-PIA-21)",
+   "filed": "2026-06-23",
+   "entity": "Staff",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=226977",
+   "fetch": [
+    {
+     "ga_document": 226977
+    }
+   ]
+  },
+  {
+   "id": "GA:229508",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "56002",
+   "title": "Data Request from Commission Staff (STF-DEA-9)",
+   "filed": "2026-11-19",
+   "entity": "Staff",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=229508",
+   "fetch": [
+    {
+     "ga_document": 229508
+    }
+   ]
+  },
+  {
+   "id": "GA:229441",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "56002",
+   "title": "DKT 56002 & 56003 STF-PIA-25 Data Request Responses",
+   "filed": "2026-11-13",
+   "entity": "Georgia Power Company",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=229441",
+   "fetch": [
+    {
+     "ga_document": 229441
+    }
+   ]
+  },
+  {
+   "id": "GA:229284",
+   "jur": "GA",
+   "source": "ga_psc",
+   "kind": "filing",
+   "docket": "56002",
+   "title": "DKT 56002 & 56003 STF-PIA-24 Data Request Responses",
+   "filed": "2026-10-28",
+   "entity": "Georgia Power Company",
+   "url": "https://psc.ga.gov/search/facts-document/?documentId=229284",
+   "fetch": [
+    {
+     "ga_document": 229284
+    }
+   ]
+  }
+ ],
+ "notes": [],
+ "sub": {
+  "new_dockets:Georgia Power": {
+   "status": "ok",
+   "note": "1 listed, 1 new"
+  },
+  "new_dockets:data center": {
+   "status": "ok",
+   "note": "0 listed, 0 new"
+  },
+  "new_dockets:large load": {
+   "status": "ok",
+   "note": "0 listed, 0 new"
+  }
+ },
+ "exchanges": [
+  {
+   "method": "GET",
+   "url": "https://psc.ga.gov/robots.txt",
+   "req": "None",
+   "status": 404,
+   "ctype": "text/html; charset=iso-8859-1",
+   "len": 44,
+   "body": "The requested file robots.txt was not found."
+  },
+  {
+   "method": "GET",
+   "url": "https://psc.ga.gov/search/service-facts-docket/",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "len": 36706,
+   "body": "{\"resultsCount\":242,\"resultsItems\":[{\"documentId\":229498,\"description\":\"DKT 55378 Q2 2026 STF-PIA-20-9 Data Request Response \",\"filedDate\":\"2026-11-18T00:00:00\",\"receivedDate\":\"2026-11-18T00:00:00\",\"companyDetailsVm\":[{\"companyName\":\"Georgia Power Company\",\"companyId\":16575,\"streetAddress1\":\"15 Forsyth Street, SW\",\"city\":\"Atlanta\",\"state\":\"GA  \",\"zip\":\"30302\",\"companyIndustryVm\":[],\"selectedIndustries\":[],\"contactVm\":[],\"companyContactVm\":[],\"slug\":\"georgia-power-company-2\",\"addresses\":[],\"userId\":0,\"isGeneralError\":false,\"isUserBlocked\":false,\"createdOn\":\"2026-11-30T20:18:15.6237024-05:00\",\"modifiedOn\":\"2019-09-26T15:45:17.393\",\"modifiedBy\":\"patrickr\",\"isActive\":true}],\"isCurrentUserHasSubscribed\":false,\"hasAttachment\":true,\"filedDateString\":\"11\\/18\\/2026\",\"receivedDateString\":\"11\\/18\\/2026\"},{\"documentId\":229481,\"description\":\"DKT 55378 Large Load Economic Development Report for Q3 2026 \",\"filedDate\":\"2026-11-16T00:00:00\",\"receivedDate\":\"2026-11-16T00:00:00\",\"companyDetailsVm\":[{\"companyName\":\"Georgia Power Company\",\"companyId\":16575,\"streetAddress1\":\"15 Forsyth Street, SW\",\"city\":\"Atlanta\",\"state\":\"GA  \",\"zip\":\"30302\",\"companyIndustryVm\":[],\"selectedIndustries\":[],\"contactVm\":[],\"companyContactVm\":[],\"slug\":\"georgia-power-company-2\",\"addresses\":[],\"userId\":0,\"isGeneralError\":false,\"isUserBlocked\":false,\"createdOn\":\"2026-11-30T20:18:15.6237316-05:00\",\"modifiedOn\":\"2019-09-26T15:45:17.393\",\"modifiedBy\":\"patrickr\",\"isActive\":true}],\"isCurrentUserHasSubscribed\":false,\"hasAttachment\":true,\"filedDateString\":\"11\\/16\\/2026\",\"receivedDateString\":\"11\\/16\\/2026\"},{\"documentId\":227753,\"title\":\"DKT 55378 Lg Load Econ Dev Report Q2 2026 PD \",\"description\":\"DKT 55378 Lg Load Econ Dev Report Q2 2026 PD \",\"filedDate\":\"2026-08-17T00:00:00\",\"receivedDate\":\"2026-08-17T00:00:00\",\"companyDetailsVm\":[{\"companyName\":\"Georgia Power Company\",\"companyId\":16575,\"streetAddress1\":\"15 Forsyth Street, SW\",\"city\":\"Atlanta\",\"state\":\"GA  \",\"zip\":\"30302\",\"companyIndustryVm\":[],\"selectedIndustries\":"
+  },
+  {
+   "method": "GET",
+   "url": "https://psc.ga.gov/search/service-facts-docket/",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "len": 36615,
+   "body": "{\"resultsCount\":228,\"resultsItems\":[{\"documentId\":229508,\"description\":\"Data Request from Commission Staff (STF-DEA-9)\\r\\n\",\"filedDate\":\"2026-11-19T00:00:00\",\"receivedDate\":\"2026-11-19T00:00:00\",\"companyDetailsVm\":[{\"companyName\":\"Staff\",\"companyId\":6651,\"companyIndustryVm\":[],\"selectedIndustries\":[],\"contactVm\":[],\"companyContactVm\":[],\"slug\":\"staff\",\"addresses\":[],\"userId\":0,\"isGeneralError\":false,\"isUserBlocked\":false,\"createdOn\":\"2026-11-30T20:18:17.7170212-05:00\",\"modifiedOn\":\"2026-11-30T20:18:17.7170247-05:00\",\"isActive\":true}],\"isCurrentUserHasSubscribed\":false,\"hasAttachment\":true,\"filedDateString\":\"11\\/19\\/2026\",\"receivedDateString\":\"11\\/19\\/2026\"},{\"documentId\":229441,\"description\":\"DKT 56002 & 56003 STF-PIA-25 Data Request Responses \",\"filedDate\":\"2026-11-13T00:00:00\",\"receivedDate\":\"2026-11-13T00:00:00\",\"companyDetailsVm\":[{\"companyName\":\"Georgia Power Company\",\"companyId\":16575,\"streetAddress1\":\"15 Forsyth Street, SW\",\"city\":\"Atlanta\",\"state\":\"GA  \",\"zip\":\"30302\",\"companyIndustryVm\":[],\"selectedIndustries\":[],\"contactVm\":[],\"companyContactVm\":[],\"slug\":\"georgia-power-company-2\",\"addresses\":[],\"userId\":0,\"isGeneralError\":false,\"isUserBlocked\":false,\"createdOn\":\"2026-11-30T20:18:17.7170494-05:00\",\"modifiedOn\":\"2019-09-26T15:45:17.393\",\"modifiedBy\":\"patrickr\",\"isActive\":true}],\"isCurrentUserHasSubscribed\":false,\"hasAttachment\":true,\"filedDateString\":\"11\\/13\\/2026\",\"receivedDateString\":\"11\\/13\\/2026\"},{\"documentId\":229284,\"description\":\"DKT 56002 & 56003 STF-PIA-24 Data Request Responses \",\"filedDate\":\"2026-10-28T00:00:00\",\"receivedDate\":\"2026-10-28T00:00:00\",\"companyDetailsVm\":[{\"companyName\":\"Georgia Power Company\",\"companyId\":16575,\"streetAddress1\":\"15 Forsyth Street, SW\",\"city\":\"Atlanta\",\"state\":\"GA  \",\"zip\":\"30302\",\"companyIndustryVm\":[],\"selectedIndustries\":[],\"contactVm\":[],\"companyContactVm\":[],\"slug\":\"georgia-power-company-2\",\"addresses\":[],\"userId\":0,\"isGeneralError\":false,\"isUserBlocked\":false,\"createdOn\":\"2026-11-30T20:18:17.717064-05:00\",\"modif"
+  },
+  {
+   "method": "GET",
+   "url": "https://psc.ga.gov/search/facts-service/",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "len": 1153,
+   "body": "{\"resultsCount\":1,\"resultsItems\":[{\"recordType\":\"Docket\",\"id\":57454,\"title\":\"Georgia Power Company\\u2019s 2027 Clean and Renewable Energy Solicitation (\\u201cCARES\\u201d) Utility Scale Renewable Request for Proposals (RFP)\",\"status\":\"Open\",\"industry\":\"Electric\",\"createDate\":\"2026-11-05T11:45:50\",\"docketDateName\":\"11\\/5\\/2026\",\"docketDate\":\"2026-11-05T00:00:00\",\"companyName\":\"Georgia Power Company\",\"companyDetailsVm\":[{\"companyName\":\"Georgia Power Company\",\"companyId\":16575,\"streetAddress1\":\"15 Forsyth Street, SW\",\"city\":\"Atlanta\",\"state\":\"GA  \",\"zip\":\"30302\",\"companyIndustryVm\":[],\"selectedIndustries\":[],\"contactVm\":[],\"companyContactVm\":[],\"slug\":\"georgia-power-company-2\",\"addresses\":[],\"userId\":0,\"isGeneralError\":false,\"isUserBlocked\":false,\"createdOn\":\"2026-11-20T17:37:03.8260925-05:00\",\"modifiedOn\":\"2019-09-26T15:45:17.393\",\"modifiedBy\":\"patrickr\",\"isActive\":true}],\"hasSubscription\":false,\"filedDateString\":\"\",\"receivedDateString\":\"\",\"starsEntityId\":1,\"starsEntityName\":\"Docket\",\"userId\":0,\"isGeneralError\":false,\"isUserBlocked\":false,\"createdOn\":\"2026-11-05T11:45:50\",\"modifiedOn\":\"2026-11-30T20:18:19.5763207-05:00\",\"isActive\":true}]}"
+  },
+  {
+   "method": "GET",
+   "url": "https://psc.ga.gov/search/facts-service/",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "len": 36,
+   "body": "{\"resultsCount\":0,\"resultsItems\":[]}"
+  },
+  {
+   "method": "GET",
+   "url": "https://psc.ga.gov/search/facts-service/",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/html; charset=utf-8",
+   "len": 36,
+   "body": "{\"resultsCount\":0,\"resultsItems\":[]}"
+  }
+ ],
+ "adapter_state": {}
+}
