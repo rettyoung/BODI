@@ -1,0 +1,1004 @@
+[
+ {
+  "url": "https://estar.kcc.ks.gov/estar/portal/kscc/page/NewDockets/portal.aspx",
+  "render": false,
+  "robots_status": "error",
+  "robots_note": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estar.kcc.ks.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='estar.kcc.ks.gov'",
+  "allowed": false,
+  "crawl_delay": null
+ },
+ {
+  "url": "https://estar.kcc.ks.gov/estar/portal/kscc/page/NewPleadings/portal.aspx",
+  "render": false,
+  "robots_status": "error",
+  "robots_note": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estar.kcc.ks.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='estar.kcc.ks.gov'",
+  "allowed": false,
+  "crawl_delay": null
+ },
+ {
+  "url": "https://estar.kcc.ks.gov/estar/portal/kscc/page/Orders/portal.aspx",
+  "render": false,
+  "robots_status": "error",
+  "robots_note": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='estar.kcc.ks.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='estar.kcc.ks.gov'",
+  "allowed": false,
+  "crawl_delay": null
+ },
+ {
+  "url": "https://oklahoma.gov/occ/court-dockets/electronic-case-filing.html",
+  "render": false,
+  "robots_status": 200,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "status": 200,
+  "ctype": "text/html;charset=utf-8",
+  "final_url": "https://oklahoma.gov/occ/court-dockets/electronic-case-filing.html",
+  "len": 129467,
+  "head": "\n<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n    <meta charset=\"UTF-8\"/>\n\n<meta name=\"description\" content=\"OCC&#39;s ECF system is for the public to track cases and for legal counsel to file in regulatory cases on the Oil &amp; Gas; Petroleum Storage Tank; Public Utility; Transportation; Administrative Rulemaking; and Administrative Enforcement dockets\"/>\n<meta name=\"template\" content=\"Two Column with Left Side Bar\"/>\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/>\n<meta http-equiv=\"Last-Modified\" content=\"16-11-2026 01:39:14\"/>\n\n<meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\"/>\n\n<!-- The Twitter meta tags-->\n<meta name=\"twitter:card\" content=\"summary\"/>\n<meta name=\"twitter:url\" content=\"https://oklahoma.gov/occ/court-dockets/electronic-case-filing.html\"/>\n<meta name=\"twitter:title\" content=\"Electronic Case Filing\"/>\n<meta name=\"twitter:description\" content=\"OCC&#39;s ECF system is for the public to track cases and for legal counsel to file in regulatory cases on the Oil &amp; Gas; Petroleum Storage Tank; Public Utility; Transportation; Administrative Rulemaking; and Administrative Enforcement dockets\"/>\n\n<!-- The Open Graph meta tags -->\n<meta property=\"og:site_name\" content=\"Oklahoma Corporation Commission\"/>\n<meta property=\"og:url\" content=\"https://oklahoma.gov/occ/court-dockets/electronic-case-filing.html\"/>\n<meta property=\"og:type\" content=\"website\"/>\n<meta property=\"og:title\" content=\"Electronic Case Filing\"/>\n<meta property=\"og:description\" ",
+  "n_links": 91,
+  "links": [
+   [
+    "https://oklahoma.gov/",
+    ""
+   ],
+   [
+    "https://oklahoma.gov/stateagency.html",
+    "State Agencies"
+   ],
+   [
+    "https://oklahoma.gov/occ.html",
+    ""
+   ],
+   [
+    "https://oklahoma.gov/occ/about.html",
+    "About"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/commissioners.html",
+    "Commissioners"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/contact-us.html",
+    "Contact Us"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/history.html",
+    "History"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/jobs.html",
+    "Jobs with OCC"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/conducting-business.html",
+    "Conducting Business"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/open-records-requests.html",
+    "Open Records Requests"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/agency-reports.html",
+    "Agency Reports"
+   ],
+   [
+    "https://oklahoma.gov/occ/news.html",
+    "News"
+   ],
+   [
+    "https://oklahoma.gov/occ/news/news-releases.html",
+    "News Releases"
+   ],
+   [
+    "https://oklahoma.gov/occ/news/occurrences-newsletter.html",
+    "OCCurrences Newsletter"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints.html",
+    "Complaints"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/closed-cotton-gin.html",
+    "Closed Cotton Gin"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/crude-oil-natural-gas.html",
+    "Crude Oil &amp; Natural Gas"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/gasoline-diesel.html",
+    "Gasoline &amp; Diesel"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/household-goods-carriers.html",
+    "Household Goods Carriers"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/motor-carrier.html",
+    "Motor Carrier"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/nonconsensual-tow-rate-complaint-form.html",
+    "Nonconsensual Tow Rate Complaint Form"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/pipeline.html",
+    "Pipeline"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/pipeline-accident-incident-report.html",
+    "Pipeline Accident/Incident and Excavation Report"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/public-utility.html",
+    "Public Utility"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/railroad.html",
+    "Railroad"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/report-ev-charging-station.html",
+    "Report an Inaccurate and/or Non-Functioning EV Charging Station"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/report-utility-outside-occ-regulation.html",
+    "Report a Utility Operating Outside of OCC Regulation"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/restaurant-complaints-regarding-courier-services.html",
+    "Restaurant Complaints Regarding Courier Services"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/transportation-network-carriers.html",
+    "Transportation Network Carriers"
+   ],
+   [
+    "https://oklahoma.gov/occ/complaints/wind-energy-facility-complaint-form.html",
+    "Wind Energy Facility Complaint Form"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions.html",
+    "Divisions"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions/admin-court-services.html",
+    "Administrative, Judicial &amp; Legal Services"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions/oil-gas.html",
+    "Oklahoma Oil and Gas Conservation Division"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions/petroleum-storage-tank.html",
+    "Petroleum Storage Tank"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions/pipeline-safety.html",
+    "Pipeline Safety"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions/public-utility.html",
+    "Public Utility"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions/transportation.html",
+    "Transportation"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets.html",
+    "Courts"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/docket-results.html",
+    "Docket Results"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/electronic-case-filing.html",
+    "Electronic Case Filing"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/imaging.html",
+    "Imaging"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/case-processing.html",
+    "Case Processing"
+   ],
+   [
+    "https://oklahoma.gov/occ/public-meetings.html",
+    "Public Meetings"
+   ],
+   [
+    "https://oklahoma.gov/occ/public-meetings/2026-commission-meetings.html",
+    "2026 Commission Meetings"
+   ],
+   [
+    "https://oklahoma.gov/occ/public-meetings/2025-commission-meetings.html",
+    "2025 Commission Meetings"
+   ],
+   [
+    "https://oklahoma.gov/occ/public-meetings/meeting-archives.html",
+    "Meeting Archives"
+   ],
+   [
+    "https://oklahoma.gov/occ/public-meetings/cancelled-meetings.html",
+    "Cancelled Meetings"
+   ],
+   [
+    "https://oklahoma.gov/occ/public-meetings/oma-exemption.html",
+    "Non-Public Meeting Event Exemption Notices"
+   ],
+   [
+    "https://oklahoma.gov/occ/rules.html",
+    "Rules"
+   ],
+   [
+    "https://oklahoma.gov/occ/rules/current-rules.html",
+    "Current Rules"
+   ],
+   [
+    "https://oklahoma.gov/occ/rules/proposed-rules.html",
+    "Proposed Rules"
+   ],
+   [
+    "https://oklahoma.gov/occ/rules/proposed-emergency-rules.html",
+    "Proposed Emergency Rules"
+   ],
+   [
+    "https://oklahoma.gov/occ/rules/statutes.html",
+    "Statutes"
+   ],
+   [
+    "https://oklahoma.gov/occ/open-records-requests.html",
+    "Open Records"
+   ],
+   [
+    "https://oklahoma.gov/occ.html",
+    "OCC"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets.html",
+    "Court Dockets"
+   ],
+   [
+    "https://oklahoma.gov/occ/divisions.html",
+    "Divisions (oklahoma.gov)"
+   ],
+   [
+    "https://www.oscn.net/dockets/Search.aspx",
+    "OSCN Docket Search"
+   ],
+   [
+    "https://www.oklahomacounty.org/elected-offices/county-clerk",
+    "https://www.oklahomacounty.org/elected-offices/county-clerk"
+   ],
+   [
+    "https://www.sos.ok.gov/business/",
+    "Oklahoma Secretary of State - Business Services"
+   ],
+   [
+    "https://forms.office.com/Pages/ResponsePage.aspx?id=ZHgwmpg-CE-5CnKLYs8yxX9lUT0xRYRJuY46hUU-B5dUOFVOMENISkRJNVNXUVRES0c3MTcxOFlBUiQlQCN0PWcu",
+    "ECF CUSTOMER SURVEY"
+   ],
+   [
+    "https://ecf.public.occ.ok.gov",
+    "Register"
+   ],
+   [
+    "https://public.occ.ok.gov/WebLink/CustomSearch.aspx?SearchName=ImagedCaseDocumentsfiledafter3212022&dbid=0&repo=OCC",
+    "Search"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/electronic-case-filing/ecf-user-manual.html",
+    "Get Started"
+   ],
+   [
+    "https://www.youtube.com/playlist?list=PL-Ian6oLjNs6X3RDmMcrZ12hVChRVuQTN",
+    "Go to Video Tutorials"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/case-processing.html",
+    "Search for legacy case numbers and information in Case Processing"
+   ],
+   [
+    "https://public.occ.ok.gov/WebLink/CustomSearch.aspx?SearchName=ImagedCaseDocumentsfiledpriorto3212022",
+    "Use Weblink search to find archived documents"
+   ],
+   [
+    "https://oklahoma.gov/content/sok-wcm/en/occ/court-dockets/docket-results.html",
+    "Docket Results"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/docket-results.html",
+    "Docket Results"
+   ],
+   [
+    "https://oklahoma.gov/content/sok-wcm/en/occ/court-dockets/electronic-case-filing.html",
+    "Electronic Case Filing"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/electronic-case-filing.html",
+    "Electronic Case Filing"
+   ],
+   [
+    "https://oklahoma.gov/content/sok-wcm/en/occ/court-dockets/electronic-case-filing/ecf-user-manual.html",
+    "ECF User Manual"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/electronic-case-filing/ecf-user-manual.html",
+    "ECF User Manual"
+   ],
+   [
+    "https://oklahoma.gov/content/sok-wcm/en/occ/court-dockets/imaging/occ-imaged-documents.html",
+    "OCC Imaged Documents Directory"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/imaging/occ-imaged-documents.html",
+    "OCC Imaged Documents Directory"
+   ],
+   [
+    "https://oklahoma.gov/content/sok-wcm/en/occ/court-dockets/case-processing.html",
+    "Case Processing"
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/case-processing.html",
+    "Case Processing"
+   ],
+   [
+    "https://oklahoma.gov/occ.html",
+    ""
+   ],
+   [
+    "https://oklahoma.gov/occ/about.html",
+    "About"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/commissioners.html",
+    "Commissioners"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/contact-us.html",
+    "Contact Us"
+   ],
+   [
+    "https://oklahoma.gov/occ/about/history.html",
+    "History"
+   ],
+   [
+    "https://twitter.com/okcorpcomm?lang=en",
+    ""
+   ],
+   [
+    "https://www.facebook.com/okcorpcomm/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/okcorpcomm/",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/company/oklahoma-corporation-commission/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/channel/UCG38vdcbPyt7RHfldqbMwDA",
+    ""
+   ],
+   [
+    "https://oklahoma.gov/",
+    "Oklahoma.gov"
+   ],
+   [
+    "https://oklahoma.gov/about/policy-disclaimers.html",
+    "Policies"
+   ],
+   [
+    "https://oklahoma.gov/about/accessibility-policy.html",
+    "Accessibility"
+   ],
+   [
+    "https://oklahoma.gov/about/contactus.html",
+    "Feedback"
+   ]
+  ]
+ },
+ {
+  "url": "https://case.occ.ok.gov/",
+  "render": true,
+  "robots_status": 404,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "status": "rendered",
+  "ctype": "text/html",
+  "len": 34189,
+  "head": "<!DOCTYPE html><html class=\"page-202 app-1003\" lang=\"en\"><head>\n  <meta http-equiv=\"x-ua-compatible\" content=\"IE=edge\">\n  <meta charset=\"utf-8\">\n  <title>Case Processing Online</title>\n  <link rel=\"stylesheet\" href=\"/i/libraries/oraclejet/7.2.0/css/libs/oj/v7.2.0/alta/oj-alta-notag-min.css?v=19.2.0.00.18\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"/i/app_ui/css/Core.min.css?v=19.2.0.00.18\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"/i/app_ui/css/Theme-Standard.min.css?v=19.2.0.00.18\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"/i/libraries/jquery-ui/1.12.1/jquery-ui-apex.min.css?v=19.2.0.00.18\" type=\"text/css\">\n\n  <link rel=\"stylesheet\" href=\"/i/libraries/font-apex/2.1/css/font-apex.min.css?v=19.2.0.00.18\" type=\"text/css\">\n<link rel=\"stylesheet\" href=\"/i/themes/theme_42/1.4/css/Core.min.css?v=19.2.0.00.18\" type=\"text/css\">\n\n  \n  <link rel=\"stylesheet\" href=\"/i/themes/theme_42/1.4/css/Vita.min.css?v=19.2.0.00.18\" type=\"text/css\">\n\n  <link rel=\"stylesheet\" href=\"case_processing/r/1003/files/static/v4/app-icon.css?version=Release%201.0\" type=\"text/css\">\n\n    \n  <link rel=\"shortcut icon\" href=\"/i/favicon.ico\">\n<link rel=\"icon\" sizes=\"16x16\" href=\"/i/favicon-16x16.png\">\n<link rel=\"icon\" sizes=\"32x32\" href=\"/i/favicon-32x32.png\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/i/favicon-180x180.png\">\n  \n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<meta http-equiv=\"Pragma\" content=\"no-cache\"><meta http-equiv=\"Expires\" content=\"-1\"><meta http-equiv",
+  "n_links": 3,
+  "links": [
+   [
+    "https://case.occ.ok.gov/f?p=1003:1:15865346612348:::::",
+    "Case Processing Online"
+   ],
+   [
+    "https://oklahoma.gov/occ.html",
+    ""
+   ],
+   [
+    "https://oklahoma.gov/occ/court-dockets/case-processing.html",
+    "here"
+   ]
+  ]
+ },
+ {
+  "url": "https://gov.louisiana.gov/news/",
+  "render": false,
+  "robots_status": 200,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "status": 200,
+  "ctype": "text/html;charset=UTF-8",
+  "final_url": "https://gov.louisiana.gov/news/",
+  "len": 31345,
+  "head": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n<meta charset=\"UTF-8\" />\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\r\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\r\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\r\n<link href=\"https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:wght@400;900&family=Source+Sans+3:wght@700&display=swap\"\r\n      rel=\"stylesheet\" />\r\n\r\n<title>News | Office of Governor Jeff Landry</title>\r\n<meta name=\"description\" content=\"The Office of Governor Jeff Landry. Welcome Home!\">\r\n<meta property=\"og:title\" content=\"News | Office of Governor Jeff Landry\" />\r\n<meta property=\"og:type\" content=\"website\" />\r\n<meta property=\"og:image\" content=\"https://gov.louisiana.gov/assets/images/homepage/ogov-open-graph.webp\" /> \r\n<meta property=\"og:description\" content=\"The Office of Governor Jeff Landry. Welcome Home!\" />\r\n\r\n<meta name=\"twitter:site\" content=\"@LAGovJeffLandry\">\r\n\r\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/build/img/favicon/apple-touch-icon.png\" />\r\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/build/img/favicon/favicon-32x32.png\" />\r\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/build/img/favicon/favicon-16x16.png\" />\r\n<link rel=\"manifest\" href=\"/build/img/favicon/site.json\" />\r\n<link rel=\"mask-icon\" href=\"/build/img/favicon/safari-pinned-tab.svg\" color=\"#426da9\" />\r\n<link rel=\"shortcut icon\" href=\"/build/img/favicon/favico",
+  "body": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n<meta charset=\"UTF-8\" />\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\r\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\r\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />\r\n<link href=\"https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:wght@400;900&family=Source+Sans+3:wght@700&display=swap\"\r\n      rel=\"stylesheet\" />\r\n\r\n<title>News | Office of Governor Jeff Landry</title>\r\n<meta name=\"description\" content=\"The Office of Governor Jeff Landry. Welcome Home!\">\r\n<meta property=\"og:title\" content=\"News | Office of Governor Jeff Landry\" />\r\n<meta property=\"og:type\" content=\"website\" />\r\n<meta property=\"og:image\" content=\"https://gov.louisiana.gov/assets/images/homepage/ogov-open-graph.webp\" /> \r\n<meta property=\"og:description\" content=\"The Office of Governor Jeff Landry. Welcome Home!\" />\r\n\r\n<meta name=\"twitter:site\" content=\"@LAGovJeffLandry\">\r\n\r\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/build/img/favicon/apple-touch-icon.png\" />\r\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/build/img/favicon/favicon-32x32.png\" />\r\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/build/img/favicon/favicon-16x16.png\" />\r\n<link rel=\"manifest\" href=\"/build/img/favicon/site.json\" />\r\n<link rel=\"mask-icon\" href=\"/build/img/favicon/safari-pinned-tab.svg\" color=\"#426da9\" />\r\n<link rel=\"shortcut icon\" href=\"/build/img/favicon/favicon.ico\" />\r\n<meta name=\"msapplication-TileColor\" content=\"#426da9\" />\r\n<meta name=\"msapplication-config\" content=\"/build/img/favicon/browserconfig.xml\" />\r\n<meta name=\"theme-color\" content=\"#315177\" />\r\n<script async defer src=\"https://translate.google.com/translate_a/element.js?cb=window.handleGT\"></script>\r\n<script async defer src=\"https://acsbapp.com/apps/app/dist/js/app.js\"></script>\r\n\r\n      <script type=\"module\" crossorigin src=\"/build/js/chunks/skip-link.js\"></script>\r\n      <script type=\"module\" crossorigin src=\"/build/js/chunks/wrapper.js\"></script>\r\n      <script type=\"module\" crossorigin src=\"/build/js/chunks/filter-collapse.js\"></script>\r\n      <script type=\"module\" crossorigin src=\"/build/js/chunks/index-fetch.js\"></script>\r\n      <script type=\"module\" crossorigin src=\"/build/js/chunks/news.js\"></script>\r\n      <link rel=\"stylesheet\" crossorigin href=\"/build/css/01-global.css\">\r\n      <link rel=\"stylesheet\" crossorigin href=\"/build/css/02-ogov-wrapper.css\">\r\n      <link rel=\"stylesheet\" crossorigin href=\"/build/css/03-newsroom.css\">\r\n    <meta name=\"google-site-verification\" content=\"1OfCsMH8YDvK17qHMrENc8aZ24mOZ63Ib1BVHxdy-FM\" />\r\n<meta name=\"msvalidate.01\" content=\"23BCED0165CFF8F657A4B034BA33A0B4\" />\r\n\r\n<!-- Google tag (gtag.js) -->\r\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-QRH9KJEB84\"></script>\r\n<script>\r\n  window.dataLayer = window.dataLayer || [];\r\n  function gtag(){dataLayer.push(arguments);}\r\n  gtag('js', new Date());\r\n\r\n  gtag('config', 'G-QRH9KJEB84');\r\n</script> \r\n</head>\r\n<body>\r\n<a href=\"#main\" class=\"skip\">skip to Main Content</a>\r\n<header id=\"site-header\" class=\"grid-props\">\r\n  <section id=\"la-gov-bar\">\r\n    <p>\r\n      An official website of the State of Louisiana.\r\n      <button class=\"gov-trigger\" aria-controls=\"gov-bar-expand\">Here&rsquo;s how you know</button>\r\n    </p>\r\n    <div class=\"expand\" id=\"gov-bar-expand\">\r\n      <div class=\"group\" tabindex=\"0\">\r\n        <img src=\"/build/img/state-seal-grey.svg\" height=\"90\" width=\"90\" alt=\"State of Louisiana Seal\" />\r\n        <em>Official Louisiana State Websites use .la.gov</em> <span>A .la.gov website belongs to an official<br />\r\n        government organization in Louisiana.</span>\r\n      </div>\r\n      <div class=\"group\" tabindex=\"0\">\r\n        <img src=\"/build/img/lock.svg\" height=\"90\" width=\"63\" alt=\"Lock icon image\" />\r\n          <em>Secure .gov websites use HTTPS</em>\r\n          <span>A lock (<span class=\"lock\"></span>) or https:// means you've safely<br />\r\n        connected to the official .gov website.</span>\r\n      </div>\r\n    </div>\r\n    <nav class=\"options\" aria-label=\"language and accessibility options\">\r\n      <button class=\"lang\">Language</button>\r\n      <a class=\"acsb\" href=\"/accessibility\">Accessibility</a>\r\n    </nav>\r\n    <nav id=\"gt-container\" data-open=\"false\">\r\n      <div id=\"gt-element\"></div>\r\n    </nav>\r\n  </section>\r\n  \r\n  \r\n    <article class=\"site-alert notice\" id=\"site-alert\" data-open=\"true\">\r\n      <div class=\"alert-cont\">\r\n        <div class=\"wysi\">\r\n          <p><a href=\"/page/168\">Click Here to Learn More About Louisiana Fortify Homes</a></p>\r\n        </div>\r\n        <button class=\"close\" aria-controls=\"site-alert\"><span class=\"sro\">Close Alert Bar</span></button>\r\n      </div>\r\n    </article>\r\n  \r\n  \r\n  <a href=\"/\" class=\"brand\" aria-label=\"homepage\"><img src=\"/build/img/header.svg\" width=\"250\" alt=\"\"></a>\r\n  \r\n  <button id=\"mobile-open-trigger\" class=\"top-open\" aria-label=\"open mobile menu\" aria-controls=\"header-nav-group\" aria-expanded=\"false\">\r\n    <span></span>\r\n    <span></span>\r\n    <span></span>\r\n  </button>\r\n\r\n  <div class=\"nav-group top-group\" id=\"header-nav-group\">\r\n  <button id=\"mobile-close-trigger\" aria-label=\"close mobile menu\" aria-controls=\"header-nav-group\" class=\"top-close\">\r\n    <span></span>\r\n    <span></span>\r\n  </button>\r\n    <span class=\"menu-title\">Menu</span>\r\n    <div class=\"nav-scroll-group\" data-acsb=\"ignore\">\r\n      <nav id=\"top-nav\">\r\n        <ul class=\"top socials\">\r\n          <li class=\"facebook\"><a aria-label=\"Top nav link to OGov's Facebook page\" href=\"https://www.facebook.com/GovJeffLandry/\" target=\"_blank\" rel=\"noopener\"></a></li>\r\n          <li class=\"twitter\"><a aria-label=\"Top nav link to OGov's Twitter account\" href=\"https://x.com/lagovjefflandry\" target=\"_blank\" rel=\"noopener\"></a></li>\r\n          <li class=\"insta\"><a aria-label=\"Top nav link to OGov's Instagram account\" href=\"https://www.instagram.com/govjefflandry/\" target=\"_blank\" rel=\"noopener\"></a></li>\r\n          <li class=\"youtube\"><a aria-label=\"Top nav link to OGov's YouTube channel\" href=\"https://www.youtube.com/@GovJeffLandry\" target=\"_blank\" rel=\"noopener\"></a> </li>\r\n        </ul>\r\n        \r\n  <ul class=\"top-list\">\r\n    <li>\r\n      \r\n        <a href=\"/page/flag-status\" class=\"flag-status\" >Flag Status: Full-Staff</a>\r\n          \r\n    </li>\r\n  </ul>\r\n\r\n      </nav>\r\n      \r\n      \r\n      <!-- generated {ts '2026-12-01 12:40:00'} -->\r\n      <nav id=\"main-nav\" aria-label=\"Main navigation\">   \r\n        <div id=\"main-nav-announcer\" class=\"sro\" aria-live=\"assertive\"></div>     \r\n        <ul class=\"top-list\">\r\n          \r\n            <li class=\"top-item\">\r\n              <button>Meet the Administration</button>\r\n              \r\n                  <div class=\"sub-group\">\r\n                    <div class=\"sub-name\"> <strong>Meet the Administration</strong> </div>\r\n                    <ul class=\"sub-list cont\">\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/administration\">Administration</a>\r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/the-cabinet\">Cabinet</a>\r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/meet-the-governor\">Meet the Governor</a>\r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/rural-development-office\">Office of Rural Development</a>\r\n                            \r\n                          </li>\r\n                        \r\n                    </ul>                            \r\n                  </div>\r\n              \r\n            </li>\r\n          \r\n            <li class=\"top-item\">\r\n              <button>Programs &amp; Initiatives</button>\r\n              \r\n                  <div class=\"sub-group\">\r\n                    <div class=\"sub-name\"> <strong>Programs &amp; Initiatives</strong> </div>\r\n                    <ul class=\"sub-list cont\">\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <button>Programs</button>\r\n                            \r\n                                  <div class=\"sub-group\">\r\n                                    <div class=\"sub-name\"> <em>Programs &amp; Initiatives</em> <strong>Programs</strong> </div>\r\n                                    <ul class=\"sub-list\">\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/childrens-cabinet\">Children&apos;s Cabinet </a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/disability-affairs\">Disability Affairs</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/drug-policy\">Drug Policy </a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/elderly-affairs\">Elderly Affairs </a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/governors-fellows-program-in-louisiana-government\">Governor&apos;s Fellows Program in Louisiana Government</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/145\">Governor&apos;s Office of Strategic Community Initiatives</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/human-trafficking-prevention\">Human Trafficking Prevention</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/indian-affairs\">Indian Affairs </a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/louisiana-childrens-trust-fund\">Louisiana Children&apos;s Trust Fund</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/lyfe\">Louisiana Youth for Excellence</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/lchr\">Louisiana Commission on Human Rights </a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/womens-policy\">Women&apos;s Policy </a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/victims-advocacy\">Victims Advocacy</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/louisiana-task-force-on-fatherhood-engagement\">Task Force on Fatherhood Engagement</a>\r\n                                                                                    \r\n                                        </li>\r\n                                      \r\n                                    </ul>\r\n                                  </div>\r\n                                \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <button>Initiatives</button>\r\n                            \r\n                                  <div class=\"sub-group\">\r\n                                    <div class=\"sub-name\"> <em>Programs &amp; Initiatives</em> <strong>Initiatives</strong> </div>\r\n                                    <ul class=\"sub-list\">\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/accomplishments\">Accomplishments</a>\r\n                                                                                            \r\n                                                <div class=\"sub-group\">\r\n                                                  <div class=\"sub-name\">\r\n                                                     <em>Programs &amp; Initiatives</em> <strong>Accomplishments</strong>\r\n                                                  </div>\r\n                                                  <ul class=\"sub-list\">\r\n                                                    \r\n                                                      <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                                        \r\n                                                          <a href=\"/page/signed-crime-bills\">Crime Reform</a>\r\n                                                        \r\n                                                      </li>\r\n                                                    \r\n                                                      <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                                        \r\n                                                          <a href=\"/page/signed-education-bills\">Education Reform</a>\r\n                                                        \r\n                                                      </li>\r\n                                                    \r\n                                                      <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                                        \r\n                                                          <a href=\"/page/2025-insurance-reforms\">Insurance Reform</a>\r\n                                                        \r\n                                                      </li>\r\n                                                    \r\n                                                      <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                                        \r\n                                                          <a href=\"/page/Broadband-for-Louisiana\">Broadband for Louisiana</a>\r\n                                                        \r\n                                                      </li>\r\n                                                    \r\n                                                  </ul>\r\n                                                </div>  \r\n                                                                                      \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/sewerage-and-water-board\">Sewerage and Water Board </a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"https://gis.ddgpc.com/portal/apps/experiencebuilder/experience/?id=11ec621a40974e95bbd51999aeed4ee8\">Bridge Replacement &amp; Rehabilitation Program</a>\r\n                                                                                    \r\n                                        </li>\r\n                                                                                      \r\n                                        \r\n                                        <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                                            \r\n                                              <a href=\"/page/168\">Fortified Roofing</a>\r\n                                                                                    \r\n                                        </li>\r\n                                      \r\n                                    </ul>\r\n                                  </div>\r\n                                \r\n                          </li>\r\n                        \r\n                    </ul>                            \r\n                  </div>\r\n              \r\n            </li>\r\n          \r\n            <li class=\"top-item\">\r\n              <button>News &amp; Media</button>\r\n              \r\n                  <div class=\"sub-group\">\r\n                    <div class=\"sub-name\"> <strong>News &amp; Media</strong> </div>\r\n                    <ul class=\"sub-list cont\">\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/news\">Newsroom</a>\r\n                            \r\n                          </li>\r\n                        \r\n                    </ul>                            \r\n                  </div>\r\n              \r\n            </li>\r\n          \r\n            <li class=\"top-item\">\r\n              <button>Connect</button>\r\n              \r\n                  <div class=\"sub-group\">\r\n                    <div class=\"sub-name\"> <strong>Connect</strong> </div>\r\n                    <ul class=\"sub-list cont\">\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"4\">\r\n                            \r\n                              <a href=\"/contact-the-governors-office\">Contact the Governor&apos;s Office</a>\r\n                            \r\n                                                        \r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"https://forms.monday.com/forms/2e2d599319861d8077d8eac105ce86c5?r=use1\" target=\"_blank\">Governor&apos;s Event Request</a>\r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/education-freedom-tax-credit\">Education Freedom Tax Credit</a>\r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/boards-commissions\">Boards &amp; Commissions</a>\r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/speakup\">Contact Your Legislators </a>\r\n                            \r\n                          </li>\r\n                         \r\n                          <li class=\"sub-item\" data-microsite-id=\"0\">\r\n                            \r\n                              <a href=\"/page/other-state-agencies\">Other State Agencies</a>\r\n                            \r\n                          </li>\r\n                        \r\n                    </ul>                            \r\n                  </div>\r\n              \r\n            </li>\r\n          \r\n        </ul>\r\n      </nav>\r\n    \r\n    </div>\r\n  </div>\r\n  \r\n  <button id=\"site-search-open\" aria-controls=\"search-overlay\" aria-label=\"open site search\"></button>\r\n</header>\r\n\r\n\r\n\r\n    \r\n    <main class=\"grid uber\" id=\"main\">\r\n      \r\n      \r\n      <ul id=\"breadcrumbs\">\r\n        <li class=\"home\"><a href=\"/\" aria-label=\"homepage\"></a></li>\r\n        \r\n          <li>News</li>\r\n        \r\n      </ul>\r\n      \r\n      <h1 id=\"page-title\">News</h1>\r\n      \r\n      <p>Changes to these filters will automatically update the results list.</p>\r\n      <aside class=\"grid\" id=\"news-filter\" aria-label=\"filter for news articles\">\r\n        <section class=\"clps-filter\">\r\n            <button aria-controls=\"filter-clps\" aria-expanded=\"false\">Filter</button>\r\n            <div id=\"filter-clps\">\r\n                <form class=\"filter-bar\" id=\"filter-form\">\r\n                    <label>Filter: </label>\r\n                    <div class=\"filter-select-wrap\">\r\n                        <select class=\"filter-select\" name=\"cat\" data-param=\"cat\" aria-label=\"news category select\">\r\n                            <option value=\"\">Category</option>\r\n                            \r\n                              <option value=\"11\">Executive Orders</option>\r\n                            \r\n                              <option value=\"30\">Media</option>\r\n                            \r\n                              <option value=\"9\">Press Releases</option>\r\n                            \r\n                              <option value=\"10\">Proclamations</option>\r\n                            \r\n                              <option value=\"34\">Vetoed Bills</option>\r\n                            \r\n                        </select>\r\n                    </div>\r\n                    <div class=\"filter-select-wrap\">\r\n                        <select class=\"filter-select\" name=\"y\" data-param=\"y\" aria-label=\"news year select\">\r\n                            <option value=\"\">Year</option>\r\n                            \r\n                              <option value=\"2026\">2026</option>\r\n                            \r\n                              <option value=\"2025\">2025</option>\r\n                            \r\n                              <option value=\"2024\">2024</option>\r\n                            \r\n                        </select>\r\n                    </div>\r\n                    <div class=\"search-filter\">\r\n                        <input id=\"news-index-keyword\" type=\"search\" placeholder=\"Keyword\" size=\"2\" data-param=\"q\"  name=\"q\" aria-label=\"keyword search\">\r\n                    </div>\r\n                    <button type=\"reset\">Reset</button>\r\n                </form>\r\n            </div>\r\n        </section>\r\n      </aside>\r\n        \r\n      <div role=\"status\" id=\"filter-announcer\" class=\"sr-only\"></div>\r\n        \r\n      <ul id=\"filter-results-container\" class=\"grid news-grid\" data-action=\"newsroom._articles.snip\"></ul>      \r\n        \r\n      <div class=\"more-row\"><button class=\"load-more\">Load More</button></div>\r\n                \r\n      <svg class=\"loader\" width=\"200\" height=\"200\" style=\"--c-width:180px\">\r\n        <circle cx=\"100\" cy=\"100\" r=\"90\" stroke-dasharray=\"565.2\" stroke-dashoffset=\"565.2\">\r\n            <animate attributeName=\"stroke-dashoffset\" from=\"1130.4\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\" />\r\n            <animateTransform attributeName=\"transform\" begin=\"0s\" dur=\"5s\" type=\"rotate\" from=\"0 100 100\" to=\"360 100 100\" repeatCount=\"indefinite\" />\r\n        </circle>\r\n      </svg>\r\n        \r\n      <div class=\"no-results\">\r\n          <h2>No Results</h2>\r\n          <p>No results matching your search criteria were found.</p>\r\n      </div>\r\n    </main>    \r\n\r\n\r\n<footer id=\"site-footer\" class=\"grid\">\r\n  <div class=\"c5 department-details\"> <img src=\"/build/img/seal-white.svg\" alt=\"Louisiana State Seal\" />\r\n    <address>\r\n      <strong>Louisiana Office of the Governor</strong> <p class=\"address\"> PO Box 94004 <br />\r\n      Baton Rouge, LA 70804 </p> <a href=\"tel:+12253420991\">225-342-0991</a>\r\n    </address>\r\n    <a href=\"/contact-the-governors-office\" class=\"all-contacts\">All Contacts</a>\r\n  </div>\r\n  \r\n  \r\n        <!-- generated {ts '2026-12-01 12:40:00'} -->\r\n        <nav class=\"c4 quick-links\" aria-label=\"quick links\">\r\n          <h2>Quick Links</h2>\r\n          <ul>\r\n            \r\n              <li><a href=\"https://webmail.la.gov/\">Employee Webmail</a></li>\r\n            \r\n              <li><a href=\"https://www.lla.la.gov/hotline/\">Report Possible Fraud or Abuse</a></li>\r\n            \r\n              <li><a href=\"/page/public-records-request\">Public Records Request</a></li>\r\n            \r\n              <li><a href=\"/page/privacy-policy\">Privacy Policy</a></li>\r\n            \r\n              <li><a href=\"/page/governor-landry-and-state-seals\">Downloadable Seals</a></li>\r\n            \r\n              <li><a href=\"/page/website-accessibility-at-the-office-of-the-governor\">Accessibility</a></li>\r\n            \r\n          </ul>\r\n        </nav>\r\n      \r\n    \r\n  <nav class=\"c3 in-touch\" aria-label=\"stay in touch navigation\">\r\n    <h2>Let&rsquo;s stay in touch.</h2>\r\n    <a href=\"/feedback\" class=\"arrow\" target=\"_blank\">website feedback<span></span></a> \r\n    <ul class=\"socials\">\r\n      <li class=\"facebook\"><a aria-label=\"link to OGov's Facebook page\" href=\"https://www.facebook.com/GovJeffLandry/\" target=\"_blank\" rel=\"noopener\"></a></li>\r\n      <li class=\"twitter\"><a aria-label=\"link to OGov's Twitter account\" href=\"https://x.com/lagovjefflandry\" target=\"_blank\" rel=\"noopener\"></a></li>\r\n      <li class=\"insta\"><a aria-label=\"link to OGov's Instagram account\" href=\"https://www.instagram.com/govjefflandry/\" target=\"_blank\" rel=\"noopener\"></a></li>\r\n      <li class=\"youtube\"><a aria-label=\"link to OGov's YouTube channel\" href=\"https://www.youtube.com/@GovJeffLandry\" target=\"_blank\" rel=\"noopener\"></a> </li>\r\n    </ul>\r\n  </nav>\r\n</footer>\r\n\r\n<section id=\"cicero-credit\"> <a href=\"http://cicerogovernment.com/\" target=\"_blank\" >Powered by <strong>Cicero Government</strong></a> </section>\r\n\r\n<section id=\"search-overlay\" aria-label=\"Site-wide search form\">\r\n  <button id=\"site-search-close\" class=\"close\" aria-label=\"close overlay\" aria-controls=\"search-overlay\"></button>\r\n  <form aria-label=\"search form element\" action=\"/search\">\r\n    <input type=\"search\" id=\"search-keyword\" placeholder=\"Search\" aria-label=\"sitewide search term\" name=\"q\" />\r\n    <button type=\"submit\" id=\"search-submit\" aria-label=\"get results\"></button>\r\n  </form>\r\n</section>\r\n\r\n\r\n\r\n<script>\r\nconst btnCloseAlert = document.querySelector('#site-alert button');\r\nif (btnCloseAlert) btnCloseAlert.addEventListener('click', e => { document.cookie = \"hide_alert=yes;\";});\r\n</script>\r\n\r\n\r\n</body>\r\n</html>",
+  "n_links": 56,
+  "links": [
+   [
+    "https://gov.louisiana.gov/accessibility",
+    "Accessibility"
+   ],
+   [
+    "https://gov.louisiana.gov/page/168",
+    "Click Here to Learn More About Louisiana Fortify Homes"
+   ],
+   [
+    "https://gov.louisiana.gov/",
+    ""
+   ],
+   [
+    "https://www.facebook.com/GovJeffLandry/",
+    ""
+   ],
+   [
+    "https://x.com/lagovjefflandry",
+    ""
+   ],
+   [
+    "https://www.instagram.com/govjefflandry/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/@GovJeffLandry",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/page/flag-status",
+    "Flag Status: Full-Staff"
+   ],
+   [
+    "https://gov.louisiana.gov/page/administration",
+    "Administration"
+   ],
+   [
+    "https://gov.louisiana.gov/page/the-cabinet",
+    "Cabinet"
+   ],
+   [
+    "https://gov.louisiana.gov/page/meet-the-governor",
+    "Meet the Governor"
+   ],
+   [
+    "https://gov.louisiana.gov/page/rural-development-office",
+    "Office of Rural Development"
+   ],
+   [
+    "https://gov.louisiana.gov/page/childrens-cabinet",
+    "Children&apos;s Cabinet"
+   ],
+   [
+    "https://gov.louisiana.gov/page/disability-affairs",
+    "Disability Affairs"
+   ],
+   [
+    "https://gov.louisiana.gov/page/drug-policy",
+    "Drug Policy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/elderly-affairs",
+    "Elderly Affairs"
+   ],
+   [
+    "https://gov.louisiana.gov/page/governors-fellows-program-in-louisiana-government",
+    "Governor&apos;s Fellows Program in Louisiana Government"
+   ],
+   [
+    "https://gov.louisiana.gov/page/145",
+    "Governor&apos;s Office of Strategic Community Initiatives"
+   ],
+   [
+    "https://gov.louisiana.gov/page/human-trafficking-prevention",
+    "Human Trafficking Prevention"
+   ],
+   [
+    "https://gov.louisiana.gov/page/indian-affairs",
+    "Indian Affairs"
+   ],
+   [
+    "https://gov.louisiana.gov/page/louisiana-childrens-trust-fund",
+    "Louisiana Children&apos;s Trust Fund"
+   ],
+   [
+    "https://gov.louisiana.gov/page/lyfe",
+    "Louisiana Youth for Excellence"
+   ],
+   [
+    "https://gov.louisiana.gov/page/lchr",
+    "Louisiana Commission on Human Rights"
+   ],
+   [
+    "https://gov.louisiana.gov/page/womens-policy",
+    "Women&apos;s Policy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/victims-advocacy",
+    "Victims Advocacy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/louisiana-task-force-on-fatherhood-engagement",
+    "Task Force on Fatherhood Engagement"
+   ],
+   [
+    "https://gov.louisiana.gov/page/accomplishments",
+    "Accomplishments"
+   ],
+   [
+    "https://gov.louisiana.gov/page/signed-crime-bills",
+    "Crime Reform"
+   ],
+   [
+    "https://gov.louisiana.gov/page/signed-education-bills",
+    "Education Reform"
+   ],
+   [
+    "https://gov.louisiana.gov/page/2025-insurance-reforms",
+    "Insurance Reform"
+   ],
+   [
+    "https://gov.louisiana.gov/page/Broadband-for-Louisiana",
+    "Broadband for Louisiana"
+   ],
+   [
+    "https://gov.louisiana.gov/page/sewerage-and-water-board",
+    "Sewerage and Water Board"
+   ],
+   [
+    "https://gis.ddgpc.com/portal/apps/experiencebuilder/experience/?id=11ec621a40974e95bbd51999aeed4ee8",
+    "Bridge Replacement &amp; Rehabilitation Program"
+   ],
+   [
+    "https://gov.louisiana.gov/page/168",
+    "Fortified Roofing"
+   ],
+   [
+    "https://gov.louisiana.gov/news",
+    "Newsroom"
+   ],
+   [
+    "https://gov.louisiana.gov/contact-the-governors-office",
+    "Contact the Governor&apos;s Office"
+   ],
+   [
+    "https://forms.monday.com/forms/2e2d599319861d8077d8eac105ce86c5?r=use1",
+    "Governor&apos;s Event Request"
+   ],
+   [
+    "https://gov.louisiana.gov/page/education-freedom-tax-credit",
+    "Education Freedom Tax Credit"
+   ],
+   [
+    "https://gov.louisiana.gov/page/boards-commissions",
+    "Boards &amp; Commissions"
+   ],
+   [
+    "https://gov.louisiana.gov/page/speakup",
+    "Contact Your Legislators"
+   ],
+   [
+    "https://gov.louisiana.gov/page/other-state-agencies",
+    "Other State Agencies"
+   ],
+   [
+    "https://gov.louisiana.gov/",
+    ""
+   ],
+   [
+    "tel:+12253420991",
+    "225-342-0991"
+   ],
+   [
+    "https://gov.louisiana.gov/contact-the-governors-office",
+    "All Contacts"
+   ],
+   [
+    "https://webmail.la.gov/",
+    "Employee Webmail"
+   ],
+   [
+    "https://www.lla.la.gov/hotline/",
+    "Report Possible Fraud or Abuse"
+   ],
+   [
+    "https://gov.louisiana.gov/page/public-records-request",
+    "Public Records Request"
+   ],
+   [
+    "https://gov.louisiana.gov/page/privacy-policy",
+    "Privacy Policy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/governor-landry-and-state-seals",
+    "Downloadable Seals"
+   ],
+   [
+    "https://gov.louisiana.gov/page/website-accessibility-at-the-office-of-the-governor",
+    "Accessibility"
+   ],
+   [
+    "https://gov.louisiana.gov/feedback",
+    "website feedback"
+   ],
+   [
+    "https://www.facebook.com/GovJeffLandry/",
+    ""
+   ],
+   [
+    "https://x.com/lagovjefflandry",
+    ""
+   ],
+   [
+    "https://www.instagram.com/govjefflandry/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/@GovJeffLandry",
+    ""
+   ],
+   [
+    "http://cicerogovernment.com/",
+    "Powered by  Cicero Government"
+   ]
+  ]
+ },
+ {
+  "url": "https://gov.louisiana.gov/news/?pn=1&cat=&y=&q=",
+  "render": true,
+  "robots_status": 200,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "status": "rendered",
+  "ctype": "text/html",
+  "len": 45545,
+  "head": "<!DOCTYPE html><html lang=\"en\" style=\"--header-height: 209px; --vp-height: 720px; height: 100%;\"><head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin=\"\">\n<link href=\"https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&amp;family=Roboto:wght@400;900&amp;family=Source+Sans+3:wght@700&amp;display=swap\" rel=\"stylesheet\">\n\n<title>News | Office of Governor Jeff Landry</title>\n<meta name=\"description\" content=\"The Office of Governor Jeff Landry. Welcome Home!\">\n<meta property=\"og:title\" content=\"News | Office of Governor Jeff Landry\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:image\" content=\"https://gov.louisiana.gov/assets/images/homepage/ogov-open-graph.webp\"> \n<meta property=\"og:description\" content=\"The Office of Governor Jeff Landry. Welcome Home!\">\n\n<meta name=\"twitter:site\" content=\"@LAGovJeffLandry\">\n\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/build/img/favicon/apple-touch-icon.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/build/img/favicon/favicon-32x32.png\">\n<link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/build/img/favicon/favicon-16x16.png\">\n<link rel=\"manifest\" href=\"/build/img/favicon/site.json\">\n<link rel=\"mask-icon\" href=\"/build/img/favicon/safari-pinned-tab.svg\" color=\"#426da9\">\n<link rel=\"shortcut icon\" href=\"/bui",
+  "n_links": 69,
+  "links": [
+   [
+    "https://gov.louisiana.gov/accessibility",
+    "Accessibility"
+   ],
+   [
+    "https://translate.google.com",
+    "Translate"
+   ],
+   [
+    "https://gov.louisiana.gov/page/168",
+    "Click Here to Learn More About Louisiana Fortify Homes"
+   ],
+   [
+    "https://gov.louisiana.gov/",
+    ""
+   ],
+   [
+    "https://www.facebook.com/GovJeffLandry/",
+    ""
+   ],
+   [
+    "https://x.com/lagovjefflandry",
+    ""
+   ],
+   [
+    "https://www.instagram.com/govjefflandry/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/@GovJeffLandry",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/page/flag-status",
+    "Flag Status: Full-Staff"
+   ],
+   [
+    "https://gov.louisiana.gov/page/administration",
+    "Administration"
+   ],
+   [
+    "https://gov.louisiana.gov/page/the-cabinet",
+    "Cabinet"
+   ],
+   [
+    "https://gov.louisiana.gov/page/meet-the-governor",
+    "Meet the Governor"
+   ],
+   [
+    "https://gov.louisiana.gov/page/rural-development-office",
+    "Office of Rural Development"
+   ],
+   [
+    "https://gov.louisiana.gov/page/childrens-cabinet",
+    "Children's Cabinet"
+   ],
+   [
+    "https://gov.louisiana.gov/page/disability-affairs",
+    "Disability Affairs"
+   ],
+   [
+    "https://gov.louisiana.gov/page/drug-policy",
+    "Drug Policy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/elderly-affairs",
+    "Elderly Affairs"
+   ],
+   [
+    "https://gov.louisiana.gov/page/governors-fellows-program-in-louisiana-government",
+    "Governor's Fellows Program in Louisiana Government"
+   ],
+   [
+    "https://gov.louisiana.gov/page/145",
+    "Governor's Office of Strategic Community Initiatives"
+   ],
+   [
+    "https://gov.louisiana.gov/page/human-trafficking-prevention",
+    "Human Trafficking Prevention"
+   ],
+   [
+    "https://gov.louisiana.gov/page/indian-affairs",
+    "Indian Affairs"
+   ],
+   [
+    "https://gov.louisiana.gov/page/louisiana-childrens-trust-fund",
+    "Louisiana Children's Trust Fund"
+   ],
+   [
+    "https://gov.louisiana.gov/page/lyfe",
+    "Louisiana Youth for Excellence"
+   ],
+   [
+    "https://gov.louisiana.gov/page/lchr",
+    "Louisiana Commission on Human Rights"
+   ],
+   [
+    "https://gov.louisiana.gov/page/womens-policy",
+    "Women's Policy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/victims-advocacy",
+    "Victims Advocacy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/louisiana-task-force-on-fatherhood-engagement",
+    "Task Force on Fatherhood Engagement"
+   ],
+   [
+    "https://gov.louisiana.gov/page/accomplishments",
+    "Accomplishments"
+   ],
+   [
+    "https://gov.louisiana.gov/page/signed-crime-bills",
+    "Crime Reform"
+   ],
+   [
+    "https://gov.louisiana.gov/page/signed-education-bills",
+    "Education Reform"
+   ],
+   [
+    "https://gov.louisiana.gov/page/2025-insurance-reforms",
+    "Insurance Reform"
+   ],
+   [
+    "https://gov.louisiana.gov/page/Broadband-for-Louisiana",
+    "Broadband for Louisiana"
+   ],
+   [
+    "https://gov.louisiana.gov/page/sewerage-and-water-board",
+    "Sewerage and Water Board"
+   ],
+   [
+    "https://gis.ddgpc.com/portal/apps/experiencebuilder/experience/?id=11ec621a40974e95bbd51999aeed4ee8",
+    "Bridge Replacement &amp; Rehabilitation Program"
+   ],
+   [
+    "https://gov.louisiana.gov/page/168",
+    "Fortified Roofing"
+   ],
+   [
+    "https://gov.louisiana.gov/news",
+    "Newsroom"
+   ],
+   [
+    "https://gov.louisiana.gov/contact-the-governors-office",
+    "Contact the Governor's Office"
+   ],
+   [
+    "https://forms.monday.com/forms/2e2d599319861d8077d8eac105ce86c5?r=use1",
+    "Governor's Event Request"
+   ],
+   [
+    "https://gov.louisiana.gov/page/education-freedom-tax-credit",
+    "Education Freedom Tax Credit"
+   ],
+   [
+    "https://gov.louisiana.gov/page/boards-commissions",
+    "Boards &amp; Commissions"
+   ],
+   [
+    "https://gov.louisiana.gov/page/speakup",
+    "Contact Your Legislators"
+   ],
+   [
+    "https://gov.louisiana.gov/page/other-state-agencies",
+    "Other State Agencies"
+   ],
+   [
+    "https://gov.louisiana.gov/",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-115.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-114.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/news/5217",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-113.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-112.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-111.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-110.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-109.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-108.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-107.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-106.pdf",
+    ""
+   ],
+   [
+    "https://gov.louisiana.gov/assets/2026-Executive-Orders/JML-Exective-Order-26-105.pdf",
+    ""
+   ],
+   [
+    "tel:+12253420991",
+    "225-342-0991"
+   ],
+   [
+    "https://gov.louisiana.gov/contact-the-governors-office",
+    "All Contacts"
+   ],
+   [
+    "https://webmail.la.gov/",
+    "Employee Webmail"
+   ],
+   [
+    "https://www.lla.la.gov/hotline/",
+    "Report Possible Fraud or Abuse"
+   ],
+   [
+    "https://gov.louisiana.gov/page/public-records-request",
+    "Public Records Request"
+   ],
+   [
+    "https://gov.louisiana.gov/page/privacy-policy",
+    "Privacy Policy"
+   ],
+   [
+    "https://gov.louisiana.gov/page/governor-landry-and-state-seals",
+    "Downloadable Seals"
+   ],
+   [
+    "https://gov.louisiana.gov/page/website-accessibility-at-the-office-of-the-governor",
+    "Accessibility"
+   ],
+   [
+    "https://gov.louisiana.gov/feedback",
+    "website feedback"
+   ],
+   [
+    "https://www.facebook.com/GovJeffLandry/",
+    ""
+   ],
+   [
+    "https://x.com/lagovjefflandry",
+    ""
+   ],
+   [
+    "https://www.instagram.com/govjefflandry/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/@GovJeffLandry",
+    ""
+   ],
+   [
+    "http://cicerogovernment.com/",
+    "Powered by  Cicero Government"
+   ]
+  ]
+ },
+ {
+  "url": "https://governor.ohio.gov/media/news-and-media",
+  "render": false,
+  "robots_status": 404,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "status": 404,
+  "ctype": "text/html",
+  "final_url": "https://governor.ohio.gov/media/news-and-media",
+  "len": 5281,
+  "head": "<!DOCTYPE html>\n<html>\n\n<head lang=\"en\">\n    <meta charset=\"UTF-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap\"\n        rel=\"stylesheet\">\n\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/errorpages/assets/css/ds-core.css\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/errorpages/assets/css/button.css\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/errorpages/assets/css/nav.css\">\n\n\n    <title>404 Error Page</title>\n    <style>\n        .error-number {\n            font-size: 86px;\n        }\n\n        .error-pagenotfound {\n            color: #557aed;\n            font-size: 30px;\n        }\n\n        @media only screen and (max-width: 600px) {\n            .error-message {\n                text-align: -webkit-center;\n            }\n\n            .error-image {\n                width: 324px !important;\n                height: 199px !important;\n            }\n        }\n    </style>\n</head>\n\n<body>\n    <!-- Start PIWIK -->\n    <script type=\"text/javascript\">\n\t\t(function (window, document, dataLayerName, id) {\n\t\t\twindow[dataLayerName] = window[dataLayerName] || [], window[dataLayerName].push({ start: (new Date).getTime(), event: \"stg.start\" }); var scripts = document.getElementsByTagName('script')[0], tags = document.createElement",
+  "n_links": 1,
+  "links": [
+   [
+    "https://governor.ohio.gov",
+    "Return Home"
+   ]
+  ]
+ },
+ {
+  "url": "https://governor.ohio.gov/media/news-and-media",
+  "render": true,
+  "robots_status": 404,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "status": "rendered",
+  "ctype": "text/html",
+  "len": 5497,
+  "head": "<!DOCTYPE html><html><head lang=\"en\">\n    <meta charset=\"UTF-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\">\n    <link href=\"https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&amp;display=swap\" rel=\"stylesheet\">\n\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/errorpages/assets/css/ds-core.css\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/errorpages/assets/css/button.css\">\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/errorpages/assets/css/nav.css\">\n\n\n    <title>404 Error Page</title>\n    <style>\n        .error-number {\n            font-size: 86px;\n        }\n\n        .error-pagenotfound {\n            color: #557aed;\n            font-size: 30px;\n        }\n\n        @media only screen and (max-width: 600px) {\n            .error-message {\n                text-align: -webkit-center;\n            }\n\n            .error-image {\n                width: 324px !important;\n                height: 199px !important;\n            }\n        }\n    </style>\n<script id=\"ppas_container_configuration\" data-appid=\"1790b277-2064-4842-8c12-c35fbe920e9e\" data-host=\"analytics.dx.ohio.gov\"></script></head>\n\n<body>\n    <!-- Start PIWIK -->\n    <script type=\"text/javascript\" async=\"\" defer=\"\" src=\"https://analytics.dx.ohio.gov/ppms.js\"></script><script async=\"\" src=\"//analytics.dx.ohio.gov/containers/1790b277-2064-4842-8c",
+  "n_links": 1,
+  "links": [
+   [
+    "https://governor.ohio.gov",
+    "Return Home"
+   ]
+  ]
+ }
+]
