@@ -1,0 +1,23 @@
+{
+ "id": "QUEUE:spp:2026-12",
+ "jur": "FERC",
+ "source": "queues",
+ "kind": "queue_delta",
+ "docket": null,
+ "title": "SPP interconnection queue — 2026-12: 2 new projects ≥100 MW in tracked states",
+ "filed": "2026-12-01",
+ "url": "https://opsportal.spp.org/Studies/GIActive",
+ "fetch": [],
+ "meta": {
+  "rto": "SPP",
+  "summary": "New projects:\nMO Jasper County — 0 — GEN-2026-SR39 — 109 MW (queue id GEN-2026-SR39)\nOK Woods — 0 — GEN-2026-SR38 — 155 MW (queue id GEN-2026-SR38)\n\nTotals by state:\nKS: 27,054 -> 27,054 MW (+0); 118 projects\nLA: 2,299 -> 2,299 MW (+0); 9 projects\nMO: 8,534 -> 8,643 MW (+109); 50 projects\nNM: 7,034 -> 6,974 MW (-60); 37 projects\nOK: 39,525 -> 39,305 MW (-220); 192 projects\nTX: 17,512 -> 17,445 MW (-67); 70 projects"
+ },
+ "collected_at": "2026-12-01T00:48:14Z",
+ "run_id": "2026-12-01-0032",
+ "keywords": [
+  "interconnection",
+  "queue"
+ ],
+ "party_hits": [],
+ "documents": []
+}

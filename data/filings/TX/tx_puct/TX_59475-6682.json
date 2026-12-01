@@ -1,0 +1,48 @@
+{
+ "id": "TX:59475-6682",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "filing",
+ "docket": "59475",
+ "title": "11/30/2026 | PUC OPDM | PL | DECISION ON MOTION TO RECUSE",
+ "filed": "2026-11-30",
+ "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59475&itemNumber=6682",
+ "fetch": [
+  {
+   "tx_item": [
+    "59475",
+    "6682"
+   ]
+  }
+ ],
+ "collected_at": "2026-12-01T00:56:20Z",
+ "run_id": "2026-12-01-0032",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59475_6682_1705608.ZIP",
+   "name": null,
+   "bytes": 34027,
+   "sha256": "412e4e45eb7898e5e97d61d61c1a4b7fed68f8d57825d3e11accc1b6c4b8d2ad",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": true,
+   "pages": null,
+   "truncated": false,
+   "text": "=== 59475 - Decision on Motion to Recuse.pdf ===\nPUC DOCKET NO. 59475\nSOAH DOCKET NO. 473-26-16349\n\nJOINT APPLICATION OF ONCOR § PUBLIC UTILITY COMMISSION\nELECTRIC DELIVERY COMPANY §\nLLC AND LCRA TRANSMISSION § OF TEXAS\nSERVICES CORPORATION TO §\nAMEND THEIR CERTIFICATES OF §\nCONVENIENCE AND NECESSITY FOR §\nTHE BELL COUNTY EAST SWITCH §\nTO BIG HILL SUBSTATION 765-KV §\nTRANSMISSION LINE PROJECT IN §\nBELL, BURNET, CONCHO, CORYELL, §\nLAMPASAS, LLANO, MASON, §\nMCCULLOCH, MENARD, MILAM, §\nMILLS, SAN SABA, SCHLEICHER, §\nTOM GREEN, AND WILLIAMSON §\n\n§\n\nCOUNTIES\n\nDECISION ON MOTION TO RECUSE\n\nOn November 10, 2026, John B. Bradley, III filed a motion for recusal of Chairman\nThomas J. Gleeson in this proceeding. Having reviewed the motion and attachments, I do not\nbelieve that my recusal in this proceeding is required or appropriate under 16 Texas Administrative\nCode § 22.3(f).\n\nSigned at Austin, Texas the 30th day of November 2026.\n\n? a\n_\neee\nTHOMAS J. GLEESON, CHAIRMAN\nPUBLIC UTILITY COMMISSION OF TEXAS\n\n"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59475_6682_1705609.PDF",
+   "name": null,
+   "bytes": 98284,
+   "sha256": "ed6243259cf9ec4f5eb02536aa91286e5e20dd178aa2a6064859bf90cfb21597",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-11-30 03:07:27 PM\n\nControl Number - 59475\n\nItem Number - 6682\n\f                                 PUC DOCKET NO. 59475\n                              SOAH DOCKET NO. 473-26-16349\n\n\n JOINT APPLICATION OF ONCOR                       §     PUBLIC UTILITY COMMISSION\n ELECTRIC DELIVERY COMPANY                        §\n LLC AND LCRA TRANSMISSION                        §                  OF TEXAS\n SERVICES CORPORATION TO                          §\n AMEND THEIR CERTIFICATES OF                      §\n CONVENIENCE AND NECESSITY FOR                    §\n THE BELL COUNTY EAST SWITCH                      §\n TO BIG HILL SUBSTATION 765-KV                    §\n TRANSMISSION LINE PROJECT IN                     §\n BELL, BURNET, CONCHO, CORYELL,                   §\n LAMPASAS, LLANO, MASON,                          §\n MCCULLOCH, MENARD, MILAM,                        §\n MILLS, SAN SABA, SCHLEICHER,                     §\n TOM GREEN, AND WILLIAMSON                        §\n COUNTIES                                         §\n\n\n\n                           DECISION ON MOTION TO RECUSE\n\n       On November 10, 2026, John B. Bradley, III filed a motion for recusal of Chairman\nThomas J. Gleeson in this proceeding. Having reviewed the motion and attachments, I do not\nbelieve that my recusal in this proceeding is required or appropriate under 16 Texas Administrative\nCode § 22.3(f).\n\n\n\n                      Signed at Austin, Texas the 30th day of November 2026.\n\n                                                                  A       d\n\n                                       THOMAS J. GLEESON, CHAIRMAN\n                                       PUBLIC UTILITY COMMISSION OF TEXAS\n\f"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "QUEUE:pjm_serial:2026-12",
+ "jur": "FERC",
+ "source": "queues",
+ "kind": "queue_delta",
+ "docket": null,
+ "title": "PJM (serial and expedited) interconnection queue — 2026-12: 2 new projects ≥100 MW in tracked states",
+ "filed": "2026-12-01",
+ "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+ "fetch": [],
+ "meta": {
+  "rto": "PJM",
+  "summary": "New projects:\nOH Hardin — West Newton-Lynn 138 kV — Solar — 110 MW (queue id AE1-091; Engineering and Procurement / Generation Interconnection / AEP / 1/14/2029)\nOH Columbiana — Congress-Toronto 138 kV — Solar — 145 MW (queue id AE2-194; Pending Termination / Generation Interconnection / ATSI / 1/2/2026)\n\nTotals by state:\nIL: 6,378 -> 6,378 MW (-0); 23 projects\nNC: 2,197 -> 2,197 MW (+0); 13 projects\nOH: 10,216 -> 10,346 MW (+130); 61 projects\nPA: 5,434 -> 5,099 MW (-335); 49 projects\nVA: 7,422 -> 7,252 MW (-170); 54 projects\nWV: 5,145 -> 5,145 MW (-0); 13 projects"
+ },
+ "collected_at": "2026-12-01T00:48:14Z",
+ "run_id": "2026-12-01-0032",
+ "keywords": [
+  "interconnection",
+  "queue"
+ ],
+ "party_hits": [],
+ "documents": []
+}

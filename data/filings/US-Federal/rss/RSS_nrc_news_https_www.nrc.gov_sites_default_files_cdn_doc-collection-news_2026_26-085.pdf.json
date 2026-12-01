@@ -1,0 +1,43 @@
+{
+ "id": "RSS:nrc_news:https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+ "jur": "US-Federal",
+ "source": "rss:nrc_news",
+ "kind": "news",
+ "docket": null,
+ "title": "NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant",
+ "filed": "2026-11-30",
+ "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+ "entity": null,
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf"
+  }
+ ],
+ "meta": {
+  "bkey": "rss:nrc_news",
+  "rto": null,
+  "summary": "",
+  "feed": "nrc_news",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-01T01:04:37Z",
+ "run_id": "2026-12-01-0032",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+   "name": null,
+   "bytes": 417120,
+   "sha256": "2ba1c525bcf54c0a7d30ff3b9037df2ba595b0ff091c865f1a5afec117ff4c3b",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 1,
+   "truncated": false,
+   "text": "                                           P T bA#y               P T 6bA#y\n                                                                                                     P T 8bA#y\n                                                      P T 9bA#y               P T bA#y   P T 7bA#y               P1TB3bA#y1\n                                                                                                                              P T 4bA#y      P T 5bA#y\n\n\n\n\nNo: 26-085                                                                                                                                November 30, 2026\nCONTACT: Office of Public Affairs, 301-415-8200\n\n       NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant\n                 16-month review completed two months ahead of schedule;\n     enabling development of Kentucky facility to recover uranium from legacy stockpiles\n\n         ROCKVILLE, Md. — The Nuclear Regulatory Commission has issued a license to\n  Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility in\n  McCracken County, Kentucky.\n\n          The license marks the NRC’s first authorization for a new commercial uranium\n  enrichment facility in more than a decade. The agency completed its safety, security and\n  environmental reviews in 16 months—two months ahead of schedule and twice as fast as\n  historical reviews of commercial enrichment facilities.\n\n          “Strengthening America's nuclear fuel cycle is essential to our national security,” NRC\n  Chairman Ho K. Nieh said. “The NRC's credible, predictable and timely issuance of this license\n  reflects our commitment to enabling the safe and secure deployment of innovative fuel cycle\n  technologies.”\n\n          The proposed facility would use laser technology to recover usable uranium from\n  depleted uranium stockpiles stored at the Department of Energy’s Paducah Site. It would also\n  enrich uranium for use in nuclear fuel, adding domestic enrichment capacity at a time of growing\n  demand for reliable U.S. sources of nuclear fuel.\n\n          The facility could help support fuel production for existing and future U.S. nuclear power\n  plants while reducing reliance on foreign enrichment services.\n\n          Construction and operation of the facility remain subject to license conditions and NRC\n  inspection and oversight.\n\n\n\n\n  The U.S. Nuclear Regulatory Commission was created as an expert, technical agency to protect public health,\n  safety, and security, and regulate the civilian use of nuclear materials, including enabling the deployment of\n  nuclear power for the benefit of society. Among other responsibilities, the agency issues licenses, conducts\n  inspections, initiates and enforces regulations, and plans for incident response. The NRC is collaborating with\n  interagency partners to implement reforms outlined in new Executive Orders and the ADVANCE Act to\n  streamline agency activities and enhance efficiency.\n\f"
+  }
+ ]
+}
