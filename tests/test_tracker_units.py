@@ -10,6 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tracker"))
 
 import brief_check  # noqa: E402
+import build_tracker  # noqa: E402
 import brief_input  # noqa: E402
 import ir_ledger  # noqa: E402
 import proposals  # noqa: E402
@@ -85,7 +86,8 @@ def test_brief_window_opens_at_the_newest_delivered_record():
 
 
 C = "https://claude.ai/artifact/XYZ"
-GOOD = (f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p><p><a href="{C}#dl.pdf">Weekly narrative (.pdf)</a></p>'
+GOOD = ('<title>Utility Tracker — week of 7 Dec 2026</title>'
+        f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p><p><a href="{C}#dl.pdf">Weekly narrative (.pdf)</a></p>'
         f'<p><a href="{C}">Console</a></p><p>Links open in Claude for anyone at Blue Owl; each download asks once to confirm.</p>'
         '<h3>Upcoming milestones</h3><p>10 Dec: ERCOT report.</p><h3>This week</h3>'
         '<p><b>Duke</b>: signed ESAs 7.8 GW; a 75% minimum bill; $1,200 million plan. Reported.</p>')
@@ -100,6 +102,12 @@ def test_brief_check_passes_a_sound_email_and_names_each_fault():
     assert kinds == ["FIGURES", "READER", "SECTIONS"], probs
     assert any("9.1 GW" in p for p in probs)
     assert not any("READER" in p for p in brief_check.check(GOOD.replace("Reported.", "A bring-your-own-capacity rule."), INPUT))
+    assert any(p.startswith("TITLE") for p in brief_check.check(GOOD.replace("—", "&mdash;"), INPUT))
+    assert any(p.startswith("TITLE") for p in brief_check.check(GOOD.split("</title>")[1], INPUT))
+    stale = {**INPUT, "stale_pipeline": [{"issuer": "Duke", "latest_period": "2026Q2", "expected_period": "2026Q3",
+                                           "figures": {"esa_gw": 7.8}}]}
+    assert any(p.startswith("STALE") for p in brief_check.check(GOOD, stale)), "an old figure quoted as current"
+    assert brief_check.check(GOOD.replace("signed ESAs 7.8 GW", "signed ESAs 7.8 GW (Q2 2026)"), stale) == []
     nolinks = GOOD.replace(f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p>', "")
     assert any(p.startswith("LINKS") for p in brief_check.check(nolinks, INPUT))
     assert any(p.startswith("LENGTH") for p in brief_check.check(GOOD + "<p>" + "word " * 700 + "</p>", INPUT))
@@ -167,6 +175,60 @@ def test_workbook_row_height_follows_the_longest_cell():
     assert build_tracker.row_height(long) == 12 * 13 + 8
     huge = list(base); huge[9] = "x" * 5000
     assert build_tracker.row_height(huge) == 320
+
+
+
+def test_stale_pipeline_names_issuers_behind_the_reported_quarter():
+    import brief_input as B
+    import datetime as dt
+    assert B.expected_quarter(dt.date(2026, 12, 7)) == "2026Q3" and B.expected_quarter(dt.date(2027, 2, 1)) == "2026Q3"
+    assert B.expected_quarter(dt.date(2027, 2, 20)) == "2026Q4" and B.expected_quarter(dt.date(2026, 5, 20)) == "2026Q1"
+    m = {"data": [{"issuer": "Dominion", "period": "2026Q2", "measure": "esa_gw", "value": 12.0},
+                  {"issuer": "Dominion", "period": "2025Q4", "measure": "esa_gw", "value": 10.2},
+                  {"issuer": "AEP", "period": "2026Q3", "measure": "contracted_gw", "value": 84},
+                  {"issuer": "Entergy", "period": "2026Q2", "measure": "prospective_gw", "value": 17},
+                  {"issuer": "ERCOT", "period": "2026-09", "measure": "x", "value": 1}],
+         "known_absent": [{"issuer": "Entergy", "period": "any", "measure": "esa_gw"}]}
+    st = B.stale_pipeline(m, dt.date(2026, 12, 7))
+    assert [x["issuer"] for x in st] == ["Dominion"] and st[0]["figures"] == {"esa_gw": 12.0}
+    c = B.compact_metrics({"data": m["data"] + [{"issuer": "Dominion", "period": f"2025Q{i}", "measure": "esa_gw", "value": i} for i in (1, 2, 3)]})
+    assert [r["period"] for r in c["data"] if r["issuer"] == "Dominion"] == ["2025Q3", "2025Q4", "2026Q2"]
+
+
+
+def test_extra_sheets_are_plain_tables_both_builders_can_draw():
+    import datetime as dt
+    import xlsx_sheets as X
+    def row(date, eid, ent, nd="", mat="High / near-term", sup=""):
+        r = [""] * 26
+        r[0], r[1], r[2], r[3], r[7], r[8], r[11], r[12], r[13], r[16] = date, eid, ent, "TX", "Docket 1", "Headline", "Order due", nd, mat, sup
+        return r
+    rows = [row("2026-12-01", "E-20261207-001", "Oncor", "2026-12-20", "Medium / long-term"),
+            row("2026-12-02", "E-20261207-002", "ERCOT", "2027-06-01"),
+            row("2026-11-01", "E-20261102-001", "AEP", "2026-12-10"),
+            row("2026-12-03", "E-20261207-003", "Old", "2026-12-11", sup="Yes")]
+    sh = X.extras(rows, "2026-12-07", since="2026-11-30",
+                  state={"near_term_milestones": [{"date": "2026-12-15", "item": "ERCOT board", "status": "open"},
+                                                  {"date": "2026-12-16", "item": "closed one", "status": "RESOLVED"}]},
+                  metrics={"data": [{"issuer": "Duke", "period": "2026Q3", "measure": "esa_gw", "value": 8.0},
+                                    {"issuer": "Duke", "period": "2025Q3", "measure": "esa_gw", "value": None}]},
+                  tariff_terms={"data": [{"utility": "EPE", "jurisdiction": "NM", "tariff": "Rate 50", "threshold_mw": 30.0}]})
+    by = {s["name"]: s for s in sh}
+    assert list(by) == ["This week", "Milestones", "Tariff terms", "Pipeline"]
+    assert [r[1] for r in by["This week"]["rows"]] == ["ERCOT", "Oncor"], "High first; superseded and older events left out"
+    assert [(r[0], r[5]) for r in by["Milestones"]["rows"]] == [("2026-12-10", "Order due"), ("2026-12-15", "ERCOT board"), ("2026-12-20", "Order due")]
+    assert by["Pipeline"]["rows"] == [["Duke", "2026Q3", "esa_gw", 8, None, None, None, None]], "an integral float is written as an int"
+    assert by["Tariff terms"]["rows"][0][5] == 30
+    for s_ in sh:
+        assert len(s_["widths"]) == len(s_["header"]) and 9 not in s_["widths"]
+        assert all(len(r) == len(s_["header"]) and all(v is None or isinstance(v, (str, int, float)) for v in r) for r in s_["rows"])
+    with tempfile.TemporaryDirectory() as d:
+        out = os.path.join(d, "t.xlsx")
+        build_tracker.build([r for r in rows], out, asof="2026-12-07", extras=sh)
+        from openpyxl import load_workbook
+        wb = load_workbook(out)
+        assert wb.sheetnames == ["Tracker", "Summary", "This week", "Milestones", "Tariff terms", "Pipeline"]
+        assert wb["Milestones"].cell(2, 2).value == 3 and wb["Milestones"].cell(1, 1).font.b
 
 
 if __name__ == "__main__":

@@ -226,10 +226,19 @@ def main():
             "since": a.since or (state or {}).get("last_brief_date"),
             "coverage": coverage(state, a.manual_dir, a.asof),
             "annotations": ann, "parties": wl.get("parties") or []}
-    json.dump(data, open(os.path.join(a.outdir, "data.json"), "w"), ensure_ascii=False)
-    shutil.copy(os.path.join(a.store, "metrics.json"), os.path.join(a.outdir, "metrics.json"))
     # tariff_terms.json is append-only: the base table plus every tariff_terms_pN.json delta (subtables.py)
     merged = subtables.merge(a.store)
+    # the workbook's extra sheets, computed once and drawn by both builders (xlsx_sheets.py)
+    try:
+        import xlsx_sheets
+        data["sheets"] = xlsx_sheets.extras(rows, a.asof, since=data["since"], state=state,
+                                            metrics=json.load(open(os.path.join(a.store, "metrics.json"), encoding="utf-8")),
+                                            tariff_terms=merged)
+    except Exception as e:  # noqa
+        data["sheets"] = []
+        notes["sheets"] = f"extra workbook sheets not built: {e}"
+    json.dump(data, open(os.path.join(a.outdir, "data.json"), "w"), ensure_ascii=False)
+    shutil.copy(os.path.join(a.store, "metrics.json"), os.path.join(a.outdir, "metrics.json"))
     json.dump(merged, open(os.path.join(a.outdir, "tariff_terms.json"), "w", encoding="utf-8"), ensure_ascii=False)
     notes["tariff_deltas"] = merged.get("deltas_applied", [])
     page(os.path.join(a.outdir, "index.html"))
@@ -239,7 +248,7 @@ def main():
     xres = None
     if a.deliverables:
         os.makedirs(a.deliverables, exist_ok=True)
-        xres = build_tracker.build(rows, os.path.join(a.deliverables, XLSX), asof=a.asof)
+        xres = build_tracker.build(rows, os.path.join(a.deliverables, XLSX), asof=a.asof, extras=data.get("sheets"))
         problems += xres.get("problems", [])
         if a.narrative:
             narr.to_docx(a.narrative, os.path.join(a.deliverables, f"Utility_Tracker_Weekly_{a.asof}.docx"))

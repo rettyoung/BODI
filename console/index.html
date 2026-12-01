@@ -1385,7 +1385,7 @@ async function downloads(d){
   const xname='Utility_Tracker_MASTER_'+(d.asof||TODAY)+'.xlsx';
   const any=[
     wire('dl-xlsx',xname,d.table&&window.GridDocketXlsx?async()=>{
-      const wb=GridDocketXlsx.build(await excelJS(),d.table,d.asof);
+      const wb=GridDocketXlsx.build(await excelJS(),d.table,d.asof,d.sheets);
       return new Blob([await wb.xlsx.writeBuffer()]);
     }:null),
     wire('dl-pdf',files.pdf&&files.pdf.name,files.pdf?fetchBlob(files.pdf.path):null),
