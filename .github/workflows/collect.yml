@@ -129,7 +129,7 @@ jobs:
           # documents were all refused: three nights running. Adapter status alone hid FERC's news page (19
           # nights), three investor pages (60 nights) and Georgia's documents (16 nights).
           subs = [p for p in h.get("subsource_problems") or [] if p.get("nights", 0) >= 3]
-          docs = [p for p in h.get("doc_yield_problems") or [] if p.get("nights", 0) >= 3]
+          docs = [p for p in h.get("doc_yield_problems") or [] if p.get("nights", 0) >= 2]
           title = "Collector health: sources failing on consecutive runs"
           repo = os.environ["GITHUB_REPOSITORY"]
           r = subprocess.run(["gh", "api", f"repos/{repo}/issues?state=open&per_page=100"], capture_output=True, text=True)

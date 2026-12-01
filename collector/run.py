@@ -167,10 +167,12 @@ def note_subsources(state, health, name, rec):
 
 
 def note_doc_yield(state, health):
-    """Jurisdictions whose documents were all refused or failed tonight, with how many nights running."""
+    """Jurisdictions where no document could be read tonight: at least one was refused, or two or more failed,
+    and none yielded text. "nights" counts the nights on which documents were tried and none was read (a quiet
+    jurisdiction has no documents on most nights, so it is not a count of calendar nights)."""
     track = state.setdefault("yield_failures", {})
     for jur, y in (health.get("doc_yield") or {}).items():
-        if y["docs"] >= 2 and y["text"] == 0 and (y["blocked"] + y["error"]) == y["docs"]:
+        if y["text"] == 0 and (y["blocked"] >= 1 or y["error"] >= 2):
             track[jur] = track.get(jur, 0) + 1
             health.setdefault("doc_yield_problems", []).append({"jur": jur, **y, "nights": track[jur]})
         elif y["text"]:

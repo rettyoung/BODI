@@ -218,7 +218,7 @@ def main():
     need = sum(1 for m in ms if m["flag"] == "outcome needed")
     print(f"BRIEF_INPUT {len(new)} new events ({out['counts']['new_rows']} rows; {len(high)} high) · "
           f"{out['counts']['changes_on_older_events']} changes on older events · {len(ms)} milestones "
-          f"({urgent} URGENT, {need} outcome needed) · quiet={out['quiet']} · {os.path.getsize(a.out):,} bytes -> {a.out}")
+          f"({urgent} URGENT, {need} outcome needed) · quiet={out['quiet']} · {os.path.getsize(a.out):,} bytes -> {a.out} · window since {since} ({since_from})")
 
 
 if __name__ == "__main__":

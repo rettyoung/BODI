@@ -39,6 +39,9 @@ def test_all_documents_refused_is_a_problem_and_counts_nights():
     health2 = {"doc_yield": dict(health["doc_yield"])}
     run.note_doc_yield(state, health2)
     assert [p["jur"] for p in health2["doc_yield_problems"]] == ["GA"] and health2["doc_yield_problems"][0]["nights"] == 2
+    one = {"doc_yield": {"NC": {"docs": 1, "text": 0, "blocked": 1, "error": 0}, "LA": {"docs": 1, "text": 0, "blocked": 0, "error": 1}}}
+    run.note_doc_yield(state, one)
+    assert [p["jur"] for p in one["doc_yield_problems"]] == ["NC"], "one refused document counts; one failed fetch does not"
     health3 = {"doc_yield": {"GA": {"docs": 2, "text": 2, "blocked": 0, "error": 0}}}
     run.note_doc_yield(state, health3)
     assert "doc_yield_problems" not in health3 and "GA" not in state["yield_failures"]
