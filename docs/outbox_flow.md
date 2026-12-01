@@ -23,7 +23,23 @@ flow owned by Rett sends it. Claude never holds the recipient address.
 - If the flow's connection expires, Power Automate emails a failure notice; the brief is still in the outbox.
 - The brief record carries `"email": {"delivered_to_outbox": true, "file": ..., "subject": ...}`.
 
-## Three additions worth making (proposed 2026-11-30; each is a few minutes in Power Automate)
+## State on 2026-11-30 (evening)
+
+- The flow's one failed run (10:51 PT) was the first test, before the filename fix; the 11:03 delivery and every
+  run since succeeded. The failure notice that arrived at 11:39 was about that 10:51 run.
+- **Move step added and tested.** After "Send an email (V2)" the flow now runs OneDrive for Business "Move or rename
+  a file": file = the trigger's file id, destination `/GridDocket/briefs/outbox_sent/<file name>`, overwrite on.
+  A test file went through at 16:56 PT (mailed, then found in `outbox_sent`). A file still in `/outbox/` is one the
+  flow did not send. (The 30 Nov edition and the first test file predate the step and are still in the outbox.)
+- **A scheduled cloud run delivered through the outbox** at 16:53 PT, uploading by file reference: the route the
+  Monday Brief uses is proven without a person present.
+- **Dead-man checks run as two small Claude scheduled tasks**, not flows: "Utility Tracker sweep watchdog" (Monday
+  06:07 PT: no run record, or a record that is not "completed", sends a push notification) and "Utility Tracker
+  brief watchdog" (Monday 11:07 PT: no brief file in `outbox_sent` sends one, saying whether the file is stuck in
+  the outbox, the Brief wrote a record without uploading, or nothing ran). They read OneDrive and write nothing.
+  A Power Automate version (below) would be independent of Claude altogether and is still worth building.
+
+## Additions (proposed 2026-11-30; the first is done)
 
 1. **Move the sent file.** After "Send an email (V2)" add **OneDrive for Business — Move or rename a file**: source =
    the trigger's file, destination `/GridDocket/briefs/outbox_sent/`. The outbox then holds only what has not gone

@@ -34,6 +34,21 @@ def fill(rgb):
     return PatternFill("solid", fgColor=rgb)
 
 
+def row_height(vals):
+    """Height that shows the row's longest cell (2026-11-30). Every row used to be 76 points, which cut off the
+    Headline or Takeaway in one live row in five. Lines are estimated per cell from its column width (about
+    1.1 characters per width unit at Arial 9), 12 points a line, never under 76 and never over 320.
+    console/tracker_xlsx.js computes the same number; tests/xlsx_parity.py compares them."""
+    most = 1
+    for w, v in zip(WIDTHS, vals):
+        if not isinstance(v, str) or not v:
+            continue
+        per = max(1, int(w * 1.1))
+        lines = sum(max(1, -(-len(seg) // per)) for seg in v.split("\n"))
+        most = max(most, lines)
+    return min(320, max(76, 12 * most + 8))
+
+
 def build(rows, out, asof=None, baseline_note=None):
     probs = rowstore.validate(rows)
     rows = rowstore.sort_rows(rows)
@@ -60,7 +75,9 @@ def build(rows, out, asof=None, baseline_note=None):
             vals[i] = 1 if vals[i] in (1, "1") else None
         ws.append(vals)
         rr = ws.max_row
-        ws.row_dimensions[rr].height = 76
+        ws.row_dimensions[rr].height = row_height(vals)
+        if isinstance(vals[25], str) and vals[25].startswith(("http://", "https://")):
+            ws.cell(rr, 26).hyperlink = vals[25]   # a link, not text to copy; the cell's style is unchanged
         for ci, c in enumerate(ws[rr]):
             c.font = Font(name="Arial", size=9)
             c.alignment = CENTER

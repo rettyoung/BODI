@@ -138,6 +138,37 @@ def test_watch_list_path_prefers_the_clone_beside_the_data():
     assert watchcfg.path(None).endswith(os.path.join("config", "watchlist.yaml"))
 
 
+def test_stage_is_read_off_the_status_text():
+    import rowstore
+    st = rowstore.stage
+    assert st("Approved 2026-02-26") == "Decided" and st("Final order 2026-06-01; under appeal by REAL") == "On appeal"
+    assert st("Effective 2026-05-12") == "In effect" and st("Reply comments due 2026-10-06") == "In hearing"
+    assert st("Filed 2026-11-05") == "Proposed" and st("Reported Q2 2026") == "Disclosure" and st("In abeyance") == "Withdrawn or rejected"
+    assert st("Filed 2026-11-05", appeal="Yes") == "On appeal" and st("") == "Other"
+    assert all(s in rowstore.STAGES for s in (st("Awaiting a Recommended Opinion and Order"), st("zzz")))
+
+
+def test_row_warnings_never_block_and_can_be_limited_to_new_events():
+    import rowstore
+    row = lambda eid, hl, url: ["2026-11-30", eid] + [None] * 6 + [hl, "t", "s", None, None] + [None] * 12 + [url]
+    rows = [row("E-20260918-001", "x" * 300, "https://elibrary.ferc.gov/eLibrary/search"),
+            row("E-20261130-001", "short", "https://www.iso-ne.com/"), row("E-20261130-002", "ok", "https://x.org/doc.pdf")]
+    assert all(len(r) == 26 for r in rows)
+    w = rowstore.warnings(rows)
+    assert len(w) == 3 and sum("Headline" in x for x in w) == 1 and sum("Source URL" in x for x in w) == 2
+    assert len(rowstore.warnings(rows, since="20261130")) == 1
+
+
+def test_workbook_row_height_follows_the_longest_cell():
+    import build_tracker
+    base = ["2026-11-30", "E-20261130-001", "Duke", "NC", "Tariff", "State commission", "Order"] + [None] * 19
+    assert build_tracker.row_height(base) == 76
+    long = list(base); long[8] = "word " * 120          # Headline, column width 44 -> 48 characters a line
+    assert build_tracker.row_height(long) == 12 * 13 + 8
+    huge = list(base); huge[9] = "x" * 5000
+    assert build_tracker.row_height(huge) == 320
+
+
 if __name__ == "__main__":
     n = 0
     for name, fn in sorted(globals().items()):

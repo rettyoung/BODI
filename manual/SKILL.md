@@ -146,6 +146,13 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
      `newest_document_held`), `new_case_terms`, `requests` (specific documents the cloud could not open) and
      `extra_pages`. If it is missing, use the fallback list at the end of this file. Treat its docket list as
      a floor: add any fallback-list docket it omits.
+   - **Priority documents first (added 2026-11-30).** If the queue has `priority_documents` — single
+     documents behind a High item that the brief could only report second-hand, each with `state`, `docket`,
+     `document`, `why` and `event` — read those before any state's docket catch-up, in the order listed, and
+     record each in its state's file like any document, with `"priority": true` and the `event` id. If Rett
+     starts the pass by typing "priority only" (or the pass must stop early), do these, the queue's `requests`,
+     and then the store audit, and stop: write the manifest as usual with the states not reached carried as
+     `time`. A priority document that cannot be opened is carried with its reason like any other.
    - **Docket catch-up.** List `/GridDocket/manual/` and read every earlier manifest with `"complete": true`
      and its state files. For each docket, the since-date is the LATEST of: the queue's date for that docket,
      and the `newest_filing_seen` recorded for it in `dockets_checked` by any earlier complete manual run. A
