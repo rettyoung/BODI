@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/ccfc2703-3e2f-4cf7-925b-2b11570a02be:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 152",
+ "title": "Modifies certain provisions relating to the renewable energy",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/HB152/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled (H)",
+  "query": "electric service agreement"
+ },
+ "collected_at": "2026-12-01T19:09:15Z",
+ "run_id": "2026-12-01-1903",
+ "keywords": [
+  "electric service agreement"
+ ],
+ "party_hits": [],
+ "documents": []
+}

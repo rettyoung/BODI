@@ -1,0 +1,41 @@
+{
+ "id": "PAGE:wpp_news:https://www.westernpowerpool.org/news/transmission-map-whats-new",
+ "jur": "FERC",
+ "source": "page:wpp_news",
+ "kind": "news",
+ "docket": null,
+ "title": "News: Transmission Map – What's New",
+ "filed": null,
+ "url": "https://www.westernpowerpool.org/news/transmission-map-whats-new",
+ "fetch": [
+  {
+   "url": "https://www.westernpowerpool.org/news/transmission-map-whats-new"
+  }
+ ],
+ "meta": {
+  "bkey": "page:wpp_news",
+  "rto": "Western Power Pool / WRAP",
+  "page": "https://www.westernpowerpool.org/news",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-01T19:28:18Z",
+ "run_id": "2026-12-01-1903",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.westernpowerpool.org/news/transmission-map-whats-new",
+   "name": null,
+   "bytes": 36912,
+   "sha256": "e23cf6b8670fd941107cceabda6efe01111b4ac8443cec5bd99bacaf2ba9f3d2",
+   "ctype": "text/html; charset=utf-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Transmission Map – What's New | WPP\n\n                        PROGRAMS \n\nHomepage\n\nTariff & Business Practices\n\nChange Requests\n\nComments\n\nMetrics\n\nFAQs\n\nHomepage\n\nCapacity Savings\n\nProgram Documentation\n\nSettlement Posting\n\nVerification Form\n\n                            View All\n\n                        EVENTS\n\n                        DOCUMENTS\n\n                        NEWS\n\n                        ABOUT \n\nMembership\n\nOrganizations\n\nBoard of Directors\n\nStaff\n\nHistory\n\nCareers\n\nMedia Inquiries\n\nKnowledge Base\n\n SEARCH\n\nTheme\n\nSystem\n\nLight\n\nDark\n\n                            SIGN IN\n\nPortal Search\n\nFind anything\n\nSearch the portal\n\nSearch the portal\n\nFind events, documents, news, programs, workgroups, and member tools.\n\n[POLICY MODAL]\n\n×\n\nNews\n\n/\n\nRTPS\n\n/\n\nTPC\n\nTransmission Map – What's New\n\nOct 9, 2026\n\nBy Ben Hutchins\n\nSince our initial release on July 2, 2026, we've been busy adding new features. Here are the highlights.\nHighlights\nNew home\n: the map now lives at \nwww.wpptx.org\n.\nGlobal coverage\n: many layers now span the entire globe. Use the layer pane's \"USA / Global\" dropdown to see which layers are global and which cover only the USA/North America.\n3D terrain and buildings\n: tilt the map to see terrain and buildings in 3D, or turn on Hillshade relief. The 3D view now runs on MapLibre 6.2 for smooth performance on both mobile and desktop.\nLive weather\n: NOAA/NCEP GFS weather forecasts with animated wind streams.\nYour units, your language\n: a new File → Settings panel lets you choose US or metric units and pick from 15 languages.\nLabeled aerial imagery\n: turn road and place labels on or off over the aerial basemap.\nNew layers\nLive conditions\n: ODIN power outages by county, NWS weather alerts, and NEXRAD weather radar (US and Canada)\nHazard risk\n: FEMA National Risk Index by county, covering overall risk and 18 individual hazards\nEnergy and planning\n: WestTEC 10-Year Plan, BOEM Offshore Wind Leases, EIA Balancing Authorities, and Data Center Moratoriums\nBoundaries\n: countries, states/provinces, US states, counties, and ZIP codes\nOurGridFuture\n: Proposed/potential future transmission projects\nAlso new\nFile → Diagnostics checks what your browser and network can reach, which helps when something won't load\nData Credits lists the source and license of every layer\nBetter on phones and tablets: full touch support throughout the map\nBetter sharing: links now capture 3D views and restore the full map state\nOther improvements and corrections\nA new USGS Hydrography basemap; overhead vs. underground transmission lines and clearer HVDC lines; easier-to-find wildfire incidents with adjustable smoke opacity; saved drawings that reload automatically; per-layer download packs (including Shapefile); and many smaller fixes and refinements.\nWe sincerely hope you enjoy the latest updates!\nWPP, RTPS Team\n\nMetadata\n\nPost Details\n\nPublished\n\nOct 9, 2026\n\nLast Modified\n\nOct 19, 2026\n\nProgram\n\nRegional Transmission Planning Services\n\nWorkgroup\n\nTPC and Engineers Forum\n\nAuthor\n\nBen Hutchins\n\nBen Hutchins\n\nRTPS - Principal Engineer\n\n                WPP\n\n                        Member programs, public updates, documents, and governance resources for the Western Power Pool community.\n\nContact WPP\n\nSearch\n\nLinkedIn\n\nFacebook\n\nX\n\nExplore\n\nPrograms\n\nNews\n\nEvents\n\nDocuments\n\nAbout\n\nMembership\n\nOrganizations\n\nBoard of Directors\n\nStaff\n\nHistory\n\nCareers\n\nMember Access\n\nSign In\n\nCreate Account\n\nSource Training\n\nHeadquarters\n\n                        7525 NE Ambassador Place, Suite M\n\n                        Portland, Oregon 97220\n\n(503) 445-1074\n\n                            Get directions\n\n© 2026 WPP. All rights reserved.\n\n                        Terms of Use\n\n                        Anti-trust Compliance"
+  }
+ ]
+}

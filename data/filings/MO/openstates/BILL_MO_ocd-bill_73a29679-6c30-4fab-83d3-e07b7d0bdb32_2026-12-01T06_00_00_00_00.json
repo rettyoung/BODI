@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/73a29679-6c30-4fab-83d3-e07b7d0bdb32:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 162",
+ "title": "Exempts portable solar generation devices from public service commission regulations",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/HB162/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled (H)",
+  "query": "electric service agreement"
+ },
+ "collected_at": "2026-12-01T19:09:15Z",
+ "run_id": "2026-12-01-1903",
+ "keywords": [
+  "electric service agreement"
+ ],
+ "party_hits": [],
+ "documents": []
+}

@@ -1,0 +1,24 @@
+{
+ "id": "BILL:US:119-S-5829:2026-11-30",
+ "jur": "US-Federal",
+ "source": "congress",
+ "kind": "legislation",
+ "docket": "S 5829",
+ "title": "A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures.",
+ "filed": "2026-11-30",
+ "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5829",
+ "fetch": [],
+ "meta": {
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "keywords": [
+   "crypto"
+  ]
+ },
+ "collected_at": "2026-12-01T19:03:43Z",
+ "run_id": "2026-12-01-1903",
+ "keywords": [
+  "crypto"
+ ],
+ "party_hits": [],
+ "documents": []
+}

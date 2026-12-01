@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/e8106b86-59a0-46d1-a394-050ea1b261c3:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 120",
+ "title": "Creates the \"Artificial Intelligence Data Center Environmental Accountability Act\"",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/HB120/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled (H)",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-01T19:09:15Z",
+ "run_id": "2026-12-01-1903",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}
