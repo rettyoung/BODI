@@ -1,0 +1,98 @@
+[
+ {
+  "url": "https://www.ferc.gov/robots.txt",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://www.ferc.gov/robots.txt')"
+ },
+ {
+  "url": "https://www.ferc.gov/",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://www.ferc.gov/')"
+ },
+ {
+  "url": "https://www.ferc.gov/news-events/news",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://www.ferc.gov/news-events/news')"
+ },
+ {
+  "url": "https://www.ferc.gov/rss.xml",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://www.ferc.gov/rss.xml')"
+ },
+ {
+  "url": "https://elibrary.ferc.gov/robots.txt",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://elibrary.ferc.gov/robots.txt')"
+ },
+ {
+  "url": "https://elibrary.ferc.gov/eLibrary/search",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://elibrary.ferc.gov/eLibrary/search')"
+ },
+ {
+  "url": "https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER26-3515",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER26-3515')"
+ },
+ {
+  "url": "https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch')"
+ },
+ {
+  "url": "https://ecollection.ferc.gov/",
+  "render": false,
+  "robots_status": 200,
+  "robots_note": "no robots.txt (HTML app shell)",
+  "allowed": true,
+  "crawl_delay": null,
+  "status": 200,
+  "ctype": "text/html",
+  "final_url": "https://ecollection.ferc.gov/",
+  "len": 1120,
+  "head": "<!doctype html>\r\n<html lang=\"en\">\r\n\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <title>FERC eForms</title>\r\n  <base href=\"/\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n  <link rel=\"icon\" type=\"image/x-icon\" href=\"assets/images/ferc-logo/ferc logo.png\">\r\n  <style></style>\r\n  <!-- <link href=\"https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap\" rel=\"stylesheet\"> -->\r\n  <link href=\"https://fonts.googleapis.com/icon?family=Material+Icons\" rel=\"stylesheet\">\r\n  <script src=\"assets/scripts/svg4everybody.js\"></script>\r\n  <script>svg4everybody(); // run it now or whenever you are ready</script>\r\n<link rel=\"stylesheet\" href=\"styles.c35952ce580c58319ac0.css\"></head>\r\n\r\n<body>\r\n  <div id=\"pageContainer\">\r\n    <app-root></app-root>\r\n  </div>\r\n<script src=\"runtime.824bae71c2284d7e93cc.js\" defer></script><script src=\"polyfills-es5.d2938263817ddbffa825.js\" nomodule defer></script><script src=\"polyfills.cb4e4a2287d65d893a5f.js\" defer></script><script src=\"scripts.7cb06122467189e3845a.js\" defer></script><script src=\"main.6c69ecbce3fd46f494eb.js\" defer></script></body>\r\n\r\n</html>",
+  "n_links": 0,
+  "links": []
+ },
+ {
+  "url": "https://www.ferc.gov/media/news-releases",
+  "render": false,
+  "robots_status": 403,
+  "robots_note": "",
+  "allowed": true,
+  "crawl_delay": null,
+  "error": "Blocked('HTTP 403 for https://www.ferc.gov/media/news-releases')"
+ }
+]
