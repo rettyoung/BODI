@@ -1,6 +1,6 @@
 ---
 name: utility-tracker-tools
-description: The Utility Tracker (Grid Docket) tracker scripts — store_sync, rowstore, subtables, check_run, manual_check, shortlist, ir_ledger, build_console, build_tracker, narrative — with the console template and watch list. Load this whenever a Sweep, Brief or manual-pass run, or BODI/prompts/*.md, says to run a tracker/*.py script; it runs these packaged copies instead of code cloned from GitHub.
+description: The Utility Tracker (Grid Docket) tracker scripts — store_sync, rowstore, subtables, check_run, manual_check, shortlist, ir_ledger, brief_input, brief_check, proposals, build_console, build_tracker, narrative — with the console template and watch list. Load this whenever a Sweep, Brief or manual-pass run, or BODI/prompts/*.md, says to run a tracker/*.py script; it runs these packaged copies instead of code cloned from GitHub.
 ---
 
 # Utility Tracker tools
@@ -61,6 +61,12 @@ or work around it: apply that script's rules by hand as the task prompt's hand-c
   `build_console.py` merge it themselves. If `bodi_run/tracker/statefile.py` is missing, the plugin is older than
   0.4.1 and cannot read the split state.
 
+- From 0.5.0 (2026-11-30): the scripts read the WATCH LIST from the clone when there is one (`../BODI/config/watchlist.yaml`
+  from `bodi_run/`, or beside the folder given as `--data`), merged with `config/additions/*.yaml`; the packaged copy
+  is the fallback. A docket added to the repo therefore reaches scoring without a new plugin. New scripts:
+  `brief_check.py` (the email, before delivery), `proposals.py` (the watch-list link for the email); new options:
+  `shortlist.py candidates --today/--per-docket` (and its MILESTONE and NO TEXT lines), `ir_ledger.py --metrics`,
+  `brief_input.py --briefs`. A prompt step that names one of these on an older plugin is skipped as that step says.
 - `narrative.py` needs pandoc and wkhtmltopdf or LibreOffice for the PDF; if they are missing, its error is
   reported in the status check and the console still publishes.
 - These scripts read and write only the files named on their command lines and under `bodi_run/`; they never

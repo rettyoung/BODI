@@ -1,0 +1,99 @@
+name: watch-additions
+# Turns an issue opened by the repository owner into a watch-list addition file (config/additions/), which the
+# collector and the tracker scripts merge into config/watchlist.yaml. The weekly email carries a link that opens
+# such an issue prefilled with the dockets the Sweep proposed (tracker/proposals.py); submitting it is the approval.
+#
+# Safety, because this repository is public: the job runs only for issues whose author IS the repository owner
+# and whose title starts "watch-additions"; the issue text is read from the event file by a script and never
+# passes through a shell; only `dockets` and `parties` are kept, and every value must match a plain pattern.
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: repo-writer
+  cancel-in-progress: false
+jobs:
+  add:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'watch-additions')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q pyyaml
+      - name: Write the addition file
+        id: write
+        run: |
+          python - <<'EOF'
+          import json, os, re, datetime, yaml
+          ev = json.load(open(os.environ["GITHUB_EVENT_PATH"]))
+          body = ev["issue"].get("body") or ""
+          num = int(ev["issue"]["number"])
+          m = re.search(r"```ya?ml\s*\n(.*?)```", body, re.S)
+          msg, out = "", None
+          try:
+              add = yaml.safe_load(m.group(1)) if m else None
+              if not isinstance(add, dict):
+                  raise ValueError("no ```yaml block with a mapping in the issue body")
+              wl = yaml.safe_load(open("config/watchlist.yaml", encoding="utf-8"))
+              jurs = set(wl.get("jurisdictions") or {})
+              ok = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ./&'-]{1,60}$")
+              dockets = {}
+              for jur, nums in (add.get("dockets") or {}).items():
+                  if str(jur) not in jurs:
+                      raise ValueError(f"unknown jurisdiction {jur!r}")
+                  nums = nums if isinstance(nums, list) else [nums]
+                  bad = [n for n in nums if not ok.match(str(n))]
+                  if bad:
+                      raise ValueError(f"not a plain docket number: {bad[:3]}")
+                  have = {str(x).upper() for x in (wl.get("dockets") or {}).get(str(jur), [])}
+                  new = [str(n) for n in nums if str(n).upper() not in have]
+                  if new:
+                      dockets[str(jur)] = new
+              parties = [str(p) for p in (add.get("parties") or []) if str(p) not in (wl.get("parties") or [])]
+              bad = [p for p in parties if not ok.match(p)]
+              if bad:
+                  raise ValueError(f"not a plain party name: {bad[:3]}")
+              if len(parties) > 20 or sum(len(v) for v in dockets.values()) > 80:
+                  raise ValueError("too many entries for one addition")
+              if not dockets and not parties:
+                  msg = "Nothing to add: every entry is already on the watch list."
+              else:
+                  os.makedirs("config/additions", exist_ok=True)
+                  out = f"config/additions/{datetime.date.today().isoformat()}-issue-{num}.yaml"
+                  doc = {k: v for k, v in (("dockets", dockets), ("parties", parties)) if v}
+                  with open(out, "w", encoding="utf-8") as f:
+                      f.write(f"# Added from issue #{num} by the watch-additions workflow.\n")
+                      yaml.safe_dump(doc, f, sort_keys=True, allow_unicode=True)
+                  n = sum(len(v) for v in dockets.values())
+                  msg = f"Added {n} docket(s) and {len(parties)} party name(s) in `{out}`. The collector reads them from its next run."
+          except Exception as e:
+              msg = f"Not added: {e}"
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"file={out or ''}\n")
+          open("/tmp/msg.txt", "w", encoding="utf-8").write(msg)
+          print(msg)
+          EOF
+      - name: Commit
+        if: steps.write.outputs.file != ''
+        run: |
+          git config user.name "griddocket-collector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/additions
+          git commit -q -m "watch list: additions from issue #${{ github.event.issue.number }}"
+          for i in 1 2 3 4; do
+            if git pull --rebase -q && git push -q; then echo pushed; exit 0; fi
+            git rebase --abort 2>/dev/null || true; sleep 10
+          done
+          echo "::error::could not push the addition"; exit 1
+      - name: Answer and close the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue close ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY" --comment "$(cat /tmp/msg.txt 2>/dev/null || echo 'The workflow failed before it could read the issue; see the Actions log.')"

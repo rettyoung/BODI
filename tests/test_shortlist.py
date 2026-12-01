@@ -152,16 +152,6 @@ def test_usage_check():
         assert "total" in run("tracker/usage.py", p).stdout
 
 
-if __name__ == "__main__":
-    n = 0
-    for name, fn in list(globals().items()):
-        if name.startswith("test_") and callable(fn):
-            fn()
-            n += 1
-            print("ok", name)
-    print(f"{n} tests passed")
-
-
 def test_earnings_lane_takes_tracked_utility_releases_outside_top():
     """2026-11-09: the six 'unreachable' IR issuers' Q3 filings sat behind the --top cut; they get their own lane."""
     iss = shortlist.load_issuers()
@@ -184,3 +174,14 @@ def test_earnings_excerpt_reaches_the_queue_sentence_past_dollar_figures():
     focused = shortlist.excerpt(dict(f), kw_re, party_re, cap=12000, win=500, focus=shortlist.LOAD_RE)
     assert "293 gigawatts" not in plain
     assert "293 gigawatts" in focused
+
+
+
+if __name__ == "__main__":
+    n = 0
+    for name, fn in list(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            fn()
+            n += 1
+            print("ok", name)
+    print(f"{n} tests passed")

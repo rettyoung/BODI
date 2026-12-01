@@ -61,23 +61,54 @@ def _after(d, since):
 FERC_API = "https://elibrary.ferc.gov/eLibraryWebAPI/api/"
 
 
+_FERC_HYDRO = re.compile(r"^(P|DI|UL)-?\d", re.I)            # hydropower licences and jurisdiction rulings
+_FERC_GAS = re.compile(r"^(CP|PF|RP|IS|OR|GT|ST|TA|CI|PR)\d", re.I)  # pipeline certificates, rates and oil
+
+
+def _ferc_off_beat(dockets, query):
+    """A keyword hit is dropped when every docket it carries is off the electric beat. Hydropower filings use
+    "large loads" for structural loading (half of all keyword hits in Oct-Nov 2026). Gas dockets are kept
+    when the hit was on "data center" (a pipeline built to serve one is on the beat) and dropped otherwise.
+    Watched dockets are never filtered."""
+    if not dockets:
+        return False
+    if all(_FERC_HYDRO.match(d or "") for d in dockets):
+        return True
+    return "data center" not in query and all(_FERC_HYDRO.match(d or "") or _FERC_GAS.match(d or "") for d in dockets)
+
+
 def ferc(ctx):
     """Watched dockets via the eLibrary search API (filings with file IDs), plus
     a keyword search across all dockets for new large-load matters."""
     http, items, since = ctx.http, [], ctx.since
     end = ctx.today
 
-    def search(docket=None, text="*"):
+    def search_page(docket=None, text="*", page=0):
         body = {"searchText": text, "searchFullText": True, "searchDescription": True,
                 "dateSearches": [{"dateType": "filed_date", "startDate": since, "endDate": end}],
                 "availability": None, "affiliations": [], "categories": [], "libraries": [],
                 "accessionNumber": None, "eFiling": False,
                 "docketSearches": [{"docketNumber": docket, "subDocketNumbers": []}] if docket else [],
-                "resultsPerPage": 100, "curPage": 0, "classTypes": [], "sortBy": "", "groupBy": "NONE",
+                "resultsPerPage": 100, "curPage": page, "classTypes": [], "sortBy": "", "groupBy": "NONE",
                 "idolResultID": "", "allDates": False}
         r = http.post(FERC_API + "Search/AdvancedSearch", json=body,
                       headers={"Content-Type": "application/json", "Accept": "application/json"})
         return r.json().get("searchHits", [])
+
+    def search(docket=None, text="*"):
+        # the API returns 100 hits a page; a catch-up over several weeks (after a refusal lifts) needs more than
+        # one. Stops on a short page, on a page that repeats the one before, or after five pages.
+        hits, known = [], set()
+        for page in range(5):
+            got = search_page(docket, text, page)
+            fresh = [h for h in got if (h.get("acesssionNumber") or h.get("accessionNumber")) not in known]
+            hits += fresh
+            known |= {h.get("acesssionNumber") or h.get("accessionNumber") for h in fresh}
+            if len(got) < 100 or not fresh:
+                break
+        else:
+            ctx.log(f"ferc search {docket or text}: more than 500 hits since {since}; later pages not read")
+        return hits
 
     def to_item(h, why):
         acc = h.get("acesssionNumber") or h.get("accessionNumber")
@@ -89,7 +120,8 @@ def ferc(ctx):
                 "entity": "; ".join(a.get("affiliation", "") for a in (h.get("affiliations") or []) if a.get("afType") == "AUTHOR")[:300],
                 "fetch": [{"ferc_file": f["fileId"], "name": f.get("fileName"), "type": f.get("fileType")} for f in files[:4]],
                 "meta": {"category": h.get("category"), "class": h.get("classTypes"), "why": why,
-                         "issued": _d(h.get("issuedDate"))}}
+                         "issued": _d(h.get("issuedDate")),
+                         **({"docs_capped": {"listed": len(files), "read": 4}} if len(files) > 4 else {})}}
 
     seen = set()
     for d in ctx.cfg["dockets"].get("FERC", []):
@@ -100,6 +132,8 @@ def ferc(ctx):
                 items.append(it)
     for q in ['"large load"', '"data center"', '"co-location" OR "co-located load"', '"large loads"']:
         for h in search(text=q):
+            if _ferc_off_beat(h.get("docketNumbers") or [], q):
+                continue
             it = to_item(h, f"keyword {q}")
             it["kind"] = "keyword_hit"
             if it["id"] not in seen:
@@ -756,6 +790,10 @@ def watch_pages(ctx):
         except Exception as e:
             ctx.record(p["id"], "error", repr(e)[:200])
             continue
+        st = getattr(ctx, "last_status", None) if p.get("render") else None
+        if st and st >= 400:
+            ctx.record(p["id"], "error", f"HTTP {st} (an error page rendered)")
+            continue
         rx = re.compile(p.get("link", "."), re.I)
         links = re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', html, re.S | re.I)
         n = 0
@@ -770,7 +808,9 @@ def watch_pages(ctx):
             items.append({"id": f"PAGE:{p['id']}:{u}", "jur": p.get("jur"), "source": f"page:{p['id']}", "kind": "news",
                           "docket": None, "title": text[:300], "filed": None, "url": u,
                           "fetch": [{"url": u}], "meta": {"bkey": "page:" + p["id"], "rto": p.get("rto"), "page": p["url"], "keyword_filter": p.get("jur") not in ("OK", "KS")}})
-        ctx.record(p["id"], "ok", f"{n} links")
+        # a list page with no matching link at all is the wrong page, a moved page or a list that did not load;
+        # pages with a title filter are exempt (no on-topic item is their normal state)
+        ctx.record(p["id"], "ok" if n or p.get("title_filter") else "suspect_zero", f"{n} links")
     return items
 
 
@@ -806,12 +846,44 @@ def rss(ctx):
     return items
 
 
+_IR_DOC = re.compile(r'https?:\\?/\\?/[a-z0-9.-]*q4cdn\.com\\?/[^"\'\s<>)]+?\.pdf', re.I)   # document host of Q4 investor sites
+
+
+def ir_links(html, base):
+    """Document links on an investor page. Three shapes are harvested, none guessed: (1) any href ending .pdf;
+    (2) hrefs to /static-files/<id>, the document path of Notified-hosted sites (PPL, Evergy, Exelon), which
+    carries no extension; (3) q4cdn.com PDF addresses anywhere in the page, because Q4-hosted sites (Duke,
+    Dominion, Entergy, Southern, Ameren, Xcel) load their document lists by script and the addresses sit in the
+    page's data, not in anchors."""
+    out = set()
+    for href in re.findall(r'href="([^"]+)"', html, re.I):
+        h = href.replace("&amp;", "&")
+        if re.search(r"\.pdf(\?|#|$)", h, re.I) or re.search(r"/static-files/[0-9a-f-]{8,}", h, re.I):
+            out.add(urljoin(base, h))
+    for m in _IR_DOC.findall(html):
+        out.add(m.replace("\\/", "/"))
+    return out
+
+
 def ir_decks(ctx):
     items = []
     for p in ctx.cfg.get("ir_pages", []):
-        try:
-            html = ctx.render(p["url"])
-        except Exception as e:
+        pdfs, errs, statuses = set(), [], []
+        # url = the events page; more = further pages of the same issuer (quarterly results, presentations)
+        for url in [p["url"]] + list(p.get("more") or []):
+            try:
+                html = ctx.render(url)
+            except Exception as e:
+                errs.append(e)
+                continue
+            st = getattr(ctx, "last_status", None)
+            if st and st >= 400:
+                # an error page still renders menus and footers; it is not the page
+                statuses.append(f"HTTP {st} at {url}")
+                continue
+            pdfs |= ir_links(html, url)
+        if errs and not pdfs:
+            e = errs[0]
             # refused_known (2026-11-09): the page is still tried every night, so a site that opens again shows
             # up as "ok"; a refusal it is known to give is not a failure (its disclosure comes another way, see
             # watchlist ir_ledger and tracker/ir_ledger.py)
@@ -821,14 +893,18 @@ def ir_decks(ctx):
                 ctx.record("ir:" + p["issuer"], "blocked" if isinstance(e, Blocked) else "error",
                            str(e) if isinstance(e, Blocked) else repr(e)[:200])
             continue
-        pdfs = set()
-        for href in re.findall(r'href="([^"]+\.pdf[^"]*)"', html, re.I):
-            pdfs.add(urljoin(p["url"], href.replace("&amp;", "&")))
         for u in sorted(pdfs):
             items.append({"id": f"IR:{u.split('?')[0]}", "jur": "CORP", "source": "ir_decks", "kind": "deck",
                           "docket": None, "title": f"{p['issuer']} — {u.rsplit('/', 1)[-1]}", "filed": None, "url": u,
-                          "entity": p["issuer"], "fetch": [{"url": u}], "meta": {"bkey": "ir:" + p["issuer"], "issuer": p["issuer"]}})
-        ctx.record("ir:" + p["issuer"], "ok", f"{len(pdfs)} pdf links")
+                          "entity": p["issuer"], "fetch": [{"url": u}],
+                          "meta": {"bkey": "ir:" + p["issuer"] + (f":r{p['rev']}" if p.get("rev") else ""), "issuer": p["issuer"]}})
+        if statuses and not pdfs:
+            ctx.record("ir:" + p["issuer"], "error", "; ".join(statuses)[:280])
+        elif not pdfs:
+            # a page that loads and offers no document is not "ok": it is the wrong page or its list did not load
+            ctx.record("ir:" + p["issuer"], "suspect_zero", "page loaded, 0 document links")
+        else:
+            ctx.record("ir:" + p["issuer"], "ok", f"{len(pdfs)} document links" + (f"; {'; '.join(statuses)}" if statuses else ""))
     return items
 
 

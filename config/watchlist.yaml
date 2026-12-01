@@ -40,27 +40,37 @@ jurisdictions:
   OH:   {route: manual, note: "PUCO DIS firewall rejects automated clients"}
   WV:   {route: manual, note: "PSC returns 403 to automated clients"}
 
-# Dockets watched by number. Add new ones as they appear (the Sweep proposes additions).
+# Dockets watched by number. Add new ones as they appear (the Sweep proposes additions). Additions can also be
+# dropped into config/additions/*.yaml (same keys: dockets, parties); the collector and the tracker scripts
+# merge those files into this list (collector/watchcfg.py, tracker/watchcfg.py).
+# 2026-11-30: every numbered docket the Sweeps proposed between 12 Oct and 23 Nov was added (they had sat in
+# run records), plus ER27-484 (ISO-NE large-load filing, a canary miss) and ER26-3515 (PJM compliance, an open
+# milestone). Not added, no number yet: the PSO rate case at the OCC and Dominion North Carolina's rate case.
 dockets:
   FERC: [EL25-49, EL26-67, EL26-68, EL26-69, EL26-70, EL26-71, EL26-72, RM26-4, AD24-11, EL25-20,
-         ER26-1323, ER26-1731, ER26-247, EL26-36, EL26-38]
-  AZ:   [E-01345A-25-0105, E-01773A-26-0123]
+         ER26-1323, ER26-1731, ER26-247, EL26-36, EL26-38,
+         ER27-126, CP26-80, ER26-3752, ER27-330, ER27-275, ER26-1929, ER27-454, ER27-526, ER27-484, ER26-3515]
+  AZ:   [E-01345A-25-0105, E-01773A-26-0123, E-01773A-26-0425]
   GA:   ["55378", "56002"]
   TX:   ["58481", "58777", "58796", "59475", "59611", "59142", "58000", "58482", "58317"]   # 58317 = ERCOT Batch Zero good-cause exception / pause
-  NM:   [25-00079-UT, 25-00082-UT, 26-0000062]
-  LA:   [U-37882, U-37921, U-37425]
-  MO:   [ER-2026-0143, ER-2026-0291, ET-2025-0184]
-  KS:   [25-EKME-315-TAR, 26-EKCE-110-CON, 27-EKCE-0149-PRE, 26-EKCE-148-STG]
+  NM:   [25-00079-UT, 25-00082-UT, 26-0000062, 26-0000183]
+  LA:   [U-37882, U-37921, U-37425, U-38035]
+  MO:   [ER-2026-0143, ER-2026-0291, ET-2025-0184, EA-2027-0113]
+  KS:   [25-EKME-315-TAR, 26-EKCE-110-CON, 27-EKCE-0149-PRE, 26-EKCE-148-STG, 27-EKME-0173-COC]
   AL:   ["33709"]
   OK:   [PUD2026-000031, PUD2026-000046]
   PA:   [M-2025-3054271, R-2025-3057164]
   NV:   ["20-08014"]
-  VA:   [PUR-2025-00057, PUR-2025-00058, PUR-2026-00011, PUR-2026-00044, PUR-2026-00056, PUR-2026-00114, PUR-2026-00131]
+  VA:   [PUR-2025-00057, PUR-2025-00058, PUR-2026-00011, PUR-2026-00044, PUR-2026-00056, PUR-2026-00114, PUR-2026-00131,
+         PUR-2026-00156, PUR-2026-00163, PUR-2026-00174, PUR-2026-00178, PUR-2026-00179, PUR-2026-00184,
+         PUR-2026-00192, PUR-2026-00194]
   SC:   [2026-138-E, 2026-186-EG]
-  NC:   [E-7 Sub 1329]
-  IL:   [25-0677, 25-0679, 26-0364]
-  OH:   [24-0508, 25-0392]
-  WV:   [24-0854, 25-0637-E-CN, 26-0075-E-CN, 24-0611-E-T-PW]
+  NC:   [E-7 Sub 1329, E-7 Sub 1372, E-100 Sub 208, EC-67 Sub 58]
+  IL:   [25-0677, 25-0679, 26-0364, 26-0718]
+  OH:   [24-0508, 25-0392, 26-0150-EL-BLN, 26-0151-EL-BLN, 26-0153-EL-BNR, 26-0867-EL-BLN, 26-0877-EL-BLN,
+         26-0894-EL-BLN, 26-0914-EL-BTX, 26-0922-EL-BLN, 26-0959-EL-BLN, 26-0960-EL-BLN, 26-0963-EL-BLN,
+         26-0974-EL-SSO, 26-1060-EL-BTX, 26-1070-EL-BGN, 26-1141-EL-BNR]
+  WV:   [24-0854, 25-0637-E-CN, 26-0075-E-CN, 24-0611-E-T-PW, 26-0965-E-CN]
 
 # Filing names differ from tracked names. Query portals with these; record which matched.
 entities:
@@ -97,7 +107,9 @@ parties: [Microsoft, Google, Alphabet, Amazon, "Amazon Data Services", AWS, Meta
   "Data Center Coalition", "Digital Realty", Equinix, QTS, "STACK Infrastructure", Vantage, "Aligned Data Centers",
   "CyrusOne", "Compass Datacenters", Crusoe, "Applied Digital", Constellation, Vistra, NRG, Talen,
   "Retail Energy Advancement League", "Clean Energy Buyers Association", "Walmart", "Texas Industrial Energy Consumers",
-  "Southern Environmental Law Center", "Sierra Club", "Appalachian Voices", "Office of Public Utility Counsel"]
+  "Southern Environmental Law Center", "Sierra Club", "Appalachian Voices", "Office of Public Utility Counsel",
+  # 2026-11-30: counterparties that recur in rows and canary misses
+  EdgeConneX, "SB Energy", Invitium]
 
 rtos: [PJM, MISO, SPP, ERCOT, CAISO, NYISO, ISO-NE, Western Power Pool / WRAP]
 
@@ -154,6 +166,11 @@ watch_pages:
   # the old mkt_notices URL 404s and rendered pages hit Incapsula. Plain fetch of the archive, notices M-xxxxxx-xx.
   - {id: ercot_notice_archive, jur: TX, rto: ERCOT, url: "https://www.ercot.com/services/comm/mkt_notices/archives", link: "mkt_notices/M-", verify: true}
   # ---- Recommendation 5: capacity auction results and planning parameters
+  # 2026-11-30: PJM's news releases (the list page the web reader could open; the old /about-pjm/newsroom address
+  # answers "Page Not Found") and ISO-NE's large-load project page, which carries ISO-NE's own FERC filings on the
+  # subject (EL26-72, ER27-484) while FERC eLibrary refuses the collector.
+  - {id: pjm_news, jur: FERC, rto: PJM, url: "https://www.pjm.com/m/About-PJM/Newsroom", link: "newsroom/20\\d\\d-releases/", verify: true}
+  - {id: isone_large_loads, jur: FERC, rto: ISO-NE, url: "https://www.iso-ne.com/committees/key-projects/large-loads-integration-key-project", link: "static-assets/documents/.*\\.pdf", verify: true}
   - {id: pjm_rpm, jur: FERC, rto: PJM, url: "https://www.pjm.com/markets-and-operations/rpm", link: "\\.pdf|\\.ashx|\\.xlsx", title_filter: "auction|results|planning parameters|BRA", verify: true}
   - {id: miso_pra, jur: FERC, rto: MISO, url: "https://www.misoenergy.org/planning/resource-adequacy/", link: "\\.pdf|auction|PRA", title_filter: "auction|PRA|results", verify: true}
   - {id: isone_fcm, jur: FERC, rto: ISO-NE, url: "https://www.iso-ne.com/markets-operations/markets/forward-capacity-market", link: "\\.pdf|fca|auction", title_filter: "auction|results|FCA|capacity", verify: true}
@@ -216,9 +233,16 @@ rss:
 ir_pages:
   - {issuer: AEP,           url: "https://www.aep.com/investors/events", verify: true}
   - {issuer: Southern,      url: "https://investor.southerncompany.com/events-and-presentations/default.aspx", verify: true, refused_known: "Incapsula; EDGAR earnings lane + q4cdn deck via WebFetch (ir_ledger)"}
-  - {issuer: Duke,          url: "https://investors.duke-energy.com/news-events/events-and-presentations/default.aspx", verify: true}
-  - {issuer: Dominion,      url: "https://investors.dominionenergy.com/news-and-events/events-and-presentations/default.aspx", verify: true}
-  - {issuer: Entergy,       url: "https://www.entergy.com/investors/events/", verify: true}
+  # Duke, Dominion, Entergy (2026-11-30): the addresses listed since 3 Oct were not the live pages (the sites answer
+  # them with an error page, which rendered and was recorded "ok — 0 pdf links" for 60 nights). `more` = further
+  # pages of the same issuer read the same night; `rev` starts a new baseline for the issuer, so the back
+  # catalogue on the corrected pages is listed once as baseline and not fetched as news.
+  - {issuer: Duke,          url: "https://investors.duke-energy.com/events-and-presentations/default.aspx", rev: 2,
+     more: ["https://investors.duke-energy.com/financials/quarterly-results/default.aspx"]}
+  - {issuer: Dominion,      url: "https://investors.dominionenergy.com/events-and-presentations/default.aspx", rev: 2,
+     more: ["https://investors.dominionenergy.com/financials-and-reports/quarterly-materials/default.aspx"]}
+  - {issuer: Entergy,       url: "https://investors.entergy.com/investors/events-and-presentations/default.aspx", rev: 2,
+     more: ["https://investors.entergy.com/investors/financial-results-and-publications/quarterly-and-annual-results/default.aspx"]}
   - {issuer: Evergy,        url: "https://investors.evergy.com/events-and-presentations", verify: true, refused_known: "firewall to the runners (403); EDGAR earnings lane + page via WebFetch (ir_ledger)"}
   - {issuer: Exelon,        url: "https://investors.exeloncorp.com/events-and-presentations", verify: true, refused_known: "firewall to the runners (403); deck is 8-K Ex 99.2 (EDGAR earnings lane)"}
   - {issuer: Ameren,        url: "https://amereninvestors.com/news-and-events/events-and-presentations/default.aspx", verify: true}
@@ -241,20 +265,23 @@ ir_pages:
 ir_ledger:
   - {issuer: AEP, deck: ir_page}
   - {issuer: Southern, deck: webfetch, deck_url: "WebSearch site:s27.q4cdn.com/273397814 earnings call <quarter>"}
-  - {issuer: Duke, deck: ir_page}
-  - {issuer: Dominion, deck: ir_page}
-  - {issuer: Entergy, deck: ir_page}
+  - {issuer: Duke, deck: ir_page, cdn: "s201.q4cdn.com/583395453"}
+  - {issuer: Dominion, deck: ir_page, cdn: "s2.q4cdn.com/510812146"}
+  - {issuer: Entergy, deck: ir_page, cdn: "s201.q4cdn.com/714390239"}
   - {issuer: Evergy, deck: webfetch, deck_url: "https://investors.evergy.com/events-and-presentations"}
   - {issuer: Exelon, deck: edgar}
   - {issuer: Ameren, deck: ir_page}
   - {issuer: PPL, deck: ir_page}
-  - {issuer: Pinnacle West, deck: ir_page}
+  - {issuer: Pinnacle West, deck: ir_page, metrics_as: APS}
   - {issuer: Xcel, deck: ir_page}
   - {issuer: OGE Energy, deck: manual, deck_url: "https://investor.oge.com/events-and-presentations/default.aspx"}
   - {issuer: Oncor, expect: release, edgar: [Oncor, Sempra]}
   - {issuer: Fortis, deck: ir_page}
   - {issuer: BHE, expect: 10q, edgar: [Nevada Power]}
-  - {issuer: TXNM Energy, expect: release}
+  - {issuer: TXNM Energy, expect: release, metrics_as: "TXNM / PNM"}
+  # 2026-11-30: collected through EDGAR since 9 Nov with no ledger line (FirstEnergy's 7.9 GW series began in Q3)
+  - {issuer: NiSource, expect: release}
+  - {issuer: FirstEnergy, expect: release}
 
 # Cloud fallback for manual-route states: public copies on permitted hosts. (IL Citizens Utility Board removed
 # 2026-10-04: it returns HTTP 403 to automated clients.) Filled from research;

@@ -33,6 +33,7 @@ import json
 import sys as _sys
 _sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import statefile  # noqa: E402
+import watchcfg  # noqa: E402  (the clone's watch list when there is one)
 import os
 import re
 import shutil
@@ -110,14 +111,17 @@ def _jur_of(text):
 
 
 def coverage(state, manual_dir, asof):
-    wl = yaml.safe_load(open(os.path.join(ROOT, "config", "watchlist.yaml")))
+    wl = watchcfg.load()
     cs_path = os.path.join(ROOT, "data", "state", "collector_state.json")
     cs = json.load(open(cs_path)) if os.path.exists(cs_path) else {}
     src = cs.get("sources") or {}
-    nights = []
+    nights, doc_block, sub_bad = [], {}, []
     for f in sorted(glob.glob(os.path.join(ROOT, "data", "health", "2*.json")))[-10:]:
         h = json.load(open(f))
         s = h.get("sources") or {}
+        # newest night wins: jurisdictions whose documents were all refused, and failing pages inside healthy adapters
+        doc_block = {p.get("jur"): p.get("nights", 1) for p in h.get("doc_yield_problems") or []}
+        sub_bad = [p for p in h.get("subsource_problems") or [] if p.get("nights", 0) >= 3]
         bad = sorted(k for k, v in s.items() if (v or {}).get("status") not in ("ok", "refused_known", "skipped", None))
         nights.append({"date": os.path.basename(f)[:10], "run_id": h.get("run_id"), "sources": len(s),
                        "failing": bad, "gap": bool(h.get("collector_gap")), "complete": bool(h.get("finished"))})
@@ -160,6 +164,9 @@ def coverage(state, manual_dir, asof):
         if route == "collector":
             e["last_read"], e["failures"], e["last_error"] = adapter_read([cfg.get("adapter")])
             e["read_by"] = "Nightly collector"
+            if doc_block.get(code):
+                # the listing works and the documents behind it are refused: not "read on schedule"
+                e["docs_refused_nights"] = doc_block[code]
         elif route == "webfetch":
             e["last_read"], e["failures"], e["last_error"] = sweep, 0, None
             e["read_by"] = "Monday Sweep (web reader)"
@@ -176,7 +183,7 @@ def coverage(state, manual_dir, asof):
                 "gaps": gaps.get("US-Federal", [])})
     lf = cs.get("last_full_run") or {}
     return {"asof": asof, "last_sweep": sweep, "collector_last_full_run": lf.get("finished"),
-            "nights": nights, "jurisdictions": jur,
+            "nights": nights, "jurisdictions": jur, "failing_pages": sub_bad,
             "manual_runs": sorted({v["last_try"] for v in manual.values() if v["last_try"]})}
 
 
@@ -212,7 +219,7 @@ def main():
         e["part"] = first.get(e["id"])
     state = statefile.load_path(a.state) if a.state else None
     ann = json.load(open(os.path.join(ROOT, "console", "annotations.json")))
-    wl = yaml.safe_load(open(os.path.join(ROOT, "config", "watchlist.yaml")))
+    wl = watchcfg.load()
     data = {"generated": a.asof, "asof": a.asof, "events": len(ev), "rows": len(rows),
             "data": ev, "table": table, "columns": build_tracker.COLUMNS if hasattr(build_tracker, "COLUMNS") else None,
             "files": files, "parts": parts, "changes": changes,

@@ -34,6 +34,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 UA = "BlueOwl-RegTracker/4.0 (rett.young@blueowl.com)"
 MAX_TEXT = 300_000          # characters of extracted text kept per document
+TAIL_TEXT = 60_000          # of which the last part of a longer document (ordering paragraphs, conclusions)
+
+
+def clip(txt):
+    """Keep MAX_TEXT characters of a longer text: the head and the tail, with a marker between. Cutting at the
+    head alone dropped the ordering paragraphs of every very long order (221 stored documents were cut)."""
+    if len(txt) <= MAX_TEXT:
+        return txt
+    head = MAX_TEXT - TAIL_TEXT
+    return txt[:head] + f"\n[... {len(txt) - MAX_TEXT:,} characters omitted ...]\n" + txt[-TAIL_TEXT:]
 EMPTY_TEXT_PER_PAGE = 200   # below this per page = no text layer (needs OCR)
 
 BLOCK_MARKERS = [
@@ -293,7 +303,7 @@ def pdf_text(data: bytes) -> dict:
         txt = "\n\f".join(out)
     os.unlink(path)
     quality = "ocr" if ocr else ("empty" if len(txt.strip()) < 50 else "text_layer")
-    return {"text": txt[:MAX_TEXT], "pages": pages, "ocr": ocr, "quality": quality,
+    return {"text": clip(txt), "pages": pages, "ocr": ocr, "quality": quality,
             "truncated": len(txt) > MAX_TEXT}
 
 
@@ -387,8 +397,10 @@ def extract(data: bytes, ctype: str = "", url: str = "") -> dict:
                     sub = extract(zf.read(n), url=n)
                     ocr = ocr or sub.get("ocr", False)
                     parts.append(f"=== {n} ===\n{sub['text']}")
-            return {"text": "\n\n".join(parts)[:MAX_TEXT], "pages": None, "ocr": ocr,
-                    "quality": "zip", "members": names[:50]}
+            joined = "\n\n".join(parts)
+            return {"text": clip(joined), "pages": None, "ocr": ocr, "truncated": len(joined) > MAX_TEXT,
+                    "quality": "zip", "members": names[:50],
+                    **({"members_skipped": len(names) - 25} if len(names) > 25 else {})}
         if "html" in ctype or low.endswith((".htm", ".html")) or data.lstrip()[:1] == b"<":
             return {"text": html_text(data.decode("utf-8", "replace")), "pages": None,
                     "ocr": False, "quality": "html"}

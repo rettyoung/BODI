@@ -1,0 +1,26 @@
+name: plugin-build
+# Builds the utility-tracker-tools plugin zip whenever the packaged folders change, so the upload is the only
+# step left to a person. The scheduled Sweep and Brief run the plugin's copies of tracker/, console/ and config/
+# (they may not run code cloned from GitHub); until the new zip is uploaded they run the old copies and say
+# "Tracker tools are older than the repo". Download the zip from this run's Artifacts and upload it in Claude.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tracker/**", "console/**", "config/**", "plugin/**", "tools/build_plugin.py"]
+permissions: { contents: read }
+concurrency: { group: plugin-build, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tools/build_plugin.py --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: utility-tracker-tools
+          path: dist/*.zip
+          retention-days: 90
