@@ -635,9 +635,18 @@ function changes(P,auto){
 
 /* ---------- decision calendar, derived from the events themselves ---------- */
 function milestones(){
-  return EV.filter(e=>e.nd&&e.nd>TODAY)
-           .map(e=>({d:e.nd,what:e.nm||e.headline,who:e.ents.map(t=>t[0]).join(', '),
-                     jur:[...new Set(e.ents.map(t=>t[1]))].join('/'),id:e.id,mat:e.mat,doc:e.document}))
+  // one line per date and milestone text: several events often carry the same next step (five events all
+  // pointed at ERCOT's 10 Dec Batch Zero report), which used to print once per event
+  const m=new Map();
+  EV.filter(e=>e.nd&&e.nd>TODAY).forEach(e=>{
+    const what=e.nm||e.headline, k=e.nd+'|'+String(what).trim().toLowerCase();
+    const who=e.ents.map(t=>t[0]), jur=e.ents.map(t=>t[1]);
+    const c=m.get(k);
+    if(c){who.forEach(w=>c.whoS.add(w));jur.forEach(j=>c.jurS.add(j));c.n++;if(e.mat.startsWith('High'))c.mat=e.mat;
+          if(e.document&&!c.docs.includes(e.document))c.docs.push(e.document);}
+    else m.set(k,{d:e.nd,what,whoS:new Set(who),jurS:new Set(jur),id:e.id,mat:e.mat,n:1,docs:e.document?[e.document]:[]});});
+  return [...m.values()].map(c=>({d:c.d,what:c.what,who:[...c.whoS].join(', '),jur:[...c.jurS].join('/'),
+                                  id:c.id,mat:c.mat,n:c.n,doc:c.docs.join('; ')}))
            .sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);
 }
 function timeline(){
@@ -666,7 +675,7 @@ function timeline(){
     const n=dayN(m.d);
     html+=`<div class="mrow${n<=30?' hot':''}" data-go="${m.id}">
       <div class="md">${fmtD(m.d)}</div>
-      <div class="mw">${esc(m.what)}<em>${esc(m.who)} · ${esc(m.jur)}</em></div>
+      <div class="mw">${esc(m.what)}<em>${esc(m.who)} · ${esc(m.jur)}${m.doc?' · '+esc(m.doc.length>90?m.doc.slice(0,88)+'…':m.doc):''}${m.n>1?' · '+m.n+' events':''}</em></div>
       <div class="mn">${n} d</div></div>`;});
   $('mlist').innerHTML=html;
 }
@@ -752,6 +761,10 @@ function renderMatters(){
 /* ---------- load-scenario tariff tester ---------- */
 const median=a=>{a=a.filter(x=>x!=null).sort((x,y)=>x-y);if(!a.length)return null;const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2;};
 let MED={};
+// A tariff counts as in force when its status opens with an approval, adoption, final order or "in effect".
+// Proposed, suspended and pending tariffs are shown, but never as "Applies", and stay out of the medians when
+// at least three in-force tariffs state the term.
+const inForce=t=>/^\s*(approved|adopted|final order|in effect)/i.test(t.status||'');
 function tester(){
   if(!TAR)return;
   const mw=+$('tt-mw').value||0, lf=+$('tt-lf').value||0, j=$('tt-j').value, dc=parseFloat($('tt-dc').value);
@@ -762,6 +775,7 @@ function tester(){
     if(t.threshold_mw==null){ap='q';why='Threshold not stated';}
     else if(mw<t.threshold_mw){ap='n';why=`Below ${t.threshold_mw} MW`;}
     else if(t.load_factor_pct&&lf<t.load_factor_pct){ap='n';why=`Below ${t.load_factor_pct}% load factor`;}
+    else if(!inForce(t)){ap='q';why='Would apply — not yet in force';}
     else{ap='y';why='Applies';}
     const minMW=t.min_take_pct!=null?mw*t.min_take_pct/100:null;
     const monthly=hasDC&&minMW!=null?minMW*1000*dc:null;
@@ -788,12 +802,14 @@ function tester(){
       <td>${devs.join('<br>')||nul}</td></tr>`};
   }).sort((a,b)=>a.order-b.order);
   $('tt-b').innerHTML=rows.map(r=>r.html).join('')||`<tr><td colspan="7"><div class="empty">No tariff recorded for this jurisdiction.</div></td></tr>`;
-  $('tt-med').textContent=`Median across the tariffs that state each term: threshold ${fmtN(MED.thr)} MW · term ${fmtN(MED.term)} yr · minimum take ${fmtN(MED.take)}% · notice ${fmtN(MED.notice)} mo. Red marks a term stricter on the customer than the median, green a looser one. "MW-yr" is minimum billed demand times the base term.`;
+  $('tt-med').textContent=`Median across the in-force tariffs that state each term (all tariffs where fewer than three are in force): threshold ${fmtN(MED.thr)} MW · term ${fmtN(MED.term)} yr · minimum take ${fmtN(MED.take)}% · notice ${fmtN(MED.notice)} mo. Red marks a term stricter on the customer than the median, green a looser one. "MW-yr" is minimum billed demand times the base term.`;
 }
 function tariffs(){
   if(!TAR)return;
-  MED={thr:median(TAR.data.map(t=>t.threshold_mw)),term:median(TAR.data.map(t=>t.term_years)),
-       take:median(TAR.data.map(t=>t.min_take_pct)),notice:median(TAR.data.map(t=>t.notice_months))};
+  const medOf=f=>{const live=TAR.data.filter(inForce).map(f).filter(x=>x!=null);
+    return median(live.length>=3?live:TAR.data.map(f));};
+  MED={thr:medOf(t=>t.threshold_mw),term:medOf(t=>t.term_years),
+       take:medOf(t=>t.min_take_pct),notice:medOf(t=>t.notice_months)};
   const js=[...new Set(TAR.data.map(t=>t.jurisdiction))].sort();
   $('tt-j').innerHTML='<option value="">All with a tariff</option>'+js.map(j=>`<option>${esc(j)}</option>`).join('');
   const nul='<span class="nul">—</span>';
@@ -871,9 +887,16 @@ function deltas(){
 function conversion(){
   if(!MET)return;
   const pick=['esa_gw','contracted_gw','committed_gw'];
-  const by={};
+  // one series per issuer AND measure: mixing an issuer's measures in one series showed AEP as
+  // "contracted 35, -49 GW" (contracted 84 GW in one quarter, signed ESAs 35 GW in the next). Each issuer's
+  // card shows its longest series; ties go to the order of `pick`.
+  const ser={};
   MET.data.filter(m=>m.value!=null&&pick.includes(m.measure)).forEach(m=>{
-    (by[m.issuer]=by[m.issuer]||{meas:m.measure,pts:[]}).pts.push({p:m.period,v:m.value});});
+    const k=m.issuer+'|'+m.measure;
+    (ser[k]=ser[k]||{iss:m.issuer,meas:m.measure,pts:[]}).pts.push({p:m.period,v:m.value});});
+  const by={};
+  Object.values(ser).forEach(o=>{const c=by[o.iss];
+    if(!c||o.pts.length>c.pts.length||(o.pts.length===c.pts.length&&pick.indexOf(o.meas)<pick.indexOf(c.meas)))by[o.iss]=o;});
   const tiles=Object.entries(by).map(([iss,o])=>{
     o.pts.sort((a,b)=>a.p<b.p?-1:1);
     const last=o.pts[o.pts.length-1],prev=o.pts.length>1?o.pts[o.pts.length-2]:null;
@@ -1026,6 +1049,7 @@ function covStatus(j){
   const age=j.last_read?-dayN(j.last_read):null, lim=j.route==='collector'?2:j.route==='webfetch'?8:14;
   if(age==null)return {cls:'st-none',ic:'×',lbl:'Docket not read yet',age};
   if((j.failures||0)>=2)return {cls:'st-late',ic:'!',lbl:`Failing for ${j.failures} nights`,age};
+  if((j.docs_refused_nights||0)>=3)return {cls:'st-late',ic:'!',lbl:`Listings read; documents refused for ${j.docs_refused_nights} nights`,age};
   if(age>lim)return {cls:'st-late',ic:'!',lbl:`Last read ${age} days ago`,age};
   return {cls:'st-ok',ic:'✓',lbl:'Read on schedule',age};
 }
@@ -1126,6 +1150,9 @@ function match(e){
   return true;
 }
 let LAST=[];
+let SHOWN=100,_qT=null;
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-more]');if(!b)return;
+  SHOWN=b.dataset.more==='all'?1e9:SHOWN+100;render();});
 function render(){
   if(!EV.length)return;
   const list=EV.filter(match).sort((a,b)=>{
@@ -1135,8 +1162,13 @@ function render(){
     return x<y?-1*sortD:x>y?1*sortD:(a.id<b.id?1:-1);});
   LAST=list;
   const tb=$('tb');
+  // the table is drawn 100 events at a time (all 370 at once made the page 77,000 px tall and every keystroke
+  // rebuilt them); an event opened from another view is always inside what is drawn
+  let lastOpen=-1;list.forEach((e,i)=>{if(open.has(e.id))lastOpen=i;});
+  if(lastOpen>=SHOWN)SHOWN=Math.ceil((lastOpen+1)/100)*100;
+  const more=list.length>SHOWN?`<tr><td colspan="8"><div class="empty"><button class="btn" type="button" data-more="100">Show 100 more</button> <button class="btn" type="button" data-more="all">Show all ${list.length}</button> <span class="count">${list.length-SHOWN} not shown</span></div></td></tr>`:'';
   tb.innerHTML=!list.length?`<tr><td colspan="8"><div class="empty">No events match these filters.</div></td></tr>`:
-   list.map(e=>{
+   list.slice(0,SHOWN).map(e=>{
     const det=open.has(e.id)?`<tr class="det"><td colspan="8">
       <p class="sw-txt">${esc(e.takeaway)}</p>
       <div class="det-g">
@@ -1160,7 +1192,7 @@ function render(){
       <td>${esc(e.subject)}</td><td>${esc(e.instrument)}</td>
       <td class="hl">${esc(e.headline)}${CUR_P&&CHG_SET.has(e.id)?'<span class="pill newp">new</span>':''}${e.appeal==='Yes'?'<span class="pill flag">appeal</span>':''}${e.sup==='Yes'?'<span class="pill flag">superseded</span>':''}</td>
       <td><span class="pill ${MP[e.mat]}">${e.mat.split(' / ')[0]}</span></td>
-      <td><span class="pill ${CP[e.conf]}">${esc(e.conf)}</span></td></tr>${det}`;}).join('');
+      <td><span class="pill ${CP[e.conf]}">${esc(e.conf)}</span></td></tr>${det}`;}).join('')+more;
   const sr=list.reduce((a,e)=>a+e.ents.length,0);
   $('cnt').textContent=`${list.length} of ${EV.length} events · ${sr} of ${NROWS} entity rows`;
   document.querySelectorAll('.main th').forEach(t=>t.classList.toggle('on',t.dataset.k===sortK));
@@ -1201,7 +1233,7 @@ document.querySelectorAll('.main th').forEach(t=>t.onclick=()=>{
   const k=t.dataset.k;
   if(sortK===k)sortD*=-1; else{sortK=k;sortD=(k==='date'||k==='mat')?-1:1;}
   render();});
-$('q').oninput=render;
+$('q').oninput=()=>{clearTimeout(_qT);_qT=setTimeout(()=>{SHOWN=100;render();},140);};
 $('clr').onclick=()=>{clearAll();render();};
 $('tl-all').onclick=()=>{tlAll=!tlAll;timeline();};
 document.querySelectorAll('[data-exp]').forEach(b=>b.onclick=()=>{

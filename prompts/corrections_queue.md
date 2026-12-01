@@ -6,116 +6,15 @@ state changes it calls for, or record it REFUTED with the reason. Add the item i
 `state.corrections_done` either way. Up to 6 items per run, in order (one-off items only; C-07 and C-08 have their
 own per-run quotas, sweep.md 8.7–8.8, and never use up the six).
 
-**Deadlines live in `/GridDocket/obligations.json`** (sweep.md Step 1.6), not only in this file. Every deadline
-below ("in the first two runs", a due date) has an obligation item with a `due_by`; the Sweep does anything due or
-overdue BEFORE new candidates, and `tracker/check_run.py` fails a run that leaves one open. A new deadline added
-here must be added to obligations.json by the next Sweep (Step 1.6a).
+**Deadlines live in `/GridDocket/obligations.json`** (sweep.md Step 1.6), not in this file: the Sweep does anything
+due or overdue BEFORE new candidates, and `tracker/check_run.py` fails a run that leaves one open. A new deadline
+added here must be added to obligations.json by the next Sweep (Step 1.6a).
 
-| Obligation | Due | State at 2026-10-13 |
-|---|---|---|
-| C-07-baseline-links — finish the baseline-links file | 2026-10-12 | **OVERDUE** (missed by runs 2026-10-05 and 2026-10-12) — first thing in the 19 Oct run |
-| C-08-triage — triage every new-source history line | 2026-10-12 | **OVERDUE** (same) — first thing in the 19 Oct run |
-| C-07-quota — 25 enriched items a run (was 15 until 2026-10-13) | every run | open |
-| C-08-reads — 20 items a run | every run | open |
-| C-03 — APS XHLF terms | 2026-10-26 | blocked (ACC certificate; manual pass) |
-| AZ-E000054293 — resolve the APS-54 / reply-brief image | 2026-10-26 | open (manual pass) |
+One-off items C-01 to C-06 are all in `state.corrections_done` (closed between 5 Oct and 14 Nov 2026) and were
+removed from this file on 2026-11-30; their text is in the repository history (`git log -- prompts/corrections_queue.md`)
+and what they produced is in the row store. Only the two standing backfills remain.
 
 ---
-
-## C-01 — Texas: Governor's data-center audit directive and the ERCOT Batch Zero pause (missed)
-**Partly done 2026-10-03 (degraded run, from licensed mail and a law-firm note):** E-20261003-002 (TCEQ permit
-halt), -011 (community impact RFI), -012 (verification RFI), -013 (directive + delay notice), -014 (provisional
-classifications), all Reported. Remaining: read the primary documents (PUCT 58317 filings in data/filings/TX/,
-ERCOT notices) and, where confirmed, re-record as Verified with a `supersedes` entry for the Reported row;
-overlay the stale baseline Batch Zero row (still undone). Do not create duplicates of the rows above.
-Claims to verify:
-- 2026-08-03: Gov. Abbott directed the PUCT and ERCOT to verify and audit data centers in the large-load
-  interconnection process. (Venue Executive, Instrument Directive, Jurisdiction TX; rows for ERCOT and for
-  the tracked TX utilities only if the directive names them.) Primary source: gov.texas.gov press release or
-  the letter itself; Holland & Knight and Baker Botts client alerts are secondary (Reported).
-- 2026-08-10: ERCOT filed a good-cause exception in **PUCT Project 58317**, pausing Batch Zero classification
-  and studies; no data center or crypto load energized until verification completes. PUCT considered it at
-  the 2026-08-20 open meeting. The collector now watches 58317 — read the filing and any PUCT order.
-- 2026-09-03 conditional Batch Zero classifications to TDSPs; 2026-09-09 Batch Zero Verification RFI;
-  2026-09-14 Community Impact RFI (computational loads ≥25 MW not yet energized), **responses due
-  2026-10-12 17:00 CT**. Source: ERCOT market notices (collector watch page `ercot_notice_archive`, or WebFetch of the archive and the large-load integration page) or ERCOT news.
-- Reported 2026-09-23 (Sidley headline): the governor's environmental-permitting freeze extends the pause to
-  all Texas data centers pending a statewide audit. Verify at source before writing; Reported at best otherwise.
-Then: overlay the baseline Batch Zero event (search the store for "Batch Zero"; it shows "Effective
-2026-07-11" with next milestone "Batch 1 applications open 2027-06-30") — Status and Next Milestone /
-Next Date updated to the verified current state. Add 2026-10-12 to near_term_milestones if verified.
-
-## C-02 — Arizona: Microsoft's closing brief in the APS rate case (missed)
-- ACC image **E000054018**, docket **E-01345A-25-0105**, docketed **2026-08-27**, Microsoft's Closing Brief
-  (50 pp.; exhibits MSFT-6, -7, -9, -16). It is backfill item AZ:468560 (filed under "Albert H. Acken, Atty.");
-  its text lands in data/filings/AZ/az_acc/AZ_468560.json once the nightly enrichment reaches it. Arizona PDFs cannot be opened from the cloud at present (certificate
-  hostname mismatch on images.edocket.azcc.gov), so if the file has no text, add it to manual_queue requests
-  (https://edocket.azcc.gov/search/document-search/item-detail/468560) and leave this item open until a manual
-  drop carries the text.
-- What to capture (verify each point in the brief): AG-XHLF rider expanding AG-X (capped at 200 MW) to all
-  uncommitted large load, with third-party generation service providers and WRAP resource adequacy;
-  tri-party PPAs under XHLF revisions; opposition to the formula rate (FRAM) or a 3–4%/inflation cap; opposition
-  to "class pays for growth" allocation and annual cost-of-service reallocation; Load Commitment Agreement
-  terms (minimum demand at 80% of full buildout from day one); CIAC/AIAC for generation only at customer
-  election; large-load queue reform; Fair Value Return increment to zero; AED-4CP allocation.
-  Record also, if confirmed in the record (MSFT-15): APS has not committed to serve any new large load since
-  2024-01-01. Subject Large Load Customer Terms / Rates & Cost Allocation; Venue State Commission; Instrument
-  Application / Petition (a brief advocates — it creates nothing; use the closest vocabulary entry and say
-  "closing brief" in Document); Utility APS; levers per content.
-- KJZZ 2026-09-02: Microsoft opposes APS's proposed ~45% data-center rate increase; APS reports ~4,000 MW
-  committed to data centers and a 9,100+ MW peak in early August 2026. Reported unless found in the record.
-
-## C-03 — Arizona XHLF eligibility (closes a REMAINING_GAP)
-- MSFT-9 (in the brief above) and the tariff itself (A.C.C. No. 6067 Rev. 3, effective 2024-03-08, Decision
-  79293) state XHLF eligibility: ≥5,000 kW monthly maximum demand and ≥92% load factor in 9 of the prior 12
-  months; 15,000 kW for the economic-development/sustainability features; caps of 50 MW per customer per year
-  and 500 MW aggregate. Verify, then update the APS entry in tariff_terms.json (threshold, source URL,
-  confidence) and remove the Arizona XHLF item from REMAINING_GAPS. Exhibit APS-54 is no longer needed.
-
-## C-04 — Louisiana U-37882 milestone
-- One earlier session read the LPSC order as decided at the 2026-04-15 B&E session (order issued 2026-05-14);
-  another established that the LPSC took original jurisdiction on 2026-05-14 and set a **2026-12-16**
-  certification vote. Read the docket's newest orders and notices (collector `la_lpsc`) and keep or correct
-  the 2026-12-16 milestone accordingly. Applicant reported as Evest LLC, Richland Parish, adjacent to the
-  Laidley facility (U-37425); filed 2026-03-25 under the LPSC "Lightning Directive" of 2025-12-17.
-
-## C-05 — Store and state housekeeping (no web reads needed)
-- Flags, recounted from the data on 2026-10-03 (rows_p1..p5 plus overlays): superseded = **3 rows across 2 events**
-  (E-20260918-035 ×2, E-20260918-110); on_appeal = **4 rows** (E-20260918-120, -125, -145, -148). rows_p5 added
-  neither. Write these into state.baseline.flags and drop its stale _note (Step 9.3 recomputes them every run anyway).
-- backfill_state.json still says "Phases 2 and 3 pending". Replace its `_doc` and phase statuses with the truth:
-  Phase 1 done 2026-09-18; Phases 2–3 done as a single pass 2026-09-18 with a gap-closing second pass for VA, AZ,
-  NM, SC, GRDA, KS and WV only; docket activity was not enumerated filing-by-filing (the cause of C-01 and C-02).
-  The v3 collector backfill (data/backfill/, enriched nightly into enriched.jsonl) and the manual pass close that
-  gap; point to C-07.
-- state.REMAINING_GAPS — remove: "SCOPE DECISION NEEDED" (Colorado and Oregon are out of scope for now, Rett
-  2026-10-03); "MIRROR_PENDING" (the repo store/ folder is a frozen baseline copy, not a mirror — scheduled runs
-  cannot push); "FLAG RECOUNT NEEDED" (done above).
-- state.ACCESS_METHOD_FINDINGS — replace stale entries: "GitHub repo rettyoung/BODI" → "WORKING since 2026-10-03:
-  the repo is public; scheduled runs `git clone --depth 1` it read-only (no push)". "Arizona ACC" → "Listings WORKING in
-  the collector (eDocket API). Documents NOT reachable from the cloud since 2026-10-03: images.edocket.azcc.gov
-  presents a certificate for another hostname and docket.images.azcc.gov is robots-disallowed — documents go to the
-  manual pass (sweep.md 6.2)." "PUCT Interchange" → "WORKING in the collector; only WebFetch gets HTTP 402."
-  "Oklahoma OCC" → "WORKING in the collector (Laserfiche search; 8 newest hits per watched cause kept unconfirmed;
-  confirm from the PDF text)". Add "ERCOT": "notice archive in the collector and WebFetch; since 2026-10-03 the large-load page and the
-  LLWG/TAC/ROS/Board meeting pages open to the collector too (adapter ercot_large_load, status tables extracted);
-  planning page by WebFetch (sweep.md 6.4)". "New Mexico PRC" → "WORKING in the collector since 2026-10-03:
-  casepublicdocument/getAll with searchTerm beside caseId; downloads via the portal's anonymous downloadToken →
-  previewDocument; history backfilled from 2025-11-07 into data/backfill/". Add "NYISO ICAP library": "refused —
-  empty HTTP 202 bot-management challenge to automated clients; manual pass reads it monthly". Add "Texas courts of
-  appeals (search.txcourts.gov)": "robots-disallowed; CourtListener only".
-- seen_index.json entries E-126..E-161 are out of date order — harmless; leave them.
-
-## C-06 — Texas text quality
-- REMAINING_GAPS says all PUCT figures are capped at Reported because the documents are OCR-only. A later
-  session found PUCT filings carry a clean text layer except the letterhead seal; the real problems were
-  HTTP 402s and ZIP-wrapped spreadsheets, which the collector handles. Confirm from three recent TX
-  documents' quality flags in data/filings/TX/, then replace that REMAINING_GAPS line with the confirmed
-  finding.
-- Done 2026-10-05 (run 2026-10-05-1055): 593 clean text layers vs 37 OCR; the real gap was 152 `.ZIP` links answered
-  with a 1,208-byte HTML page, recorded as BadZipFile. Remedied in the collector on 2026-10-05 (quality
-  `not_document`, failed documents re-fetched nightly for up to 4 nights). Nothing further for the Sweep here;
-  recovered documents arrive through C-07.
 
 ## C-07 — Docket-activity backfill (ongoing until empty)
 - data/backfill/enriched.jsonl: the docket-history backfill (filings since 2025-11-07 in the collector states) with

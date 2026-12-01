@@ -1,0 +1,11 @@
+# Known refusals the tracker has already been re-routed around (2026-11-30). While an entry's `until` date has not
+# passed, the Brief reports it AMBER by name (with the date it was accepted and what covers it) instead of RED, so
+# that a red status means something new. An entry is never renewed silently: when `until` passes, the status is
+# RED again until someone edits this file. Read by the Brief as data (brief.md, STATUS LEVELS).
+accepted:
+  - source: ferc
+    what: "FERC eLibrary search API and www.ferc.gov news answer the collector with HTTP 403"
+    since: "2026-11-12"
+    accepted: "2026-11-30"
+    until: "2026-12-28"
+    covered_by: "Friday manual pass (manual_queue states.FERC), eSubscription mail, RTO sites' own copies"

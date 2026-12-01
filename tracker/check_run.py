@@ -71,6 +71,7 @@ REQUIRED_STEPS = {
 }
 # Steps added after runs already on record: required only from this run date, so older runs replay unchanged.
 STEP_SINCE = {"3.6": "2026-11-16"}
+COUNTS_SINCE = "2026-12-07"   # steps 2 and 3 must carry counts from this run date on
 STATUSES = ("DONE", "BLOCKED", "NOT_APPLICABLE")
 TARGET_MINUTES = 30
 
@@ -149,6 +150,20 @@ def check_steps(run, duration, probs, run_date=""):
                 probs.append("STEPS: step 3.6 DONE without counts.unread (copy the counts from work/ir_ledger.json)")
             elif unread > 0:
                 probs.append(f"STEPS: step 3.6 DONE but {unread} IR issuer(s) still TO_READ in the ledger")
+        # (2026-11-30) DONE means counted. From the 7 Dec run, the triage step and the health step carry the
+        # numbers that show the work: a step marked DONE with only a sentence could not be told from a skipped one.
+        if st == "DONE" and (run_date or "") >= COUNTS_SINCE:
+            c = s.get("counts") or {}
+            need = {"2": ("subsource_problems", "doc_yield_problems"),
+                    "3": ("candidates", "kept", "backlog", "milestone_hits", "manual_requests")}.get(sid, ())
+            missing = [k for k in need if not isinstance(c.get(k), int)]
+            if missing:
+                probs.append(f"STEPS: step {sid} DONE without counts.{', counts.'.join(missing)} "
+                             f"(copy them from work/shortlist.json and data/health/latest.json; 0 is a count)")
+            if sid == "3" and isinstance(c.get("milestone_hits"), int) and c["milestone_hits"] > 0 \
+                    and not isinstance(c.get("milestones_resolved"), int):
+                probs.append("STEPS: step 3 reports milestone_hits but not counts.milestones_resolved "
+                             "(how many of those filings were the outcome and closed their milestone)")
         # Individual sources refused or failing (sweep.md I3: record ACCESS_REGRESSION and move on) do not block
         # a step whose other work is done; each must carry evidence (2026-11-09).
         for i, ar in enumerate(s.get("access_regressions") or []):

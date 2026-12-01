@@ -1,0 +1,110 @@
+"""Mechanical check of the brief's email before it is delivered (brief.md Step 7; added 2026-11-30).
+
+The Brief had no gate: its rules (three links first, 600-word ceiling, no figure that is not in the store) were
+stated in the prompt and checked by nobody, and its record was written after the send. This script reads the
+HTML the Brief is about to put in the outbox and the writer's input, and fails on what can be checked by rule.
+
+usage:
+    python tracker/brief_check.py --email out/email.html --input work/brief_input.json
+                                  [--console https://claude.ai/artifact/...] [--max-words 600] [--json]
+exit 0 = nothing found; 1 = problems (printed; fix the email, run again); 2 = could not read an input.
+
+What it fails
+  LINKS     the Excel, PDF and Console links are missing or not the first three links of the body
+            (the PDF link may be absent when the body says no PDF was built).
+  SECTIONS  no "Upcoming milestones" heading; "Status check" present but not the last section.
+  LENGTH    more than --max-words words after the links block.
+  FIGURES   a number with a unit (GW, MW, MWh, kW, %, $ ... million/billion) that appears nowhere in
+            brief_input.json. A figure the writer derived or recalled is exactly what I5 forbids; the fix is to
+            quote the row's own figure or drop the number. Counts of events and rows, dates, docket numbers and
+            the footer's fixed counts are not figures and are ignored.
+  READER    "you" / "your" addressed to the reader (I3).
+"""
+import argparse
+import html
+import json
+import re
+import sys
+
+FIG = re.compile(r"(\$\s?\d[\d,]*(?:\.\d+)?\s*(?:billion|million|bn|m\b|k\b)?|"
+                 r"\b\d[\d,]*(?:\.\d+)?\s?(?:GW|MW|MWh|GWh|kW|MVA|%|percent|gigawatts?|megawatts?)(?![A-Za-z]))", re.I)
+
+
+def text_of(h):
+    h = re.sub(r"(?is)<(script|style).*?</\1>", " ", h)
+    h = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>|</div>|</tr>", "\n", h)
+    return html.unescape(re.sub(r"<[^>]+>", " ", h))
+
+
+def norm_num(s):
+    m = re.search(r"\d[\d,]*(?:\.\d+)?", s)
+    return m.group(0).replace(",", "").rstrip("0").rstrip(".") if m and "." in m.group(0) else (m.group(0).replace(",", "") if m else "")
+
+
+def check(email_html, brief_input, console=None, max_words=600):
+    problems = []
+    body = text_of(email_html)
+    links = re.findall(r'(?i)<a[^>]+href="([^"]+)"', email_html)
+    first = links[:3]
+    want_x = any("#dl.xlsx" in u for u in first)
+    want_c = any(re.sub(r"#.*", "", u) == u and "artifact" in u for u in first) or (console and console in first)
+    has_pdf = any("#dl.pdf" in u for u in first)
+    if not want_x or not want_c:
+        problems.append("LINKS: the Excel (#dl.xlsx) and Console links are not among the first three links")
+    if not has_pdf and not re.search(r"(?i)no (narrative )?pdf|pdf was not (built|produced)", body):
+        problems.append("LINKS: no narrative PDF link (#dl.pdf) and the body does not say the PDF was not built")
+    low = body.lower()
+    if "upcoming milestones" not in low:
+        problems.append('SECTIONS: no "Upcoming milestones" section')
+    if "status check" in low:
+        tail = low[low.rfind("status check"):]
+        if re.search(r"\b(this week|also moving|upcoming milestones)\b", tail):
+            problems.append('SECTIONS: "Status check" is not the last section')
+    after = body
+    m = re.search(r"(?i)links open in claude[^\n]*", body)
+    if m:
+        after = body[m.end():]
+    words = len(re.findall(r"\b[\w'’-]+\b", after))
+    if words > max_words:
+        problems.append(f"LENGTH: {words} words after the links block (ceiling {max_words})")
+    hay = json.dumps(brief_input, ensure_ascii=False)
+    hay_nums = set(re.findall(r"\d+(?:\.\d+)?", hay.replace(",", "")))
+    hay_nums |= {n.rstrip("0").rstrip(".") for n in hay_nums if "." in n}
+    unknown = []
+    for f in FIG.findall(after):
+        n = norm_num(f)
+        if n and n not in hay_nums and f.strip() not in unknown:
+            unknown.append(f.strip())
+    for f in unknown:
+        problems.append(f"FIGURES: {f!r} is not in brief_input.json")
+    if re.search(r"(?i)(?<![-\w])(you|your)(?![-\w])", after):   # not "bring-your-own-capacity"
+        problems.append('READER: "you"/"your" in the body (the brief is forwarded unedited; name the deal team or no one)')
+    return problems
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--email", required=True)
+    ap.add_argument("--input", required=True)
+    ap.add_argument("--console")
+    ap.add_argument("--max-words", type=int, default=600)
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args(argv)
+    try:
+        em = open(a.email, encoding="utf-8").read()
+        bi = json.load(open(a.input, encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        print(f"could not read input: {e}", file=sys.stderr)
+        return 2
+    problems = check(em, bi, a.console, a.max_words)
+    if a.json:
+        print(json.dumps({"ok": not problems, "problems": problems}, indent=1, ensure_ascii=False))
+    else:
+        print(f"brief check: {'OK' if not problems else 'PROBLEMS'} ({len(problems)})")
+        for p in problems:
+            print("  PROBLEM " + p)
+    return 0 if not problems else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

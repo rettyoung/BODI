@@ -18,6 +18,7 @@ usage
   exit 0 always when the store loads; 2 when it cannot.
 """
 import argparse
+import re
 import glob
 import json
 import os
@@ -55,11 +56,36 @@ def compact(e, rows):
             "entities": [f"{u} ({j})" for u, j in e["ents"]], "rows": len(e["ents"])}
 
 
+def last_delivered(bdir, asof):
+    """Date of the newest brief record before `asof` that says the edition reached its reader: email.sent true,
+    or delivery.status delivered / sent / uploaded (the outbox route). None when there is none."""
+    import glob
+    best = None
+    for p in glob.glob(os.path.join(bdir, "2???-??-??.json")):
+        day = os.path.basename(p)[:10]
+        if day >= asof:
+            continue
+        try:
+            r = json.load(open(p, encoding="utf-8-sig"))
+        except Exception:  # noqa
+            continue
+        dl = r.get("delivery") if isinstance(r.get("delivery"), dict) else {}
+        em = r.get("email") if isinstance(r.get("email"), dict) else {}
+        ok = (em.get("sent") is True or str(em.get("delivered_to_outbox") or "").lower() in ("true", "yes")
+              or str(dl.get("status") or "").lower() in ("delivered", "sent", "uploaded"))
+        if ok and (best is None or day > best):
+            best = day
+    return best
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--store", default="store_live")
     ap.add_argument("--asof", required=True)
     ap.add_argument("--since")
+    ap.add_argument("--briefs", help="folder of brief records (briefs/<date>.json). The window then opens at the "
+                                     "newest DELIVERED brief when that is later than state.last_brief_date "
+                                     "(default: <store>/briefs when it exists)")
     ap.add_argument("--run")
     ap.add_argument("--days", type=int, default=30)
     ap.add_argument("--out", default="work/brief_input.json")
@@ -72,6 +98,14 @@ def main():
         sys.exit(2)
     asof = d(a.asof)
     since = a.since or state.get("last_brief_date") or "2026-09-18"
+    since_from = "--since" if a.since else "state.last_brief_date"
+    if not a.since:
+        # (2026-11-30) state.last_brief_date stayed at 2 Nov through three later editions because the Brief
+        # changes it last and failed before that step; a delivered brief record is the better witness.
+        bdir = a.briefs or os.path.join(a.store, "briefs")
+        got = last_delivered(bdir, a.asof) if os.path.isdir(bdir) else None
+        if got and got > since:
+            since, since_from = got, f"brief record {got} (delivered)"
     since_c = since.replace("-", "")
     evs = rowstore.events(rows)
     live = [e for e in evs if e["sup"] != "Yes"]
@@ -124,6 +158,13 @@ def main():
                    "flag": "outcome needed" if past else ("URGENT" if (md - asof).days <= 7 else ""),
                    "what": what, "document": m.get("docket"), "note": m.get("note") or m.get("status"), "from": "state"})
     ms.sort(key=lambda m: (m["flag"] != "URGENT", m["flag"] != "outcome needed", m["date"]))
+    # past-dated items older than the window used to vanish from the brief without a word; they are counted
+    cut = asof - timedelta(days=a.days)
+    stale_rows = sum(1 for e in live if d(e["nd"]) and d(e["nd"]) < cut
+                     and (e["status"] or "").lower() not in ("closed", "decided", "final"))
+    stale_state = sum(1 for m in state.get("near_term_milestones") or [] if isinstance(m, dict) and d(m.get("date"))
+                      and d(m.get("date")) < cut
+                      and not re.match(r"\s*(resolved|closed|passed|done|superseded)", str(m.get("status") or ""), re.I))
 
     run = None
     rp = a.run or (sorted(glob.glob(os.path.join(a.store, "runs", "*.json")))[-1:] or [None])[0]
@@ -155,14 +196,14 @@ def main():
 
     high = [e for e in new if e["mat"] == HIGH]
     out = {
-        "asof": a.asof, "since": since,
+        "asof": a.asof, "since": since, "since_from": since_from,
         "counts": {"new_events": len(new), "new_rows": sum(len(e["ents"]) for e in new), "new_high": len(high),
                    "store_events": len({r[1] for r in rows}), "store_rows": len(rows),
                    "changes_on_older_events": len([c for c in changes if "error" not in c])},
         "quiet": not new and not [c for c in changes if "error" not in c],
         "new_events": [compact(e, rows) for e in new_sorted],
         "changes": changes,
-        "milestones": ms,
+        "milestones": ms, "milestones_stale": {"events_past_30d": stale_rows, "state_past_30d": stale_state},
         "standing_facts": state.get("standing_facts_for_the_brief"),
         "pipeline_baselines": state.get("pipeline_baselines_for_delta"),
         "remaining_gaps": state.get("REMAINING_GAPS"),

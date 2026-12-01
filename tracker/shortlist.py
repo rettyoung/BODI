@@ -100,12 +100,56 @@ def body_terms(c, kw_re, limit=60000):
 
 
 TIER_ORDER = {"order": 0, "party": 1, "terms": 2, "deck": 3, "rest": 4}
+# Reading order (2026-11-30). The list used to be sorted by group first and score second, so a 55-point 8-K in
+# group "deck" was read ahead of a 115-point filing in group "rest": on 2026-11-30 the 40 read slots held blog
+# posts and routine 8-Ks while 66 items scoring 100 or more waited in the backlog. Now the score decides, and
+# the group adds to it.
+GROUP_BONUS = {"order": 30, "party": 15, "terms": 10, "deck": 0, "rest": 0}
+
+
+def rank(r):
+    return r["score"] + GROUP_BONUS.get(r["group"], 0) + (60 if r.get("milestone") else 0)
+
+
+CLOSED_RE = re.compile(r"^\s*(resolved|closed|passed|done|superseded)", re.I)
+
+
+def open_milestones(state, today, ahead=7):
+    """Milestones from the merged state that are due (dated up to `ahead` days from today) and not closed."""
+    out = []
+    for m in (state or {}).get("near_term_milestones") or []:
+        d = str(m.get("date") or "")[:10]
+        if not re.match(r"\d{4}-\d{2}-\d{2}$", d) or CLOSED_RE.match(str(m.get("status") or "")):
+            continue
+        if d <= today_plus(today, ahead):
+            out.append({"date": d, "what": str(m.get("what") or ""), "event": m.get("event")})
+    return out
+
+
+def today_plus(today, days):
+    import datetime as _dt
+    return (_dt.date.fromisoformat(today) + _dt.timedelta(days=days)).isoformat()
+
+
+def milestone_for(c, milestones, file_day):
+    """The open milestone this candidate may be the outcome of: one whose text names the candidate's docket,
+    where the candidate was filed (or collected) no earlier than ten days before the milestone's date."""
+    when = str(c.get("filed") or file_day or "")[:10]
+    for dk in re.split(r"[,;]\s*", str(c.get("docket") or "")):
+        dk = dk.strip()
+        if len(dk) < 5:
+            continue
+        rx = re.compile(r"(?<![A-Za-z0-9])" + re.escape(dk) + r"(?![A-Za-z0-9])", re.I)
+        for m in milestones:
+            if rx.search(m["what"]) and when and when >= today_plus(m["date"], -10):
+                return m
+    return None
 
 
 def load_watch():
     try:
-        import yaml
-        w = yaml.safe_load(open(os.path.join(ROOT, "config", "watchlist.yaml"), encoding="utf-8"))
+        import watchcfg
+        w = watchcfg.load(DATA)   # the clone's list when --data points into a clone (watchcfg.py), else the packaged copy
     except Exception as e:  # noqa
         print(f"cannot read config/watchlist.yaml: {e}", file=sys.stderr)
         sys.exit(2)
@@ -127,8 +171,8 @@ def load_issuers():
     deck exhibit and the BHE 10-Q were in the collector's data but scored like any filing and sat at backlog
     positions 49-184, behind the 40-item cut, so none was read."""
     try:
-        import yaml
-        w = yaml.safe_load(open(os.path.join(ROOT, "config", "watchlist.yaml"), encoding="utf-8"))
+        import watchcfg
+        w = watchcfg.load(DATA)
     except Exception:  # noqa
         return set()
     return set(((w.get("edgar") or {}).get("utilities") or {}).keys())
@@ -222,8 +266,36 @@ def older_text_hashes(before_date, exclude_ids):
     return idx
 
 
+def _merge(spans):
+    merged = []
+    for a, b in sorted(spans):
+        if merged and a <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], b)
+        else:
+            merged.append([a, b])
+    return merged
+
+
+def _take(spans, budget):
+    """As many of `spans` (in document order) as fit in `budget` characters; the last one may be cut short."""
+    out = []
+    for a, b in spans:
+        if budget <= 0:
+            break
+        b = min(b, a + budget)
+        out.append((a, b))
+        budget -= b - a
+    return out, budget
+
+
 def excerpt(filing, kw_re, party_re, cap=8000, cover=1500, win=700, focus=None):
-    """Cover page + merged windows around beat signals, per document, until `cap` characters.
+    """Cover page + windows around beat signals, per document, until `cap` characters.
+
+    The budget is spent in tiers, not from the top down (2026-11-30): the cover, then the ordering paragraphs
+    (up to 40% of what is left), then the close of the document, then keyword, party and figure windows in
+    document order. Filled from the top, a long order's excerpt was all recitals: across 17 orders over 60,000
+    characters it reached the first ordering paragraph in 2 (FERC's show-cause order: excerpt ended at
+    character 7,857, ordering paragraphs began at 234,867).
     focus=LOAD_RE (earnings lane): windows only around large-load language, exhibits before the 8-K cover."""
     out, used = [], 0
     docs = list(enumerate(filing.get("documents") or []))
@@ -236,32 +308,37 @@ def excerpt(filing, kw_re, party_re, cap=8000, cover=1500, win=700, focus=None):
         if not text.strip():
             out.append(head + "\n[no text]")
             continue
-        spans = [(0, min(cover if focus is None else 600, len(text)))]
-        for rx in ((kw_re, party_re, FIGURE_RE, ORDERING_RE) if focus is None else (focus, party_re)):
-            for m in rx.finditer(text):
-                spans.append((max(0, m.start() - win), min(len(text), m.end() + win)))
-        spans.sort()
-        merged = []
-        for s, e in spans:
-            if merged and s <= merged[-1][1]:
-                merged[-1][1] = max(merged[-1][1], e)
-            else:
-                merged.append([s, e])
-        body, last = [], 0
+        n = len(text)
+
+        def windows(*rxs):
+            return _merge([(max(0, m.start() - win), min(n, m.end() + win)) for rx in rxs for m in rx.finditer(text)])
+
         budget = cap - used - len(head)
-        for s, e in merged:
-            if budget <= 200:
-                body.append(f"[... excerpt cap reached; {len(text) - last:,} more characters in the full text]")
-                break
-            if s > last:
-                body.append(f"[... {s - last:,} chars ...]")
-            chunk = text[s:e][:budget]
-            body.append(chunk)
-            budget -= len(chunk)
-            last = s + len(chunk)
+        chosen, budget = _take([(0, min(cover if focus is None else 600, n))], budget)
+        if focus is None:
+            # the decision: "IT IS ORDERED" paragraphs first, then the remaining ordering/terms language
+            decided = windows(re.compile(r"\b(it is (therefore |hereby |further )?ordered|ordered that|the commission orders)\b", re.I))
+            got, left = _take(decided, int(budget * 0.4))
+            chosen += got
+            budget -= int(budget * 0.4) - left
+            got, budget = _take([(max(0, n - 900), n)] if n > cover + 900 else [], budget)   # the close: date, signatures, dissent note
+            chosen += got
+            got, budget = _take(windows(kw_re, party_re, FIGURE_RE, ORDERING_RE), budget)
+            chosen += got
         else:
-            if last < len(text):
-                body.append(f"[... {len(text) - last:,} chars ...]")
+            got, budget = _take(windows(focus, party_re), budget)
+            chosen += got
+        body, last = [], 0
+        for a, b in _merge(chosen):
+            if a > last:
+                body.append(f"[... {a - last:,} chars ...]")
+            body.append(text[a:b])
+            last = b
+        if last < n:
+            body.append(f"[... {n - last:,} chars ...]")
+        if budget <= 0:
+            shown = sum(b - a for a, b in _merge(chosen))
+            body.append(f"[excerpt cap reached; {n - shown:,} more characters in the full text]")
         block = head + "\n" + "\n".join(body)
         out.append(block)
         used += len(block)
@@ -273,8 +350,28 @@ def excerpt(filing, kw_re, party_re, cap=8000, cover=1500, win=700, focus=None):
     return "\n\n".join(out)
 
 
-def score(c, kw_re, party_re, dockets, exec_ok=True):
+BARE_TITLE_RE = re.compile(r"^\W*(item\s*)?(no\.?\s*)?\d{1,7}\W*$", re.I)
+
+
+def effective_title(c):
+    """The title used for scoring. Missouri's EFIS lists filings by item number, so the collector's title is a
+    bare number ("344") and the filing could never be recognised as an order, tariff or brief: 162 of 256
+    backlog items on 2026-11-30 were such filings in watched dockets. For those, the document's own name and
+    opening lines stand in for the title."""
     title = (c.get("title") or "").strip()
+    if title and not BARE_TITLE_RE.match(title):
+        return title
+    f = load_filing(c.get("filing")) if c.get("filing") else None
+    for d in (f or {}).get("documents") or []:
+        lead = re.sub(r"\s+", " ", (d.get("text") or "")[:400]).strip()
+        name = str(d.get("name") or "")
+        if lead or name:
+            return (f"{title} {name} {lead}").strip()[:400]
+    return title
+
+
+def score(c, kw_re, party_re, dockets, exec_ok=True):
+    title = effective_title(c)
     src, kind = c.get("source") or "", c.get("kind") or ""
     kws = as_list(c.get("keywords"))
     parties = as_list(c.get("party_hits"))
@@ -285,7 +382,9 @@ def score(c, kw_re, party_re, dockets, exec_ok=True):
         s += 40
         why.append("watched docket")
     if parties:
-        s += 30
+        # the party watch is about filings BY a watched party in a docket; a newsroom post that merely names
+        # one (every Amazon blog post names Amazon) gets a small bonus and no place in the "party" group
+        s += 30 if dk else 10
         why.append("party " + "/".join(parties[:2]))
     if INSTRUMENT_RE.search(title):
         s += 15
@@ -325,14 +424,16 @@ def score(c, kw_re, party_re, dockets, exec_ok=True):
     noise = None
     if NOISE_RE.search(title):
         noise = "routine filing"
-    elif INDIVIDUAL_RE.search(title) or str(c.get("entity") or "").lower().startswith(("individual", "['individual")):
+    elif (INDIVIDUAL_RE.search(title) or str(c.get("entity") or "").lower().startswith(("individual", "['individual"))
+          or individual_filer(title) or re.search(r"\| ?(PC|COM|LTRS) ?\|", title)):
+        # PUCT public comments ("date | name | PC | ...") topped the list on a watched project (59142, 58317)
         noise = "individual comment"
     if noise and not parties:
         s -= 60
         why.append(noise)
     if ORDER_RE.search(title) and (watched or beat):
         group = "order"
-    elif parties:
+    elif parties and dk:
         group = "party"
     elif TERMS_RE.search(title):
         group = "terms"
@@ -366,7 +467,7 @@ def write_excerpt(c, kw_re, party_re, xdir, cap):
     if c.get("group") == "earnings":
         text = excerpt(f, kw_re, party_re, cap=max(cap, 12000), win=500, focus=LOAD_RE)
     else:
-        text = excerpt(f, kw_re, party_re, cap=cap)
+        text = excerpt(f, kw_re, party_re, cap=max(cap, 14000) if c.get("group") == "order" else cap)
     os.makedirs(xdir, exist_ok=True)
     p = os.path.join(xdir, safe(c["id"]) + ".txt")
     open(p, "w", encoding="utf-8").write(text)
@@ -418,6 +519,13 @@ def cmd_candidates(a):
                     c["_file"], c["_backlog"] = os.path.basename(p), True
                     items.append(c)
     hidx = older_text_hashes(a.since, ids) if items else {}
+    milestones = []
+    if a.state and os.path.exists(a.state):
+        try:
+            import datetime as _dt
+            milestones = open_milestones(statefile.load_path(a.state), getattr(a, "today", None) or _dt.date.today().isoformat())
+        except Exception as e:  # noqa
+            print(f"warning: milestones not read ({e})", file=sys.stderr)
     kept, dropped, earnings = [], [], []
     window_hashes = {}
     for c in items:
@@ -434,11 +542,19 @@ def cmd_candidates(a):
         s, group, why = score(c, kw_re, party_re, dockets)
         if c.get("_backlog"):
             s, why = s + 10, why + ["from read_backlog"]
+        ms = milestone_for(c, milestones, c.get("_file", "")[:10]) if milestones else None
+        if ms and s >= 0:
+            why = why + [f"open milestone {ms['date']}"]
         rec = {"id": c["id"], "jur": c.get("jur"), "source": c.get("source"), "kind": c.get("kind"),
-               "docket": c.get("docket"), "title": re.sub(r"\s+", " ", c.get("title") or "")[:160],
+               "docket": c.get("docket"), "title": re.sub(r"\s+", " ", effective_title(c) or "")[:160],
                "filed": c.get("filed"), "url": c.get("url"), "filing": c.get("filing"), "score": s,
                "group": group, "why": why, "docs": doc_summary(c),
                "not_document": any((d or {}).get("quality") == "not_document" for d in (c.get("docs") or []) if isinstance(d, dict))}
+        if ms and s >= 0:
+            rec["milestone"] = {"date": ms["date"], "what": ms["what"][:200], **({"event": ms["event"]} if ms.get("event") else {})}
+        cdocs = [d for d in (c.get("docs") or []) if isinstance(d, dict)]
+        if cdocs and not any(d.get("chars") for d in cdocs):
+            rec["no_text"] = True   # documents were listed and none could be read (refused, failed or not a document)
         if is_earnings(c, issuers):
             rec["group"], rec["entity"] = "earnings", c.get("entity")
             rec["form"] = (c.get("meta") or {}).get("form")
@@ -447,8 +563,26 @@ def cmd_candidates(a):
             continue
         (kept if s >= a.min_score else dropped).append(rec if s >= a.min_score else
                                                        {"id": c["id"], "title": rec["title"][:100], "why": f"score {s}: " + "; ".join(why or ["no beat signal"])})
-    kept.sort(key=lambda r: (TIER_ORDER[r["group"]], -r["score"], r.get("filed") or ""), reverse=False)
-    top, backlog = kept[:a.top], kept[a.top:]
+    # a milestone lifts its three best-scoring candidates, not every filing in the docket after its date
+    by_ms = {}
+    for r in sorted((r for r in kept if r.get("milestone")), key=lambda r: -(r["score"] + GROUP_BONUS.get(r["group"], 0))):
+        k = (r["milestone"]["date"], r["milestone"]["what"])
+        by_ms[k] = by_ms.get(k, 0) + 1
+        if by_ms[k] > 3:
+            r["milestone_also"] = r.pop("milestone")
+    kept.sort(key=lambda r: (-rank(r), TIER_ORDER[r["group"]], r.get("filed") or ""))
+    # no docket takes more than --per-docket of the read slots: a rate case with 160 filings in the window
+    # (Missouri ER-2026-0143, November 2026) would otherwise fill the whole list
+    top, backlog, per = [], [], {}
+    for r in kept:
+        dk = str(r.get("docket") or "").upper()
+        if len(top) < a.top and (not dk or per.get(dk, 0) < a.per_docket):
+            top.append(r)
+            per[dk] = per.get(dk, 0) + 1
+        else:
+            if dk and per.get(dk, 0) >= a.per_docket and len(top) < a.top:
+                r["why"] = r["why"] + [f"docket already has {a.per_docket} read slots"]
+            backlog.append(r)
     # earnings lane: read in full every run, outside --top; 8-Ks before 10-Qs, oldest first
     earnings.sort(key=lambda r: (r.get("form") != "8-K", r.get("filed") or ""))
     lane, over = earnings[:a.earnings_max], earnings[a.earnings_max:]
@@ -460,8 +594,16 @@ def cmd_candidates(a):
         if p:
             full_chars += n
             ex_chars += os.path.getsize(p)
+    # (2026-11-30) what the Sweep must act on beyond reading: filings that look like the outcome of an open
+    # milestone, and high-scoring items the collector could list but not read (a manual-pass request in ANY
+    # state, not Arizona only: Georgia's documents were refused for 16 days with nothing asking for them)
+    hits = [{"id": r["id"], "docket": r.get("docket"), "filed": r.get("filed"), **r["milestone"],
+             "in": "kept" if r in top else "backlog"} for r in kept if r.get("milestone")]
+    no_text = [{"id": r["id"], "jur": r.get("jur"), "docket": r.get("docket"), "title": r["title"][:100],
+                "url": r.get("url"), "score": r["score"]} for r in kept if r.get("no_text") and r["score"] >= 80]
     out = {"since": a.since, "files": [os.path.basename(p) for p in files], "candidates": len(items),
            "kept": top, "earnings": lane, "backlog": backlog, "dropped": dropped,
+           "milestone_hits": hits, "manual_requests": no_text,
            "chars": {"full_text": full_chars, "excerpts": ex_chars},
            "newest_file": os.path.basename(files[-1])[:10] if files else None}
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
@@ -472,6 +614,13 @@ def cmd_candidates(a):
     for i, r in enumerate(lane, 1):
         print(f"E{i:<2} {r['score']:>3} {'earn':<5} {r['id'][:34]:<34} {(r.get('entity') or '-')[:16]:<16} "
               f"{r['docs']:<16} {r['title'][:70]}")
+    for h in hits:
+        print(f"MILESTONE {h['date']} {h['id'][:34]:<34} {(h.get('docket') or '-')[:16]:<16} {h['what'][:70]} [{h['in']}]")
+    also = sum(1 for r in kept if r.get("milestone_also"))
+    if also:
+        print(f"MILESTONE: {also} more filing(s) in the same dockets after those dates (milestone_also in the JSON)")
+    if no_text:
+        print(f"NO TEXT: {len(no_text)} item(s) scoring 80+ were listed but not read -> manual_requests (add to manual_queue.json)")
     print(f"SHORTLIST {len(items)} candidates in {len(files)} files -> {len(top)} to read + {len(lane)} earnings, "
           f"{len(backlog)} backlog, "
           f"{len(dropped)} dropped; excerpts {ex_chars:,} chars vs {full_chars:,} full text -> {a.out}")
@@ -846,6 +995,9 @@ def main():
     p.add_argument("--state")
     p.add_argument("--seen")
     p.add_argument("--top", type=int, default=40)
+    p.add_argument("--today", help="YYYY-MM-DD (default: today); milestones dated up to 7 days ahead are matched")
+    p.add_argument("--per-docket", type=int, default=6, dest="per_docket",
+                   help="most read slots one docket may take (default 6)")
     p.add_argument("--min-score", type=int, default=45)
     p.add_argument("--earnings-max", type=int, default=30,
                    help="tracked-utility earnings 8-Ks and 10-Q/10-Ks read outside --top (2026-11-09)")

@@ -1,0 +1,148 @@
+"""Unit tests for the tracker changes of 2026-11-30: reading order, tiered excerpts, milestone matches,
+the brief window and check, watch-list proposals, the IR figure gate. Run: python tests/test_tracker_units.py"""
+import json
+import os
+import re
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tracker"))
+
+import brief_check  # noqa: E402
+import brief_input  # noqa: E402
+import ir_ledger  # noqa: E402
+import proposals  # noqa: E402
+import shortlist as S  # noqa: E402
+import watchcfg  # noqa: E402
+
+KW = S.word_re(["large load", "data center", "minimum bill"])
+PT = S.word_re(["Google"])
+
+
+def test_score_decides_the_reading_order_not_the_group():
+    low_deck = {"score": 55, "group": "deck"}
+    high_rest = {"score": 115, "group": "rest"}
+    order = {"score": 90, "group": "order"}
+    ranked = sorted([low_deck, high_rest, order], key=lambda r: -S.rank(r))
+    assert ranked == [order, high_rest, low_deck], "a 115-point filing reads before a 55-point 8-K"
+    assert S.rank({"score": 40, "group": "rest", "milestone": {"date": "2026-11-18"}}) == 100
+
+
+def test_a_numbered_title_is_scored_from_the_document():
+    c = {"title": "459", "docket": "ER-2026-0143", "source": "mo_efis", "kind": "filing", "keywords": []}
+    assert S.BARE_TITLE_RE.match("459") and S.BARE_TITLE_RE.match(" Item 12 ") and not S.BARE_TITLE_RE.match("Order 459 approving")
+    assert S.effective_title(c) == "459"   # no stored filing: the title stands
+    assert S.effective_title({"title": "Report and Order"}) == "Report and Order"
+
+
+def test_public_comments_and_newsroom_party_mentions_do_not_lead():
+    tx = {"title": "11/29/2026 | Cindy Krause | PC | Community Petition Against Permit for data center", "docket": "59142",
+          "source": "tx_puct", "kind": "filing", "keywords": ["data center", "large load"]}
+    s, group, why = S.score(tx, KW, PT, {"59142"})
+    assert "individual comment" in why and s < 60, (s, why)
+    blog = {"title": "How Google is preparing for energy needs", "source": "rss:google", "kind": "news",
+            "party_hits": ["Google"], "keywords": []}
+    s2, group2, _ = S.score(blog, KW, PT, set())
+    assert group2 != "party" and s2 <= 25, (s2, group2)
+    filing = {"title": "Brief of Google LLC on the large load tariff", "docket": "ER-2026-0143", "source": "mo_efis",
+              "kind": "filing", "party_hits": ["Google"], "keywords": ["large load"]}
+    assert S.score(filing, KW, PT, {"ER-2026-0143"})[1] == "party"
+
+
+def test_milestone_match_needs_the_docket_and_a_date_on_or_after():
+    ms = S.open_milestones({"near_term_milestones": [
+        {"date": "2026-11-08", "what": "PJM compliance filing on the Large Load definition (ER26-3515)", "status": "outcome needed"},
+        {"date": "2026-10-01", "what": "TX 58796 order", "status": "RESOLVED — order issued"},
+        {"date": "2027-03-01", "what": "ER26-3515 far-off item", "status": "open"}]}, "2026-11-30")
+    assert [m["date"] for m in ms] == ["2026-11-08"], "closed and far-future milestones are not matched"
+    assert S.milestone_for({"docket": "ER26-3515,EL25-49", "filed": "2026-11-09"}, ms, "2026-11-10")
+    assert not S.milestone_for({"docket": "ER26-3515", "filed": "2026-10-01"}, ms, "2026-10-02"), "filed long before the date"
+    assert not S.milestone_for({"docket": "ER26-351", "filed": "2026-11-09"}, ms, ""), "a shorter number is not the docket"
+
+
+def test_excerpt_reaches_the_ordering_paragraphs_of_a_long_order():
+    recitals = ("The Commission reviewed the record on the large load tariff and the data center class. " * 40 + "\n") * 60
+    order = "IT IS THEREFORE ORDERED that the minimum bill shall be 80 percent of contract demand for 15 years.\n"
+    text = "ORDER\nDocket 1\n" + recitals + order + "Dated this 9th day of November 2026.\nCommissioners concur.\n"
+    assert len(text) > 150_000
+    ex = S.excerpt({"documents": [{"name": "order.pdf", "text": text, "quality": "text_layer"}], "_path": "x.json"}, KW, PT, cap=8000)
+    assert "IT IS THEREFORE ORDERED that the minimum bill shall be 80 percent" in ex, "the decision must be in the excerpt"
+    assert "Dated this 9th day of November 2026" in ex, "and the close of the document"
+    assert ex.startswith("=== doc 0") and "ORDER\nDocket 1" in ex and len(ex) < 9500
+
+
+def test_brief_window_opens_at_the_newest_delivered_record():
+    with tempfile.TemporaryDirectory() as d:
+        json.dump({"email": {"sent": True}}, open(os.path.join(d, "2026-11-09.json"), "w"))
+        json.dump({"email": {"sent": False}}, open(os.path.join(d, "2026-11-23.json"), "w"))
+        assert brief_input.last_delivered(d, "2026-12-07") == "2026-11-09"
+        json.dump({"email": {"delivered_to_outbox": "yes"}}, open(os.path.join(d, "2026-11-30.json"), "w"))
+        assert brief_input.last_delivered(d, "2026-12-07") == "2026-11-30"
+        assert brief_input.last_delivered(d, "2026-11-30") == "2026-11-09", "today's own record never counts"
+        json.dump({"delivery": {"status": "pending"}}, open(os.path.join(d, "2026-12-01.json"), "w"))
+        assert brief_input.last_delivered(d, "2026-12-07") == "2026-11-30"
+
+
+C = "https://claude.ai/artifact/XYZ"
+GOOD = (f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p><p><a href="{C}#dl.pdf">Weekly narrative (.pdf)</a></p>'
+        f'<p><a href="{C}">Console</a></p><p>Links open in Claude for anyone at Blue Owl; each download asks once to confirm.</p>'
+        '<h3>Upcoming milestones</h3><p>10 Dec: ERCOT report.</p><h3>This week</h3>'
+        '<p><b>Duke</b>: signed ESAs 7.8 GW; a 75% minimum bill; $1,200 million plan. Reported.</p>')
+INPUT = {"new": [{"headline": "Duke signed ESAs 7.8 GW", "takeaway": "75% minimum bill; $1,200 million"}]}
+
+
+def test_brief_check_passes_a_sound_email_and_names_each_fault():
+    assert brief_check.check(GOOD, INPUT) == []
+    bad = GOOD.replace("7.8 GW", "9.1 GW").replace("Reported.", "Reported. See your copy.") + "<h3>Status check</h3><p>RED</p><h3>Also moving</h3>"
+    probs = brief_check.check(bad, INPUT)
+    kinds = sorted({p.split(":")[0] for p in probs})
+    assert kinds == ["FIGURES", "READER", "SECTIONS"], probs
+    assert any("9.1 GW" in p for p in probs)
+    assert not any("READER" in p for p in brief_check.check(GOOD.replace("Reported.", "A bring-your-own-capacity rule."), INPUT))
+    nolinks = GOOD.replace(f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p>', "")
+    assert any(p.startswith("LINKS") for p in brief_check.check(nolinks, INPUT))
+    assert any(p.startswith("LENGTH") for p in brief_check.check(GOOD + "<p>" + "word " * 700 + "</p>", INPUT))
+
+
+def test_proposals_parse_both_shapes_and_skip_unnumbered_ones():
+    P = proposals.parse
+    assert P("LA U-38035 (Cleco / Applied Digital)") == {"jur": "LA", "docket": "U-38035", "why": "Cleco / Applied Digital"}
+    assert P("NC E-100 Sub 208")["docket"] == "E-100 Sub 208"
+    assert P({"jur": "va", "docket": "PUR-2026-00184"}) == {"jur": "VA", "docket": "PUR-2026-00184", "why": ""}
+    assert P("OCC PSO rate case with large-load tariff (cause number to confirm)") is None
+    assert P("NCUC Dominion Energy North Carolina rate case (docket to confirm)") is None
+    assert P("Third Circuit 26-3621 / 26-3635") is None
+
+
+def test_ir_figure_gate_reads_the_pipeline_table():
+    with tempfile.TemporaryDirectory() as d:
+        p = os.path.join(d, "metrics.json")
+        json.dump({"data": [{"issuer": "Duke", "period": "2026Q2", "measure": "esa_gw", "value": 7.8},
+                            {"issuer": "AEP", "period": "2026Q3", "measure": "contracted_gw", "value": 84},
+                            {"issuer": "Entergy", "period": "2026Q2", "measure": "esa_gw", "value": 1}],
+                   "known_absent": [{"issuer": "Entergy", "period": "any", "measure": "esa_gw", "why": "never stated"}]}, open(p, "w"))
+        assert ir_ledger.metric_state(p, "Duke", "2026Q3")[0] == "OPEN"
+        assert ir_ledger.metric_state(p, "AEP", "2026Q3")[0] == "POINT"
+        assert ir_ledger.metric_state(p, "Entergy", "2026Q3")[0] == "ABSENT"
+        assert ir_ledger.metric_state(p, "OGE Energy", "2026Q3") == ("ABSENT", "no series")
+
+
+def test_watch_list_path_prefers_the_clone_beside_the_data():
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(os.path.join(d, "BODI", "config"))
+        os.makedirs(os.path.join(d, "BODI", "data"))
+        open(os.path.join(d, "BODI", "config", "watchlist.yaml"), "w").write("dockets: {LA: [U-9]}\n")
+        assert watchcfg.path(os.path.join(d, "BODI", "data")) == os.path.join(d, "BODI", "config", "watchlist.yaml")
+        assert watchcfg.load(os.path.join(d, "BODI", "data"))["dockets"] == {"LA": ["U-9"]}
+    assert watchcfg.path(None).endswith(os.path.join("config", "watchlist.yaml"))
+
+
+if __name__ == "__main__":
+    n = 0
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            fn()
+            n += 1
+            print("ok", name)
+    print(f"{n} tests passed")

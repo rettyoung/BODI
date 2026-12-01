@@ -120,7 +120,7 @@ def _trim(st, today):
     nt = st.get("near_term_milestones")
     if isinstance(nt, list):
         st["near_term_milestones"] = [m for m in nt if not (
-            isinstance(m, dict) and str(m.get("status", "")).upper().startswith("RESOLVED")
+            isinstance(m, dict) and str(m.get("status", "")).strip().upper().startswith(("RESOLVED", "CLOSED", "PASSED", "SUPERSEDED"))
             and str(m.get("date", "9999")) < cutoff)]
     return st
 

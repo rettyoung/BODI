@@ -23,7 +23,10 @@ Per issuer (watchlist ir_ledger; edgar names default to the issuer name):
             stored copy has no text (the collector re-collects such filings within 75 days)
   WAITING   nothing filed yet, inside the normal window (quarter end + 60 days)
   MISSING   nothing filed by quarter end + 60 days: check EDGAR by hand and the collector's edgar health
-Decks (expect: deck) are reported in DECK but never gate: deck: edgar = an EX-99.2+ exhibit on the 8-K;
+  FIGURE    (only with --metrics) the release was read but metrics.json has no figure for the quarter although an
+            earlier quarter has one. Stays open until the figure is recorded or the obligation's
+            "metric_not_stated" map says why there is none. metrics_as = the issuer's name in metrics.json.
+Decks (expect: deck) are reported in DECK; the deck itself does not gate, the figure does: deck: edgar = an EX-99.2+ exhibit on the 8-K;
 ir_page = an ir_decks candidate in the window; webfetch / manual = the route to take (deck_url).
 """
 import argparse
@@ -61,9 +64,32 @@ def current_quarter(today):
 
 
 def load_watch():
-    import yaml
-    w = yaml.safe_load(open(os.path.join(ROOT, "config", "watchlist.yaml"), encoding="utf-8"))
-    return w.get("ir_ledger") or []
+    sys.path.insert(0, HERE)
+    import watchcfg  # noqa
+    return watchcfg.load(DATA).get("ir_ledger") or []
+
+
+def metric_state(metrics_path, name, q):
+    """Does the pipeline table (metrics.json) hold this issuer's figure for the quarter? Returns
+    (state, detail): POINT (a value for the quarter), ABSENT (known_absent covers the issuer and quarter, or the
+    issuer has never had a series), OPEN (an earlier quarter has a figure and this one has none)."""
+    try:
+        m = json.load(open(metrics_path, encoding="utf-8"))
+    except Exception as e:  # noqa
+        return "ABSENT", f"metrics.json unreadable ({e})"
+    pts = [r for r in m.get("data") or [] if r.get("issuer") == name and r.get("value") is not None]
+    now = sorted({r.get("measure") for r in pts if r.get("period") == q})
+    if now:
+        return "POINT", ", ".join(now)
+    before = sorted({str(r.get("period")) for r in pts if str(r.get("period")) < q})
+    if not before:
+        return "ABSENT", "no series"
+    measures = {r.get("measure") for r in pts}
+    absent = [k for k in m.get("known_absent") or [] if k.get("issuer") == name and k.get("period") in (q, "any")
+              and (k.get("measure") in measures or k.get("measure") == "any")]
+    if absent and (any(k.get("measure") == "any" for k in absent) or {k.get("measure") for k in absent} >= measures):
+        return "ABSENT", "known_absent"
+    return "OPEN", f"last figure {before[-1]}"
 
 
 def seen_strings(path):
@@ -163,6 +189,9 @@ def main():
     ap.add_argument("--shortlist")
     ap.add_argument("--quarter")
     ap.add_argument("--today")
+    ap.add_argument("--metrics", help="store_live/metrics.json: with it, an issuer whose pipeline figure for the "
+                                      "quarter is missing stays open until the figure, or a 'not stated' note, "
+                                      "is recorded (2026-11-30)")
     ap.add_argument("--out", default="work/ir_ledger.json")
     ap.add_argument("--excerpts", help="write a large-load excerpt (shortlist.py earnings rules) for each TO_READ "
                                        "filing that is not in this run's earnings lane, e.g. work/excerpts")
@@ -185,6 +214,7 @@ def main():
         obl = json.load(open(a.obligations, encoding="utf-8"))
         item = next((x for x in obl.get("items") or [] if x.get("id") == oid), None)
     read_map = dict((item or {}).get("read") or {})
+    not_stated = dict((item or {}).get("metric_not_stated") or {})   # {issuer: "why", ...} written by the Sweep
     seen = seen_strings(a.seen)
     urls = store_urls(a.store)
     lane = {}
@@ -200,7 +230,7 @@ def main():
                 or (nodash and any(nodash in u for u in urls)))
 
     cands = scan(qend, min(today, qend + dt.timedelta(days=120)))
-    rows, unread, missing = [], 0, 0
+    rows, unread, missing, metric_open = [], 0, 0, 0
     for spec in load_watch():
         issuer = spec["issuer"]
         names = set(spec.get("edgar") or [issuer])
@@ -246,23 +276,38 @@ def main():
             elif route == "ir_page":
                 n = sum(1 for c in cands if c.get("source") == "ir_decks" and c.get("entity") == issuer)
                 rec["deck"] = f"{n} new IR deck link(s)" if n else "no new IR deck link"
+                if not n and spec.get("cdn"):
+                    rec["deck"] += f"; WebSearch site:{spec['cdn']} {q[-2:]} {q[:4]} earnings"
             else:
                 rec["deck"] = f"{route}: {spec.get('deck_url', '')}".strip() if rel else "-"
+        # the figure itself (2026-11-30). The release was "read" for Dominion and Duke in Q3 2026 while their
+        # pipeline figures, which are only in the deck, stayed missing for a month and nothing was open.
+        if a.metrics and rec["status"] == "READ":
+            st, detail = metric_state(a.metrics, spec.get("metrics_as") or issuer, q)
+            if st == "OPEN" and issuer in not_stated:
+                st, detail = "ABSENT", "not stated: " + str(not_stated[issuer])[:80]
+            rec["metric"] = f"{st} ({detail})"
+            if st == "OPEN":
+                metric_open += 1
+                rec["status"] = "FIGURE"
+                rec["next"] = (f"no {q} figure in metrics.json ({detail}): read the deck ({rec.get('deck') or 'see deck route'}) "
+                               f"and record the point, or record why it is not stated in the obligation's "
+                               f"metric_not_stated[\"{issuer}\"]")
         rows.append(rec)
 
     n_read = sum(1 for r in rows if r["status"] == "READ")
-    complete = unread == 0 and missing == 0 and all(r["status"] != "WAITING" for r in rows)
+    complete = unread == 0 and missing == 0 and metric_open == 0 and all(r["status"] != "WAITING" for r in rows)
     ob = {"id": oid, "what": f"IR disclosure ledger {q}: every IR issuer's earnings release (or 10-Q) read "
                              f"(tracker/ir_ledger.py, sweep.md 3.6)",
           "source": "sweep.md 3.6 (2026-11-09)", "due_by": due.isoformat(),
           "status": "done" if complete else (item or {}).get("status", "open") if (item or {}).get("status") == "blocked" else "open",
-          "read": read_map}
+          "read": read_map, **({"metric_not_stated": not_stated} if not_stated else {})}
     if item:
         for k in ("evidence", "progress"):
             if item.get(k):
                 ob[k] = item[k]
     out = {"quarter": q, "quarter_end": qend.isoformat(), "due_by": due.isoformat(), "today": today.isoformat(),
-           "counts": {"issuers": len(rows), "read": n_read, "unread": unread, "missing": missing,
+           "counts": {"issuers": len(rows), "read": n_read, "unread": unread, "missing": missing, "figure_open": metric_open,
                       "waiting": sum(1 for r in rows if r["status"] == "WAITING")},
            "issuers": rows, "obligation": ob}
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
@@ -272,7 +317,7 @@ def main():
               f"{(r.get('deck') or '')[:44]:<44} {r.get('next') or ''}")
     c = out["counts"]
     print(f"IR LEDGER {q} (due {due}): {c['issuers']} issuers, {c['read']} read, {c['unread']} to read, "
-          f"{c['missing']} missing, {c['waiting']} waiting -> {a.out}")
+          f"{c['figure_open']} figure(s) open, {c['missing']} missing, {c['waiting']} waiting -> {a.out}")
 
 
 if __name__ == "__main__":

@@ -9,7 +9,7 @@ is in `data/health/latest.json`, refreshed nightly. Last full revision: 4 Octobe
 
 | Code | Process | Where it runs | Cadence |
 |---|---|---|---|
-| **C** | Nightly collector (GitHub Actions, `collector/`) | Cloud | Nightly; triggers at 04:43, 06:17 and 08:41 UTC (21:43, 23:17, 01:41 PDT) — the first to start runs, the others skip |
+| **C** | Nightly collector (GitHub Actions, `collector/`) | Cloud | Nightly; triggers at 18:43, 20:17, 22:41, 04:43, 06:17 and 08:41 UTC — the first to start runs, the others skip (three earlier slots added 2026-11-30 because starts ran 8–11 hours late) |
 | **S** | Weekly Sweep (Claude scheduled task) — mail, web reader (WebFetch/WebSearch), classification | Cloud | Mon 03:54 PT |
 | **B** | Weekly Brief (Claude scheduled task) | Cloud | Mon 08:54 PT |
 | **M** | Manual browser pass (skill `grid-docket-manual-pass`) | Rett's computer, Claude desktop app | Reminder Fri 09:04 PT (runs only on "Run now"), or whenever run; picked up by the next Sweep |
@@ -108,7 +108,7 @@ agendas. Loudoun, City of Reno and Fulton County are not collectable — see §2
 
 | Source | Issuers | Process | Depth | Notes |
 |---|---|---|---|---|
-| Events-and-presentations pages (rendered; PDF links harvested, never guessed) | AEP, Duke, Dominion, Entergy, Ameren, PPL, Pinnacle West, Xcel, Fortis (for TEP), TXNM | C | Full text | Full pass in earnings windows; quarter-over-quarter deltas against `pipeline_baselines_for_delta`. |
+| Events-and-presentations pages (rendered; PDF links harvested, never guessed) | AEP, Duke, Dominion, Entergy, Ameren, PPL, Pinnacle West, Xcel, Fortis (for TEP), TXNM | C | Full text | Full pass in earnings windows; quarter-over-quarter deltas against `pipeline_baselines_for_delta`. **Corrected 2026-11-30:** the Duke, Dominion and Entergy addresses listed since 3 Oct were error pages (recorded "ok — 0 pdf links" for 60 nights), and PPL's documents carry no `.pdf` extension. The watch list now points at each issuer's live events page plus its quarterly-results page; links are taken from `.pdf` hrefs, `/static-files/` hrefs and q4cdn addresses in the page's script data; a page that loads with no document link is `suspect_zero`, not ok. The Q3 2026 decks of all three were on the issuers' document hosts throughout (found by one search each); `ir_ledger.py --metrics` now keeps an issuer open until the quarter's figure is recorded. |
 | Same, where the IR page refuses automated clients | Southern (Incapsula), Evergy, Exelon, OGE, Oncor (robots.txt), BHE (CAPTCHA) | C (EDGAR exhibits) + S | Full text | Decks taken from 8-K exhibits, or found by search on the permitted q4cdn PDF host. The refusing pages are never fetched. |
 | EDGAR 8-K Item 2.02 / 7.01 | same + market participants | C | Full text | Earnings trigger; the deck itself comes from the IR page. |
 | **Hyperscaler newsrooms** (RSS) — *new 3 Oct* | Microsoft (On the Issues; Source), Google (all posts; Sustainability), Amazon (About Amazon), Meta (Newsroom) | C | Full text (filtered) | Entries screened by title for energy/siting terms, then fetched and kept only if the article text names data centers, power, grid, nuclear, MW/GW, utilities or PPAs. Oracle's newsroom refuses automated clients (HTTP 403) — Oracle arrives through EDGAR and party watch. Meta's data-center site publishes no feed. |
