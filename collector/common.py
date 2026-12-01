@@ -117,6 +117,56 @@ class Blocked(Exception):
     """The host refused us (robots, firewall, challenge, 401/403/402/429)."""
 
 
+class Robots(robotparser.RobotFileParser):
+    """The standard parser plus the two pattern characters it does not understand (2026-12-01).
+
+    urllib.robotparser compares each rule with the start of the path, so a rule such as "Disallow: /*.pdf$" or
+    "Disallow: /search/*?q=" never matches anything and the collector would fetch what the site asked it not to.
+    Rules that contain "*" or "$" are kept here as patterns and applied after the standard verdict: a URL the
+    standard parser allows is still refused when a pattern Disallow matches it, unless a longer pattern Allow
+    matches too (the longest-match rule of RFC 9309). This can only make the collector stricter."""
+
+    def parse(self, lines):
+        lines = list(lines)
+        super().parse(lines)
+        self.wild = {}            # user-agent token (lower case) -> [(is_allow, compiled pattern, rule length)]
+        agents, in_rules = [], False
+        for raw in lines:
+            line = raw.split("#", 1)[0].strip()
+            if ":" not in line:
+                continue
+            key, val = (x.strip() for x in line.split(":", 1))
+            key = key.lower()
+            if key == "user-agent":
+                if in_rules:
+                    agents, in_rules = [], False
+                agents.append(val.lower())
+            elif key in ("allow", "disallow"):
+                in_rules = True
+                if val and ("*" in val or "$" in val):
+                    end = val.endswith("$")
+                    body = val[:-1] if end else val
+                    rx = re.compile("".join(".*" if ch == "*" else re.escape(ch) for ch in body) + ("$" if end else ""))
+                    for a in agents:
+                        self.wild.setdefault(a, []).append((key == "allow", rx, len(val)))
+
+    def can_fetch(self, useragent, url):
+        if not super().can_fetch(useragent, url):
+            return False
+        wild = getattr(self, "wild", None)
+        if not wild:
+            return True
+        token = useragent.split("/")[0].strip().lower()
+        rules = [r for a, rs in wild.items() if a != "*" and a in token for r in rs] or wild.get("*", [])
+        p = urlparse(url)
+        target = (p.path or "/") + ("?" + p.query if p.query else "")
+        best = None
+        for is_allow, rx, n in rules:
+            if rx.match(target) and (best is None or n > best[1] or (n == best[1] and is_allow)):
+                best = (is_allow, n)
+        return best is None or best[0]
+
+
 @dataclass
 class HostState:
     last: float = 0.0
@@ -159,7 +209,7 @@ class Http:
             return hs
         p = urlparse(url)
         rurl = f"{p.scheme}://{p.netloc}/robots.txt"
-        rp = robotparser.RobotFileParser()
+        rp = Robots()
         self._wait(hs)
         try:
             try:

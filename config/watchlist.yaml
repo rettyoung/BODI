@@ -158,10 +158,14 @@ watch_pages:
   - {id: gov_va, jur: VA, url: "https://www.governor.virginia.gov/newsroom/news-releases/", link: "news-releases/", verify: true}
   - {id: gov_ga, jur: GA, url: "https://gov.georgia.gov/press-releases", link: "press-releases/", verify: true}
   - {id: gov_pa, jur: PA, url: "https://www.pa.gov/governor/newsroom", link: "newsroom", verify: true}
-  - {id: gov_oh, jur: OH, url: "https://governor.ohio.gov/media/news-and-media", link: "news-and-media/", verify: true, render: true}
+  # gov_oh answers the collector with a 404 page, plain or rendered (probed from a runner 2026-12-01), while a
+  # desktop browser gets the list. It is not a robots refusal (the site has no robots.txt). Tried nightly all the same.
+  - {id: gov_oh, jur: OH, url: "https://governor.ohio.gov/media/news-and-media", link: "news-and-media/", verify: true, render: true, refused_known: "404 page to the runners; Ohio governor announcements come through the Sweep's canary search and the OH legislature feed"}
   # gov_la: the list is filled by script after load (items are /news/<number>); the first run that checked for an
   # empty list (30 Nov) found none after 4 s, so this page waits longer. gov_oh answered the collector with an error
   # page the same night while a desktop browser got the list: watch the nightly health line before changing it.
+  # (1 Dec: the list was loading all along. Its item links carry no text, only an aria-label with the headline,
+  # and links without text were skipped; watch_pages now takes the title from the accessible name.)
   - {id: gov_la, jur: LA, url: "https://gov.louisiana.gov/news/", link: "/news/\\d+", verify: true, render: true, wait_ms: 10000}
   - {id: gov_nc, jur: NC, url: "https://governor.nc.gov/news/press-releases", link: "press-releases/", verify: true}
   - {id: puct_news, jur: TX, url: "https://www.puc.texas.gov/agency/resources/pubs/news/", link: "\\.pdf|news", verify: true}
