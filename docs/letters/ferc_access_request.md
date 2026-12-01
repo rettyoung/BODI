@@ -1,8 +1,8 @@
 # Request to FERC Online Support: automated read access to eLibrary and ferc.gov news
 
 Draft for Rett to send from his own mailbox (Claude does not send mail). Address: `FERCOnlineSupport@ferc.gov`
-(eLibrary and eSubscription help desk; telephone 866-208-3676). Fill in the bracketed lines after the probe
-result below, and attach nothing.
+(eLibrary and eSubscription help desk; telephone 866-208-3676; check both on ferc.gov before sending). Fill in
+the bracketed telephone line, and attach nothing.
 
 ---
 
@@ -30,8 +30,10 @@ How it behaves.
 - It waits at least three seconds between requests to one host and makes at most a few hundred requests a night.
 - It never logs in, never requests non-public or privileged material, and never retries a refusal.
 
-[Probe result, 1 December 2026: fill in from `data/debug/urlprobe_ferc_access.json` — which of the two hosts
-answered 403 to the declared client, and whether `robots.txt` and the home pages were served.]
+A check on 1 December 2026 with the same client found the refusal is host-wide, not specific to the search
+service: every address tried on `www.ferc.gov` and `elibrary.ferc.gov` answered 403, including each host's
+`robots.txt` and home page, while `ecollection.ferc.gov` answered normally in the same minute. (Record:
+`data/debug/urlprobe_ferc_access.json` in the tracker's repository.)
 
 Requests.
 
