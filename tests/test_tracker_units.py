@@ -231,6 +231,55 @@ def test_extra_sheets_are_plain_tables_both_builders_can_draw():
         assert wb["Milestones"].cell(2, 2).value == 3 and wb["Milestones"].cell(1, 1).font.b
 
 
+
+def test_manual_prep_worklist_since_dates_and_finish_counts_pass_the_check():
+    import manual_check
+    import manual_prep as M
+    with tempfile.TemporaryDirectory() as d:
+        md = os.path.join(d, "manual"); os.makedirs(md)
+        W = lambda p, o: json.dump(o, open(os.path.join(d, p), "w"))  # noqa: E731
+        W("manual_queue.json", {"states": {"VA": {"dockets": {"PUR-1": "2026-10-01", "PUR-2": "2026-10-20"}, "requests": [{"what": "x"}]},
+                                           "FERC": {"dockets": ["EL25-49"], "new_cases_since": "2026-11-12"}},
+                                "priority_documents": [{"state": "NC", "docket": "E-7", "document": "order", "event": "E-1"}]})
+        W("manual/manual_2026-11-14-0130.json", {"complete": True, "finished": "2026-11-14T02:30:00Z", "budget": {"stopped_by": "rett_stop"}})
+        W("manual/manual_2026-11-14-0130_VA.json", {"state": "VA", "dockets_checked": [{"docket": "PUR-1", "newest_filing_seen": "2026-11-10"},
+                                                                                           {"docket": "PUR-2", "newest_filing_seen": "2026-10-05"}]})
+        W("manual/manual_2026-11-20-0100_VA.json", {"state": "VA", "dockets_checked": [{"docket": "PUR-1", "newest_filing_seen": "2026-11-19"}]})
+        W("manual/pass_state.json", {"updated_by_run": "2026-11-14-0130", "new_cases_since": {"VA": "2026-11-13"},
+                                     "carry_forward": [{"state": "VA", "docket": "PUR-1", "what": "Exhibit 1", "reason": "time", "first_queued": "2026-11-07-0100", "runs": 2},
+                                                       {"state": "OH", "docket": "26-1", "what": "order", "reason": "captcha", "first_queued": "2026-11-14-0130"}],
+                                     "watching": [{"state": "NC", "docket": "E-7", "what": "order"}]})
+        w = M.worklist(d, M._now("2026-12-04T17:00:00Z"))
+        va = {x["docket"]: x for x in w["states"]["VA"]["dockets"]}
+        assert va["PUR-1"]["since"] == "2026-11-10" and va["PUR-1"]["from"] == "earlier manual run", "the abandoned run's date is not used"
+        assert va["PUR-2"]["since"] == "2026-10-20" and w["states"]["FERC"]["new_cases_since"] == "2026-11-12"
+        assert list(w["states"]) == ["VA", "FERC", "OH"] and w["backlog"]["abandoned_runs"] == ["2026-11-20-0100"]
+        assert w["backlog"]["ask_long_pass"] and not w["resume"] and [i["docket"] for i in w["needs_rett"]] == ["26-1"]
+        # this run: VA worked, one item still carried (third run -> escalate), one new; OH untouched
+        run = "2026-12-04-1700"
+        wd = os.path.join(d, "work"); os.makedirs(wd)
+        V = lambda p, o: json.dump(o, open(os.path.join(wd, p), "w"))  # noqa: E731
+        V(f"manual_{run}_VA.json", {"state": "VA", "status": "partial", "documents": [{"docket": "PUR-2"}, {"docket": "PUR-2"}],
+                                     "new_cases": [{"docket": "PUR-9"}], "new_cases_covered": {"from": "2026-11-13", "to": "2026-12-03"},
+                                     "gaps": [{"item": "Exhibit 1", "attempted": "3 attachments listed", "blocker": "time", "needs_rett": False}],
+                                     "carry_forward": [{"state": "VA", "docket": "PUR-1", "what": "Exhibit 1", "reason": "time"},
+                                                       {"state": "VA", "docket": "PUR-2", "what": "brief", "reason": "partial_read"}],
+                                     "watching": [{"state": "VA", "docket": "PUR-2", "what": "final order"}]})
+        V(f"progress_{run}.json", {"started": "2026-12-04T17:00:00Z", "minutes_budget": 60, "extensions": [], "deferred_open": 2,
+                                    "deferred_resolved_in_catchup": 1, "rett_asks": [{"at": "x", "items": ["OH 26-1"], "answer": "skipped"}],
+                                    "stop": {"at": "x", "reason": "rett_stop", "asked": True, "answer": "stop"}})
+        ps, man = M.finish(wd, run, "rett_stop", json.load(open(os.path.join(md, "pass_state.json"))), M._now("2026-12-04T17:48:00Z"))
+        assert ps["new_cases_since"]["VA"] == "2026-12-03"
+        cf = {(i["state"], i["docket"]): i for i in ps["carry_forward"]}
+        assert cf[("VA", "PUR-1")]["escalate"] and cf[("VA", "PUR-1")]["first_queued"] == "2026-11-07-0100" and cf[("VA", "PUR-1")]["runs"] == 3
+        assert ("OH", "26-1") in cf and cf[("VA", "PUR-2")]["first_queued"] == run
+        assert man["documents"] == 2 and man["new_cases"] == 1 and man["carried_forward"] == 3 and man["watching"] == 2
+        assert man["carried_forward_by_reason"] == {"captcha": 1, "time": 1, "partial_read": 1} and man["budget"]["minutes_used"] == 48
+        json.dump(ps, open(os.path.join(wd, "pass_state.json"), "w")); json.dump(man, open(os.path.join(wd, f"manual_{run}.json"), "w"))
+        problems, _ = manual_check.check(wd, run, None, M._now("2026-12-04T17:50:00Z"))
+        assert problems == [], problems
+
+
 if __name__ == "__main__":
     n = 0
     for name, fn in sorted(globals().items()):
