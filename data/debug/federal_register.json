@@ -1,0 +1,704 @@
+{
+ "adapter": "federal_register",
+ "since": "2026-06-01",
+ "items": 177,
+ "sample": [
+  {
+   "id": "FR:2026-23765",
+   "jur": "FERC",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Combined Notice of Filings #1",
+   "filed": "2026-11-23",
+   "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23765/combined-notice-of-filings-1",
+   "entity": "energy-department, federal-energy-regulatory-commission",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23765.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": null,
+    "abstract": null,
+    "comments_close_on": null,
+    "effective_on": null,
+    "term": "large load"
+   }
+  },
+  {
+   "id": "FR:2026-23607",
+   "jur": "FERC",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Combined Notice of Filings #1",
+   "filed": "2026-11-19",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23607/combined-notice-of-filings-1",
+   "entity": "energy-department, federal-energy-regulatory-commission",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23607.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": null,
+    "abstract": null,
+    "comments_close_on": null,
+    "effective_on": null,
+    "term": "large load"
+   }
+  },
+  {
+   "id": "FR:2026-23282",
+   "jur": "FERC",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Combined Notice of Filings #1",
+   "filed": "2026-11-16",
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23282/combined-notice-of-filings-1",
+   "entity": "energy-department, federal-energy-regulatory-commission",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/16/2026-23282.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": null,
+    "abstract": null,
+    "comments_close_on": null,
+    "effective_on": null,
+    "term": "large load"
+   }
+  },
+  {
+   "id": "FR:2026-18229",
+   "jur": "FERC",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Combined Notice of Filings #1",
+   "filed": "2026-09-08",
+   "url": "https://www.federalregister.gov/documents/2026/09/08/2026-18229/combined-notice-of-filings-1",
+   "entity": "energy-department, federal-energy-regulatory-commission",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/09/08/2026-18229.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": null,
+    "abstract": null,
+    "comments_close_on": null,
+    "effective_on": null,
+    "term": "large load"
+   }
+  },
+  {
+   "id": "FR:2026-16927",
+   "jur": "FERC",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Combined Notice of Filings #1",
+   "filed": "2026-08-19",
+   "url": "https://www.federalregister.gov/documents/2026/08/19/2026-16927/combined-notice-of-filings-1",
+   "entity": "energy-department, federal-energy-regulatory-commission",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/08/19/2026-16927.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": null,
+    "abstract": null,
+    "comments_close_on": null,
+    "effective_on": null,
+    "term": "large load"
+   }
+  },
+  {
+   "id": "FR:2026-16808",
+   "jur": "FERC",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Combined Notice of Filings #2",
+   "filed": "2026-08-18",
+   "url": "https://www.federalregister.gov/documents/2026/08/18/2026-16808/combined-notice-of-filings-2",
+   "entity": "energy-department, federal-energy-regulatory-commission",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/08/18/2026-16808.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": null,
+    "abstract": null,
+    "comments_close_on": null,
+    "effective_on": null,
+    "term": "large load"
+   }
+  },
+  {
+   "id": "FR:2026-13883",
+   "jur": "FERC",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Combined Notice of Filings #3",
+   "filed": "2026-07-09",
+   "url": "https://www.federalregister.gov/documents/2026/07/09/2026-13883/combined-notice-of-filings-3",
+   "entity": "energy-department, federal-energy-regulatory-commission",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/07/09/2026-13883.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": null,
+    "abstract": null,
+    "comments_close_on": null,
+    "effective_on": null,
+    "term": "large load"
+   }
+  },
+  {
+   "id": "FR:2026-24077",
+   "jur": "US-Federal",
+   "source": "federal_register",
+   "kind": "notice",
+   "docket": "",
+   "title": "Agency Information Collection Proposed New Survey",
+   "filed": "2026-11-27",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey",
+   "entity": "energy-department, energy-information-administration",
+   "fetch": [
+    {
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-24077.txt"
+    }
+   ],
+   "meta": {
+    "type": "Notice",
+    "action": "Notice and request for comments.",
+    "abstract": "EIA invites public comment on the proposed collection of information, Data Center Energy Consumption Survey (DCECS), as required under the Paperwork Reduction Act of 1995. Form EIA-872 will collect facility-level data on energy consumption and energy-related physical and operational characteristics from all U.S. data centers with a design capacity of at least 1 megawatt (MW). DCECS will be used to produce national statistics on data center energy consumption and electricity demand.",
+    "comments_close_on": "2027-01-26",
+    "effective_on": null,
+    "term": "data center"
+   }
+  }
+ ],
+ "notes": [],
+ "sub": {
+  "ferc_combined_notices": {
+   "status": "ok",
+   "note": "100 notices, 655 filings listed, 20 kept"
+  }
+ },
+ "exchanges": [
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/robots.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain; charset=utf-8",
+   "len": 320,
+   "body": "  Sitemap: https://www.federalregister.gov/sitemaps/sitemap.xml.gz\n\n  User-Agent: *\n  Disallow: /documents/current\n  Disallow: /documents/email-a-friend\n\n  Disallow: /articles/search\n  Disallow: /documents/search\n  Disallow: /public-inspection/search\n  Disallow: /regulations/search\n\n  Disallow: /my/\n  Disallow: /auth/\n"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 7854,
+   "body": "{\"description\":\"Documents matching '\\\"large load\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":7,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-23765\",\"title\":\"Combined Notice of Filings #1\",\"type\":\"Notice\",\"abstract\":null,\"html_url\":\"https://www.federalregister.gov/documents/2026/11/23/2026-23765/combined-notice-of-filings-1\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23765.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23765.txt\",\"publication_date\":\"2026-11-23\",\"agencies\":[{\"raw_name\":\"DEPARTMENT OF ENERGY\",\"name\":\"Energy Department\",\"id\":136,\"url\":\"https://www.federalregister.gov/agencies/energy-department\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/136\",\"parent_id\":null,\"slug\":\"energy-department\"},{\"raw_name\":\"Federal Energy Regulatory Commission\",\"name\":\"Federal Energy Regulatory Commission\",\"id\":167,\"url\":\"https://www.federalregister.gov/agencies/federal-energy-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/167\",\"parent_id\":136,\"slug\":\"federal-energy-regulatory-commission\"}],\"docket_ids\":[],\"action\":null,\"comments_close_on\":null,\"effective_on\":null},{\"document_number\":\"2026-23607\",\"title\":\"Combined Notice of Filings #1\",\"type\":\"Notice\",\"abstract\":null,\"html_url\":\"https://www.federalregister.gov/documents/2026/11/19/2026-23607/combined-notice-of-filings-1\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23607.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23607.txt\",\"publication_date\":\"2026-11-19\",\"agencies\":[{\"raw_name\":\"DEPARTMENT OF ENERGY\",\"name\":\"Energy Department\",\"id\":136,\"url\":\"https://www.federalregister.gov/agencies/energy-department\",\"json_url\":\"https://www.federalregister.gov/api/v1/age"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 15022,
+   "body": "{\"description\":\"Documents matching '\\\"data center\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":10,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-24077\",\"title\":\"Agency Information Collection Proposed New Survey\",\"type\":\"Notice\",\"abstract\":\"EIA invites public comment on the proposed collection of information, Data Center Energy Consumption Survey (DCECS), as required under the Paperwork Reduction Act of 1995. Form EIA-872 will collect facility-level data on energy consumption and energy-related physical and operational characteristics from all U.S. data centers with a design capacity of at least 1 megawatt (MW). DCECS will be used to produce national statistics on data center energy consumption and electricity demand.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24077.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-24077.txt\",\"publication_date\":\"2026-11-27\",\"agencies\":[{\"raw_name\":\"DEPARTMENT OF ENERGY\",\"name\":\"Energy Department\",\"id\":136,\"url\":\"https://www.federalregister.gov/agencies/energy-department\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/136\",\"parent_id\":null,\"slug\":\"energy-department\"},{\"raw_name\":\"U.S. Energy Information Administration\",\"name\":\"Energy Information Administration\",\"id\":138,\"url\":\"https://www.federalregister.gov/agencies/energy-information-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/138\",\"parent_id\":136,\"slug\":\"energy-information-administration\"}],\"docket_ids\":[],\"action\":\"Notice and request for comments.\",\"comments_close_on\":\"2027-01-26\",\"effective_on\":null},{\"document_number\":\"2026-22608\",\"title\":\"Natural Gas Pipeline Company"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 267,
+   "body": "{\"description\":\"Documents matching '\\\"co-location\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":0}"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 1930,
+   "body": "{\"description\":\"Documents matching '\\\"colocation\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":1,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-24077\",\"title\":\"Agency Information Collection Proposed New Survey\",\"type\":\"Notice\",\"abstract\":\"EIA invites public comment on the proposed collection of information, Data Center Energy Consumption Survey (DCECS), as required under the Paperwork Reduction Act of 1995. Form EIA-872 will collect facility-level data on energy consumption and energy-related physical and operational characteristics from all U.S. data centers with a design capacity of at least 1 megawatt (MW). DCECS will be used to produce national statistics on data center energy consumption and electricity demand.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24077.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-24077.txt\",\"publication_date\":\"2026-11-27\",\"agencies\":[{\"raw_name\":\"DEPARTMENT OF ENERGY\",\"name\":\"Energy Department\",\"id\":136,\"url\":\"https://www.federalregister.gov/agencies/energy-department\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/136\",\"parent_id\":null,\"slug\":\"energy-department\"},{\"raw_name\":\"U.S. Energy Information Administration\",\"name\":\"Energy Information Administration\",\"id\":138,\"url\":\"https://www.federalregister.gov/agencies/energy-information-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/138\",\"parent_id\":136,\"slug\":\"energy-information-administration\"}],\"docket_ids\":[],\"action\":\"Notice and request for comments.\",\"comments_close_on\":\"2027-01-26\",\"effective_on\":null}]}"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 5682,
+   "body": "{\"description\":\"Documents matching '\\\"resource adequacy\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":4,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-19071\",\"title\":\"Partial Repeal of the Carbon Pollution Standards for Fossil Fuel-Fired Electric Generating Units\",\"type\":\"Rule\",\"abstract\":\"In this final rule, the U.S. Environmental Protection Agency (EPA) is repealing most provisions of the 2024 Carbon Pollution Standards for greenhouse gas (GHG) emissions from fossil fuel-fired electric generating units (EGUs) based on a reevaluation of the best system of emission reduction for the relevant subcategories. Specifically, the EPA is repealing the emission guidelines for existing fossil fuel-fired steam generating units, the carbon capture and sequestration/storage (CCS)-based standards for coal-fired steam generating units undertaking a large modification, and the CCS-based standards for new base load stationary combustion turbines (i.e., Phase 2 standards). In a separate action published concurrently with this final rule, the EPA is issuing a supplemental proposal soliciting comment on additional reasons to rescind all GHG emission requirements for fossil fuel-fired EGUs to effectuate the best reading of Clean Air Act (CAA) section 111 and ensure consistency with applicable principles of administrative law beyond those reasons on which the EPA solicited comment in the June 2025 notice of proposed rulemaking.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/09/17/2026-19071/partial-repeal-of-the-carbon-pollution-standards-for-fossil-fuel-fired-electric-generating-units\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19071.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/09/17/2026-19071.txt\",\"publication_date\":\"2026-09-17\",\"agenci"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 117824,
+   "body": "{\"description\":\"Documents matching '\\\"interconnection\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":167,\"total_pages\":2,\"next_page_url\":\"https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bagencies%5D%5B%5D=environmental-protection-agency&conditions%5Bagencies%5D%5B%5D=nuclear-regulatory-commission&conditions%5Bagencies%5D%5B%5D=executive-office-of-the-president&conditions%5Bpublication_date%5D%5Bgte%5D=2026-06-01&conditions%5Bterm%5D=%22interconnection%22&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=abstract&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=raw_text_url&fields%5B%5D=publication_date&fields%5B%5D=agencies&fields%5B%5D=docket_ids&fields%5B%5D=action&fields%5B%5D=comments_close_on&fields%5B%5D=effective_on&format=json&order=newest&page=2&per_page=100\",\"results\":[{\"document_number\":\"2026-24362\",\"title\":\"Combined Notice of Filings #1\",\"type\":\"Notice\",\"abstract\":null,\"html_url\":\"https://www.federalregister.gov/documents/2026/12/01/2026-24362/combined-notice-of-filings-1\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24362.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/12/01/2026-24362.txt\",\"publication_date\":\"2026-12-01\",\"agencies\":[{\"raw_name\":\"DEPARTMENT OF ENERGY\",\"name\":\"Energy Department\",\"id\":136,\"url\":\"https://www.federalregister.gov/agencies/energy-department\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/136\",\"parent_id\":null,\"slug\":\"energy-department\"},{\"raw_name\":\"Federal Energy Regulatory Commission\",\"name\":\"Federal Energy Regulatory Commission\",\"id\":167,\"url\":\"https://www.federalregister.gov/agencies/federal-energy-regulatory-commission\",\""
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 8453,
+   "body": "{\"description\":\"Documents matching '\\\"202(c)\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":4,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-22671\",\"title\":\"Air Plan Approval; California; Revised Format for Materials Incorporated by Reference\",\"type\":\"Rule\",\"abstract\":\"The U.S. Environmental Protection Agency (EPA) is revising the format for materials submitted by the State of California that are incorporated by reference into the California State Implementation Plan (SIP). The regulations and other materials affected by this format change have all been previously submitted by the State of California and approved by the EPA. This format revision will primarily affect the \\\"Identification of plan--in part\\\" sections, as well as the format of the SIP materials that will be available for public inspection at the EPA Regional Office and the National Archives and Records Administration (NARA). This action, which only relates to rules applicable within six California air districts, is the fifth and final of a series of actions intended to change the format for the entire California SIP.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/06/2026-22671/air-plan-approval-california-revised-format-for-materials-incorporated-by-reference\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22671.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/06/2026-22671.txt\",\"publication_date\":\"2026-11-06\",\"agencies\":[{\"raw_name\":\"ENVIRONMENTAL PROTECTION AGENCY\",\"name\":\"Environmental Protection Agency\",\"id\":145,\"url\":\"https://www.federalregister.gov/agencies/environmental-protection-agency\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/145\",\"parent_id\":null,\"slug\":\"environmental-protection-agency\"}],\"docket_ids\":[\"EPA-R09-OAR-2024-0527\",\"F"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 3541,
+   "body": "{\"description\":\"Documents matching '\\\"artificial intelligence infrastructure\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":2,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-21884\",\"title\":\"Critical Material List; Addition of Helium\",\"type\":\"Notice\",\"abstract\":\"The United States (U.S.) Department of Energy (DOE) is issuing this notice to advise the public that DOE added helium to the DOE Critical Material List. This notice also provides the link to the assessment that forms the justification for including helium on the Critical Material List. Helium is non-substitutable for multiple critical energy functions, including: semiconductor manufacturing, leak testing natural gas infrastructure, and quantum computing, along with being essential to key medical/scientific applications. Demand for helium is also growing as it enables advanced semiconductor manufacturing, which is essential for SI and data center supply chains.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/10/27/2026-21884/critical-material-list-addition-of-helium\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-10-27/pdf/2026-21884.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/10/27/2026-21884.txt\",\"publication_date\":\"2026-10-27\",\"agencies\":[{\"raw_name\":\"DEPARTMENT OF ENERGY\",\"name\":\"Energy Department\",\"id\":136,\"url\":\"https://www.federalregister.gov/agencies/energy-department\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/136\",\"parent_id\":null,\"slug\":\"energy-department\"}],\"docket_ids\":[],\"action\":\"Notice.\",\"comments_close_on\":null,\"effective_on\":null},{\"document_number\":\"2026-15629\",\"title\":\"NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Draft Environmental Assessment and Draft Finding of No Significant Impact\",\"type\":\"Notice\",\"abstract\":\"The U.S. Nuclear"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 8030,
+   "body": "{\"description\":\"Documents matching '\\\"grid reliability\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":5,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-23982\",\"title\":\"Preventing Outages and Enhancing the Resilience of the Electric Grid Formula Grants to States and Indian Tribes\",\"type\":\"Notice\",\"abstract\":\"The U.S. Department of Energy (DOE or the Department) and National Energy Technology Laboratory (NETL) intends to issue on behalf of the DOE Office of Electricity (OE), Amendment 000010 to DE-FOA- 0002736 Infrastructure Investment and Jobs Act (IIJA)--Preventing Outages and Enhancing the Resilience of the Electric Grid Formula Grants to States and Indian Tribes in Quarter (Q) 1 Fiscal Year (FY) 2027. Amendment 000010 to DE-FOA-0002736 will provide access to FY 2025 and FY 2026 formula grant allocations, which are available at www.netl.doe.gov/iijahub/grid-resilience. This \\\"Notice of Intent\\\" is for informational purposes only. The Department is not seeking comments on the information in this notice and all information contained in this notice is subject to change.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/25/2026-23982/preventing-outages-and-enhancing-the-resilience-of-the-electric-grid-formula-grants-to-states-and\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23982.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23982.txt\",\"publication_date\":\"2026-11-25\",\"agencies\":[{\"raw_name\":\"DEPARTMENT OF ENERGY\",\"name\":\"Energy Department\",\"id\":136,\"url\":\"https://www.federalregister.gov/agencies/energy-department\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/136\",\"parent_id\":null,\"slug\":\"energy-department\"}],\"docket_ids\":[],\"action\":\"Notice of intent.\",\"comments_close_on\":null,\"effective_on\":null},{\""
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 28413,
+   "body": "{\"description\":\"Documents matching '\\\"restart\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":15,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-22443\",\"title\":\"Streamlining Contested Adjudications in Licensing Proceedings\",\"type\":\"Rule\",\"abstract\":\"The U.S. Nuclear Regulatory Commission (NRC, agency, or Commission) is revising the agency's rules of practice and procedure to streamline contested adjudications in NRC licensing proceedings in response to the Accelerating Deployment of Versatile, Advanced Nuclear for Clean Energy Act of 2024 (ADVANCE Act) and Executive Order 14300, Ordering the Reform of the Nuclear Regulatory Commission.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/03/2026-22443/streamlining-contested-adjudications-in-licensing-proceedings\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22443.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/03/2026-22443.txt\",\"publication_date\":\"2026-11-03\",\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"docket_ids\":[\"NRC-2025-1501\"],\"action\":\"Final rule.\",\"comments_close_on\":null,\"effective_on\":\"2026-12-03\"},{\"document_number\":\"2026-22082\",\"title\":\"Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review\",\"type\":\"Proposed Rule\",\"abstract\":\"The U.S. Environmental Protection Agency (EPA) is proposing amendments to the New Source Performance Standards and Emission Guidelines for the Crude Oil an"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 7587,
+   "body": "{\"description\":\"Documents matching '\\\"power uprate\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":4,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-22443\",\"title\":\"Streamlining Contested Adjudications in Licensing Proceedings\",\"type\":\"Rule\",\"abstract\":\"The U.S. Nuclear Regulatory Commission (NRC, agency, or Commission) is revising the agency's rules of practice and procedure to streamline contested adjudications in NRC licensing proceedings in response to the Accelerating Deployment of Versatile, Advanced Nuclear for Clean Energy Act of 2024 (ADVANCE Act) and Executive Order 14300, Ordering the Reform of the Nuclear Regulatory Commission.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/03/2026-22443/streamlining-contested-adjudications-in-licensing-proceedings\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-03/pdf/2026-22443.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/03/2026-22443.txt\",\"publication_date\":\"2026-11-03\",\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"docket_ids\":[\"NRC-2025-1501\"],\"action\":\"Final rule.\",\"comments_close_on\":null,\"effective_on\":\"2026-12-03\"},{\"document_number\":\"2026-14341\",\"title\":\"Modernizing Reactor Licensing, Safety Oversight, and Siting Practices\",\"type\":\"Proposed Rule\",\"abstract\":\"Consistent with Executive Order 14300, \\\"Ordering the Reform of the Nuclear Regulatory Commission,\\\" the U.S. Nuclear Regulatory Commission (NRC) is conducting a review and wholesale revision of its regulations. This proposed rule aims to modernize reactor licensing,"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 6827,
+   "body": "{\"description\":\"Documents matching '\\\"small modular reactor\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":4,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-23754\",\"title\":\"Radiant Industries, Inc.; Special Nuclear Materials License Application for a Fuel Packing Facility; Environmental Assessment and Finding of No Significant Impact\",\"type\":\"Notice\",\"abstract\":\"The U.S. Nuclear Regulatory Commission (NRC) is issuing a finding of no significant impact (FONSI) and accompanying environmental assessment (EA) regarding the NRC's consideration of a license application from Radiant Industries, Inc. (Radiant). Radiant is requesting a special nuclear material license for a facility in Oak Ridge, Tennessee. If granted, the license would allow Radiant to receive tri-structural isotropic (TRISO) particle fuel for fueling the Kaleidos self-contained, 1-megawatt electric reactors. This phase of the planned operational activities would only include packaging TRISO compacts into monoliths. Based on the EA, the NRC staff has concluded that there will be no significant impacts to environmental resources from the requested license, and therefore, a FONSI is appropriate.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/23/2026-23754/radiant-industries-inc-special-nuclear-materials-license-application-for-a-fuel-packing-facility\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23754.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23754.txt\",\"publication_date\":\"2026-11-23\",\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slu"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 2216,
+   "body": "{\"description\":\"Documents matching '\\\"loan guarantee\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission, Energy Department, Environmental Protection Agency, Nuclear Regulatory Commission, and Executive Office of the President\",\"count\":1,\"total_pages\":1,\"results\":[{\"document_number\":\"2026-19603\",\"title\":\"Constellation Energy Generation, LLC; Christopher M. Crane Clean Energy Center; Environmental Assessment and Finding of No Significant Impact\",\"type\":\"Notice\",\"abstract\":\"The U.S. Nuclear Regulatory Commission (NRC), as the lead agency, and the U.S. Department of Energy (DOE) Office of Energy Dominance Financing (EDF), as a cooperating agency, are issuing an environmental assessment (EA) and finding of no significant impact (FONSI) evaluating the reasonably foreseeable environmental effects from proposed Federal actions related to reauthorizing power operations at the Christopher M. Crane Clean Energy Center (CCEC). Specifically, the NRC is considering issuance of an exemption and three license amendments, which were requested by Constellation Energy Generation, LLC (CEG) to support the potential reauthorization of power operations at the CCEC. The DOE EDF's proposed action is a decision on providing Federal financial assistance (a loan guarantee) for refueling and resumption of power operations at the CCEC.\",\"html_url\":\"https://www.federalregister.gov/documents/2026/09/25/2026-19603/constellation-energy-generation-llc-christopher-m-crane-clean-energy-center-environmental-assessment\",\"pdf_url\":\"https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19603.pdf\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/09/25/2026-19603.txt\",\"publication_date\":\"2026-09-25\",\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/api/v1/documents.json",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 31493,
+   "body": "{\"description\":\"Documents matching '\\\"Combined Notice of Filings\\\"', published on or after 06/01/2026, and from Federal Energy Regulatory Commission\",\"count\":258,\"total_pages\":3,\"next_page_url\":\"https://www.federalregister.gov/api/v1/documents?conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Bpublication_date%5D%5Bgte%5D=2026-06-01&conditions%5Bterm%5D=%22Combined+Notice+of+Filings%22&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=html_url&fields%5B%5D=raw_text_url&fields%5B%5D=publication_date&format=json&order=newest&page=2&per_page=100\",\"results\":[{\"document_number\":\"2026-24362\",\"title\":\"Combined Notice of Filings #1\",\"html_url\":\"https://www.federalregister.gov/documents/2026/12/01/2026-24362/combined-notice-of-filings-1\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/12/01/2026-24362.txt\",\"publication_date\":\"2026-12-01\"},{\"document_number\":\"2026-24361\",\"title\":\"Combined Notice of Filings\",\"html_url\":\"https://www.federalregister.gov/documents/2026/12/01/2026-24361/combined-notice-of-filings\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/12/01/2026-24361.txt\",\"publication_date\":\"2026-12-01\"},{\"document_number\":\"2026-24229\",\"title\":\"Combined Notice of Filings #1\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/30/2026-24229/combined-notice-of-filings-1\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24229.txt\",\"publication_date\":\"2026-11-30\"},{\"document_number\":\"2026-24225\",\"title\":\"Combined Notice of Filings\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/30/2026-24225/combined-notice-of-filings\",\"raw_text_url\":\"https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24225.txt\",\"publication_date\":\"2026-11-30\"},{\"document_number\":\"2026-24083\",\"title\":\"Combined Notice of Filings #1\",\"html_url\":\"https://www.federalregister.gov/documents/2026/11/27/2026-24083/combined-notice-"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/01/2026-24362.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 7136,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 229 (Tuesday, December 1, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 229 (Tuesday, December 1, 2026)]\n[Notices]\n[Pages 77461-77462]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-24362]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER11-2552-000.\n    Applicants: Massachusetts Electric Company.\n    Description: Supplement to 07/31/2026, Notice of Change in Status \nof Massachusetts Electric Company.\n    Filed Date: 11/23/26.\n    Accession Number: 20261123-5308.\n    Comment Date: 5 p.m. ET 12/14/26.\n\n    Docket Numbers: ER27-23-001.\n    Applicants: Golden Spread Electric Cooperative, Inc.\n    Description: Tariff Amendment: Supplemental Filing WPC Amendments \nEx A and Ex B to be effective 12/1/2026.\n    Filed Date: 11/25/26.\n    Accession Number: 20261125-5045.\n    Comment Date: 5 p.m. ET 12/16/26.\n\n    Docket Numbers: ER27-631-000.\n    Applicants: PacifiCorp.\n    Description: Sec.  205(d) Rate Filing: GEM Sub LLC Construction \nFunding Agt to be effective 12/31/9998.\n    Filed Date: 11/24/26.\n    Accession Number: 20261124-5232.\n    Comment Date: 5 p.m. ET 12/15/26.\n\n    Docket Numbers: ER27-632-000.\n    Applicants: Aron Energy Prepay 85 LLC.\n    Description: Initial Rate Filing: Baseline New to be effective 11/\n25/2026.\n    Filed Date: 11/24/26.\n    Accession Number: 20261124-5246.\n    Comment Date: 5 p.m. ET 12/15/26.\n\n    Docket Numbers: ER27-633-000.\n    Applicants: Midcontinent Independent System Operator, Inc., Otter \nTail Power Company.\n    Description: Sec.  205(d) Rate Filing: Otter Tail Power Company \nsubmits tariff filing per 35.13(a)(2)(iii: 2026-11-24_SA 4796 OTP-GRE \nT-"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/01/2026-24361.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 2981,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 229 (Tuesday, December 1, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 229 (Tuesday, December 1, 2026)]\n[Notices]\n[Page 77461]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-24361]\n\n\n\n[[Page 77461]]\n\n=======================================================================\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-191-000.\n    Applicants: Cameron Interstate Pipeline, LLC.\n    Description: Sec.  4(d) Rate Filing: Cameron Interstate Pipeline \nFuel Retainage Percentage to be effective 1/1/2027.\n    Filed Date: 11/24/26.\n    Accession Number: 20261124-5195.\n    Comment Date: 5 p.m. ET 12/7/26.\n\n    Docket Numbers: RP27-192-000.\n    Applicants: East Tennessee Natural Gas, LLC.\n    Description: Sec.  4(d) Rate Filing: PAL Negotiated Rate Filing--\nNextEra 410798 to be effective 11/25/2026.\n    Filed Date: 11/24/26.\n    Accession Number: 20261124-5219.\n    Comment Date: 5 p.m. ET 12/7/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of the Commission's Regulations (18 CFR 385.211, \n385.214, or 385.206) on or before 5:00 p.m. Eastern time on the \nspecified comment date. Protests may be considered, but intervention is \nnecessary to become a party to the proceeding.\n    The filings are accessible in the Commission's eLibrary system \n(<a href=\"https://elibrary.ferc.gov/idmws/search/fercgensearch.asp\">https://elibrary.ferc.gov/idmws/search/fercgensearch.asp</a>) by querying \nthe docket number.\n    eFiling is encoura"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24229.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 6868,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 228 (Monday, November 30, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 228 (Monday, November 30, 2026)]\n[Notices]\n[Pages 77144-77145]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-24229]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-47-000.\n    Applicants: East River ESS, LLC.\n    Description: East River ESS, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/23/26.\n    Accession Number: 20261123-5270.\n    Comment Date: 5 p.m. ET 12/14/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER26-3552-001.\n    Applicants: Midcontinent Independent System Operator, Inc.\n    Description: Tariff Amendment: 2026-11-23_Deficiency Resp. Zero \nInjection Generator Interconnection Agreement to be effective 10/18/\n2026.\n    Filed Date: 11/23/26.\n    Accession Number: 20261123-5262.\n    Comment Date: 5 p.m. ET 12/14/26.\n\n    Docket Numbers: ER26-3798-002.\n    Applicants: PJM Interconnection, L.L.C.\n    Description: Tariff Amendment: Supplemental Filing to ER26-3798-001 \nto be effective 6/27/2026.\n    Filed Date: 11/24/26.\n    Accession Number: 20261124-5172.\n    Comment Date: 5 p.m. ET 12/15/26.\n\n    Docket Numbers: ER26-3878-001.\n    Applicants: Midcontinent Independent System Operator, Inc., \nNorthern States Power Company, a Minnesota corporation.\n    Description: Tariff Amendment: Northern States Power Company, a \nMinnesota corporation submits tariff filing per 35.17(b): 2026-11-24_SA \n2473 NSP-GRE Sub 1st Rev T-T (Brownton) to be effective 9/29/2026.\n    Filed Date: 11/24/"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24225.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 4924,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 228 (Monday, November 30, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 228 (Monday, November 30, 2026)]\n[Notices]\n[Pages 77145-77146]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-24225]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-19-000.\n    Applicants: NorthWestern Energy Public Service Corporation.\n    Description: 284.123 Rate Filing: Revised Statement of Operating \nConditions to be effective 11/1/2026.\n    Filed Date: 11/23/26.\n    Accession Number: 20261123-5140.\n    Comment Date: 5 p.m. ET 12/14/26.\n\n    Docket Numbers: RP27-185-000.\n    Applicants: TTC Connector, LLC.\n    Description: Compliance filing: Compliance Filing Submitting \nBaseline Tariff to be effective 11/23/2026.\n    Filed Date: 11/23/26.\n    Accession Number: 20261123-5260.\n    Comment Date: 5 p.m. ET 12/7/26.\n\n    Docket Numbers: RP27-186-000.\n    Applicants: El Paso Natural Gas Company, L.L.C.\n    Description: 4(d) Rate Filing: Negotiated Rate Agreement Update \n(SoCal Jan 2026) to be effective 1/1/2027.\n    Filed Date: 11/23/26.\n    Accession Number: 20261123-5269.\n    Comment Date: 5 p.m. ET 12/7/26.\n\n    Docket Numbers: RP27-187-000.\n    Applicants: El Paso Natural Gas Company, L.L.C.\n    Description: 4(d) Rate Filing: Non-Conforming Negotiated Rate \nAgreement (EPE) to be effective 1/1/2027.\n    Filed Date: 11/24/26.\n    Accession Number: 20261124-5078.\n    Comment Date: 5 p.m. ET 12/7/26.\n\n    Docket Numbers: RP27-188-000.\n    Applicants: El Paso Natural Gas Company, L.L.C.\n    Description: 4(d) Rate Filing: Negotiated Rate Agreements Upd"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-24083.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 10431,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 227 (Friday, November 27, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 227 (Friday, November 27, 2026)]\n[Notices]\n[Pages 76764-76765]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-24083]\n\n\n\n[[Page 76764]]\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-45-000.\n    Applicants: Mahi Solar, LLC.\n    Description: Mahi Solar, LLC submits Notice of Self-Certification \nof Exempt Wholesale Generator Status.\n    Filed Date: 11/20/26.\n    Accession Number: 20261120-5217.\n    Comment Date: 5 p.m. ET 12/11/26.\n\n    Docket Numbers: EG27-46-000.\n    Applicants: Silo Lunenburg BESS LLC.\n    Description: Silo Lunenburg BESS LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/20/26.\n    Accession Number: 20261120-5253.\n    Comment Date: 5 p.m. ET 12/11/26.\n\n    Take notice that the Commission received the following Complaints \nand Compliance filings in EL Dockets:\n\n    Docket Numbers: EL27-18-000.\n    Applicants: Hermes Buyer LLC.\n    Description: Petition for Declaratory Order of Hermes Buyer LLC.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5328.\n    Comment Date: 5 p.m. ET 12/21/26.\n\n    Docket Numbers: EL27-19-000.\n    Applicants: Longview Infrastructure Southwest, LLC.\n    Description: Petition for Declaratory Order of Longview \nInfrastructure Southwest, LLC.\n    Filed Date: 11/20/26.\n    Accession Number: 20261120-5391.\n    Comment Date: 5 p.m. ET 12/21/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-2126-011.\n    Applicants: Idaho Power Company.\n    Des"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-24081.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 5581,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 227 (Friday, November 27, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 227 (Friday, November 27, 2026)]\n[Notices]\n[Page 76761]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-24081]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-177-000.\n    Applicants: Chandeleur Pipe Line, LLC.\n    Description: Compliance filing: Chandeleur Annual FLLA Filing to be \neffective 1/1/2027.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5131.\n    Comment Date: 5 p.m. ET 12/1/26.\n\n    Docket Numbers: RP27-178-000.\n    Applicants: Transcontinental Gas Pipe Line Company, LLC.\n    Description: 4(d) Rate Filing: Rate Schedule S-2 Tracker Filing Eff \n12/1/2026 to be effective 12/1/2026.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5144.\n    Comment Date: 5 p.m. ET 12/1/26.\n\n    Docket Numbers: RP27-179-000.\n    Applicants: Rayburn Energy Station LLC, Rayburn Country Electric \nCooperative, Inc.\n    Description: Joint Petition for Limited Waiver of Capacity Release \nRegulations, et al., Request for Expedited Action and Request for \nShortened Comment Period of Rayburn Country Electric Cooperative Inc, \net al.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5260.\n    Comment Date: 5 p.m. ET 12/1/26.\n\n    Docket Numbers: RP27-180-000.\n    Applicants: Millennium Pipeline Company, LLC.\n    Description: Compliance filing: Penalty Revenue Crediting Report \n2026 to be effective N/A.\n    Filed Date: 11/20/26.\n    Accession Number: 20261120-5114.\n    Comment Date: 5 p.m. ET 12/2/26.\n\n    Docket Numbers: RP27-181-000.\n    Appli"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23964.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 11611,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 226 (Wednesday, November 25, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 226 (Wednesday, November 25, 2026)]\n[Notices]\n[Pages 76247-76248]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23964]\n\n\n\n[[Page 76247]]\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nCorporate filings:\n\n    Docket Numbers: EC27-18-000.\n    Applicants: RPCA STORAGE 1, LLC.\n    Description: Application for Authorization Under Section 203 of the \nFederal Power Act of RPCA Storage 1, LLC.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5275.\n    Comment Date: 5 p.m. ET 12/9/26.\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-43-000/\n    Applicants: Nexus Hubbard Power, LLC/\n    Description: Nexus Hubbard Power, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5217.\n    Comment Date: 5 p.m. ET 12/10/26.\n\n    Docket Numbers: EG27-44-000.\n    Applicants: Nexus Hubbard Power DFCo A-1 LLC.\n    Description: Nexus Hubbard Power DFCo A-1 LLC submits Notice of \nSelf-Certification of Exempt Wholesale Generator Status.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5230.\n    Comment Date: 5 p.m. ET 12/10/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER26-2693-002.\n    Applicants: Entergy Louisiana, LLC, Entergy Mississippi, LLC, \nEntergy New Orleans, LLC, Entergy Texas, Inc., Entergy Services, LLC, \nEntergy Arkansas, LLC.\n    Description: Compliance filing: Entergy Arkansas, LLC submits \ntariff filing per 35: MSS-4R N"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/24/2026-23885.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 8746,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 225 (Tuesday, November 24, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 225 (Tuesday, November 24, 2026)]\n[Notices]\n[Pages 75845-75847]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23885]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-42-000.\n    Applicants: Drennan Energy Storage LLC.\n\n[[Page 75846]]\n\n    Description: Drennan Energy Storage LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5112.\n    Comment Date: 5 p.m. ET 12/10/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER26-3591-001.\n    Applicants: Southwest Power Pool, Inc.\n    Description: Tariff Amendment: Deficiency Response--Modify the \nCHILL Policy to Accommodate Planned Outages to be effective 12/31/9998.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5176.\n    Comment Date: 5 p.m. ET 12/10/26.\n\n    Docket Numbers: ER27-558-000.\n    Applicants: Duke Energy Carolinas, LLC.\n    Description: 205(d) Rate Filing: DEC-PJM--JOA Certificate of \nConcurrence to be effective 1/1/2027.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5237.\n    Comment Date: 5 p.m. ET 12/9/26.\n\n    Docket Numbers: ER27-559-000.\n    Applicants: Southwest Power Pool, Inc.\n    Description: 205(d) Rate Filing: Enhance Transmission Service for \nHILLs and Non-Transmission Facilities to be effective 2/16/2027.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5252.\n    Comment Date: 5 p.m. ET 12/9/26.\n\n    Docket Numbers: ER27-560-000.\n    Applicants: AEP Ohio Tra"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/24/2026-23883.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 2939,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 225 (Tuesday, November 24, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 225 (Tuesday, November 24, 2026)]\n[Notices]\n[Page 75848]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23883]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-175-000.\n    Applicants: Louisville Gas and Electric Company, Kentucky Utilities \nCompany.\n    Description: Joint Petition for Temporary Waiver of Capacity \nRelease Regulations, et al. of Kentucky Utilities Company, et al.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5227.\n    Comment Date: 5 p.m. ET 11/30/26.\n\n    Docket Numbers: RP27-176-000.\n    Applicants: El Paso Natural Gas Company, L.L.C.\n    Description: 4(d) Rate Filing: Article 11.2(a) Inflation Adjustment \nFiling 2027 to be effective 1/1/2027.\n    Filed Date: 11/19/26.\n    Accession Number: 20261119-5056.\n    Comment Date: 5 p.m. ET 12/1/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of the Commission's Regulations (18 CFR 385.211, \n385.214, or 385.206) on or before 5:00 p.m. Eastern time on the \nspecified comment date. Protests may be considered, but intervention is \nnecessary to become a party to the proceeding.\n    The filings are accessible in the Commission's eLibrary system \n(<a href=\"https://elibrary.ferc.gov/idmws/search/fercgensearch.asp\">https://elibrary.ferc.gov/idmws/search/fercgensearch.asp</a>) by querying \nthe docket number.\n    eFiling is encouraged. More detailed information relating to "
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23767.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3485,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 224 (Monday, November 23, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 224 (Monday, November 23, 2026)]\n[Notices]\n[Page 75506]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23767]\n\n\n=======================================================================\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #2\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-135-000.\n    Applicants: Great Basin Gas Transmission Company.\n    Description: Compliance filing: 2024 Expansion Rate Compliance to \nbe effective 10/1/2026.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5400.\n    Comment Date: 5 p.m. ET 11/25/26.\n\n    Docket Numbers: RP27-170-000.\n    Applicants: Discovery Gas Transmission LLC.\n    Description: 4(d) Rate Filing: 2027 Annual HMRE Surcharge Filing to \nbe effective 1/1/2027.\n    Filed Date: 11/13/26.\n    Accession Number: 20261113-5241.\n    Comment Date: 5 p.m. ET 11/25/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of the Commission's Regulations (18 CFR 385.211, \n385.214, or 385.206) on or before 5:00 p.m. Eastern Time on the \nspecified comment date. Protests may be considered, but intervention is \nnecessary to become a party to the proceeding.\n\nFilings in Existing Proceedings\n\n    Docket Numbers: RP26-1234-001.\n    Applicants: National Grid LNG, LLC.\n    Description: Compliance filing: 2026-11-18 Amendment to Order 587-\nAB Tariff Compliance Filing to be effective 1/1/2027.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5149.\n    Comme"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23766.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3115,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 224 (Monday, November 23, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 224 (Monday, November 23, 2026)]\n[Notices]\n[Page 75508]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23766]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-172-000.\n    Applicants: ARC Resources U.S. Corp., Shell Energy North America \n(U.S.), L.P.\n    Description: Joint Petition for Limited Waiver of Capacity Release \nRegulations, et al., Request for Expedited Action and Request for \nShortened Comment Period of ARC Resources U.S. Corp., et al.\n    Filed Date: 11/16/26.\n    Accession Number: 20261116-5361.\n    Comment Date:5 p.m. ET 11/30/26.\n\n    Docket Numbers: RP27-174-000.\n    Applicants: Duke Energy Progress, LLC, Duke Energy Carolinas, LLC.\n    Description: Joint Petition for Limited Waiver of Capacity Release \nRegulations, et al., Request for Expedited Action and Request for \nShortened Comment Period of Duke Energy Carolinas, LLC, et al.\n    Filed Date: 11/17/26.\n    Accession Number: 20261117-5166.\n    Comment Date:5 p.m. ET 11/30/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of the Commission's Regulations (18 CFR 385.211, \n385.214, or 385.206) on or before 5:00 p.m. Eastern Time on the \nspecified comment date. Protests may be considered, but intervention is \nnecessary to become a party to the proceeding.\n    The filings are accessible in the Commission's eLibrary system \n(<a href=\"https://elibrary.ferc.gov/idmws/search/fe"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23765.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 12464,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 224 (Monday, November 23, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 224 (Monday, November 23, 2026)]\n[Notices]\n[Pages 75506-75508]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23765]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-39-000\n    Applicants: Circle City Energy Storage LLC\n    Description: Circle City Energy Storage LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/16/26\n    Accession Number: 20261116-5360\n    Comment Date: 5 p.m. ET 12/7/26.\n\n    Docket Numbers: EG27-40-000.\n    Applicants: Felix 1, LLC.\n    Description: Felix 1, LLC submits Notice of Self-Certification of \nExempt Wholesale Generator Status.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5126.\n    Comment Date: 5 p.m. ET 12/9/26.\n\n    Docket Numbers: EG27-41-000.\n    Applicants: Travertine Solar LLC.\n    Description: Travertine Solar LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5129.\n    Comment Date: 5 p.m. ET 12/9/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER25-1708-001.\n    Applicants: Duke Energy Progress, LLC, Duke Energy Florida, LLC, \nDuke Energy Carolinas, LLC.\n    Description: Compliance filing: Duke Energy Carolinas, LLC submits \ntariff\n\n[[Page 75507]]\n\nfiling per 35: Compliance Filing--Schedule 2 (Bayboro Unit 3) to be \neffective 6/1/2025.\n    Filed Date: 11/18/26.\n    Accession Number: 20261118-5185.\n    Comment Date: 5 p.m. ET 12/9/26.\n\n    Docket Numbers: "
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/20/2026-23675.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3631,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 223 (Friday, November 20, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 223 (Friday, November 20, 2026)]\n[Notices]\n[Page 75320]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23675]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-18-000.\n    Applicants: Northwest Natural Gas Company.\n    Description: Sec.  284.123(g) Rate Filing: Petition for Approval of \nRates to be effective 12/1/2026.\n    Filed Date: 11/16/26.\n    Accession Number: 20261116-5271.\n    Comment Date: 5 p.m. ET 12/7/26.\n    Sec.  284.123(g) Protest: 5 p.m. ET 1/15/27.\n\n    Docket Numbers: RP27-171-000.\n    Applicants: Columbia Gas Transmission, LLC.\n    Description: Sec.  4(d) Rate Filing: TCO--OPT30 & OPT60 Neg Rate \nAgmts Eff. 12.1.2026 to be effective 12/1/2026.\n    Filed Date: 11/16/26.\n    Accession Number: 20261116-5252.\n    Comment Date: 5 p.m. ET 11/30/26.\n\n    Docket Numbers: RP27-172-000.\n    Applicants: ARC Resources U.S. Corp., Shell Energy North America \n(U.S.), L.P.\n    Description: Joint Petition for Limited Waiver of Capacity Release \nRegulations, et al., Request for Expedited Action and Request for \nShortened Comment Period of ARC Resources U.S. Corp., et al.\n    Filed Date: 11/16/26.\n    Accession Number: 20261116-5361.\n    Comment Date: 5 p.m. ET 11/30/26.\n\n    Docket Numbers: RP27-173-000.\n    Applicants: Sierrita Gas Pipeline LLC.\n    Description: Compliance filing: Sierrita Operational Purchase and \nSales Report 2026 to be effective N/A.\n    Filed Date: 11/17/26.\n    Accession Number: 20261117-5087.\n    Comment Date: 5 p.m. ET 11/30/"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/20/2026-23672.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 11915,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 223 (Friday, November 20, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 223 (Friday, November 20, 2026)]\n[Notices]\n[Pages 75320-75322]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23672]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nCorporate filings:\n\n    Docket Numbers: EC27-15-000.\n    Applicants: Nordic Energy Services, LLC.\n    Description: Application for Authorization Under Section 203 of the \nFederal Power Act of Nordic Energy Services, LLC.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5375.\n    Comment Date: 5 p.m. ET 12/3/26.\n\n    Docket Numbers: EC27-16-000.\n    Applicants: Colleen VA BESS 1 LLC, Groton BESS 1 LLC, Holyoke MA \nBESS 1 LLC, Appomattox VA BESS 1 LLC, Wakefield BESS 1 LLC, Danville VA \nBESS 2 LLC, Ipswich BESS 1 LLC, Groton BESS 2 LLC, Doc Brown LLC, \nMeadow Creek VA BESS 1 LLC, Piney River VA BESS 1 LLC, Northfield BESS \n1 LLC, Essex VT BESS 1 LLC, Braintree MA BESS 1 LLC, Paxton BESS 1 LLC, \nHolden BESS 1 LLC, Salem VA BESS 1 LLC.\n    Description: Joint Application for Authorization Under Section 203 \nof the Federal Power Act of Braintree MA BESS 1 LLC, et al.\n    Filed Date: 11/13/26.\n    Accession Number: 20261113-5248.\n    Comment Date: 5 p.m. ET 12/4/26.\n\n    Docket Numbers: EC27-17-000.\n    Applicants: Northern States Power Company, Eastern White Pine, LLC, \nUpper Peninsula Power Company.\n    Description: Joint Application for Authorization Under Section 203 \nof the Federal Power Act of Northern States Power Company, et al.\n    Filed Date: 11/16/26.\n    Accession Number: 20261116-5365.\n    Comment Date: 5 p.m. ET 12/7/26.\n\n    Take notice that the Commission received the f"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23608.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3543,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 222 (Thursday, November 19, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 222 (Thursday, November 19, 2026)]\n[Notices]\n[Pages 74549-74550]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23608]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-17-000.\n    Applicants: Eagle Ford Midstream LLC.\n    Description: Sec.  284.123 Rate Filing: Petition for Approval of \nRates for Transportation Service Under NGPA Section 311 to be effective \n11/12/2026.\n    Filed Date: 11/13/26.\n    Accession Number: 20261113-5150.\n    Comment Date: 5 p.m. ET 12/4/26.\n\n    Docket Numbers: RP27-169-000.\n    Applicants: Northern Natural Gas Company.\n    Description: Northern Natural Gas Company submits report of the \npenalty and daily delivery variance charge (DDVC) revenues that have \nbeen credited to shippers.\n    Filed Date: 11/13/26.\n    Accession Number: 20261113-5168.\n    Comment Date: 5 p.m. ET 11/25/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of the Commission's Regulations (18 CFR 385.211, \n385.214, or 385.206) on or before 5:00 p.m. Eastern time on the \nspecified comment date. Protests may be considered, but intervention is \nnecessary to become a party to the proceeding.\n\nFilings in Existing Proceedings\n\n    Docket Numbers: RP26-797-000.\n    Applicants: National Fuel Gas Supply Corporation.\n    Description: Report Filing: Update of Test Period Data (Updated \nStatements) to be effective N/A.\n    Filed Date: 11/16/26.\n    A"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23607.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 15572,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 222 (Thursday, November 19, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 222 (Thursday, November 19, 2026)]\n[Notices]\n[Pages 74550-74552]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23607]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-34-000.\n    Applicants: Welcome Solar II LLC.\n    Description: Welcome Solar II LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5347.\n    Comment Date: 5 p.m. ET 12/3/26.\n\n    Docket Numbers: EG27-35-000.\n    Applicants: Welcome Solar III LLC.\n    Description: Welcome Solar III LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5348.\n    Comment Date: 5 p.m. ET 12/3/26.\n\n    Docket Numbers: EG27-36-000.\n    Applicants: Winchester Solar I, LLC.\n    Description: Winchester Solar I, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5351.\n    Comment Date: 5 p.m. ET 12/3/26.\n\n    Docket Numbers: EG27-37-000.\n    Applicants: Winchester Solar II, LLC.\n    Description: Winchester Solar II, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5352.\n    Comment Date: 5 p.m. ET 12/3/26.\n\n    Docket Numbers: EG27-38-000.\n    Applicants: Hanson Solar, LLC.\n    Description: Hanson Solar, LLC submits Notice of Self-Certification \nof Exempt Wholesale Generator Status.\n    Filed Date: 11/13/26.\n    Accessio"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/18/2026-23440.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 4425,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 221 (Wednesday, November 18, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 221 (Wednesday, November 18, 2026)]\n[Notices]\n[Pages 74162-74163]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23440]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-14-000.\n    Applicants: Black Hills Energy Arkansas, Inc.\n    Description: Sec.  284.123 Rate Filing: BHEA Revised Baseline SOC \nFiling to be effective 10/12/2026.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5164.\n    Comment Date: 5 p.m. ET 12/3/26.\n\n    Docket Numbers: PR27-15-000.\n    Applicants: Hope Gas, Inc.\n    Description: Sec.  284.123(g) Rate Filing: Hope Gas, Inc. submits \ntariff filing per 284.123(b),(e)+: HGI--November 1 2026 Rate Change to \nbe effective 11/1/2026.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5165.\n    Comment Date: 5 p.m. ET 12/3/26.\n    Sec.  284.123(g) Protest: 5 p.m. ET 1/11/27.\n\n    Docket Numbers: PR27-16-000.\n    Applicants: Columbia Gas of Virginia Inc.\n    Description: Sec.  284.123 Rate Filing: Revisions to SOC per VA SCC \n10-2026 Order to be effective 10/12/2026.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5199.\n    Comment Date: 5 p.m. ET 12/3/26.\n\n    Docket Numbers: RP27-165-000.\n    Applicants: UGI Mt. Bethel Pipeline, LLC.\n    Description: Annual Report of Operational Purchases and Sales of \nUGI Mt. Bethel Pipeline, LLC.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5353.\n    Comment Date: 5 p.m. ET 11/24/26.\n\n    Docket Numbers: RP27-166-000.\n    Applicants: UGI Sunbury, LLC.\n    Descript"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/18/2026-23439.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 8831,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 221 (Wednesday, November 18, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 221 (Wednesday, November 18, 2026)]\n[Notices]\n[Pages 74155-74157]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23439]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER25-1720-008; ER26-2788-002; ER10-1838-019; ER17-\n1609-010; ER19-2231-017; ER19-2232-017; ER18-552-015; ER18-1183-017; \nER18-1184-017; ER24-762-011; ER26-2960-002; ER11-3731-011; ER10-1967-\n020; ER10-1968-019; ER22-2188-011; ER18-1150-017; ER17-2558-006; ER22-\n1402-015; ER22-1404-015; ER22-2713-013; ER10-1990-020; ER20-2667-005; \nER18-1821-019; ER10-1993-019.\n\n[[Page 74156]]\n\n    Applicants: Waymart Wind Farm, L.P., Walleye Power, LLC, South \nField Energy LLC, Somerset Windpower, LLC, Parkway Generation Sewaren \nUrban Renewal Entity LLC, Parkway Generation Operating LLC, Parkway \nGeneration Keys Energy Center LLC, NTE Ohio, LLC, Trishe Wind Ohio, \nLLC, Northwest Ohio IA, LLC, Mill Run Windpower, LLC, Meyersdale \nWindpower LLC, LWP Lessee, LLC, Lighthouse Prospect Power, LLC, Elevate \nRenewables F7, LLC, Delta Solar Power II, LLC, Delta Solar Power I, \nLLC, Clean Energy Future-Lordstown, LLC, Chief Keystone Power II, LLC, \nChief Conemaugh Power II, LLC, Carroll County Energy LLC, Backbone \nMountain Windpower, LLC, Alpha Generation Brandywine, LLC, Alpha \nGeneration, LLC.\n    Description: Notice of Non-Material Change in Status of Alpha \nGeneration, LLC, et al.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5427.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: ER27-463-000.\n    Applicants: PJM Interconnection, L.L.C.\n    Descri"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/18/2026-23436.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 10541,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 221 (Wednesday, November 18, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 221 (Wednesday, November 18, 2026)]\n[Notices]\n[Pages 74161-74162]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23436]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #2\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER18-1534-020; ER24-26-008; ER22-2706-011; ER25-\n2292-003; ER25-3122-003; ER10-1852-129; ER24-1816-007; ER22-1454-006; \nER18-1535-019; ER11-4462-123; ER16-1509-012; ER17-838-096; ER10-1951-\n100; ER20-2012-015; ER25-3123-003.\n    Applicants: Trelina Solar Energy Center, LLC, Orbit Bloom Energy, \nLLC, NextEra Energy Services Massachusetts, LLC, NextEra Energy \nMarketing, LLC, New Wave Energy Corp, NEp.m. II, LLC, Montauk Energy \nStorage Center, LLC, LI Solar Generation, LLC, High River Energy \nCenter, LLC, Florida Power & Light Company, Garnet Energy Center, LLC, \nExcelsior Energy Center, LLC, Eight Point Wind, LLC, East Point Energy \nCenter, LLC, East Hampton Energy Storage Center, LLC.\n    Description: Notice of Change in Status of East Hampton Energy \nStorage Center, LLC, et al.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5429.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: ER25-151-003.\n    Applicants: Duff Solar Park LLC.\n    Description: Notice of Non-Material Change in Status of Duff Solar \nPark LLC.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5426.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: ER25-561-003; ER21-2445-007; ER16-2226-008; ER23-\n2716-005; ER25-562-003; ER15-1019-017; ER22-2703-013.\n    Applicants: Pattern Energy Management Services LLC, Fowler Ridge IV \nWind Farm LLC, Winfield S"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/17/2026-23362.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3054,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 220 (Tuesday, November 17, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 220 (Tuesday, November 17, 2026)]\n[Notices]\n[Pages 73752-73753]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23362]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings in Existing Proceedings\n\n    Docket Numbers: RP22-824-003.\n    Applicants: Young Gas Storage Company, Ltd.\n    Description: Compliance filing: Second Petition to Amend Docket No. \nRP22-824 Stipulation and Agreement to be effective N/A.\n    Filed Date: 11/12/26.\n    Accession Number: 20261112-5112.\n    Comment Date: 5 p.m. ET 11/24/26.\n\n    Docket Numbers: RP26-1215-001.\n    Applicants: Ruby Pipeline, L.L.C.\n\n[[Page 73753]]\n\n    Description: Compliance filing: RP 2026-11-10 RP26-1215 NAESB 4.0 \nModifications Amendment to be effective 1/1/2027.\n    Filed Date: 11/10/26.\n    Accession Number: 20261110-5191.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: RP27-134-001.\n    Applicants: Double E Pipeline, LLC.\n    Description: Tariff Amendment: Amendment to Pending Negotiated Rate \nAgreement Filing (RP27-134-) to be effective 11/1/2026.\n    Filed Date: 11/10/26.\n    Accession Number: 20261110-5174.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Any person desiring to protest in any the above proceedings must \nfile in accordance with Rule 211 of the Commission's Regulations (18 \nCFR 385.211) on or before 5:00 p.m. Eastern Time on the specified \ncomment date.\n    The filings are accessible in the Commission's eLibrary system \n(<a href=\"https://elibrary.ferc.gov/idmws/search/fercgensearch.asp\">https://elibrary.ferc.gov/idmws/search/fercg"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/17/2026-23360.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 8146,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 220 (Tuesday, November 17, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 220 (Tuesday, November 17, 2026)]\n[Notices]\n[Pages 73751-73752]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23360]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Complaints \nand Compliance filings in EL Dockets:\n\n    Docket Numbers: EL27-14-000.\n    Applicants: Northeast Missouri Electric Power Cooperative v. ITC \nMidwest LLC.\n    Description: Complaint of Northeast Missouri Electric Power \nCooperative v. ITC Midwest LLC.\n    Filed Date: 11/10/26.\n    Accession Number: 20261110-5163.\n    Comment Date: 5 p.m. ET 12/10/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-2129-019; ER10-2134-017; ER10-2136-025; ER15-\n103-018; ER22-2144-009; ER18-140-020; ER10-2135-019.\n    Applicants: Spindle Hill Energy LLC, Lackawanna Energy Center LLC, \nInvenergy Nelson Expansion LLC, Invenergy Nelson LLC, Invenergy Cannon \nFalls LLC, Hardee Power Partners Limited, Grays Harbor Energy LLC.\n    Description: Notice of Change in Status of Grays Harbor Energy LLC, \net al.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5421.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: ER10-2374-023; ER17-2059-014.\n    Applicants: Puget Sound Energy, Inc.\n    Description: Third Supplement to 06/30/2025, Updated Triennial \nMarket\n\n[[Page 73752]]\n\nPower Analysis for Northwest Region of Puget Sound Energy, Inc.\n    Filed Date: 11/5/26.\n    Accession Number: 20261105-5226.\n    Comment Date: 5 p.m. ET 11/27/26.\n\n    Docket Numbers: ER10-2405-020; ER10-2414-026; ER19-1044-009.\n    Applicants: Telocaset Wind Power P"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/16/2026-23284.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3822,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 219 (Monday, November 16, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 219 (Monday, November 16, 2026)]\n[Notices]\n[Pages 73578-73579]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23284]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-162-000.\n    Applicants: Iroquois Gas Transmission System, L.P.\n    Description: Sec.  4(d) Rate Filing: 11.10.26 Negotiated Rates--\nCastleton Commodities Merchant Trading H-4010-89 to be effective 11/12/\n2026.\n    Filed Date: 11/10/26.\n    Accession Number: 20261110-5024.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: RP27-163-000.\n    Applicants: Iroquois Gas Transmission System, L.P.\n    Description: Sec.  4(d) Rate Filing: 11.10.26 Negotiated Rates--\nFreepoint Commodities LLC H-7250-89 to be effective 11/12/2026.\n    Filed Date: 11/10/26.\n    Accession Number: 20261110-5025.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: RP27-164-000.\n    Applicants: Equitrans, L.P.\n    Description: Sec.  4(d) Rate Filing: Negotiated Rate Capacity \nRelease Agreement--11/10/2026 to be effective 11/8/2026.\n    Filed Date: 11/10/26.\n    Accession Number: 20261110-5059.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of the Commission's Regulations (18 CFR 385.211, \n385.214, or 385.206) on or before 5:00 p.m. Eastern Time on the \nspecified comment date. Protests may be considered, but intervention is \nnecessary to become a party to "
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/16/2026-23283.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 6238,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 219 (Monday, November 16, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 219 (Monday, November 16, 2026)]\n[Notices]\n[Pages 73575-73576]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23283]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #2\n\n    Take notice that the Commission received the following Accounting \nRequest filings:\n\n    Docket Numbers: AC26-98-000.\n    Applicants: Duke Energy Indiana, LLC.\n    Description: Duke Energy Indiana, LLC submits supplement to final \naccounting entries filed 08/27/2026 re a jurisdictional transfer \ntransaction consummated on 03/04/2026 between Duke Energy Indiana, LLC \nand In Solar I, LLC.\n    Filed Date: 11/4/26.\n    Accession Number: 20261104-5246.\n    Comment Date: 5 p.m. ET 11/25/26.\n\n    Take notice that the Commission received the following Complaints \nand Compliance filings in EL Dockets:\n\n    Docket Numbers: EL27-13-000.\n    Applicants: Sweetwater Energy Storage, LLC v. Public Service \nCompany of New Mexico.\n    Description: Complaint of Sweetwater Energy Storage, LLC v. Public \nService Company of New Mexico.\n    Filed Date: 11/5/26.\n    Accession Number: 20261105-5225.\n    Comment Date: 5 p.m. ET 11/25/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER23-113-007; ER25-3039-004; ER25-3360-003; ER26-\n1074-001; ER24-773-006; ER19-115-008; ER24-2220-007; ER25-2682-004; \nER26-40-004; ER23-2899-006; ER24-619-007; ER25-1446-005.\n    Applicants: MS Solar 7, LLC, MS Solar 5, LLC, MS Solar 6, LLC, IN \nSolar 1, LLC, FL Solar 8, LLC, FL Solar 7, LLC, FL Solar 5, LLC, \nEscalante Solar, LLC, Chalan CA Solar Storage, LLC, AL Solar H, LLC, AL \nSolar G, LLC, AL Solar D, LLC.\n    Description: Notice of"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/16/2026-23282.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 9733,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 219 (Monday, November 16, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 219 (Monday, November 16, 2026)]\n[Notices]\n[Pages 73577-73578]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23282]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER17-1394-017; ER22-1627-013; ER14-1964-029; ER17-\n482-023; ER19-1074-033; ER10-1427-026; ER20-1447-019; ER19-1075-033; \nER19-529-033; ER22-2412-005; ER10-2460-027; ER10-2461-028; ER23-2933-\n005; ER12-1504-015; ER19-2584-003; ER10-2920-030; ER12-682-028; ER22-\n192-022; ER20-1487-010; ER17-2-012; ER22-497-005; ER26-137-004; ER26-\n131-004; ER13-1139-033; ER12-1502-015; ER22-398-012; ER24-672-007; \nER13-17-026; ER19-89-010; ER25-3235-002; ER22-2411-005; ER22-2413-005; \nER23-2934-005; ER24-673-007; ER14-25-028; ER14-2630-026; ER22-2410-005; \nER23-1889-007; ER22-1010-021; ER24-188-004.\n    Applicants: Wild Springs Solar, LLC, TerraForm IWG Acquisition \nHoldings II, LLC, Sweetland Wind Farm, LLC, Sonny Solar, LLC, Regulus \nSolar, LLC, Prairie Breeze Wind Energy LLC, PGR 2022 Lessee 5, LLC, PGR \n2022 Lessee 4, LLC, PGR 2021 Lessee 9, LLC, PGR 2021 Lessee 13, LLC, \nOld Hayneville Solar, LLC, North Rosamond Solar, LLC, Niagara Wind \nPower, LLC, Moonshot Solar, LLC, Mesa Wind Power LLC, Ironwood \nWindpower, LLC, Imperial Valley Solar 1, LLC, Gonzaga Ridge Wind Farm, \nLLC, Gonzaga Ridge Battery Facility, LLC, NG Renewables Energy \nMarketing, LLC, Frontier Windpower, LLC, Frontier Windpower II, LLC, \nEvolugen Trading and Marketing LP, Erie Wind, LLC, Erie Boulevard \nHydropower, L.P., Crocker Wind Farm, LLC, Cimarron Windpower II, LLC, \nCane Creek Solar, LLC, Canan"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23133.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 5697,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 218 (Friday, November 13, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 218 (Friday, November 13, 2026)]\n[Notices]\n[Pages 73221-73222]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23133]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #2\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER20-1996-012; ER21-1370-012; ER21-1916-010; ER26-\n3678-001; ER21-1961-010; ER24-2657-007; ER25-2974-003; ER26-3443-002; \nER21-1187-011; ER26-3688-001; ER26-242-003; ER21-1217-011; ER24-2986-\n008; ER16-1990-012; ER21-1188-011; ER24-482-008; ER26-2602-002; ER24-\n3151-006; ER21-1218-011; ER24-847-008; ER26-3687-001; ER25-1910-005.\n    Applicants: White Tail Solar, LLC, Switchgrass Plains Solar, LLC, \nSunlight Road Solar, L.L.C., St. James Solar, LLC, Speedway Solar, LLC, \nShow Me State Solar, LLC., River Fork Solar, LLC, Prairie State Solar, \nLLC, North Star Solar PV LLC, Long Lake Solar, LLC, Iris Solar, LLC, \nHeartwood Solar, LLC, Great Plains Solar, LLC, Dressor Plains Solar, \nLLC, Dolet Hills Solar, LLC, Crossroads Solar, LLC, Blue Bird Solar, \nLLC, Big River Solar, LLC, Badger State Solar, LLC, Assembly Solar III, \nLLC, Assembly Solar II, LLC, Assembly Solar I, LLC.\n    Description: Notice of Change in Status of Assembly Solar I, LLC, \net al.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5412.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: ER26-2929-003.\n    Applicants: Southwest Power Pool, Inc.\n    Description: Tariff Amendment: 2415R24 Kansas Municipal Energy \nAgency NITSA and NOA to be effective 9/1/2026.\n    Filed Date: 11/9/26.\n    Accession Number: 20261109-5128.\n    Comment Date: 5 p.m. ET 11/30/26.\n\n    Docket Numbers:"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23132.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 4232,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 218 (Friday, November 13, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 218 (Friday, November 13, 2026)]\n[Notices]\n[Page 73222]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23132]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-11-000.\n    Applicants: National Fuel Gas Distribution Corporation.\n    Description: Sec.  284.123 Rate Filing: Amendment of Rates Under an \nOrder No. 63 Blanket Certificate 11-2026 to be effective 11/2/2026.\n    Filed Date: 11/5/26.\n    Accession Number: 20261105-5129.\n    Comment Date: 5 p.m. ET 11/27/26.\n\n    Docket Numbers: PR27-12-000.\n    Applicants: BBT Alabama, LLC.\n    Description: Sec.  284.123(g) Rate Filing: SOC changes normal \nfiling 2026 to be effective 11/1/2026.\n    Filed Date: 11/6/26.\n    Accession Number: 20261106-5137.\n    Comment Date: 5 p.m. ET 11/27/26.\n    Sec.  284.123(g) Protest: 5 p.m. ET 1/5/27.\n\n    Docket Numbers: PR27-13-000.\n    Applicants: BBT Bamagas Intrastate, LLC.\n    Description: Sec.  284.123(g) Rate Filing: Normal filing 2026 Nov \nto be effective 11/1/2026.\n    Filed Date: 11/6/26.\n    Accession Number: 20261106-5182.\n    Comment Date: 5 p.m. ET 11/27/26.\n    Sec.  284.123(g) Protest: 5 p.m. ET 1/5/27.\n\n    Docket Numbers: RP27-161-000.\n    Applicants: Coterra Energy Operating Co., Devon Gas Services, L.P.\n    Description: Joint Petition for Limited Waiver of Capacity Release \nRegulations, et al., Request for Expedited Action and Request for \nShortened Comment Period of Devon Gas Services, L.P., et al.\n    Filed Date: 11/6/26.\n    Accession Number: 2026110"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/13/2026-23131.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 8915,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 218 (Friday, November 13, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 218 (Friday, November 13, 2026)]\n[Notices]\n[Pages 73223-73224]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23131]\n\n\n\n[[Page 73223]]\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-31-000.\n    Applicants: Echols Grove, LLC.\n    Description: Echols Grove, LLC submits Notice of Self-Certification \nof Exempt Wholesale Generator Status.\n    Filed Date: 11/9/26.\n    Accession Number: 20261109-5105.\n    Comment Date: 5 p.m. ET 11/30/26.\n\n    Docket Numbers: EG27-32-000.\n    Applicants: Skull Creek Solar, LLC.\n    Description: Skull Creek Solar, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/9/26.\n    Accession Number: 20261109-5108.\n    Comment Date: 5 p.m. ET 11/30/26.\n\n    Docket Numbers: EG27-33-000.\n    Applicants: Watertown Solar, LLC.\n    Description: Watertown Solar, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/9/26.\n    Accession Number: 20261109-5109.\n    Comment Date: 5 p.m. ET 11/30/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-1342-011.\n    Applicants: CP Energy Marketing (US) Inc.\n    Description: Notice of Change in Status of CP Energy Marketing (US) \nInc.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5408.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: ER10-1355-016.\n    Applicants: Southern California Edison Company.\n    Description: Notice of Non-Material Change in Status of Southern \nCalifor"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/12/2026-23058.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 9476,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 217 (Thursday, November 12, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 217 (Thursday, November 12, 2026)]\n[Notices]\n[Pages 72865-72867]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-23058]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Accounting \nRequest filings:\n\n    Docket Numbers: AC27-3-000.\n    Applicants: ITC Midwest LLC.\n\n[[Page 72866]]\n\n    Description: ITC Midwest LLC submits journal entries to clear \nAccount 102 re purchase of electric plant from Interstate Power and \nLight Company consummated on or about 05/12/2026.\n    Filed Date: 11/6/26.\n    Accession Number: 20261106-5120.\n    Comment Date: 5 p.m. ET 11/27/26.\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-30-000.\n    Applicants: Cheyenne Power Hub, LLC.\n    Description: Cheyenne Power Hub, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/4/26.\n    Accession Number: 20261104-5235.\n    Comment Date: 5 p.m. ET 11/25/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-2774-009; ER10-566-007; ER11-3917-007; ER24-\n2897-003; ER24-2898-003; ER26-3541-001.\n    Applicants: Overnight Solar LLC, Mordor ES2 LLC, Mordor ES1 LLC, \nMojave Solar LLC, Coso Geothermal Power Holdings, LLC, Arizona Solar \nOne LLC.\n    Description: Notice of Non-Material Change in Status of Arizona \nSolar One LLC, et al.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5442.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER12-164-032; ER19-1402-011; ER24-1576-009; ER18-\n2203-012; ER22-2046-0"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/10/2026-22879.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 16342,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 216 (Tuesday, November 10, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 216 (Tuesday, November 10, 2026)]\n[Notices]\n[Pages 72536-72539]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22879]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nCorporate filings:\n    Docket Numbers: EC27-13-000.\n    Applicants: ATCO Ltd., Emera Incorporated.\n    Description: Joint Application for Authorization Under Section 203 \nof the\n\n[[Page 72537]]\n\nFederal Power Act of Emera Incorporated, et al.\n    Filed Date: 11/4/26.\n    Accession Number: 20261104-5229.\n    Comment Date: 5 p.m. ET 11/25/26.\n\n    Docket Numbers: EC27-14-000.\n    Applicants: Catalyst Power & Gas NY LLC, Catalyst Power & Gas LLC, \nCatalyst Power REPCo LLC, AP Gas & Electric, LLC, U.S. Energy Partners \nLLC.\n    Description: Joint Application for Authorization Under Section 203 \nof the Federal Power Act of Catalyst Power REPCo LLC, et al.\n    Filed Date: 10/29/26.\n    Accession Number: 20261029-5307.\n    Comment Date: 5 p.m. ET 11/19/26.\n\n    Take notice that the Commission received the following Complaints \nand Compliance filings in EL Dockets:\n    Docket Numbers: EL27-12-000.\n    Applicants: Invenergy Transmission LLC v. Midcontinent Independent \nSystem Operator, Inc.\n    Description: Complaint of Invenergy Transmission LLC v. \nMidcontinent Independent System Operator, Inc.\n    Filed Date: 11/4/26.\n    Accession Number: 20261104-5147.\n    Comment Date: 5 p.m. ET 11/24/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n    Docket Numbers: ER10-2538-012.\n    Applicants: Panoche Energy Center, LLC.\n    Description: Notice of Non-Material"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/10/2026-22877.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3463,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 216 (Tuesday, November 10, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 216 (Tuesday, November 10, 2026)]\n[Notices]\n[Page 72539]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22877]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-10-000.\n    Applicants: Public Service Company of Colorado.\n    Description: 284.123(g) Rate Filing: Statement of Rates_10-06-\n2026_GRC to be effective 10/6/2026.\n    Filed Date: 11/5/26.\n    Accession Number: 20261105-5040.\n    Comment Date: 5 p.m. ET 11/25/26.\n    284.123(g) Protest: 5 p.m. ET 1/4/27.\n\n    Docket Numbers: RP27-154-000.\n    Applicants: Carlsbad Gateway, LLC.\n    Description: Penalty Revenue Crediting Report of Carlsbad Gateway, \nLLC.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5456.\n    Comment Date: 5 p.m. ET 11/12/26.\n\n    Docket Numbers: RP27-155-000.\n    Applicants: Cheniere Corpus Christi Pipeline, L.P.\n    Description: Semi-Annual Transportation Retainage Report of \nCheniere Corpus Christi Pipeline, L.P.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5458.\n    Comment Date: 5 p.m. ET 11/12/26.\n\n    Docket Numbers: RP27-160-000.\n    Applicants: Rockies Express Pipeline LLC.\n    Description: 4(d) Rate Filing: REX 2026-11-05 Negotiated Rate \nAgreement Amendments to be effective 11/5/2026.\n    Filed Date: 11/5/26.\n    Accession Number: 20261105-5038.\n    Comment Date: 5 p.m. ET 11/17/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of t"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/09/2026-22791.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 3193,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 215 (Monday, November 9, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 215 (Monday, November 9, 2026)]\n[Notices]\n[Page 70877]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22791]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-157-000.\n    Applicants: Texas Eastern Transmission, LP.\n    Description: 4(d) Rate Filing: ATM2 Project--NRAs and Non-\nconforming Agreements eff 11-1-26 to be effective 11/1/2026.\n    Filed Date: 11/4/26.\n    Accession Number: 20261104-5055.\n    Comment Date: 5 p.m. ET 11/16/26.\n\n    Docket Numbers: RP27-158-000.\n    Applicants: Texas Eastern Transmission, LP.\n    Description: 4(d) Rate Filing: Negotiated Rates--PSEG Pwr Release \nto PSEG En Res eff 11-1-26 to be effective 11/1/2026.\n    Filed Date: 11/4/26.\n    Accession Number: 20261104-5077.\n    Comment Date: 5 p.m. ET 11/16/26.\n\n    Docket Numbers: RP27-159-000.\n    Applicants: Enable Gas Transmission, LLC.\n    Description: 4(d) Rate Filing: Amended NRA Filing--Tenaska \nMarketing Ventures_2 to be effective 11/5/2026.\n    Filed Date: 11/4/26.\n    Accession Number: 20261104-5081.\n    Comment Date: 5 p.m. ET 11/16/26.\n\n    Any person desiring to intervene, to protest, or to answer a \ncomplaint in any of the above proceedings must file in accordance with \nRules 211, 214, or 206 of the Commission's Regulations (18 CFR 385.211, \n385.214, or 385.206) on or before 5:00 p.m. Eastern time on the \nspecified comment date. Protests may be considered, but intervention is \nnecessary to become a party to the proceeding.\n    The filings are accessible in the C"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/09/2026-22790.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 12878,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 215 (Monday, November 9, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 215 (Monday, November 9, 2026)]\n[Notices]\n[Pages 70875-70877]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22790]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-29-000.\n    Applicants: TX Nazareth Solar, LLC.\n    Description: TX Nazareth Solar, LLC submits Notice of Self-\nCertification of Exempt Wholesale Generator Status.\n    Filed Date: 11/3/26.\n    Accession Number: 20261103-5155.\n    Comment Date: 5 p.m. ET 11/24/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-1107-013.\n    Applicants: Pacific Gas and Electric Company.\n    Description: Notice of Change in Status of Pacific Gas and Electric \nCompany.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5478.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER10-1290-016.\n    Applicants: San Diego Gas & Electric Company.\n    Description: Notice of Non-Material Change in Status of San Diego \nGas & Electric Company.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5475.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER10-2249-016.\n    Applicants: Portland General Electric Company.\n    Description: Notice of Change in Status of Portland General \nElectric Company.\n    Filed Date: 10/29/26.\n    Accession Number: 20261029-5299.\n    Comment Date: 5 p.m. ET 11/19/26.\n\n    Docket Numbers: ER10-2437-028.\n    Applicants: Arizona Public Service Company.\n    Description: Notice of Change in Status of Arizona Public Service \nCompany.\n    Filed Date: 10/29/26"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/06/2026-22719.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 6366,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 214 (Friday, November 6, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 214 (Friday, November 6, 2026)]\n[Notices]\n[Pages 70085-70086]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22719]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-9-000.\n    Applicants: UGI Utilities, Inc.\n    Description: Sec.  284.123 Rate Filing: Rate Election Effective \nNovember 2026 to be effective 11/2/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5288.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: RP27-142-000.\n    Applicants: Texas Eastern Transmission, LP.\n    Description: Sec.  4(d) Rate Filing: Negotiated Rates--Various \nReleases eff 11-1-2026 to be effective 11/1/2026.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5163.\n    Comment Date: 5 p.m. ET 11/16/26.\n\n    Docket Numbers: RP27-143-000.\n    Applicants: BBT Trans-Union Interstate Pipeline, L.P.\n    Description: Sec.  4(d) Rate Filing: Negotiated Rate Tariff Filing \n2026 to be effective 11/1/2026.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5195.\n    Comment Date: 5 p.m. ET 11/16/26.\n\n    Docket Numbers: RP27-144-000.\n    Applicants: Destin Pipeline Company, L.L.C.\n    Description: Compliance filing: Annual Fuel Retention Adjustment to \nbe effective 12/1/2026.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5218.\n    Comment Date: 5 p.m. ET 11/16/26.\n\n    Docket Numbers: RP27-145-000.\n    Applicants: Equitrans, L.P.\n    Description: Sec.  4(d) Rate Filing: Negotiated Rate Capacity \nRelease Agreements--11/01/2026 to be effectiv"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/06/2026-22718.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 9637,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 214 (Friday, November 6, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 214 (Friday, November 6, 2026)]\n[Notices]\n[Pages 70080-70081]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22718]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nCorporate filings:\n\n    Docket Numbers: EC27-12-000.\n    Applicants: North Fork Solar Project, LLC, RE Desert Bloom LLC, \nEnel Green Power North America, Inc., Bayou Galion Solar Project, LLC, \nLiberty County Solar Project, LLC, RE Papago PV LLC.\n    Description: Joint Application for Authorization Under Section 203 \nof the Federal Power Act of Bayou Galion Solar Project, LLC, et al.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5443.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n\n    Take notice that the Commission received the following Complaints \nand Compliance filings in EL Dockets:\n\n    Docket Numbers: EL27-10-000.\n    Applicants: Sweetwater Energy Storage, LLC v. Public Service \nCompany of New Mexico.\n    Description: Complaint of Sweetwater Energy Storage, LLC v. Public \nService Company of New Mexico.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5311.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-566-006; ER10-2774-008; ER11-3917-006; ER24-\n2897-002; ER24-2898-002.\n    Applicants: Mordor ES2 LLC, Mordor ES1 LLC, Mojave Solar LLC, \nArizona Solar One LLC, Coso Geothermal Power Holdings, LLC.\n    Description: Notice of Non-Material Change in Status of Coso \nGeothermal Power Holdings, LLC, et al.\n    Filed Date: 1/31/25.\n    Accession Number: 20250131-5542.\n    Comment"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/05/2026-22580.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 10100,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 213 (Thursday, November 5, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 213 (Thursday, November 5, 2026)]\n[Notices]\n[Pages 69828-69829]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22580]\n\n\n=======================================================================\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #2\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER27-376-000.\n    Applicants: Switched On, LLC.\n    Description: 205(d) Rate Filing: Normal filing 2026 to be effective \n10/31/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5295.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER27-377-000.\n    Applicants: System Energy Resources, Inc.\n    Description: 205(d) Rate Filing: SERI Depr Rates Update--\nTransmission and General Plant to be effective 1/1/2027.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5298.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER27-378-000.\n    Applicants: Puget Sound Energy, Inc.\n    Description: 205(d) Rate Filing: Renewal of BPA Blaine Agreements \nto be effective 11/1/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5302.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER27-379-000.\n    Applicants: Public Service Company of Colorado.\n    Description: 205(d) Rate Filing: 2026-10-30--PSCoM--NITSA/NOA to be \neffective 10/31/2026.\n    Filed Date: 11/2/26.\n    Accession Number: 20261102-5001.\n    Comment Date: 5 p.m. ET 11/23/26.\n\n    Docket Numbers: ER27-380-000.\n    Applicants: Midcontinent Independent System Operator, Inc.\n    Description: 205(d) Rate Filing: 2026-11-02_SA 4900 OTP-OTP GIA \n(S1055) to be effective 10/26/2026.\n    F"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/05/2026-22579.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 9169,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 213 (Thursday, November 5, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 213 (Thursday, November 5, 2026)]\n[Notices]\n[Pages 69829-69831]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22579]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nCorporate filings:\n\n    Docket Numbers: EC27-11-000.\n    Applicants: Campbell County Wind Farm, LLC.\n    Description: Application for Authorization Under Section 203 of the \nFederal Power Act of Campbell County Wind Farm, LLC.\n    Filed Date: 10/28/26.\n    Accession Number: 20261028-5235.\n    Comment Date: 5 p.m. ET 11/18/26.\n\n    Take notice that the Commission received the following Exempt \nWholesale Generator filings:\n\n    Docket Numbers: EG27-28-000.\n    Applicants: YUMA bn, LLC.\n    Description: YUMA bn, LLC submits Notice of Self-Certification of \nExempt Wholesale Generator Status.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5335.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-2475-043; ER10-2474-042; ER10-3246-038; ER26-\n2531-003; ER26-2533-003; ER26-2536-003; ER24-1587-016; ER22-1385-026; \nER26-2535-002; ER23-674-022; ER13-1266-066; ER15-2211-063; ER10-1520-\n032; ER10-1521-032.\n\n[[Page 69830]]\n\n    Applicants: Occidental Power Marketing, L.P., Occidental Power \nServices, Inc., MidAmerican Energy Services, LLC, CalEnergy, LLC, BHE \nWind Watch, LLC, Power Watch, LLC, BHER Market Operations, LLC., \nAlbertaEx, L.P., Rim Rock Wind, LLC, Glacier Wind 2, LLC, Glacier Wind \n1, LLC, PacifiCorp, Sierra Pacific Power Company, Nevada Power Company.\n    Description: Notice of N"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/05/2026-22578.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 9510,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 213 (Thursday, November 5, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 213 (Thursday, November 5, 2026)]\n[Notices]\n[Pages 69836-69837]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22578]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: RP27-119-000.\n    Applicants: Palo Duro Transmission L.P.\n    Description: 4(d) Rate Filing: Tariff Filing--Ministerial and Minor \nChanges to be effective 12/1/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5143.\n    Comment Date: 5 p.m. ET 11/12/26.\n\n    Docket Numbers: RP27-120-000.\n    Applicants: Algonquin Gas Transmission, LLC.\n    Description: 4(d) Rate Filing: AGT FRQ 2026 Filing to be effective \n12/1/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5146.\n    Comment Date: 5 p.m. ET 11/12/26.\n\n    Docket Numbers: RP27-121-000.\n    Applicants: Alliance Pipeline L.P.\n    Description: 4(d) Rate Filing: Negotiated Rate Contract Adjustments \nand Temp Releases 11-01-26 to be effective 11/1/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5149.\n    Comment Date: 5 p.m. ET 11/12/26.\n\n    Docket Numbers: RP27-122-000.\n    Applicants: El Paso Natural Gas Company, L.L.C.\n    Description: 4(d) Rate Filing: Negotiated Rate Agreement Update \n(SRP Nov 2026) to be effective 11/1/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5159.\n    Comment Date: 5 p.m. ET 11/12/26.\n\n    Docket Numbers: RP27-123-000.\n    Applicants: Rockies Express Pipeline LLC.\n    Description: 4(d) Rate Filing: REX 2026-10-30 Negotiated Rate \nAgreements to be effective 1"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/04/2026-22492.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 17864,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 212 (Wednesday, November 4, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 212 (Wednesday, November 4, 2026)]\n[Notices]\n[Pages 69556-69559]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22492]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings\n\n    Take notice that the Commission received the following Natural Gas \nPipeline Rate and Refund Report filings:\n\nFilings Instituting Proceedings\n\n    Docket Numbers: PR27-8-000.\n    Applicants: Intermountain Gas Company.\n    Description: Sec.  284.123(g) Rate Filing: Application for Approval \nof Revised Statement of Operating Conditions to be effective 10/1/2026.\n    Filed Date: 10/29/26.\n    Accession Number: 20261029-5119.\n    Comment Date: 5 p.m. ET 11/19/26.\n    Sec.  284.123(g) Protest: 5 p.m. ET 12/28/26.\n\n    Docket Numbers: RP27-54-000.\n    Applicants: Transcontinental Gas Pipe Line Company, LLC.\n    Description: Sec.  4(d) Rate Filing: List of Non-Conforming Service \nAgreements (Gillis West and Wharton West) to be effective 11/20/2026.\n    Filed Date: 10/20/26.\n    Accession Number: 20261020-5199.\n    Comment Date: 5 p.m. ET 11/2/26.\n\n    Docket Numbers: RP27-75-000.\n    Applicants: Transcontinental Gas Pipe Line Company, LLC.\n    Description: Compliance filing: Annual Penalty Sharing Report 2026 \nto be effective N/A.\n    Filed Date: 10/29/26.\n    Accession Number: 20261029-5019.\n    Comment Date: 5 p.m. ET 11/10/26.\n\n    Docket Numbers: RP27-76-000.\n    Applicants: Columbia Gas Transmission, LLC.\n    Description: Sec.  4(d) Rate Filing: TCO--Various NR Agmts Eff \n11.1.2026 to be effective 11/1/2026.\n    Filed Date: 10/29/26.\n    Accession Number: 20261029-5060.\n    Comment Date: 5 p.m. ET 11/10/26.\n\n    Docket Numbers: RP27-77-000.\n    Applic"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/04/2026-22491.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 10573,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 212 (Wednesday, November 4, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 212 (Wednesday, November 4, 2026)]\n[Notices]\n[Pages 69560-69562]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22491]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #2\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n\n[[Page 69561]]\n\n\n    Docket Numbers: ER27-346-000.\n    Applicants: Merrillville Solar, LLC.\n    Description: Request for Prospective Tariff Waiver, et al. of \nMerrillville Solar, LLC.\n    Filed Date: 10/29/26.\n    Accession Number: 20261029-5259.\n    Comment Date: 5 p.m. ET 11/19/26.\n\n    Docket Numbers: ER27-351-000.\n    Applicants: Antrim Wind Energy LLC.\n    Description: Compliance filing: Notice of Non-Material Change in \nStatus of the TransAlta MBR Sellers to be effective 12/30/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5176.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER27-352-000.\n    Applicants: Pacific Gas and Electric Company.\n    Description: Sec.  205(d) Rate Filing: WDT SA 275: City and County \nof San Francisco Q3 2026 Filing to be effective 9/30/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5178.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER27-353-000.\n    Applicants: Big Level Wind LLC.\n    Description: Compliance filing: Notice of Non-Material Change in \nStatus of the TransAlta MBR Sellers to be effective 12/30/2026.\n    Filed Date: 10/30/26.\n    Accession Number: 20261030-5180.\n    Comment Date: 5 p.m. ET 11/20/26.\n\n    Docket Numbers: ER27-354-000.\n    Applicants: HORIZON HILL WIND, LLC.\n    Description: Compliance filing: Notice of Non-Material Change in \nStatus of the TransAlta MB"
+  },
+  {
+   "method": "GET",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/04/2026-22490.txt",
+   "req": "None",
+   "status": 200,
+   "ctype": "text/plain",
+   "len": 12658,
+   "body": "<html>\n<head>\n<title>Federal Register, Volume 91 Issue 212 (Wednesday, November 4, 2026)</title>\n</head>\n<body><pre>\n[Federal Register Volume 91, Number 212 (Wednesday, November 4, 2026)]\n[Notices]\n[Pages 69559-69560]\nFrom the Federal Register Online via the Government Publishing Office [<a href=\"http://www.gpo.gov\">www.gpo.gov</a>]\n[FR Doc No: 2026-22490]\n\n\n-----------------------------------------------------------------------\n\nDEPARTMENT OF ENERGY\n\nFederal Energy Regulatory Commission\n\n\nCombined Notice of Filings #1\n\n    Take notice that the Commission received the following Electric \nRate filings:\n\n    Docket Numbers: ER10-1119-015; ER10-1123-018.\n    Applicants: Union Electric Company, Central Illinois Public Service \nCompany.\n    Description: Notice of Non-Material Change in Status of Ameren \nIllinois Company, et al.\n    Filed Date: 10/27/26.\n    Accession Number: 20261027-5198.\n    Comment Date: 5 p.m. ET 11/17/26.\n\n    Docket Numbers: ER10-1891-002; ER19-1108-001; ER25-972-002; ER26-\n1618-001; ER26-3090-001; ER26-3091-002.\n    Applicants: Municipal Prepaid Energy 3, LLC, Municipal Prepaid \nEnergy 2, LLC, Municipal Prepaid Energy 1, LLC, Citi Prepaid Energy \nLLC, Citigroup Commodities Canada ULC, Citigroup Energy Inc.\n    Description: Notice of Non-Material Change in Status of Citigroup \nEnergy Inc., et al.\n    Filed Date: 10/27/26.\n    Accession Number: 20261027-5200.\n    Comment Date: 5 p.m. ET 11/17/26.\n\n    Docket Numbers: ER12-1470-023; ER10-3026-021; ER16-1833-020.\n    Applicants: Sempra Gas & Power Marketing, LLC, Termoelectrica U.S., \nLLC, Energia Sierra Juarez U.S., LLC.\n    Description: Notice of Non-Material Change in Status of Energia \nSierra Juarez U.S., LLC, et al. under ER12-1470, et al.\n    Filed Date: 10/27/26.\n    Accession Number: 20261027-5197.\n    Comment Date: 5 p.m. ET 11/17/26.\n\n    Docket Numbers: ER13-2322-011.\n    Applicants: Duke Energy Progress, Inc.\n    Description: Notice of Cancellation of Market-Based Rate of Duke \nEnergy Prog"
+  }
+ ],
+ "adapter_state": {}
+}
