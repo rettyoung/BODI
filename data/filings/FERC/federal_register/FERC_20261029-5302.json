@@ -1,0 +1,31 @@
+{
+ "id": "FERC:20261029-5302",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "keyword_hit",
+ "docket": "ER21-964",
+ "title": "Microsoft Energy LLC: Notice of Non-Material Change in Status of Microsoft Energy LLC",
+ "filed": "2026-10-29",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261029-5302",
+ "entity": "Microsoft Energy LLC",
+ "fetch": [],
+ "meta": {
+  "why": "party Microsoft",
+  "via": "combined notice of filings",
+  "notice": "2026-22790",
+  "notice_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22790/combined-notice-of-filings-1",
+  "notice_published": "2026-11-09",
+  "comment_date": "5 p.m. ET 11/19/26",
+  "accession": "20261029-5302",
+  "summary": "Microsoft Energy LLC. Notice of Non-Material Change in Status of Microsoft Energy LLC",
+  "new_docket": true,
+  "auto_watched": "party: Microsoft"
+ },
+ "collected_at": "2026-12-01T21:14:54Z",
+ "run_id": "2026-12-01-2047",
+ "keywords": [],
+ "party_hits": [
+  "Microsoft"
+ ],
+ "documents": []
+}

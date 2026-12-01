@@ -1,29 +1,8 @@
 {
  "backfill_since": null,
- "run_id": "2026-12-01-2012",
- "started": "2026-12-01T20:12:35Z",
+ "run_id": "2026-12-01-2047",
+ "started": "2026-12-01T20:47:20Z",
  "sources": {
-  "congress": {
-   "since": "2026-11-28",
-   "found": 5,
-   "new": 0,
-   "baselined_now": 0,
-   "repeats_dropped": 0,
-   "kept": 0,
-   "status": "ok",
-   "subsources": {},
-   "notes": [],
-   "doc_yield": {
-    "with_fetch": 0,
-    "docs": 0,
-    "text": 0,
-    "blocked": 0,
-    "error": 0,
-    "capped": 0
-   },
-   "seconds": 7.0,
-   "consecutive_failures": 0
-  },
   "openstates": {
    "since": "2026-11-28",
    "found": 13,
@@ -32,8 +11,18 @@
    "repeats_dropped": 0,
    "kept": 0,
    "status": "ok",
-   "subsources": {},
-   "notes": [],
+   "subsources": {
+    "openstates": {
+     "status": "rate_limited",
+     "note": "stopped at WV / electric service agreement; the rest next night"
+    }
+   },
+   "notes": [
+    "openstates VA large load: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+    "openstates VA electric service agreement: Timeout()",
+    "openstates WV data center: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+    "openstates WV large load: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+   ],
    "doc_yield": {
     "with_fetch": 0,
     "docs": 0,
@@ -42,7 +31,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 331.6,
+   "seconds": 1060.6,
    "consecutive_failures": 0
   },
   "courtlistener": {
@@ -63,7 +52,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 264.3,
+   "seconds": 183.0,
    "consecutive_failures": 0
   },
   "queues": {
@@ -106,7 +95,7 @@
     },
     "phoenix": {
      "status": "ok",
-     "note": "0 matters, 0 on-topic; 0 status changes on earlier matters"
+     "note": "1 matters, 0 on-topic; 0 status changes on earlier matters"
     },
     "mesa": {
      "status": "ok",
@@ -114,7 +103,7 @@
     },
     "columbus": {
      "status": "ok",
-     "note": "1 matters, 0 on-topic; 0 status changes on earlier matters"
+     "note": "2 matters, 0 on-topic; 0 status changes on earlier matters"
     },
     "sanantonio": {
      "status": "ok",
@@ -142,7 +131,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 54.2,
+   "seconds": 59.1,
    "consecutive_failures": 0
   },
   "courts_state": {
@@ -163,7 +152,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 3.1,
+   "seconds": 3.2,
    "consecutive_failures": 0
   },
   "agendas": {
@@ -213,7 +202,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 87.8,
+   "seconds": 92.0,
    "consecutive_failures": 0
   },
   "ercot_large_load": {
@@ -255,7 +244,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 22.4,
+   "seconds": 22.6,
    "consecutive_failures": 0
   },
   "nyiso_icap": {
@@ -287,10 +276,10 @@
   "nrc_adams": {
    "since": "2026-11-28",
    "found": 5,
-   "new": 1,
+   "new": 0,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 1,
+   "kept": 0,
    "status": "ok",
    "subsources": {
     "nrc:05000255": {
@@ -336,14 +325,14 @@
    },
    "notes": [],
    "doc_yield": {
-    "with_fetch": 1,
-    "docs": 1,
+    "with_fetch": 0,
+    "docs": 0,
     "text": 0,
-    "blocked": 1,
+    "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 33.1,
+   "seconds": 30.1,
    "consecutive_failures": 0
   },
   "ferc_forms": {
@@ -369,7 +358,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 4.5,
+   "seconds": 4.3,
    "consecutive_failures": 0
   },
   "ferc_eqr": {
@@ -455,26 +444,29 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 43.3,
+   "seconds": 42.1,
    "consecutive_failures": 0
   },
   "ferc": {
-   "status": "CIRCUIT_OPEN",
-   "consecutive_failures": 10,
-   "last_error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
+   "since": "2026-11-08",
+   "status": "ACCESS_REGRESSION",
+   "error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch",
+   "subsources": {},
+   "seconds": 3.0,
+   "consecutive_failures": 11
   },
   "federal_register": {
    "since": "2026-11-28",
-   "found": 3,
-   "new": 0,
+   "found": 21,
+   "new": 16,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 0,
+   "kept": 16,
    "status": "ok",
    "subsources": {
     "ferc_combined_notices": {
      "status": "ok",
-     "note": "4 notices, 39 filings listed, 0 kept"
+     "note": "32 notices since 2026-11-09, 447 filings listed, 18 kept (catch-up run)"
     }
    },
    "notes": [],
@@ -486,7 +478,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 54.1,
+   "seconds": 138.1,
    "consecutive_failures": 0
   },
   "edgar": {
@@ -507,33 +499,33 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 117.6,
+   "seconds": 117.3,
    "consecutive_failures": 0
   },
   "tx_puct": {
    "since": "2026-11-28",
-   "found": 15,
-   "new": 0,
+   "found": 17,
+   "new": 2,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 0,
+   "kept": 2,
    "status": "ok",
    "subsources": {
     "new_dockets": {
      "status": "ok",
-     "note": "6 listed, 4 offered"
+     "note": "9 listed, 6 offered"
     }
    },
    "notes": [],
    "doc_yield": {
-    "with_fetch": 0,
-    "docs": 0,
-    "text": 0,
+    "with_fetch": 2,
+    "docs": 4,
+    "text": 4,
     "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 30.1,
+   "seconds": 48.2,
    "consecutive_failures": 0
   },
   "az_acc": {
@@ -554,7 +546,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 21.1,
+   "seconds": 21.0,
    "consecutive_failures": 0
   },
   "ga_psc": {
@@ -635,7 +627,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 120.6,
+   "seconds": 82.1,
    "consecutive_failures": 0
   },
   "ks_kcc": {
@@ -656,7 +648,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 3.3,
+   "seconds": 4.3,
    "consecutive_failures": 0
   },
   "nm_prc": {
@@ -687,7 +679,7 @@
   },
   "mo_efis": {
    "since": "2026-11-28",
-   "found": 51,
+   "found": 52,
    "new": 0,
    "baselined_now": 0,
    "repeats_dropped": 0,
@@ -724,16 +716,16 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 36.5,
+   "seconds": 36.4,
    "consecutive_failures": 0
   },
   "watch_pages": {
    "since": "2026-11-28",
    "found": 1457,
-   "new": 2,
+   "new": 3,
    "baselined_now": 0,
-   "repeats_dropped": 2,
-   "kept": 1,
+   "repeats_dropped": 1,
+   "kept": 2,
    "status": "ok",
    "subsources": {
     "grda_board": {
@@ -923,14 +915,14 @@
    },
    "notes": [],
    "doc_yield": {
-    "with_fetch": 2,
-    "docs": 2,
+    "with_fetch": 3,
+    "docs": 3,
     "text": 2,
-    "blocked": 0,
+    "blocked": 1,
     "error": 0,
     "capped": 0
    },
-   "seconds": 187.0,
+   "seconds": 188.4,
    "consecutive_failures": 0
   },
   "rss": {
@@ -1004,7 +996,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 54.6,
+   "seconds": 57.0,
    "consecutive_failures": 0
   },
   "ir_decks": {
@@ -1090,7 +1082,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 242.4,
+   "seconds": 243.9,
    "consecutive_failures": 0
   },
   "mirrors": {
@@ -1128,7 +1120,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 13.0,
+   "seconds": 12.5,
    "consecutive_failures": 0
   },
   "eia": {
@@ -1154,48 +1146,161 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 20.8,
+   "seconds": 43.6,
+   "consecutive_failures": 0
+  },
+  "congress": {
+   "since": "2026-11-28",
+   "found": 5,
+   "new": 0,
+   "baselined_now": 0,
+   "repeats_dropped": 0,
+   "kept": 0,
+   "status": "ok",
+   "subsources": {},
+   "notes": [],
+   "doc_yield": {
+    "with_fetch": 0,
+    "docs": 0,
+    "text": 0,
+    "blocked": 0,
+    "error": 0,
+    "capped": 0
+   },
+   "seconds": 8.3,
    "consecutive_failures": 0
   }
  },
- "docs_fetched": 3,
- "new_items": 2,
+ "docs_fetched": 7,
+ "new_items": 20,
  "user_agent": "BlueOwl-RegTracker/4.0 (***)",
  "trigger": {
   "event": "push",
   "cron": null
  },
- "hours_since_previous_full_run": 0.6,
+ "hours_since_previous_full_run": 0.1,
  "collector_gap": false,
- "finished": "2026-12-01T20:43:33Z",
+ "subsource_problems": [
+  {
+   "id": "openstates/openstates",
+   "status": "rate_limited",
+   "note": "stopped at WV / electric service agreement; the rest next night",
+   "nights": 1
+  },
+  {
+   "id": "watch_pages/ferc_news",
+   "status": "blocked",
+   "note": "HTTP 403 for https://www.ferc.gov/news-events/news",
+   "nights": 5
+  }
+ ],
+ "finished": "2026-12-01T21:30:47Z",
+ "auto_watched": [
+  {
+   "jur": "FERC",
+   "docket": "ER27-506",
+   "why": "subject: large load",
+   "title": "California Independent System Operator Corporation: Compliance filing: 2026-11-18 Amendment to Large Load Amendment in Original Docket Number to be effective N/"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-528",
+   "why": "subject: large load",
+   "title": "LS Power Grid California, LLC: 205(d) Rate Filing: Revisions to TO Tariff to Provide for Large Load Interconnection"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-529",
+   "why": "subject: large load",
+   "title": "New York Independent System Operator, Inc., Central Hudson Gas & Electric Corporation, New York State Electric & Gas Corporation, Rochester Gas and Electric Cor"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-531",
+   "why": "subject: large load",
+   "title": "PJM Interconnection, L.L.C: 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-532",
+   "why": "subject: large load",
+   "title": "California Independent System Operator Corporation: 205(d) Rate Filing: 2026-11-16 Large Load Tariff Amendment: Resubmission"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-534",
+   "why": "subject: large load",
+   "title": "DesertLink, LLC: 205(d) Rate Filing: Revisions to TO Tariff to Provide for Large Load Interconnection"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-506",
+   "why": "subject: large load",
+   "title": "California Independent System Operator Corporation: Compliance filing: 2026-11-16 Large Loads Tariff Amendment to be effective 2/16/2027"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-508",
+   "why": "subject: large load",
+   "title": "Southern California Edison Company: Sec. 205(d) Rate Filing: SCE OSC--Large Load, TOT Revisions to be effective 2/16/2027"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-513",
+   "why": "subject: large load",
+   "title": "Pacific Gas and Electric Company: Sec. 205(d) Rate Filing: TO: Response to Large Load Order to Show Cause in EL26-71-000 to be effective 2/16/2027"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-517",
+   "why": "subject: large load",
+   "title": "New York Independent System Operator, Inc: Sec. 205(d) Rate Filing: NYISO 205: Proposed Revisions re: Integration of Large Loads to be effective 2/1/2027"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-518",
+   "why": "subject: large load",
+   "title": "LS Power Grid New York Corporation I, New York Independent System Operator, Inc: Sec. 205(d) Rate Filing: New York Independent System Operator, Inc. submits tar"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER27-520",
+   "why": "subject: co-locat",
+   "title": "PECO Energy Company. [[Page 74552]]: Sec. 205(d) Rate Filing: PJM TOs Tariff Revisions for Service to Co-Located Loads and Large Loads to be effective 3/16/2027"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER10-2835",
+   "why": "party: Google",
+   "title": "Google Energy LLC: Notice of Change in Status of Google Energy LLC"
+  },
+  {
+   "jur": "FERC",
+   "docket": "ER21-964",
+   "why": "party: Microsoft",
+   "title": "Microsoft Energy LLC: Notice of Non-Material Change in Status of Microsoft Energy LLC"
+  }
+ ],
  "doc_yield": {
-  "US-Federal": {
-   "docs": 1,
-   "text": 0,
+  "TX": {
+   "docs": 5,
+   "text": 4,
    "blocked": 1,
    "error": 0
   },
-  "GA": {
+  "MO": {
    "docs": 1,
    "text": 1,
    "blocked": 0,
    "error": 0
   },
-  "AL": {
+  "SC": {
    "docs": 1,
    "text": 1,
    "blocked": 0,
    "error": 0
   }
  },
- "subsource_problems": [
-  {
-   "id": "watch_pages/ferc_news",
-   "status": "blocked",
-   "note": "HTTP 403 for https://www.ferc.gov/news-events/news",
-   "nights": 4
-  }
- ],
  "backfill_text": {
   "queue": 2,
   "enriched": 0,
@@ -1203,16 +1308,12 @@
   "errors": 1,
   "status": "ok",
   "not_document": 0,
-  "retry_later": 1,
-  "candidates_filled": 1,
+  "gave_up": 1,
+  "candidates_filled": 2,
   "remaining": 2,
-  "seconds": 1.4
+  "seconds": 1.0
  },
  "http_hosts": {
-  "https://api.congress.gov": {
-   "robots": "403",
-   "note": ""
-  },
   "https://v3.openstates.org": {
    "robots": "404",
    "note": ""
@@ -1269,10 +1370,6 @@
    "robots": "404",
    "note": ""
   },
-  "https://www.nrc.gov": {
-   "robots": "200",
-   "note": ""
-  },
   "https://ecollection.ferc.gov": {
    "robots": "200",
    "note": "no robots.txt (HTML app shell)"
@@ -1286,6 +1383,10 @@
    "note": ""
   },
   "https://api.regulations.gov": {
+   "robots": "403",
+   "note": ""
+  },
+  "https://elibrary.ferc.gov": {
    "robots": "403",
    "note": ""
   },
@@ -1489,6 +1590,10 @@
    "robots": "404",
    "note": ""
   },
+  "https://www.nrc.gov": {
+   "robots": "200",
+   "note": ""
+  },
   "https://gridstrategiesllc.com": {
    "robots": "200",
    "note": ""
@@ -1609,20 +1714,14 @@
    "robots": "403",
    "note": ""
   },
+  "https://api.congress.gov": {
+   "robots": "403",
+   "note": ""
+  },
   "https://images.edocket.azcc.gov": {
    "robots": "error",
    "note": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'images.edocket.azcc.gov\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_V"
   }
  },
- "seconds": 1858,
- "doc_yield_problems": [
-  {
-   "jur": "US-Federal",
-   "docs": 1,
-   "text": 0,
-   "blocked": 1,
-   "error": 0,
-   "nights": 1
-  }
- ]
+ "seconds": 2606
 }

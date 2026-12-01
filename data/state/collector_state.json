@@ -11625,18 +11625,41 @@
   "RSS:canary:https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results": "2026-12-01",
   "NRC:ML26335A122": "2026-12-01",
   "PAGE:gov_ga:https://gov.georgia.gov/press-releases/2026-12-01/advisory-gov-and-first-lady-kemp-host-2026-capitol-christmas-tree": "2026-12-01",
-  "PAGE:gov_al:https://governor.alabama.gov/newsroom/2026/12/governor-ivey-receives-final-report-from-commission-on-screen-based-instruction/": "2026-12-01"
+  "PAGE:gov_al:https://governor.alabama.gov/newsroom/2026/12/governor-ivey-receives-final-report-from-commission-on-screen-based-instruction/": "2026-12-01",
+  "FERC:20261118-5181": "2026-12-01",
+  "FERC:20261116-5323": "2026-12-01",
+  "FERC:20261116-5329": "2026-12-01",
+  "FERC:20261116-5335": "2026-12-01",
+  "FERC:20261116-5340": "2026-12-01",
+  "FERC:20261116-5343": "2026-12-01",
+  "FERC:20261116-5346": "2026-12-01",
+  "FERC:20261116-5179": "2026-12-01",
+  "FERC:20261116-5210": "2026-12-01",
+  "FERC:20261116-5257": "2026-12-01",
+  "FERC:20261116-5282": "2026-12-01",
+  "FERC:20261116-5286": "2026-12-01",
+  "FERC:20261116-5300": "2026-12-01",
+  "FERC:20261113-5007": "2026-12-01",
+  "FERC:20261030-5492": "2026-12-01",
+  "FERC:20261029-5302": "2026-12-01",
+  "TXDKT:60540": "2026-12-01",
+  "TXDKT:60541": "2026-12-01",
+  "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A101626-03": "2026-12-01",
+  "PAGE:gov_mo:https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-next-step-missouris-participation-federal-education": "2026-12-01",
+  "PAGE:gov_sc:https://governor.sc.gov/news/2026-11/governor-henry-mcmasters-schedule-tuesday-december-1-2026": "2026-12-01"
  },
  "sources": {
   "ferc": {
-   "consecutive_failures": 10,
+   "consecutive_failures": 11,
    "data": {},
    "last_ok": "2026-11-11",
    "last_error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
   },
   "federal_register": {
    "consecutive_failures": 0,
-   "data": {},
+   "data": {
+    "combined_notices_caught_up": "2026-12-01"
+   },
    "last_ok": "2026-12-01",
    "last_error": null
   },
@@ -25208,8 +25231,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 79,
- "last_run": "2026-12-01T20:43:33Z",
+ "runs": 80,
+ "last_run": "2026-12-01T21:30:47Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -25496,6 +25519,7 @@
    "AZ:472920",
    "AZ:472961",
    "AZ:472965",
+   "AZ:473011",
    "AZDKT:E-00000A-25-0235",
    "AZDKT:E-01345A-25-0257",
    "AZDKT:E-01345A-26-0006",
@@ -26617,6 +26641,7 @@
    "NRC:ML26335A122",
    "OK:21732952",
    "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A101626-02",
+   "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A101626-03",
    "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A111726-01",
    "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B102326-01",
    "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B111226-01",
@@ -27790,9 +27815,7 @@
    "TX:59611-6",
    "TX:59611-8"
   ],
-  "attempts": {
-   "AZ:473011": 2
-  },
+  "attempts": {},
   "doc_retries": {
    "TX:58482-36": 1,
    "TX:58482-37": 1,
@@ -28102,14 +28125,15 @@
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-01-2012",
-  "started": "2026-12-01T20:12:35Z",
-  "finished": "2026-12-01T20:43:33Z",
+  "run_id": "2026-12-01-2047",
+  "started": "2026-12-01T20:47:20Z",
+  "finished": "2026-12-01T21:30:47Z",
   "event": "push",
   "cron": null
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 4
+  "watch_pages/ferc_news": 5,
+  "openstates/openstates": 1
  },
  "yield_failures": {
   "AZ": 2,

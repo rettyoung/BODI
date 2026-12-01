@@ -1,0 +1,32 @@
+{
+ "id": "FERC:20261116-5300",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "keyword_hit",
+ "docket": "ER27-520",
+ "title": "PECO Energy Company. [[Page 74552]]: Sec. 205(d) Rate Filing: PJM TOs Tariff Revisions for Service to Co-Located Loads and Large Loads to be effective 3/16/2027",
+ "filed": "2026-11-16",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261116-5300",
+ "entity": "PECO Energy Company. [[Page 74552]]",
+ "fetch": [],
+ "meta": {
+  "why": "subject co-locat",
+  "via": "combined notice of filings",
+  "notice": "2026-23607",
+  "notice_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23607/combined-notice-of-filings-1",
+  "notice_published": "2026-11-19",
+  "comment_date": "5 p.m. ET 12/7/26",
+  "accession": "20261116-5300",
+  "summary": "PECO Energy Company. [[Page 74552]]. Sec. 205(d) Rate Filing: PJM TOs Tariff Revisions for Service to Co-Located Loads and Large Loads to be effective 3/16/2027",
+  "new_docket": true,
+  "auto_watched": "subject: co-locat"
+ },
+ "collected_at": "2026-12-01T21:14:54Z",
+ "run_id": "2026-12-01-2047",
+ "keywords": [
+  "co-located",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "FERC:20261030-5492",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "keyword_hit",
+ "docket": "ER10-2835",
+ "title": "Google Energy LLC: Notice of Change in Status of Google Energy LLC",
+ "filed": "2026-10-30",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261030-5492",
+ "entity": "Google Energy LLC",
+ "fetch": [],
+ "meta": {
+  "why": "party Google",
+  "via": "combined notice of filings",
+  "notice": "2026-22879",
+  "notice_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22879/combined-notice-of-filings-1",
+  "notice_published": "2026-11-10",
+  "comment_date": "5 p.m. ET 11/20/26",
+  "accession": "20261030-5492",
+  "summary": "Google Energy LLC. Notice of Change in Status of Google Energy LLC",
+  "new_docket": true,
+  "auto_watched": "party: Google"
+ },
+ "collected_at": "2026-12-01T21:14:54Z",
+ "run_id": "2026-12-01-2047",
+ "keywords": [],
+ "party_hits": [
+  "Google"
+ ],
+ "documents": []
+}

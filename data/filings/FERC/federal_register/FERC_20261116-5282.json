@@ -1,0 +1,31 @@
+{
+ "id": "FERC:20261116-5282",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "keyword_hit",
+ "docket": "ER27-517",
+ "title": "New York Independent System Operator, Inc: Sec. 205(d) Rate Filing: NYISO 205: Proposed Revisions re: Integration of Large Loads to be effective 2/1/2027",
+ "filed": "2026-11-16",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261116-5282",
+ "entity": "New York Independent System Operator, Inc",
+ "fetch": [],
+ "meta": {
+  "why": "subject large load",
+  "via": "combined notice of filings",
+  "notice": "2026-23607",
+  "notice_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23607/combined-notice-of-filings-1",
+  "notice_published": "2026-11-19",
+  "comment_date": "5 p.m. ET 12/7/26",
+  "accession": "20261116-5282",
+  "summary": "New York Independent System Operator, Inc. Sec. 205(d) Rate Filing: NYISO 205: Proposed Revisions re: Integration of Large Loads to be effective 2/1/2027",
+  "new_docket": true,
+  "auto_watched": "subject: large load"
+ },
+ "collected_at": "2026-12-01T21:14:54Z",
+ "run_id": "2026-12-01-2047",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

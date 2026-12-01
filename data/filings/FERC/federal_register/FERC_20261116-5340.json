@@ -1,0 +1,32 @@
+{
+ "id": "FERC:20261116-5340",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "keyword_hit",
+ "docket": "ER27-531",
+ "title": "PJM Interconnection, L.L.C: 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027",
+ "filed": "2026-11-16",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261116-5340",
+ "entity": "PJM Interconnection, L.L.C",
+ "fetch": [],
+ "meta": {
+  "why": "subject large load",
+  "via": "combined notice of filings",
+  "notice": "2026-23765",
+  "notice_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23765/combined-notice-of-filings-1",
+  "notice_published": "2026-11-23",
+  "comment_date": "5 p.m. ET 1/15/27",
+  "accession": "20261116-5340",
+  "summary": "PJM Interconnection, L.L.C. 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027",
+  "new_docket": true,
+  "auto_watched": "subject: large load"
+ },
+ "collected_at": "2026-12-01T21:14:54Z",
+ "run_id": "2026-12-01-2047",
+ "keywords": [
+  "interconnection",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

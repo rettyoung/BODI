@@ -1,0 +1,31 @@
+{
+ "id": "FERC:20261116-5343",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "keyword_hit",
+ "docket": "ER27-532",
+ "title": "California Independent System Operator Corporation: 205(d) Rate Filing: 2026-11-16 Large Load Tariff Amendment: Resubmission",
+ "filed": "2026-11-16",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261116-5343",
+ "entity": "California Independent System Operator Corporation",
+ "fetch": [],
+ "meta": {
+  "why": "subject large load",
+  "via": "combined notice of filings",
+  "notice": "2026-23765",
+  "notice_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23765/combined-notice-of-filings-1",
+  "notice_published": "2026-11-23",
+  "comment_date": "5 p.m. ET 12/16/26",
+  "accession": "20261116-5343",
+  "summary": "California Independent System Operator Corporation. 205(d) Rate Filing: 2026-11-16 Large Load Tariff Amendment: Resubmission",
+  "new_docket": true,
+  "auto_watched": "subject: large load"
+ },
+ "collected_at": "2026-12-01T21:14:54Z",
+ "run_id": "2026-12-01-2047",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}
