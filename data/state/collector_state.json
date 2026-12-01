@@ -11646,7 +11646,9 @@
   "TXDKT:60541": "2026-12-01",
   "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A101626-03": "2026-12-01",
   "PAGE:gov_mo:https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-next-step-missouris-participation-federal-education": "2026-12-01",
-  "PAGE:gov_sc:https://governor.sc.gov/news/2026-11/governor-henry-mcmasters-schedule-tuesday-december-1-2026": "2026-12-01"
+  "PAGE:gov_sc:https://governor.sc.gov/news/2026-11/governor-henry-mcmasters-schedule-tuesday-december-1-2026": "2026-12-01",
+  "SEC:0001193125-26-483788": "2026-12-01",
+  "TXDKT:60543": "2026-12-01"
  },
  "sources": {
   "ferc": {
@@ -25231,8 +25233,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 80,
- "last_run": "2026-12-01T21:30:47Z",
+ "runs": 81,
+ "last_run": "2026-12-01T22:03:31Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -28125,15 +28127,15 @@
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-01-2047",
-  "started": "2026-12-01T20:47:20Z",
-  "finished": "2026-12-01T21:30:47Z",
+  "run_id": "2026-12-01-2134",
+  "started": "2026-12-01T21:34:21Z",
+  "finished": "2026-12-01T22:03:31Z",
   "event": "push",
   "cron": null
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 5,
-  "openstates/openstates": 1
+  "watch_pages/ferc_news": 6,
+  "openstates/openstates": 2
  },
  "yield_failures": {
   "AZ": 2,
