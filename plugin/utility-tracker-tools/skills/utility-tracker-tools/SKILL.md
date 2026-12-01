@@ -1,6 +1,6 @@
 ---
 name: utility-tracker-tools
-description: The Utility Tracker (Grid Docket) tracker scripts — store_sync, rowstore, subtables, check_run, manual_check, shortlist, ir_ledger, brief_input, brief_check, proposals, build_console, build_tracker, narrative — with the console template and watch list. Load this whenever a Sweep, Brief or manual-pass run, or BODI/prompts/*.md, says to run a tracker/*.py script; it runs these packaged copies instead of code cloned from GitHub.
+description: The Utility Tracker (Grid Docket) tracker scripts — sweep_prepare, store_sync, rowstore, subtables, check_run, manual_check, manual_prep, shortlist, ir_ledger, brief_input, brief_check, proposals, usage, build_console, build_tracker, narrative — with the console template, the watch list and a fallback copy of the prompts. Load this whenever a Sweep, Brief or manual-pass run, or BODI/prompts/*.md, says to run a tracker/*.py script; it runs these packaged copies instead of code cloned from GitHub.
 ---
 
 # Utility Tracker tools
@@ -67,6 +67,16 @@ or work around it: apply that script's rules by hand as the task prompt's hand-c
   `brief_check.py` (the email, before delivery), `proposals.py` (the watch-list link for the email); new options:
   `shortlist.py candidates --today/--per-docket` (and its MILESTONE and NO TEXT lines), `ir_ledger.py --metrics`,
   `brief_input.py --briefs`. A prompt step that names one of these on an older plugin is skipped as that step says.
+- From 0.5.2 (2026-11-30): `sweep_prepare.py` (one call for the Sweep's deterministic preparation; sweep.md
+  PREPARE), `manual_prep.py` (the manual pass's worklist, journal and finish arithmetic), `xlsx_sheets.py` (the
+  workbook's four extra sheets, drawn by both builders), `store_sync.py ref` (prints the file reference for an
+  upload), `usage.py measure` / `apply` (step sizes counted from files), `brief_input.py --full / --ids-out` and its
+  `stale_pipeline` list, `brief_check.py` STALE and TITLE checks.
+- `bodi/prompts/` (from 0.5.2) is a copy of the repo's prompts as they stood when this plugin was built. A run with
+  a clone reads the clone's prompts, always. Only when the repository could not be cloned at all: read
+  `bodi/prompts/sweep.md` or `brief.md` here and follow it in DEGRADED mode (no collector data; mail, manual drops
+  and the web routes only) in place of the task prompt's short FALLBACK paragraph, and say in the report that the
+  packaged prompts from commit `BODI_COMMIT` were used.
 - `narrative.py` needs pandoc and wkhtmltopdf or LibreOffice for the PDF; if they are missing, its error is
   reported in the status check and the console still publishes.
 - These scripts read and write only the files named on their command lines and under `bodi_run/`; they never

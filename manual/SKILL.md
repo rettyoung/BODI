@@ -88,8 +88,7 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
 
 0. **Confirm Rett is here.** First, before anything else, check the Resume conditions below (newest
    complete manifest and `pass_state.json` in `/GridDocket/manual/`). If they hold, ask the question with
-   "Resume" as the first option **even when Rett started this session by typing** (found 7 Nov: a typed
-   start skipped the question and began a full pass from scratch). Otherwise, if this session was started
+   "Resume" as the first option **even when Rett started this session by typing**. Otherwise, if this session was started
    by a schedule (the Friday reminder) rather than by Rett typing, ask first as a clickable choice: load AskUserQuestion with ToolSearch
    (`select:AskUserQuestion`) and use it; only if it cannot be loaded, ask in plain text: "Ready to run the Grid
    Docket manual pass now? About 45–60 minutes in the browser pane; it may need you for a CAPTCHA." Options:
@@ -106,9 +105,7 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
    carry-forward items that need Rett), then work the list in the step 5b order, then steps 5c–9.
    Touch only the states that have carry-forward items; leave every other state's `new_cases_since`
    and since-dates exactly as they are, and say in the manifest's `notes` "Resume: carry-forward only".
-   A filing noticed by chance while working an item may be read, but no docket is re-walked. (Found
-   7 Nov: four "resume" sessions re-walked all nine states, re-cleared NC's Cloudflare check each time,
-   and added new items about as fast as they cleared old ones.) A full re-check waits for the next
+   A filing noticed by chance while working an item may be read, but no docket is re-walked. A full re-check waits for the next
    "Run now".
 0a. **Shell preflight — before any browsing (added 2026-11-06).** The store audit (step 9) and the PDF
    upgrade route (step 4d) need a shell on this computer, and that shell exists only for folders connected
@@ -135,13 +132,21 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
      step 9 then writes `not_run` with that reason.
    - **Get the repo's code now**, so `tracker/manual_check.py` is ready for step 6b. If the shell can reach
      GitHub, `git clone --depth 1 https://github.com/rettyoung/BODI.git` into the working folder (or `git pull`
-     an existing clone). **This laptop's shell has no internet access (found 2026-11-06)**: then use the
+     an existing clone). **This laptop's shell has no internet access**: then use the
      `BODI` folder already in the working folder as it is — a copy of the repo's code, stamped with its
      commit in `BODI/COMMIT` — and record that commit in the audit file's `repo_commit`. If the copy lacks a
      script a step needs, or Rett says the repo's scripts changed, say so in one line: a cloud session linked
      to this computer can copy a fresh one across. Never commit or push, and never work around the missing
      network (no proxies, no other download route).
 1. **Work out what to read.**
+   - **By script first (added 2026-11-30).** When the working folder's `BODI/tracker/manual_prep.py` exists, run
+     `python3 BODI/tracker/manual_prep.py worklist --store "<synced GridDocket folder>" --out work/worklist.json`
+     in the shell and work from its printed summary and that file. It applies the rules in the bullets below to
+     the queue, `pass_state.json` and every earlier complete run — each docket's since-date, each state's
+     new-case date, the carry-forward and watch lists, the step 2b backlog figures, abandoned runs, whether
+     step 0's Resume conditions hold, and the items that need Rett (step 2c) — so no earlier manifest or state
+     file is read through the conversation. Read a detail from `work/worklist.json` with a one-line Python
+     print, never the whole file. The bullets below remain the rules, and the method when the script is missing.
    - `manual_queue.json` (written by each Sweep) lists per state: watched dockets with a `since` date (or
      `newest_document_held`), `new_case_terms`, `requests` (specific documents the cloud could not open) and
      `extra_pages`. If it is missing, use the fallback list at the end of this file. Treat its docket list as
@@ -201,7 +206,8 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
    `{"schema": "grid-docket-manual-progress-v1", "run_id", "started": "<UTC ISO>", "minutes_budget": 60,
    "extensions": [], "states_done": [], "documents": 0, "new_cases": 0, "deferred_open": N,
    "deferred_resolved_in_catchup": 0, "rett_asks": [], "last_update": "<UTC ISO>"}`.
-   Re-save it after every state file (step 4g), every catch-up item (5b) and every budget answer (5c): add
+   Re-save it after every state file (step 4g), at the end of the catch-up round (5b; the journal records the
+   items in between) and after every budget answer (5c): add
    each extension `{"at", "choice"}`, each question put to Rett `{"at", "items", "answer"}`, and the running
    counts. **Never keep the start time, budget or counts only in the conversation** — a long run loses them.
    Steps 5c, 7 and 8 read their numbers back from this file, so `minutes_used` = now − `started`, never
@@ -305,9 +311,10 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
       uploaded through the connector as text, so bulk costs time and tokens. Note the page count.
    f. Before saving, tick off that state's `requests` and `carry_forward` items one by one (worked first, as
       above): each is either read or carried forward with a literal reason.
-   g. **Save this state's file now** (do not wait for the end): `manual_<run_id>_<STATE>.json` in
+   g. **Save this state's file now** (do not wait for the end): build it as a local file in the working
+      folder (`work/<run_id>/manual_<run_id>_<STATE>.json`) and upload that file by reference to
       `/GridDocket/manual/`, conflictBehavior `replace`, under 900 KB (split into `_<STATE>_2.json` if
-      needed). Include `carry_forward` and `gaps` for everything currently on the deferred list for this
+      needed). The local copy is the one later steps read and count from. Include `carry_forward` and `gaps` for everything currently on the deferred list for this
       state, provisionally (reason `time` or `not_attempted`), so an interrupted run still loses nothing;
       step 5b re-saves the file as items are cleared. Saving per state means an interrupted run loses nothing
       already done.
@@ -331,8 +338,14 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
        in its own tab so he can click through them in a row;
    (3) named queue requests;
    (4) the rest, smallest `est_minutes` first.
-   After each item, re-save that state's file (`replace`) with the new document and the updated `status`,
-   `gaps` and `carry_forward`, and take the item off the deferred list. The per-state 10-minute box does not
+   After each item, update that state's LOCAL file (the new document, `status`, `gaps`, `carry_forward`), take
+   the item off the deferred list, and append one line to the journal
+   (`python3 BODI/tracker/manual_prep.py journal --dir work/<run_id> --run <run_id> --state <ST> --docket <D> --what "<item>" --outcome read|deferred|carried|retired [--reason <step 6 reason>]`).
+   Upload a state file again only when all of that state's catch-up items are done, at each budget check (5c),
+   and at the end of the round — not after every item (changed 2026-11-30: a twelve-item round used to send the
+   same file twelve times). The journal and the local files stay in the working folder, so a session that ends
+   abruptly loses nothing that was read: the next session finds them there and folds those documents into its own
+   run's state files instead of opening the pages again. The per-state 10-minute box does not
    apply here; only the overall budget does. Keep going until the list is empty or the budget is used.
 5c. **Budget check — Rett chooses.** When the overall budget is reached and items are still on the deferred
    list, or before stopping early for any reason with items left, ask Rett as a clickable choice
@@ -360,7 +373,7 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
    reading every manifest, Rett re-clearing CAPTCHAs). Saving work is what step 4g's state files are for;
    it is never a reason to end a run.
    **One session, one run.** Never write a manifest and start a new run inside the same session to "save
-   findings between batches" (on 7 Nov one session cut itself into four 2–5 minute runs). The run continues
+   findings between batches". The run continues
    until the list is empty, Rett says stop, he truly stops answering, or a real compaction leads to a
    hand-over.
    **What counts as an answer.** Rett's "next", "continue", "ok", "done", "go on" — or simply carrying on
@@ -373,7 +386,12 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
    **Stop record.** Whenever the run stops with any item left — by Rett's choice, no answer or the session
    limit — write `"stop": {"at", "reason", "asked": true|false, "answer"}` into the progress file first.
    Step 6b fails a run that stopped without one.
-6. **Before the manifest, update `pass_state.json`** (replace; create it if missing):
+6. **Before the manifest, update `pass_state.json`** (replace; create it if missing). **By script when it exists
+   (added 2026-11-30):** `python3 BODI/tracker/manual_prep.py finish --dir work/<run_id> --run <run_id> --stopped-by <list_empty|rett_stop|no_answer|session_limit> --old-pass-state "<synced GridDocket>/manual/pass_state.json"`
+   writes `pass_state.json` and the draft manifest into `work/<run_id>/` from this run's local state files and
+   progress file, by the rules below and in step 7 — every count computed from the files, `minutes_used` and
+   `finished` from the clock. Check its one-line summary against what was done, then go to 6b. The rules, and
+   the method without the script:
    - `new_cases_since[STATE]`: advance it only through contiguous coverage. If this run's
      `new_cases_covered.from` is on or before the old value, set it to `new_cases_covered.to`; if it starts
      later (a gap), leave the old value; if no search was possible, leave it. Explain any gap in
@@ -406,7 +424,9 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
    `carried_forward`, `carried_forward_by_reason`, `watching`) are computed from the saved files, not
    remembered. A watch item appears in a state file's `watching`, never in its `carry_forward`.
 6b. **Mechanical check — before the manifest (added 2026-11-06, evening).** Draft the manifest (step 7) to
-   a file in the working folder, not to OneDrive. Then, in the shell, copy the run's files from the synced
+   a file in the working folder, not to OneDrive. When this run's state files, progress file and
+   `pass_state.json` were built locally in `work/<run_id>/` and uploaded by file reference (the upload is
+   byte-exact), check that folder directly. Otherwise, in the shell, copy the run's files from the synced
    `GridDocket\manual` folder (step 0a) into the working folder — `manual_<run_id>_*.json`,
    `progress_<run_id>.json`, `pass_state.json` — and check each copy's size against the OneDrive listing
    of `/GridDocket/manual/` (sync can lag a minute or two; wait and copy again until every size matches,

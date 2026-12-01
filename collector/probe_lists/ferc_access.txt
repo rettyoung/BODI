@@ -1,0 +1,14 @@
+# FERC access diagnosis (2026-11-30). Every request carries the collector's declared identity; nothing here
+# changes it. The question is whether FERC refuses the whole host or particular endpoints:
+#   - the eLibrary search API has answered HTTP 403 since 2026-11-12;
+#   - www.ferc.gov/news-events/news has answered HTTP 403 since the same date.
+https://www.ferc.gov/robots.txt
+https://www.ferc.gov/
+https://www.ferc.gov/news-events/news
+https://www.ferc.gov/rss.xml
+https://elibrary.ferc.gov/robots.txt
+https://elibrary.ferc.gov/eLibrary/search
+https://elibrary.ferc.gov/eLibrary/docketsheet?docket_number=ER26-3515
+https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch
+https://ecollection.ferc.gov/
+https://www.ferc.gov/media/news-releases

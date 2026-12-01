@@ -246,7 +246,7 @@ def main():
             r = json.load(open(rp, encoding="utf-8"))
             run = {k: r.get(k) for k in ("run_id", "status", "mode", "events_found", "rows_written", "rows_superseded",
                                           "documents_read", "DEFERRED_NEEDS_MANUAL", "CANARY_MISS", "SUSPECT_ZERO",
-                                          "ACCESS_REGRESSION", "CIRCUIT_OPEN", "read_backlog_size", "usage")}
+                                          "ACCESS_REGRESSION", "CIRCUIT_OPEN", "read_backlog_size", "usage", "models")}
             chk = r.get("check")
             # check should be check_run's JSON verdict or {"method": "hand", ...}; a run that wrote a sentence
             # (2026-11-02-1157) must not cost the writer the whole Sweep summary.
