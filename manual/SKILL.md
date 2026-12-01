@@ -15,11 +15,15 @@ picks them up automatically. Run it as often or as rarely as wanted: every run c
 one by itself, retries whatever an earlier run could not read, and is safe to repeat or abandon midway.
 
 It also carries the **store audit** (step 9). Since 2026-11-02 the scheduled cloud runs (Sweep and Brief)
-cannot execute the repo's Python — their permission check refuses code freshly cloned from GitHub — so they
-apply the scripts' rules by hand. The audit runs the real scripts here, on Rett's computer, against the
-store in OneDrive, and writes the verdict to `/GridDocket/manual/audit_<run_id>.json`. The next Sweep turns
-any failure it reports into an obligation; the Brief reports it. The audit is the only mechanical check of
-the cloud runs, so it runs every time this skill runs, including on "Audit only".
+cannot execute code freshly cloned from GitHub, so they run packaged copies of the scripts from the
+`utility-tracker-tools` plugin (since 2026-11-09; before that they applied the rules by hand). The audit runs
+the scripts here, on Rett's computer, against the store in OneDrive, and writes the verdict to
+`/GridDocket/manual/audit_<run_id>.json`. The next Sweep turns any failure it reports into an obligation; the
+Brief reports it. It is the independent check of the cloud runs — the same rules run a second time on a
+separate copy of the store — so it runs every time this skill runs, including on "Audit only". It is only a
+check of the cloud's rules while the scripts here are current: if `COMMIT` in the BODI folder differs from
+`tools.commit` in the newest Sweep run record, write `"tools_stale": true` with both values in the audit file
+and say so first in the report to Rett.
 
 The authoritative copy of this skill is `manual/SKILL.md` in the public repo rettyoung/BODI; this saved
 copy must match it.
@@ -40,6 +44,16 @@ copy must match it.
   on this computer, which is read and copied from only. The Sweep is the single writer of the tracker. The
   audit only reads the store; it never repairs a file — it reports, and the Sweep fixes.
 - Confidential or sealed filings: record only that one exists, never its content.
+
+## Writing cheaply (added 2026-11-30)
+
+Every OneDrive write this pass makes — state files, the progress file, the manifest, the audit — goes by
+FILE REFERENCE. Build the file locally, then call sharepoint_upload_file or sharepoint_update_file with
+contentBase64 set to the literal string `sha256:<the file's sha256, 64 lowercase hex>:<its absolute path, with /
+between folders>` and expectedBytes set to its size in bytes. The connector reads the bytes from disk itself:
+nothing is retyped, the upload is exact at any size, and it costs nothing to send. Wherever a step below says to
+upload "the text of a local file", this is how. Only if the tool refuses the reference, record the exact error
+in the progress file and type the text as the step describes.
 
 ## Reading cheaply (added 2026-11-02)
 
@@ -617,6 +631,13 @@ CoreWeave, Data Center Coalition, Digital Realty, QTS, Vantage, STACK, Aligned, 
 Talen.
 
 ## Always-on items (add them whenever the queue omits them)
+
+- Georgia PSC documents (added 2026-11-30). The cloud collector lists Georgia filings but its document
+  requests have met the PSC's CAPTCHA page since 2026-11-14, so nothing filed since then has been read. Until
+  the queue stops listing Georgia, open in the browser every document it names under `states.GA`, and in any
+  case the newest "Large Load Economic Development Report" in docket 55378 (the Q3 2026 report was filed
+  2026-11-16) and anything new in 56002. Read and record them like any manual state. If the browser gets the
+  same challenge, ask Rett once as for any CAPTCHA and carry the item as `captcha`; never solve it.
 
 - Extra pages: the Arizona governor's newsroom (azgovernor.gov/news-releases — news since the since-date),
   and on the first pass of each month the NYISO ICAP page (https://www.nyiso.com/installed-capacity-market —
