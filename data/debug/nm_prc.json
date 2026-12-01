@@ -1,279 +1,206 @@
 {
  "adapter": "nm_prc",
  "since": "2026-06-01",
- "items": 229,
+ "items": 349,
  "sample": [
   {
-   "id": "NM:DOC-000453800-26",
+   "id": "NM:DOC-000560178-26",
    "jur": "NM",
    "source": "nm_prc",
    "kind": "filing",
    "docket": "25-00079-UT",
-   "title": "25-00079-UT Targa Resources Corp. Post Hearing Brief [Brief]",
-   "filed": "2026-09-01",
+   "title": "Staff’s Advice Notice No. 341 Memo [Advice Notice Memo]",
+   "filed": "2026-11-20",
    "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
    "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
    "fetch": [
     {
-     "nm_document": "d37ae2ab-9383-4320-9887-b4b801484525",
-     "name": "DOC-000453800-26"
+     "nm_document": "953f4d88-3ba4-4c92-82ee-b5080186c370",
+     "name": "DOC-000560178-26"
     }
    ],
    "meta": {
     "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000453800-26",
-    "filed_by": "Mark Walker",
-    "document_type": "Brief",
-    "source": "Online"
-   }
-  },
-  {
-   "id": "NM:DOC-000452607-26",
-   "jur": "NM",
-   "source": "nm_prc",
-   "kind": "filing",
-   "docket": "25-00079-UT",
-   "title": "Staff’s Response Brief [Brief]",
-   "filed": "2026-08-31",
-   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
-   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
-   "fetch": [
-    {
-     "nm_document": "004ad4f2-0b28-41ff-84c7-b4b701760158",
-     "name": "DOC-000452607-26"
-    }
-   ],
-   "meta": {
-    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000452607-26",
-    "filed_by": "GIDEON ELLIOT",
-    "document_type": "Brief",
-    "source": "Internal"
-   }
-  },
-  {
-   "id": "NM:DOC-000451679-26",
-   "jur": "NM",
-   "source": "nm_prc",
-   "kind": "filing",
-   "docket": "25-00079-UT",
-   "title": "New Mexico Large Customer Group's Response Brief [Brief]",
-   "filed": "2026-08-31",
-   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
-   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
-   "fetch": [
-    {
-     "nm_document": "7f515fc6-76ab-4424-9547-b4b7016f2de2",
-     "name": "DOC-000451679-26"
-    }
-   ],
-   "meta": {
-    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000451679-26",
-    "filed_by": "Austin Rueschhoff",
-    "document_type": "Brief",
-    "source": "Online"
-   }
-  },
-  {
-   "id": "NM:DOC-000451676-26",
-   "jur": "NM",
-   "source": "nm_prc",
-   "kind": "filing",
-   "docket": "25-00079-UT",
-   "title": "LES-FEA Response Brief [Brief]",
-   "filed": "2026-08-31",
-   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
-   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
-   "fetch": [
-    {
-     "nm_document": "b6400fb2-5813-489b-aabf-b4b7016f27f4",
-     "name": "DOC-000451676-26"
-    }
-   ],
-   "meta": {
-    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000451676-26",
-    "filed_by": "Joan Drake",
-    "document_type": "Brief",
-    "source": "Online"
-   }
-  },
-  {
-   "id": "NM:DOC-000451231-26",
-   "jur": "NM",
-   "source": "nm_prc",
-   "kind": "filing",
-   "docket": "25-00079-UT",
-   "title": "Southwestern Public Service Company’s Post-Hearing Brief Response Brief [Brief]",
-   "filed": "2026-08-31",
-   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
-   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
-   "fetch": [
-    {
-     "nm_document": "eb31a43e-1845-4962-ac34-b4b70162c009",
-     "name": "DOC-000451231-26"
-    }
-   ],
-   "meta": {
-    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000451231-26",
-    "filed_by": "Cindy  Baeza",
-    "document_type": "Brief",
-    "source": "Online"
-   }
-  },
-  {
-   "id": "NM:DOC-000451177-26",
-   "jur": "NM",
-   "source": "nm_prc",
-   "kind": "filing",
-   "docket": "25-00079-UT",
-   "title": "OCCIDENTAL PERMIAN LTD.S REPLY BRIEF [Brief]",
-   "filed": "2026-08-31",
-   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
-   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
-   "fetch": [
-    {
-     "nm_document": "a8c8372c-8858-45df-b2d4-b4b7015b7bd3",
-     "name": "DOC-000451177-26"
-    }
-   ],
-   "meta": {
-    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000451177-26",
-    "filed_by": "Michael McMIllin",
-    "document_type": "Brief",
-    "source": "Online"
-   }
-  },
-  {
-   "id": "NM:DOC-000427834-26",
-   "jur": "NM",
-   "source": "nm_prc",
-   "kind": "filing",
-   "docket": "25-00079-UT",
-   "title": "Staff's Post-Hearing Brief [Brief]",
-   "filed": "2026-08-14",
-   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
-   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
-   "fetch": [
-    {
-     "nm_document": "f884f48c-4ebf-408b-a0c5-b4a60175febd",
-     "name": "DOC-000427834-26"
-    }
-   ],
-   "meta": {
-    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000427834-26",
+    "document_number": "DOC-000560178-26",
     "filed_by": "JUDITH AMER",
-    "document_type": "Brief",
+    "document_type": "Advice Notice Memo",
     "source": "Internal"
    }
   },
   {
-   "id": "NM:DOC-000427830-26",
+   "id": "NM:DOC-000556798-26",
    "jur": "NM",
    "source": "nm_prc",
    "kind": "filing",
    "docket": "25-00079-UT",
-   "title": "New Mexico Large Customer Group's Initial Post-Hearing Brief [Brief]",
-   "filed": "2026-08-14",
+   "title": "Order Partially Adopting Certification of Stipulation [Commission Order]",
+   "filed": "2026-11-20",
    "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
    "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
    "fetch": [
     {
-     "nm_document": "8102dcec-5f0e-47e3-ac7a-b4a601737604",
-     "name": "DOC-000427830-26"
+     "nm_document": "d1c6bdba-0328-4420-b425-b508011cbf1e",
+     "name": "DOC-000556798-26"
     }
    ],
    "meta": {
     "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000427830-26",
-    "filed_by": "Austin Rueschhoff",
-    "document_type": "Brief",
+    "document_number": "DOC-000556798-26",
+    "filed_by": "Erika Stephanz",
+    "document_type": "Commission Order",
+    "source": "Internal"
+   }
+  },
+  {
+   "id": "NM:DOC-000549421-26",
+   "jur": "NM",
+   "source": "nm_prc",
+   "kind": "filing",
+   "docket": "25-00079-UT",
+   "title": "Staff's Response to Exceptions  [Response]",
+   "filed": "2026-11-10",
+   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
+   "fetch": [
+    {
+     "nm_document": "f37c7ed4-cf77-4ba7-9020-b4fe01877179",
+     "name": "DOC-000549421-26"
+    }
+   ],
+   "meta": {
+    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
+    "document_number": "DOC-000549421-26",
+    "filed_by": "elizabeth ramirez",
+    "document_type": "Response",
+    "source": "Internal"
+   }
+  },
+  {
+   "id": "NM:DOC-000549221-26",
+   "jur": "NM",
+   "source": "nm_prc",
+   "kind": "filing",
+   "docket": "25-00079-UT",
+   "title": "Southwestern Public Service Company’s Response in Opposition to Staff’s Motion for Oral Argument [Response]",
+   "filed": "2026-11-10",
+   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
+   "fetch": [
+    {
+     "nm_document": "b2b7f8c1-aee7-4406-b432-b4fe0176cfd4",
+     "name": "DOC-000549221-26"
+    }
+   ],
+   "meta": {
+    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
+    "document_number": "DOC-000549221-26",
+    "filed_by": "Cindy  Baeza",
+    "document_type": "Response",
     "source": "Online"
    }
-  }
- ],
- "fetched": [
-  {
-   "id": "NM:DOC-000453800-26",
-   "meta": {
-    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000453800-26",
-    "filed_by": "Mark Walker",
-    "document_type": "Brief",
-    "source": "Online"
-   },
-   "docs": [
-    {
-     "url": "https://e360.prc.nm.gov/core/api/document/v1/previewDocument#DOC-000453800-26",
-     "name": "DOC-000453800-26",
-     "bytes": 230727,
-     "sha256": "4a549bca8800dea713a9173faf5facceb2447238d398b637e9f45204f59e4cc9",
-     "ctype": "application/pdf",
-     "quality": "text_layer",
-     "ocr": false,
-     "pages": 7,
-     "truncated": false,
-     "text": "BEFORE THE NEW MEXICO PUBLIC REGULATION COMMISSION\n\n  IN THE MATTER OF SOUTHWESTERN                                   )\n  PUBLIC SERVICE COMPANY’S APPLICATION                            )\n  APPLICATION FOR: (1) REVISION OF ITS                            )\n  RETAIL RATES UDER ADVICE NOTICE 341; (2)                        )\n  OTHER ASSOCIATED RELIEF                                         )\n                                                                  ) CASE NO. 25-00079-UT\n  SOUTHWESTERN PUBLIC SERIVCE COMPANY,                            )\n                                                                  )\n  APPLICANT.                                                      )\n                                                                  )\n                                                                  )\n\n\n\nNOTE: Apologies for the one-day late filing, I had some technical issues with PRC e360 filing.\nParties in this case were served timely August 31, 2026. - M. Walker]\n\n              TARGA RESOURCES CORP. POST-HEARING REPLY BRIEF\n\n       Pursuant to the Hearings Examiners’ Order on Post-hearing briefing issued July 28, 2026,\n\nTarga Resources Corp. (“Targa”) respectfully submits this Post-Hearing Reply Brief in support of\n\nthe Comprehensive Stipulation of parties filed on June 22, 2026 (“Stipulation”) in this case and\n\nheard by the Hearings Examiners at the hearing on the Stipulation July 13 – 16, 2026. In support\n\nthereof, and in reply to the briefs filed by other partie"
-    }
-   ]
   },
   {
-   "id": "NM:DOC-000452607-26",
+   "id": "NM:DOC-000549220-26",
+   "jur": "NM",
+   "source": "nm_prc",
+   "kind": "filing",
+   "docket": "25-00079-UT",
+   "title": "Southwestern Public Service Company’s Response to Staff’s Exceptions to the Certification of Stipulation [Response]",
+   "filed": "2026-11-10",
+   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
+   "fetch": [
+    {
+     "nm_document": "29b22f67-54c5-4548-a0ee-b4fe01769818",
+     "name": "DOC-000549220-26"
+    }
+   ],
    "meta": {
     "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000452607-26",
-    "filed_by": "GIDEON ELLIOT",
-    "document_type": "Brief",
+    "document_number": "DOC-000549220-26",
+    "filed_by": "Cindy  Baeza",
+    "document_type": "Response",
+    "source": "Online"
+   }
+  },
+  {
+   "id": "NM:DOC-000544971-26",
+   "jur": "NM",
+   "source": "nm_prc",
+   "kind": "filing",
+   "docket": "25-00079-UT",
+   "title": "Order Granting Leave to Respond to Exceptions and Order Requiring Response to Staff's Motion for Oral Argument   [Commission Order]",
+   "filed": "2026-11-05",
+   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
+   "fetch": [
+    {
+     "nm_document": "89a1102e-949c-4b5f-94a4-b4f90168e6c2",
+     "name": "DOC-000544971-26"
+    }
+   ],
+   "meta": {
+    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
+    "document_number": "DOC-000544971-26",
+    "filed_by": "GABRIEL AGUILERA",
+    "document_type": "Commission Order",
     "source": "Internal"
-   },
-   "docs": [
-    {
-     "url": "https://e360.prc.nm.gov/core/api/document/v1/previewDocument#DOC-000452607-26",
-     "name": "DOC-000452607-26",
-     "bytes": 339664,
-     "sha256": "48d5c16b2876144156601339255435d15d2753c4ca142ba62ec6d59abc4d3b52",
-     "ctype": "application/pdf",
-     "quality": "text_layer",
-     "ocr": false,
-     "pages": 25,
-     "truncated": false,
-     "text": "        BEFORE THE NEW MEXICO PUBLIC REGULATION COMMISSION\n\n\nIN THE MATTER OF SOUTHWESTERN           )\nPUBLIC SERVICE COMPANY’S                )\nAPPLICATION FOR: (1) REVISION OF ITS    )\nRETAIL RATES UNDER ADVICE NOTICE        )\n341; AND (2) OTHER ASSOCIATED RELIEF.   )\n                                        )        CASE NO. 25-00079-UT\nSOUTHWESTERN PUBLIC SERVICE             )\nCOMPANY,                                )\n                                        )\nAPPLICANT.                              )\n                                        )\n\n\n\n\n                        STAFF’S RESPONSE BRIEF\n\n\n                              August 31, 2026\n\f                                              TABLE OF CONTENTS\nINTRODUCTION .......................................................................................................................... 4\n          ARGUMENT ...................................................................................................................... 4\n              I.     The Stipulated $90 Million Revenue Requirement Is Based on Stale Data and Not\n                     Independently Supported ........................................................................................ 4\n                    A.      The Record Shows That Material Resource-Adequacy and Load Inputs Have\n                            Become Stale .................................................................................................. 5\n                    B.      The "
-    }
-   ]
+   }
   },
   {
-   "id": "NM:DOC-000451679-26",
+   "id": "NM:DOC-000544677-26",
+   "jur": "NM",
+   "source": "nm_prc",
+   "kind": "filing",
+   "docket": "25-00079-UT",
+   "title": "Staff’s Motion for Oral Argument [Motion]",
+   "filed": "2026-11-04",
+   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
+   "fetch": [
+    {
+     "nm_document": "2ec4312c-e131-4304-8d19-b4f801886fa5",
+     "name": "DOC-000544677-26"
+    }
+   ],
    "meta": {
     "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
-    "document_number": "DOC-000451679-26",
-    "filed_by": "Austin Rueschhoff",
-    "document_type": "Brief",
-    "source": "Online"
-   },
-   "docs": [
+    "document_number": "DOC-000544677-26",
+    "filed_by": "JUDITH AMER",
+    "document_type": "Motion",
+    "source": "Internal"
+   }
+  },
+  {
+   "id": "NM:DOC-000544389-26",
+   "jur": "NM",
+   "source": "nm_prc",
+   "kind": "filing",
+   "docket": "25-00079-UT",
+   "title": "SOUTHWESTERN PUBLIC SERVICE COMPANY’S EXPEDITED MOTION FOR LEAVE TO FILE LIMITED RESPONSE TO STAFF’S EXCEPTIONS TO CERTIFICATION OF STIPULATION   [Motion]",
+   "filed": "2026-11-04",
+   "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+   "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=bb5d610b-e248-4e04-b00c-909586059c8e",
+   "fetch": [
     {
-     "url": "https://e360.prc.nm.gov/core/api/document/v1/previewDocument#DOC-000451679-26",
-     "name": "DOC-000451679-26",
-     "bytes": 379735,
-     "sha256": "eee01f9029419ae437ba1902afdf01fc4264bcf351a7ed4cd155ee1dc30d46f2",
-     "ctype": "application/pdf",
-     "quality": "text_layer",
-     "ocr": false,
-     "pages": 11,
-     "truncated": false,
-     "text": "     BEFORE THE NEW MEXICO PUBLIC REGULATION COMMISSION\n\n\nIN THE MATTER OF SOUTHWESTERN               )\nPUBLIC SERVICE COMPANY’S APPLICATION        )\nFOR: (1) REVISION OF ITS RETAIL RATES       )\nUNDER ADVICE NOTICE 341; AND (2) OTHER      )\nASSOCIATED RELIEF                           )   Case No. 25-00079-UT\n                                            )\nSOUTHWESTERN PUBLIC SERVICE                 )\nCOMPANY,                                    )\n                                            )\nAPPLICANT.                                  )\n                                            )\n                                            )\n\n\n\n\n             NEW MEXICO LARGE CUSTOMER GROUP’S\n\n                         RESPONSE BRIEF\n\n\n\n\n                          August 31, 2026\n\f                                              TABLE OF CONTENTS\n\nI.     INTRODUCTION ...............................................................................................................1\n\nII.    RESPONSE TO STAFF’S BRIEF ......................................................................................1\n\nIII.   RESPONSE TO SPS’S BRIEF ............................................................................................3\n\n       A.        The Company’s PTC DTA carrying charge time limit proposal entitles the\n                 Company to excessive DTA carrying charges. ........................................................3\n\n       B.        The Company mischaracterized the Stipulation in regard to"
+     "nm_document": "6d7fd0ab-7a49-4b6d-abbb-b4f80182fee5",
+     "name": "DOC-000544389-26"
     }
-   ]
+   ],
+   "meta": {
+    "caseId": "bb5d610b-e248-4e04-b00c-909586059c8e",
+    "document_number": "DOC-000544389-26",
+    "filed_by": "Cindy  Baeza",
+    "document_type": "Motion",
+    "source": "Online"
+   }
   }
  ],
  "notes": [
-  "nm 25-00079-UT: 84 documents in window",
-  "nm 25-00082-UT: 81 documents in window",
-  "nm 26-0000062: 2 documents in window"
+  "nm 25-00079-UT: 98 documents in window",
+  "nm 25-00082-UT: 151 documents in window",
+  "nm 26-0000062: 2 documents in window",
+  "nm 26-0000183: 2 documents in window"
  ],
  "sub": {},
  "exchanges": [
@@ -283,7 +210,7 @@
    "req": "None",
    "status": 200,
    "ctype": "text/html",
-   "len": 42334,
+   "len": 42335,
    "body": "<!DOCTYPE html><html lang=\"en\"><head>\n  <meta charset=\"utf-8\">\n  <title>New Mexico Public Regulation Commission</title>\n  <base href=\"/portal/public/\">\n  <!-- <base href=\"/\" /> -->\n  <meta name=\"description\" content=\"New Mexico Public Regulation Commission\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <style>@charset \"UTF-8\";@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(359deg);transform:rotate(359deg)}}@-webkit-keyframes formio-spin{from{-webkit-transform:rotate(0)}to{-webkit-transform:rotate(360deg)}}@-webkit-keyframes formio-dialog-fadeout{0%{opacity:1}100%{opacity:0}}@-webkit-keyframes formio-dialog-fadein{0%{opacity:0}100%{opacity:1}}@-webkit-keyframes formio-dialog-flyin{0%{opacity:0;-webkit-transform:translateY(-40px);transform:translateY(-40px)}100%{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}@-webkit-keyframes formio-dialog-flyout{0%{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}100%{opacity:0;-webkit-transform:translateY(-40px);transform:translateY(-40px)}}</style><link rel=\"stylesheet\" href=\"assets/styles/formio.full.min.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"assets/styles/formio.full.min.css\"></noscript>\n  <style>@-webkit-keyframes fpFadeInDown{from{opacity:0;-webkit-transform:translate3d(0,-20px,0);transform:translate3d(0,-20px,0)}to{opacity:1;-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0)}}</style><link rel=\"stylesheet\" href=\"assets/styles/flatpickr.min.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"assets/styles/flatpickr.min.css\"></noscript>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin=\"\">\n  <style type=\"text/css\">@font-face{font-family:'Montserrat';font-style:italic;font-weig"
   },
   {
@@ -301,8 +228,17 @@
    "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': ['caseId'], 'gridInput': {'params': {'parameters': {'caseId': 'bb5d610b-e248-4e04-b00c-909586059c8e', 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'caseId': 'bb5d610b-e248-4e04-b00c-909586059c8e', 'searchTerm': ''}, 'pageNo': 1, 'pageSize': 100, 'sortBy': {}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 149293,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":275,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"id\":\"d37ae2ab-9383-4320-9887-b4b801484525\",\"documentnumber\":\"DOC-000453800-26\",\"documentname\":\"25-00079-UT Targa Resources Corp. Post Hearing Brief\",\"docname\":\"DOC-000453800-26 [25-00079-UT Targa Resources Corp. Post Hearing Brief]\",\"documenttype\":\"Brief\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"contenttype\":\"application/pdf\",\"typeCode\":\"BRIEFS\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"Targa Resources Corp. Post Hearing Brief\",\"remarks\":\"Targa Resources Corp. Post Hearing Brief\",\"confidential\":\"No\",\"source\":\"Online\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"Targa Resources Corp.\",\"caseid\":\"bb5d610b-e248-4e04-b00c-909586059c8e\",\"casenumber\":\"25-00079-UT\",\"companypartyid\":\"a3c3bcbb-aca3-4217-9489-46a87c1d0b8c\",\"company\":\"SOUTHWESTERN PUBLIC SERVICE COMPANY\",\"filedby\":\"Mark Walker\",\"filedon\":\"2026-09-01T19:56:02.692621\",\"fileddate\":\"2026-09-01T19:56:02.692621\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"entityType\":\"cms.casex\",\"entityId\":\"bb5d610b-e248-4e04-b00c-909586059c8e\",\"isLegacy\":false,\"author\":\"Mark Walker\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"Targa Resources Corp.\"],\"fieldchanges\":{}},{\"id\":\"004ad4f2-0b28-41ff-84c7-b4b701760158\",\"documentnumber\":\"DOC-000452607-26\",\"documentname\":\"Staff’s Response Brief\",\"docname\":\"DOC-000452607-26 [Staff’s Response Brief]\",\"documenttype\":\"Brief\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"contenttype\":\"application/pdf\",\"typeCode\":\"BRIEFS\",\"storageSite\":\"\",\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"Staff’s Response Brief\",\"remarks\":\"Staff’s Response Brief\",\"confidential\":"
+   "len": 147765,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":290,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"id\":\"953f4d88-3ba4-4c92-82ee-b5080186c370\",\"documentnumber\":\"DOC-000560178-26\",\"documentname\":\"Staff’s Advice Notice No. 341 Memo\",\"docname\":\"DOC-000560178-26 [Staff’s Advice Notice No. 341 Memo]\",\"documenttype\":\"Advice Notice Memo\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"ADVICE_NOTICE_MEMO\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"Staff’s Advice Notice No. 341 Memo\",\"remarks\":\"Staff’s Advice Notice No. 341 Memo\",\"confidential\":\"No\",\"source\":\"Internal\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"NEW MEXICO PUBLIC REGULATION COMMISSION\",\"caseid\":\"bb5d610b-e248-4e04-b00c-909586059c8e\",\"casenumber\":\"25-00079-UT\",\"companypartyid\":\"a3c3bcbb-aca3-4217-9489-46a87c1d0b8c\",\"company\":\"SOUTHWESTERN PUBLIC SERVICE COMPANY\",\"filedby\":\"JUDITH AMER\",\"filedon\":\"2026-11-20T23:43:33.591853\",\"fileddate\":\"2026-11-20T23:43:33.591853\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"contenttype\":\"application/pdf\",\"entityType\":\"cms.casex\",\"entityId\":\"bb5d610b-e248-4e04-b00c-909586059c8e\",\"isLegacy\":false,\"author\":\"peggy martinez\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"NEW MEXICO PUBLIC REGULATION COMMISSION\"],\"fieldchanges\":{}},{\"id\":\"d1c6bdba-0328-4420-b425-b508011cbf1e\",\"documentnumber\":\"DOC-000556798-26\",\"documentname\":\"Order Partially Adopting Certification of Stipulation\",\"docname\":\"DOC-000556798-26 [Order Partially Adopting Certification of Stipulation]\",\"documenttype\":\"Commission Order\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"COMMISSION_ORDER\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"\",\""
+  },
+  {
+   "method": "POST",
+   "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/prc/nm/intake/casepublicdocument/getAll",
+   "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': ['caseId'], 'gridInput': {'params': {'parameters': {'caseId': 'bb5d610b-e248-4e04-b00c-909586059c8e', 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'caseId': 'bb5d610b-e248-4e04-b00c-909586059c8e', 'searchTerm': ''}, 'pageNo': 2, 'pageSize': 100, 'sortBy': {}}",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 149911,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":-1,\"pageNo\":2,\"pageSize\":100,\"items\":[{\"id\":\"863d4002-1a93-4865-81bf-b4570150b7ca\",\"documentnumber\":\"DOC-000309353-26\",\"documentname\":\"Order Extending Deadlines\",\"docname\":\"DOC-000309353-26 [Order Extending Deadlines]\",\"documenttype\":\"Orders\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"CASE_ORDER\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"\",\"remarks\":\"\",\"confidential\":\"No\",\"source\":\"Internal\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"NMPRC - Hearing Examiners Division - Schaefer, Gedko\",\"caseid\":\"bb5d610b-e248-4e04-b00c-909586059c8e\",\"casenumber\":\"25-00079-UT\",\"companypartyid\":\"a3c3bcbb-aca3-4217-9489-46a87c1d0b8c\",\"company\":\"SOUTHWESTERN PUBLIC SERVICE COMPANY\",\"filedby\":\"ana kippenbrock\",\"filedon\":\"2026-05-27T20:27:57.822975\",\"fileddate\":\"2026-05-27T20:27:57.822975\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"contenttype\":\"application/pdf\",\"entityType\":\"cms.casex\",\"entityId\":\"bb5d610b-e248-4e04-b00c-909586059c8e\",\"isLegacy\":false,\"author\":\"ana kippenbrock\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"NMPRC - Hearing Examiners Division - Schaefer\",\" Gedko\"],\"fieldchanges\":{}},{\"id\":\"100fbce1-0af6-4817-8f74-b452016ac2fd\",\"documentnumber\":\"DOC-000308297-26\",\"documentname\":\"Joint Motion to Extend Rebuttal Testimony Deadline\",\"docname\":\"DOC-000308297-26 [Joint Motion to Extend Rebuttal Testimony Deadline]\",\"documenttype\":\"Motion\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"MOTIONS\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"Joint Motion to Extend Rebuttal Testimony Deadline\",\"remarks\":\"Joint Motion to Extend Rebuttal Testimo"
   },
   {
    "method": "POST",
@@ -319,8 +255,8 @@
    "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': ['caseId'], 'gridInput': {'params': {'parameters': {'caseId': '2416437c-f57b-4ad5-a058-17abb202963a', 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'caseId': '2416437c-f57b-4ad5-a058-17abb202963a', 'searchTerm': ''}, 'pageNo': 1, 'pageSize': 100, 'sortBy': {}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 147863,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":212,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"id\":\"9cbd23f9-df55-4cc5-b1b0-b4d6011fff7c\",\"documentnumber\":\"DOC-000503864-26\",\"documentname\":\"ConfidentialityAgreement - 10/01/2026 11:28:31 AM\",\"docname\":\"DOC-000503864-26 [ConfidentialityAgreement - 10/01/2026 11:28:31 AM]\",\"documenttype\":\"Confidentiality Agreement\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"contenttype\":\"application/pdf\",\"typeCode\":\"DOCUMENT\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":null,\"remarks\":null,\"confidential\":\"No\",\"source\":\"Internal\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"EL PASO ELECTRIC COMPANY\",\"caseid\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"casenumber\":\"25-00082-UT\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"company\":\"EL PASO ELECTRIC COMPANY\",\"filedby\":\"GIDEON ELLIOT\",\"filedon\":\"2026-10-01T17:28:31.276639\",\"fileddate\":\"2026-10-01T17:28:31.276639\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"entityType\":\"cms.casex\",\"entityId\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"isLegacy\":false,\"author\":\"GIDEON ELLIOT\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"EL PASO ELECTRIC COMPANY\"],\"fieldchanges\":{}},{\"id\":\"fb1ba950-5592-489c-9df9-b4d501118200\",\"documentnumber\":\"DOC-000503512-26\",\"documentname\":\"ConfidentialityAgreement - 09/30/2026 10:35:46 AM\",\"docname\":\"DOC-000503512-26 [ConfidentialityAgreement - 09/30/2026 10:35:46 AM]\",\"documenttype\":\"Confidentiality Agreement\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"contenttype\":\"application/pdf\",\"typeCode\":\"DOCUMENT\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":null,\"remarks\":null,\"confidential\":\"No\",\"source\":\"Intern"
+   "len": 149267,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":291,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"id\":\"fec8428e-3c3c-4450-a344-b5120188e131\",\"documentnumber\":\"DOC-000569364-26\",\"documentname\":\"The City of Las Cruces' Motion for an Order Striking Portions of El Paso Electric Company's Testimony, Exhibits, Schedules and Workpapers\",\"docname\":\"DOC-000569364-26 [The City of Las Cruces' Motion for an Order Striking Portions of El Paso Electric Company's Testimony, Exhibits, Schedules and Workpapers]\",\"documenttype\":\"Motion\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"MOTIONS\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"The City of Las Cruces is moving to strike portion...\",\"remarks\":\"The City of Las Cruces is moving to strike portion...\",\"confidential\":\"No\",\"source\":\"Online\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"CITY OF LAS CRUCES\",\"caseid\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"casenumber\":\"25-00082-UT\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"company\":\"EL PASO ELECTRIC COMPANY\",\"filedby\":\"Anastasia Stevens\",\"filedon\":\"2026-11-30T23:50:34.237963\",\"fileddate\":\"2026-11-30T23:50:34.237963\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"contenttype\":\"application/pdf\",\"entityType\":\"cms.casex\",\"entityId\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"isLegacy\":false,\"author\":\"Anastasia Stevens\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"CITY OF LAS CRUCES\"],\"fieldchanges\":{}},{\"id\":\"8a777020-0303-4199-b5d9-b512016ab0de\",\"documentnumber\":\"DOC-000565155-26\",\"documentname\":\"Joint Notice of Partial Settlement in Principle and Request to Address Procedure for Consideration of the Stipulation\",\"docname\":\"DOC-000565155-26 [Joint Not"
   },
   {
    "method": "POST",
@@ -328,8 +264,17 @@
    "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': ['caseId'], 'gridInput': {'params': {'parameters': {'caseId': '2416437c-f57b-4ad5-a058-17abb202963a', 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'caseId': '2416437c-f57b-4ad5-a058-17abb202963a', 'searchTerm': ''}, 'pageNo': 2, 'pageSize': 100, 'sortBy': {}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 143763,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":-1,\"pageNo\":2,\"pageSize\":100,\"items\":[{\"id\":\"cab11066-3d62-44e6-b47f-b46601550ffb\",\"documentnumber\":\"DOC-000324770-26\",\"documentname\":\"Confidentiality Agreement (Wooddynne Dejeanlouis)\",\"docname\":\"DOC-000324770-26 [Confidentiality Agreement (Wooddynne Dejeanlouis)]\",\"documenttype\":\"Confidentiality Agreement\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"contenttype\":\"application/pdf\",\"typeCode\":\"CONFIDENTIALITY_AGREEMENTS\",\"storageSite\":\"\",\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"\",\"remarks\":\"\",\"confidential\":\"No\",\"source\":\"Online\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"New Mexico Department of Justice (NMDOJ)\",\"caseid\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"casenumber\":\"25-00082-UT\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"company\":\"EL PASO ELECTRIC COMPANY\",\"filedby\":\"Mark Hayden\",\"filedon\":\"2026-06-11T20:45:59.315327\",\"fileddate\":\"2026-06-11T20:45:59.315327\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"entityType\":\"cms.casex\",\"entityId\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"isLegacy\":false,\"author\":\"Kenzie Lee\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"New Mexico Department of Justice (NMDOJ)\"],\"fieldchanges\":{}},{\"id\":\"d6944494-8140-4ba1-854f-b46601544ae0\",\"documentnumber\":\"DOC-000324767-26\",\"documentname\":\"Confidentiality Agreement (Aiden Schoff)\",\"docname\":\"DOC-000324767-26 [Confidentiality Agreement (Aiden Schoff)]\",\"documenttype\":\"Confidentiality Agreement\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"contenttype\":\"application/pdf\",\"typeCode\":\"CONFIDENTIALITY_AGREEMENTS\",\"storageSite\":\"\",\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"\",\"remarks\":\"\",\"confi"
+   "len": 146946,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":-1,\"pageNo\":2,\"pageSize\":100,\"items\":[{\"id\":\"aba0fe92-a528-4fd1-bef8-b4b40160e5cc\",\"documentnumber\":\"DOC-000449159-26\",\"documentname\":\"Order Extending Suspension Period for Advice Notice No. 317\",\"docname\":\"DOC-000449159-26 [Order Extending Suspension Period for Advice Notice No. 317]\",\"documenttype\":\"Orders\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"CASE_ORDER\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"\",\"remarks\":\"\",\"confidential\":\"No\",\"source\":\"Internal\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"NMPRC - Hearing Examiners Division - Gedko\",\"caseid\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"casenumber\":\"25-00082-UT\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"company\":\"EL PASO ELECTRIC COMPANY\",\"filedby\":\"ana kippenbrock\",\"filedon\":\"2026-08-28T21:25:55.147345\",\"fileddate\":\"2026-08-28T21:25:55.147345\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"contenttype\":\"application/pdf\",\"entityType\":\"cms.casex\",\"entityId\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"isLegacy\":false,\"author\":\"ana kippenbrock\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"NMPRC - Hearing Examiners Division - Gedko\"],\"fieldchanges\":{}},{\"id\":\"443d22a3-f5cd-4c18-890f-b4b30177b485\",\"documentnumber\":\"DOC-000448637-26\",\"documentname\":\"Order Establishing Revised Procedural Schedule and Addressing Outstanding Motions\",\"docname\":\"DOC-000448637-26 [Order Establishing Revised Procedural Schedule and Addressing Outstanding Motions]\",\"documenttype\":\"Orders\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"CASE_ORDER\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"\","
+  },
+  {
+   "method": "POST",
+   "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/prc/nm/intake/casepublicdocument/getAll",
+   "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': ['caseId'], 'gridInput': {'params': {'parameters': {'caseId': '2416437c-f57b-4ad5-a058-17abb202963a', 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'caseId': '2416437c-f57b-4ad5-a058-17abb202963a', 'searchTerm': ''}, 'pageNo': 3, 'pageSize': 100, 'sortBy': {}}",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 130394,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":-1,\"pageNo\":3,\"pageSize\":100,\"items\":[{\"id\":\"0659b6ed-1745-49c1-93ef-b466012fc739\",\"documentnumber\":\"DOC-000323997-26\",\"documentname\":\"CONFIDENTIALITY AGREEMENT OF CARA LYNCH\",\"docname\":\"DOC-000323997-26 [CONFIDENTIALITY AGREEMENT OF CARA LYNCH]\",\"documenttype\":\"Confidentiality Agreement\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"CONFIDENTIALITY_AGREEMENTS\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"\",\"remarks\":\"\",\"confidential\":\"No\",\"source\":\"Online\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"COALITION FOR CLEAN AFFORDABLE ENERGY\",\"caseid\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"casenumber\":\"25-00082-UT\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"company\":\"EL PASO ELECTRIC COMPANY\",\"filedby\":\"Cara Lynch\",\"filedon\":\"2026-06-11T18:26:34.229436\",\"fileddate\":\"2026-06-11T18:26:34.229436\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"contenttype\":\"application/pdf\",\"entityType\":\"cms.casex\",\"entityId\":\"2416437c-f57b-4ad5-a058-17abb202963a\",\"isLegacy\":false,\"author\":\"Trish Bosch\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"COALITION FOR CLEAN AFFORDABLE ENERGY\"],\"fieldchanges\":{}},{\"id\":\"81e7e833-59b9-48a4-b373-b466012ef18a\",\"documentnumber\":\"DOC-000323992-26\",\"documentname\":\"COUNSEL’S MOTION FOR ADMISSION OF ROBERT RIGONAN TO APPEAR PRO HAC VICE FOR COALITION FOR CLEAN AND AFFORDABLE ENERGY\",\"docname\":\"DOC-000323992-26 [COUNSEL’S MOTION FOR ADMISSION OF ROBERT RIGONAN TO APPEAR PRO HAC VICE FOR COALITION FOR CLEAN AND AFFORDABLE ENERGY]\",\"documenttype\":\"Motion\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"MOTIONS\",\"storageSite\":null,\"storagesitevalue\":"
   },
   {
    "method": "POST",
@@ -347,70 +292,34 @@
    "status": 200,
    "ctype": "application/json; charset=utf-8",
    "len": 6022,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":4,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"id\":\"836f6299-25cd-4ff9-9ab0-b4bf0178b8cc\",\"documentnumber\":\"DOC-000460074-26\",\"documentname\":\"Joint Motion for Clarification and Reconsideration of Order Establishing Revised Procedural Schedule and Order Extending Suspension Period\",\"docname\":\"DOC-000460074-26 [Joint Motion for Clarification and Reconsideration of Order Establishing Revised Procedural Schedule and Order Extending Suspension Period]\",\"documenttype\":\"Motion\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"contenttype\":\"application/pdf\",\"typeCode\":\"MOTIONS\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"This is a joint motion by the City of Las Cruces, ...\",\"remarks\":\"This is a joint motion by the City of Las Cruces, ...\",\"confidential\":\"No\",\"source\":\"Online\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"CITY OF LAS CRUCES\",\"caseid\":\"8eea84cb-d4f0-4bc0-b329-c3707130261d\",\"casenumber\":\"26-0000062\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"company\":\"EL PASO ELECTRIC COMPANY\",\"filedby\":\"Anastasia Stevens\",\"filedon\":\"2026-09-08T22:51:53.086468\",\"fileddate\":\"2026-09-08T22:51:53.086468\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"entityType\":\"cms.casex\",\"entityId\":\"8eea84cb-d4f0-4bc0-b329-c3707130261d\",\"isLegacy\":false,\"author\":\"Anastasia Stevens\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"CITY OF LAS CRUCES\"],\"fieldchanges\":{}},{\"id\":\"dd025419-ead6-4d8c-9cb5-b4b40161bc74\",\"documentnumber\":\"DOC-000449245-26\",\"documentname\":\"Order Extending Suspension Period for Advice Notice No. 317\",\"docname\":\"DOC-000449245-26 [Order Extending Suspension Period for Advice Notice No. 317]\",\"docum"
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":4,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"id\":\"836f6299-25cd-4ff9-9ab0-b4bf0178b8cc\",\"documentnumber\":\"DOC-000460074-26\",\"documentname\":\"Joint Motion for Clarification and Reconsideration of Order Establishing Revised Procedural Schedule and Order Extending Suspension Period\",\"docname\":\"DOC-000460074-26 [Joint Motion for Clarification and Reconsideration of Order Establishing Revised Procedural Schedule and Order Extending Suspension Period]\",\"documenttype\":\"Motion\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"MOTIONS\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"This is a joint motion by the City of Las Cruces, ...\",\"remarks\":\"This is a joint motion by the City of Las Cruces, ...\",\"confidential\":\"No\",\"source\":\"Online\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"CITY OF LAS CRUCES\",\"caseid\":\"8eea84cb-d4f0-4bc0-b329-c3707130261d\",\"casenumber\":\"26-0000062\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"company\":\"EL PASO ELECTRIC COMPANY\",\"filedby\":\"Anastasia Stevens\",\"filedon\":\"2026-09-08T22:51:53.086468\",\"fileddate\":\"2026-09-08T22:51:53.086468\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"contenttype\":\"application/pdf\",\"entityType\":\"cms.casex\",\"entityId\":\"8eea84cb-d4f0-4bc0-b329-c3707130261d\",\"isLegacy\":false,\"author\":\"Anastasia Stevens\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"CITY OF LAS CRUCES\"],\"fieldchanges\":{}},{\"id\":\"dd025419-ead6-4d8c-9cb5-b4b40161bc74\",\"documentnumber\":\"DOC-000449245-26\",\"documentname\":\"Order Extending Suspension Period for Advice Notice No. 317\",\"docname\":\"DOC-000449245-26 [Order Extending Suspension Period for Advice Notice No. 317]\",\"docum"
   },
   {
    "method": "POST",
    "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/prc/nm/intake/casedetails/getAll",
-   "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': [], 'gridInput': {'params': {'parameters': {'docketNumber': '', 'caseType': [''], 'caseCategory': [], 'caseCategories': '', 'other': '', 'caseCaption': '', 'status': [], 'statuses': '', 'partyName': '', 'primaryPartyCompany': [''], 'primaryPartyCompanies': '', 'caseFiledDateFrom': '2026-06-01', 'caseFiledDateTo': '2026-10-04', 'confirmationId': '', 'cancel': False, 'reset': False, 'submit': True, 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'docketNumber': '', 'caseType': [''], 'caseCategory': [], 'caseCategories': '', 'other': '', 'caseCaption': '', 'status': [], 'statuses': '', 'partyName': '', 'primaryPartyCompany': [''], 'primaryPartyCompanies': '', 'caseFiledDateFrom': '2026-06-01', 'caseFiledDateTo': '2026-10-04', 'confirmationId': '', 'cancel': False, 'reset': False, 'submit': True, 'searchTerm': ''}, 'pageNo': 1, 'pageSize': 100, 'sortBy': {}}",
+   "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': [], 'gridInput': {'params': {'parameters': {'docketNumber': '26-0000183', 'caseType': [''], 'caseCategory': [], 'caseCategories': '', 'other': '', 'caseCaption': '', 'status': [], 'statuses': '', 'partyName': '', 'primaryPartyCompany': [''], 'primaryPartyCompanies': '', 'caseFiledDateFrom': '', 'caseFiledDateTo': '', 'confirmationId': '', 'cancel': False, 'reset': False, 'submit': True, 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'docketNumber': '26-0000183', 'caseType': [''], 'caseCategory': [], 'caseCategories': '', 'other': '', 'caseCaption': '', 'status': [], 'statuses': '', 'partyName': '', 'primaryPartyCompany': [''], 'primaryPartyCompanies': '', 'caseFiledDateFrom': '', 'caseFiledDateTo': '', 'confirmationId': '', 'cancel': False, 'reset': False, 'submit': True, 'searchTerm': ''}, 'pageNo': 1, 'pageSize': 100, 'sortBy': {}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 37194,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":62,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"casedocketnumber\":\"26-0000175\",\"confirmationnumber\":\"CSE-CNF-0000308-26\",\"casedatacaption\":\"SOUTHWESTERN PUBLIC SERVICE COMPANY’S ADVICE NOTICE NO. 344\",\"dockettype\":\"Company Compliance Filings\",\"docketcategory\":\"Advice Notice (Rates, Rules, and Forms)\",\"filingdate\":\"2026-10-01T21:42:00.51007\",\"createdby\":\"Amy Hayes\",\"casedatastatus\":\"Active\",\"caseprimarycompany\":\"SOUTHWESTERN PUBLIC SERVICE COMPANY\",\"id\":\"80056ca4-d989-4681-92c9-aabdae56e0f4\",\"typecode\":\"COMPANY_COMPLIANCE_FILINGS\",\"companypartyid\":\"a3c3bcbb-aca3-4217-9489-46a87c1d0b8c\",\"fieldchanges\":{}},{\"casedocketnumber\":\"26-0000174\",\"confirmationnumber\":\"CSE-CNF-0000307-26\",\"casedatacaption\":\"IN THE MATTER OF PETITION FOR A  \\t\\t\\t\\t\\nSTAKEHOLDER WORKING GROUP ON TARIFFED\\t\\t\\nON-BILL REPAYMENT (TOBR) PROGRAM DESIGN \\t\\t\\nAND IMPLEMENTATION\\n\",\"dockettype\":\"Utility\",\"docketcategory\":\"Petition (General)\",\"filingdate\":\"2026-10-01T21:38:10.831143\",\"createdby\":\"Cara Lynch\",\"casedatastatus\":\"Active\",\"caseprimarycompany\":\"PROSPERITY WORKS\",\"id\":\"4e2146e0-8033-4187-8a46-e8aa27331a1c\",\"typecode\":\"UTILITY\",\"companypartyid\":\"9fb5a393-7538-4a45-9876-46740ca4cea9\",\"fieldchanges\":{}},{\"casedocketnumber\":\"26-0000173\",\"confirmationnumber\":\"CSE-CNF-0000306-26\",\"casedatacaption\":\"SOUTHWESTERN PUBLIC SERVICE COMPANY’S FILING OF ADVICE NOTICE NO. 343\",\"dockettype\":\"Company Compliance Filings\",\"docketcategory\":\"Advice Notice (Rates, Rules, and Forms)\",\"filingdate\":\"2026-10-01T21:34:45.61051\",\"createdby\":\"Amy Hayes\",\"casedatastatus\":\"Active\",\"caseprimarycompany\":\"SOUTHWESTERN PUBLIC SERVICE COMPANY\",\"id\":\"1f1b62d3-fb77-47f7-bd6b-9371b3259a6b\",\"typecode\":\"COMPANY_COMPLIANCE_FILINGS\",\"companypartyid\":\"a3c3bcbb-aca3-4217-9489-46a87c1d0b8c\",\"fieldchanges\":{}},{\"casedocketnumber\":\"26-0000172\",\"confirmationnumber\":\"CSE-CNF-0000305-26\",\"casedatacaption\":\"IN THE MATTER OF PUBLIC SERVICE COMPANY OF NEW MEXICO'S 2026 DISTRIBUTIO"
+   "len": 730,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":1,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"casedocketnumber\":\"26-0000183\",\"confirmationnumber\":\"CSE-CNF-0000323-26\",\"casedatacaption\":\"IN THE MATTER OF WESTERN FARMERS ELECTRIC COOPERATIVE ADVICE NOTICE NO 31 SMALL DATA CENTER PILOT TARIFF\",\"dockettype\":\"Company Compliance Filings\",\"docketcategory\":\"Advice Notice (Rates, Rules, and Forms)\",\"filingdate\":\"2026-10-22T19:07:06.693553\",\"createdby\":\"Andrea Harrison\",\"casedatastatus\":\"Active\",\"caseprimarycompany\":\"WESTERN FARMERS ELECTRIC COOPERATIVE\",\"id\":\"e50aa940-f1ad-43a9-be64-f41b08cec316\",\"typecode\":\"COMPANY_COMPLIANCE_FILINGS\",\"companypartyid\":\"dd1cae14-047f-48fc-9116-e0c570f78a2d\",\"fieldchanges\":{}}]}"
   },
   {
    "method": "POST",
-   "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/casex/cms/downloadToken",
-   "req": "{'context': 'File', 'documentId': 'd37ae2ab-9383-4320-9887-b4b801484525', 'isPreview': True}",
+   "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/prc/nm/intake/casepublicdocument/getAll",
+   "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': ['caseId'], 'gridInput': {'params': {'parameters': {'caseId': 'e50aa940-f1ad-43a9-be64-f41b08cec316', 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'caseId': 'e50aa940-f1ad-43a9-be64-f41b08cec316', 'searchTerm': ''}, 'pageNo': 1, 'pageSize': 100, 'sortBy': {}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 365,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjdHgiOiJGaWxlIiwiZG9jdW1lbnRJZCI6ImQzN2FlMmFiLTkzODMtNDMyMC05ODg3LWI0YjgwMTQ4NDUyNSIsIm5iZiI6MTc5MTA3MjUwOSwiZXhwIjoxNzkxMDc2MTA5LCJpYXQiOjE3OTEwNzI1MDksImlzcyI6ImNhc2V4LWRvd25sb2FkIiwiYXVkIjoiY2FzZXgtYnJvd3NlciJ9.aVIkPP2cG_B5m9kySZ_qmnOn8fLZ7Rr89gX9YNIsleE\"}"
-  },
-  {
-   "method": "GET",
-   "url": "https://e360.prc.nm.gov/core/api/document/v1/previewDocument",
-   "req": "None",
-   "status": 200,
-   "ctype": "application/pdf",
-   "len": 230727,
-   "body": "<pdf>"
+   "len": 3060,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":2,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"id\":\"ce93af55-e6d4-482f-b6dc-b501018334aa\",\"documentnumber\":\"DOC-000551125-26\",\"documentname\":\"Staff's WFE Advice Notice No. 31 Memo\",\"docname\":\"DOC-000551125-26 [Staff's WFE Advice Notice No. 31 Memo]\",\"documenttype\":\"Advice Notice Memo\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"ADVICE_NOTICE_MEMO\",\"storageSite\":\"ABQ_PRC_OFFICE\",\"storagesitevalue\":\"Albuquerque PRC Office \",\"IsLegacy\":true,\"shortdescription\":\"\",\"remarks\":\"\",\"confidential\":\"No\",\"source\":\"Internal\",\"islinked\":\"No\",\"islinkedparent\":\"No\",\"documentRole\":\"\",\"companyparties\":\"PUBLIC REGULATION COMMISSION\",\"caseid\":\"e50aa940-f1ad-43a9-be64-f41b08cec316\",\"casenumber\":\"26-0000183\",\"companypartyid\":\"dd1cae14-047f-48fc-9116-e0c570f78a2d\",\"company\":\"WESTERN FARMERS ELECTRIC COOPERATIVE\",\"filedby\":\"elizabeth ramirez\",\"filedon\":\"2026-11-13T23:30:06.370034\",\"fileddate\":\"2026-11-13T23:30:06.370034\",\"canEdit\":false,\"canAnnotate\":false,\"canRedact\":false,\"canBatesNumber\":false,\"checkout\":\"No\",\"checkoutby\":\" \",\"checkouton\":null,\"hasdeletepermission\":false,\"cancheckout\":true,\"cancheckin\":null,\"docType\":\"application/pdf\",\"candownload\":true,\"canMakeInternal\":false,\"canpreview\":\"Yes\",\"contenttype\":\"application/pdf\",\"entityType\":\"cms.casex\",\"entityId\":\"e50aa940-f1ad-43a9-be64-f41b08cec316\",\"isLegacy\":false,\"author\":\"elizabeth ramirez\",\"canEditLegacyDocument\":false,\"companypartylist\":[\"PUBLIC REGULATION COMMISSION\"],\"fieldchanges\":{}},{\"id\":\"cc327233-9081-4b56-88d4-b4eb012d7b40\",\"documentnumber\":\"DOC-000531484-26\",\"documentname\":\"Advice Notice No 31 Original Small Data Center Pilot Tariff\",\"docname\":\"DOC-000531484-26 [Advice Notice No 31 Original Small Data Center Pilot Tariff]\",\"documenttype\":\"Advice Notice\",\"accesstype\":\"PUBLIC\",\"audiencetype\":\"PUBLIC\",\"typeCode\":\"ADVICE_NOTICES\",\"storageSite\":null,\"storagesitevalue\":null,\"IsLegacy\":true,\"shortdescription\":\"Advice Notice No 31 Original Small Data "
   },
   {
    "method": "POST",
-   "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/casex/cms/downloadToken",
-   "req": "{'context': 'File', 'documentId': '004ad4f2-0b28-41ff-84c7-b4b701760158', 'isPreview': True}",
+   "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/prc/nm/intake/casedetails/getAll",
+   "req": "{'data': {}, 'origin': '', 'origin_key': 'CaseX', 'queryParams': [], 'gridInput': {'params': {'parameters': {'docketNumber': '', 'caseType': [''], 'caseCategory': [], 'caseCategories': '', 'other': '', 'caseCaption': '', 'status': [], 'statuses': '', 'partyName': '', 'primaryPartyCompany': [''], 'primaryPartyCompanies': '', 'caseFiledDateFrom': '2026-06-01', 'caseFiledDateTo': '2026-12-01', 'confirmationId': '', 'cancel': False, 'reset': False, 'submit': True, 'searchTerm': ''}}, 'persistPrevParams': False}, 'parameters': {'docketNumber': '', 'caseType': [''], 'caseCategory': [], 'caseCategories': '', 'other': '', 'caseCaption': '', 'status': [], 'statuses': '', 'partyName': '', 'primaryPartyCompany': [''], 'primaryPartyCompanies': '', 'caseFiledDateFrom': '2026-06-01', 'caseFiledDateTo': '2026-12-01', 'confirmationId': '', 'cancel': False, 'reset': False, 'submit': True, 'searchTerm': ''}, 'pageNo': 1, 'pageSize': 100, 'sortBy': {}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 365,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjdHgiOiJGaWxlIiwiZG9jdW1lbnRJZCI6IjAwNGFkNGYyLTBiMjgtNDFmZi04NGM3LWI0YjcwMTc2MDE1OCIsIm5iZiI6MTc5MTA3MjUxMywiZXhwIjoxNzkxMDc2MTEzLCJpYXQiOjE3OTEwNzI1MTMsImlzcyI6ImNhc2V4LWRvd25sb2FkIiwiYXVkIjoiY2FzZXgtYnJvd3NlciJ9.qRmLke4fmF1FNvCJeI49Ugs6TOE8RmfLNGdB1TdXeAs\"}"
-  },
-  {
-   "method": "GET",
-   "url": "https://e360.prc.nm.gov/core/api/document/v1/previewDocument",
-   "req": "None",
-   "status": 200,
-   "ctype": "application/pdf",
-   "len": 339664,
-   "body": "<pdf>"
-  },
-  {
-   "method": "POST",
-   "url": "https://e360.prc.nm.gov/core/api/apiflow/v1/casex/cms/downloadToken",
-   "req": "{'context': 'File', 'documentId': '7f515fc6-76ab-4424-9547-b4b7016f2de2', 'isPreview': True}",
-   "status": 200,
-   "ctype": "application/json; charset=utf-8",
-   "len": 365,
-   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjdHgiOiJGaWxlIiwiZG9jdW1lbnRJZCI6IjdmNTE1ZmM2LTc2YWItNDQyNC05NTQ3LWI0YjcwMTZmMmRlMiIsIm5iZiI6MTc5MTA3MjUxNywiZXhwIjoxNzkxMDc2MTE3LCJpYXQiOjE3OTEwNzI1MTcsImlzcyI6ImNhc2V4LWRvd25sb2FkIiwiYXVkIjoiY2FzZXgtYnJvd3NlciJ9.gmD4TWDTPCpBuLVNxmeS7tnlDhJVVz7eOJi3Pk9SH4k\"}"
-  },
-  {
-   "method": "GET",
-   "url": "https://e360.prc.nm.gov/core/api/document/v1/previewDocument",
-   "req": "None",
-   "status": 200,
-   "ctype": "application/pdf",
-   "len": 379735,
-   "body": "<pdf>"
+   "len": 58129,
+   "body": "{\"statusCode\":200,\"message\":\"success\",\"messageCode\":null,\"totalItemCount\":96,\"pageNo\":1,\"pageSize\":100,\"items\":[{\"casedocketnumber\":\"26-0000209\",\"confirmationnumber\":\"CSE-CNF-0000372-26\",\"casedatacaption\":\"IN THE MATTER OF EL PASO ELECTRIC COMPANY'S REVISED ADVICE NOTICE NO. 321 SIXTEENTH REVISED RATE NO. 17 - EFFICIENT USE OF ENERGY RECOVERY FACTOR (EUERF)\",\"dockettype\":\"Company Compliance Filings\",\"docketcategory\":\"Advice Notice (Rates, Rules, and Forms)\",\"filingdate\":\"2026-12-01T00:22:44.300565\",\"createdby\":\"Kari Olson\",\"casedatastatus\":\"Active\",\"caseprimarycompany\":\"EL PASO ELECTRIC COMPANY\",\"id\":\"9d522381-c85d-443f-b9ab-d2a6eacf8cf4\",\"typecode\":\"COMPANY_COMPLIANCE_FILINGS\",\"companypartyid\":\"a52036ab-2d4b-48d4-90c2-e74de423afb5\",\"fieldchanges\":{}},{\"casedocketnumber\":\"26-0000208\",\"confirmationnumber\":\"CSE-CNF-0000371-26\",\"casedatacaption\":\"PNM CANCELLATION OF 1ST REVISED RIDER NO. 30 - PNM VOLUNTARY RENEWABLE ENERGY PROGRAM\",\"dockettype\":\"Company Compliance Filings\",\"docketcategory\":\"Advice Notice (Rates, Rules, and Forms)\",\"filingdate\":\"2026-11-30T18:24:14.624197\",\"createdby\":\"Anne Haskins\",\"casedatastatus\":\"Active\",\"caseprimarycompany\":\"PUBLIC SERVICE COMPANY OF NEW MEXICO\",\"id\":\"d9d5c008-c04a-4d25-a5be-800a61cb8bfe\",\"typecode\":\"COMPANY_COMPLIANCE_FILINGS\",\"companypartyid\":\"4bc37f26-a269-4c21-bb48-8c23fc5fc7a0\",\"fieldchanges\":{}},{\"casedocketnumber\":\"26-0000207\",\"confirmationnumber\":\"CSE-CNF-0000370-26\",\"casedatacaption\":\"IN THE MATTER OF PUBLIC INTEREST ADVOCACY STAFF’S PETITION TO ADJUST INSPECTION AND SUPERVISION FEES FOR CALENDAR YEAR 2027 \",\"dockettype\":\"Utility\",\"docketcategory\":\"Compliance\",\"filingdate\":\"2026-11-30T15:32:18.566441\",\"createdby\":\"Anna Seningen\",\"casedatastatus\":\"Active\",\"caseprimarycompany\":\"JEMEZ MOUNTAINS ELECTRIC COOP, INC\",\"id\":\"6bdc6809-7fff-405f-9353-63e12c17ea6b\",\"typecode\":\"UTILITY\",\"companypartyid\":\"338680af-3e73-44e0-b4a0-424fda200aef\",\"fieldchanges\":{}},{\"casedocketnumber\":\"26-0000206\",\"confirmationnumber\":\"CSE-CNF-0000369-26\","
   }
  ],
  "adapter_state": {}

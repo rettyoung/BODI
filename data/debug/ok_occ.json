@@ -1,61 +1,174 @@
 {
  "adapter": "ok_occ",
  "since": "2026-06-01",
- "items": 0,
- "sample": [],
+ "items": 44,
+ "sample": [
+  {
+   "id": "OK:21745867",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_158_Public_Comment (0 pages - 2.95 MB): CASE PUD 2026-000031 ENTRY NO. 158 FILED IN OCC COURT CLERK'S OFFICE ON 11/02/2026 - PAGE 1 OF 4 ",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21745867&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21745867&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21745867,
+    "pages": "0 pages - 2.95 MB ",
+    "case_match": "page1"
+   }
+  },
+  {
+   "id": "OK:21480631",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_157_ENTRY_OF_APPEARANCE_OF_COUNSEL_filed_on_behalf_of_OKLAHOMA_ATTORNEY_GENERAL (0 pages - 299 KB): CASE PUD 2026-000031 ENTRY NO. 157 FILED IN OCC COURT CLERK'S OFFICE ON 10/13/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN T",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21480631&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21480631&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21480631,
+    "pages": "0 pages - 299 KB ",
+    "case_match": "page1"
+   }
+  },
+  {
+   "id": "OK:21395315",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_156_Public_Comment_of_State_Representative_Tom_Gann (0 pages - 1020 KB): CASE PUD 2026-000031 ENTRY NO. 156 FILED IN OCC COURT CLERK'S OFFICE ON 10/05/2026 - PAGE 1 OF 2 ",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21395315&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21395315&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21395315,
+    "pages": "0 pages - 1020 KB ",
+    "case_match": "page1"
+   }
+  },
+  {
+   "id": "OK:21347448",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_153_Attachments_A_and_B_to_Proposed_Joint_Findings_of_Fact_and_Conclusions_of_L (0 pages - 1.35 MB): CASE PUD 2026-000031 ENTRY NO. 153 149 FILED IN OCC COURT CLERK'S OFFICE ON 09/16/2026 09/09/2026--PAGE PAGE11OF OF 9 27 ATTACHMENT \"A\" BEFORE THE CORPORATION C",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21347448&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21347448&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21347448,
+    "pages": "0 pages - 1.35 MB ",
+    "case_match": "page1"
+   }
+  },
+  {
+   "id": "OK:21347415",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_152_Proposed_Joint_Findings_of_Fact_and_Conclusions_of_Law_filed_on_behalf_of_O (0 pages - 149 KB): CASE PUD 2026-000031 ENTRY NO. 152 FILED IN OCC COURT CLERK'S OFFICE ON 09/16/2026 - PAGE 1 OF 9 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN T",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21347415&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21347415&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21347415,
+    "pages": "0 pages - 149 KB ",
+    "case_match": "page1"
+   }
+  },
+  {
+   "id": "OK:21347067",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_151_Public_Comment (0 pages - 585 KB): CASE PUD 2026-000031 ENTRY NO. 151 FILED IN OCC COURT CLERK'S OFFICE ON 09/16/2026 - PAGE 1 OF 8 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN T",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21347067&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21347067&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21347067,
+    "pages": "0 pages - 585 KB ",
+    "case_match": "page1"
+   }
+  },
+  {
+   "id": "OK:21330509",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_150_Notice_Transcript_Completion_September_9_2026_Reporter_Tamara_Richards_comp (0 pages - 139 KB): CASE PUD 2026-000031 ENTRY NO. 150 FILED IN OCC COURT CLERK'S OFFICE ON 09/10/2026 - PAGE 1 OF 1 1 BEFORE THE CORPORATION COMMISSION 2 OF THE STATE OF OKLAHOMA ",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21330509&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21330509&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21330509,
+    "pages": "0 pages - 139 KB ",
+    "case_match": "page1"
+   }
+  },
+  {
+   "id": "OK:21319880",
+   "jur": "OK",
+   "source": "ok_occ",
+   "kind": "filing",
+   "docket": "PUD2026-000031",
+   "title": "OCC PUD2026-000031 document PUD2026-000031_149_Joint_Stipulation_and_Settlement_Agreement_filed_on_behalf_of_OKLAHOMA_GAS (0 pages - 1.05 MB): CASE PUD 2026-000031 ENTRY NO. 149 FILED IN OCC COURT CLERK'S OFFICE ON 09/09/2026 - PAGE 1 OF 9 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN T",
+   "filed": null,
+   "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21319880&dbid=0&repo=OCC",
+   "fetch": [
+    {
+     "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21319880&dbid=0&repo=OCC"
+    }
+   ],
+   "meta": {
+    "entryId": 21319880,
+    "pages": "0 pages - 1.05 MB ",
+    "case_match": "page1"
+   }
+  }
+ ],
  "notes": [
-  "ok PUD2026-000031: hitCount 167 after 5 variants",
-  "ok text 21347448: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21347415: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21347067: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21330509: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21319880: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21317734: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21310595: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21308655: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21302093: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21300387: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299522: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299516: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299400: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299398: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299397: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299378: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299342: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299341: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299339: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299337: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299331: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299328: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299323: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299322: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21299318: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok PUD2026-000046: hitCount 97 after 5 variants",
-  "ok text 21384465: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21383680: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21383678: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21383386: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21379868: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21362576: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21362552: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21362467: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21362465: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21362458: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21362455: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21354473: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21354331: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21354315: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21354312: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21354172: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21354164: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21353967: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21351151: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21332545: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21321323: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21311681: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21310653: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21216943: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
-  "ok text 21205773: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+  "ok PUD2026-000031: hitCount 179 after 5 variants",
+  "ok page-text non-JSON: HTTP 500 text/plain; charset=utf-8 83 bytes \"Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown.\"",
+  "ok PUD2026-000046: hitCount 144 after 5 variants",
+  "ok page-1 confirmations by route: {'pdf_page1': 47, 'page_text': 3}"
  ],
  "sub": {},
  "exchanges": [
@@ -74,8 +187,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchFormID\": \"ImagedCaseDocumentsfiledafter3212022\", \"queryValues\": {\"ImagedCaseDocumentsfiledafter3212022_Input0\": [\"PUD2026-000031\"]}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 190,
-   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"WiTJuxeo+pLQ0N4xdcDMroTUMkCy\"}"
+   "len": 187,
+   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"Vmq2OO+O67j0w3mYLwzC+bT4J\"}"
   },
   {
    "method": "POST",
@@ -83,8 +196,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchSyn\": \"({[]:[ECF Case Number]=\\\"PUD2026-000031\\\"} & ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial & Legislative\\\\ECF\\\"}) & {LF:templateid=52})\", \"searchUuid\": \"\", \"sortColumn\": \"\", \"startIdx\": 0, \"endIdx\": 100, \"getNewListing\": true, \"sortOrder\": 2, \"displayInGridView\": false}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 3229,
-   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relationship type\",\"name\":\"LinkType\",\"type\":15,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Template name\",\"name\":\"TemplateName\",\"type\":4,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date modified\",\"name\":\"LastModified\",\"type\":9,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Extension\",\"name\":\"Extension\",\"type\":13,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0}],\"results\":[],\"failed\":false,\"errMsg\":null,\"entryPropsDisplay\":2,\"contextHitDisplay\":2,\"metadataDisplay\":0,\"userSelectedFieldsDisplay\":2,\"thumbnailsDisplay\":2,\"showUserPropertiesAsList\":false,\"showMetadataAsList\":false,\"showEmptyUserProperties\":false,\"sortColumns\":[{\"localizedName\":\"Name\",\"name\":\"Name\"},{\"localizedName\":\"Relevance\",\"name\":\"RelevanceRanking\"},{\"localizedName\":\"Date created\",\"name\":\"CreationDate\"},{\"localizedName\":\"Date modified\",\"name\":\"LastModified\"}],\"sortAscending\":true,\"hitCount\":0,\"propertiesOrder\":[\"E\",\"U\",\"C\",\"T\",\"M\"],\"openIfOneResult\":false,\"showColumnPicker\":false,\"displayRelevanceColumn\":false,\"searchUUID\":\"f3dcce3f-62b2-4de6-9622-b5587cf7a768\"}, \"__breach\": \"yOQmqUxI6AGOeytPQ+Zevpzbnf/\"}"
+   "len": 3226,
+   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":fa"
   },
   {
    "method": "POST",
@@ -92,8 +205,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchFormID\": \"ImagedCaseDocumentsfiledafter3212022\", \"queryValues\": {\"ImagedCaseDocumentsfiledafter3212022_Input0\": [\"PUD 2026-000031\"]}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 193,
-   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD 2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"GCh1LrhIh0HSehQS6eYFQEu4qXmYss\"}"
+   "len": 189,
+   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD 2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"gxJrDTDgreBievjFRnAarg7fy5\"}"
   },
   {
    "method": "POST",
@@ -101,8 +214,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchSyn\": \"({[]:[ECF Case Number]=\\\"PUD 2026-000031\\\"} & ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial & Legislative\\\\ECF\\\"}) & {LF:templateid=52})\", \"searchUuid\": \"\", \"sortColumn\": \"\", \"startIdx\": 0, \"endIdx\": 100, \"getNewListing\": true, \"sortOrder\": 2, \"displayInGridView\": false}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 3232,
-   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD 2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relationship type\",\"name\":\"LinkType\",\"type\":15,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Template name\",\"name\":\"TemplateName\",\"type\":4,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date modified\",\"name\":\"LastModified\",\"type\":9,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Extension\",\"name\":\"Extension\",\"type\":13,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0}],\"results\":[],\"failed\":false,\"errMsg\":null,\"entryPropsDisplay\":2,\"contextHitDisplay\":2,\"metadataDisplay\":0,\"userSelectedFieldsDisplay\":2,\"thumbnailsDisplay\":2,\"showUserPropertiesAsList\":false,\"showMetadataAsList\":false,\"showEmptyUserProperties\":false,\"sortColumns\":[{\"localizedName\":\"Name\",\"name\":\"Name\"},{\"localizedName\":\"Relevance\",\"name\":\"RelevanceRanking\"},{\"localizedName\":\"Date created\",\"name\":\"CreationDate\"},{\"localizedName\":\"Date modified\",\"name\":\"LastModified\"}],\"sortAscending\":true,\"hitCount\":0,\"propertiesOrder\":[\"E\",\"U\",\"C\",\"T\",\"M\"],\"openIfOneResult\":false,\"showColumnPicker\":false,\"displayRelevanceColumn\":false,\"searchUUID\":\"4e5696e0-cfd1-45c2-84de-ee1b48318866\"}, \"__breach\": \"0ncSs7TmqfOV/2+yEJZl+cwq0IbbH\"}"
+   "len": 3219,
+   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD 2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":f"
   },
   {
    "method": "POST",
@@ -110,8 +223,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchFormID\": \"ImagedCaseDocumentsfiledafter3212022\", \"queryValues\": {\"ImagedCaseDocumentsfiledafter3212022_Input0\": [\"PUD2026000031\"]}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 192,
-   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"ZCcyX0Kt9ADMD9fe8qUVwdUMrmBaJuc\"}"
+   "len": 190,
+   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"UwLWmEbewpQ8YVS9vT0UgmyofLvIV\"}"
   },
   {
    "method": "POST",
@@ -119,8 +232,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchSyn\": \"({[]:[ECF Case Number]=\\\"PUD2026000031\\\"} & ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial & Legislative\\\\ECF\\\"}) & {LF:templateid=52})\", \"searchUuid\": \"\", \"sortColumn\": \"\", \"startIdx\": 0, \"endIdx\": 100, \"getNewListing\": true, \"sortOrder\": 2, \"displayInGridView\": false}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 3218,
-   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relationship type\",\"name\":\"LinkType\",\"type\":15,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Template name\",\"name\":\"TemplateName\",\"type\":4,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date modified\",\"name\":\"LastModified\",\"type\":9,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Extension\",\"name\":\"Extension\",\"type\":13,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0}],\"results\":[],\"failed\":false,\"errMsg\":null,\"entryPropsDisplay\":2,\"contextHitDisplay\":2,\"metadataDisplay\":0,\"userSelectedFieldsDisplay\":2,\"thumbnailsDisplay\":2,\"showUserPropertiesAsList\":false,\"showMetadataAsList\":false,\"showEmptyUserProperties\":false,\"sortColumns\":[{\"localizedName\":\"Name\",\"name\":\"Name\"},{\"localizedName\":\"Relevance\",\"name\":\"RelevanceRanking\"},{\"localizedName\":\"Date created\",\"name\":\"CreationDate\"},{\"localizedName\":\"Date modified\",\"name\":\"LastModified\"}],\"sortAscending\":true,\"hitCount\":0,\"propertiesOrder\":[\"E\",\"U\",\"C\",\"T\",\"M\"],\"openIfOneResult\":false,\"showColumnPicker\":false,\"displayRelevanceColumn\":false,\"searchUUID\":\"c8e2f614-919d-42e2-b974-12858df96231\"}, \"__breach\": \"C83+islExVpZ2TY5z\"}"
+   "len": 3222,
+   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":fal"
   },
   {
    "method": "POST",
@@ -128,8 +241,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchFormID\": \"ImagedCaseDocumentsfiledafter3212022\", \"queryValues\": {\"ImagedCaseDocumentsfiledafter3212022_Input0\": [\"PUD 2026000031\"]}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 179,
-   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD 2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"qi2jIsSi2MgBhXphD\"}"
+   "len": 181,
+   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"PUD 2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"hpyH94BZ5jNKsryXraq\"}"
   },
   {
    "method": "POST",
@@ -137,8 +250,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchSyn\": \"({[]:[ECF Case Number]=\\\"PUD 2026000031\\\"} & ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial & Legislative\\\\ECF\\\"}) & {LF:templateid=52})\", \"searchUuid\": \"\", \"sortColumn\": \"\", \"startIdx\": 0, \"endIdx\": 100, \"getNewListing\": true, \"sortOrder\": 2, \"displayInGridView\": false}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 3231,
-   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD 2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relationship type\",\"name\":\"LinkType\",\"type\":15,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Template name\",\"name\":\"TemplateName\",\"type\":4,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date modified\",\"name\":\"LastModified\",\"type\":9,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Extension\",\"name\":\"Extension\",\"type\":13,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0}],\"results\":[],\"failed\":false,\"errMsg\":null,\"entryPropsDisplay\":2,\"contextHitDisplay\":2,\"metadataDisplay\":0,\"userSelectedFieldsDisplay\":2,\"thumbnailsDisplay\":2,\"showUserPropertiesAsList\":false,\"showMetadataAsList\":false,\"showEmptyUserProperties\":false,\"sortColumns\":[{\"localizedName\":\"Name\",\"name\":\"Name\"},{\"localizedName\":\"Relevance\",\"name\":\"RelevanceRanking\"},{\"localizedName\":\"Date created\",\"name\":\"CreationDate\"},{\"localizedName\":\"Date modified\",\"name\":\"LastModified\"}],\"sortAscending\":true,\"hitCount\":0,\"propertiesOrder\":[\"E\",\"U\",\"C\",\"T\",\"M\"],\"openIfOneResult\":false,\"showColumnPicker\":false,\"displayRelevanceColumn\":false,\"searchUUID\":\"1615bfa2-2e8e-4a02-9c37-bae4a40e8231\"}, \"__breach\": \"KsHVAuBuhdUdryxqY+hCiosfCJoec\"}"
+   "len": 3225,
+   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"PUD 2026000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":fa"
   },
   {
    "method": "POST",
@@ -146,8 +259,8 @@
    "req": "{\"repoName\": \"OCC\", \"searchFormID\": \"ImagedCaseDocumentsfiledafter3212022\", \"queryValues\": {\"ImagedCaseDocumentsfiledafter3212022_Input0\": [\"2026-000031\"]}}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 175,
-   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"4NlaDhc1QJrwVTmR\"}"
+   "len": 182,
+   "body": "{\"data\":\"({[]:[ECF Case Number]=\\\"2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\", \"__breach\": \"eLaWbea7uzD4x3ZoVNZf8at\"}"
   },
   {
    "method": "POST",
@@ -155,8 +268,125 @@
    "req": "{\"repoName\": \"OCC\", \"searchSyn\": \"({[]:[ECF Case Number]=\\\"2026-000031\\\"} & ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial & Legislative\\\\ECF\\\"}) & {LF:templateid=52})\", \"searchUuid\": \"\", \"sortColumn\": \"\", \"startIdx\": 0, \"endIdx\": 100, \"getNewListing\": true, \"sortOrder\": 2, \"displayInGridView\": false}",
    "status": 200,
    "ctype": "application/json; charset=utf-8",
-   "len": 144351,
-   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relationship type\",\"name\":\"LinkType\",\"type\":15,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Template name\",\"name\":\"TemplateName\",\"type\":4,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date modified\",\"name\":\"LastModified\",\"type\":9,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Extension\",\"name\":\"Extension\",\"type\":13,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0}],\"results\":[{\"name\":\"755282\",\"entryId\":20572318,\"type\":-2,\"shortcutTargetId\":0,\"targetType\":-2,\"pathToImage\":\"~/images/batch-icon.gif\",\"iconClass\":\"DocumentBrowserNameImage\",\"extension\":\"\",\"multiValueFields\":null,\"isEdoc\":false,\"entryProperties\":\"10 pages \",\"contexthits\":[],\"metadata\":[{\"name\":\"Applicant\",\"values\":[\"WFD OIL CORPORATION\"],\"isMvfg\":false},{\"name\":\"Case Number\",\"values\":[\"CD2026-000031\"],\"isMvfg\":false},{\"name\":\"County\",\"values\":[\"Okmulgee\"],\"isMvfg\":false},{\"name\":\"Date Received\",\"values\":[\"2/3/2026\"],\"isMvfg\":false},{\"name\":\"Delib. Comments\",\"values\":[\"None\"],\"isMvfg\":false},{\"name\":\"Delib. Decision\",\"values\":[\"Approved\"],\"isMvfg\":false},{\"name\":\"Delib. Reviewer\",\"values\":[\"Michael Porter\"],\"isMvfg\":false},{\"name\":\"ECF Case Number\",\"values\":[\"2026-000031\"],\"isMvfg\":false},{\"name\":\"ECF Case Type\",\"values\":[\"Conservation Docket\"],\"isMvfg\":false},{\"name\":\"ECF Confidential\",\"values\":[\"Non-Confidential\"],\"isMvfg\":false},{\"name\":\"ECF Division\",\"values\":[\"OG\"],\"isMvfg\":false},{\"name\":\"ECF Docket Date\",\"values\":[\"2/12/2026\"],\"isMvfg\":false},{\"name\":\"ECF Document Type\",\"values\":[\"Final Order\"],\"isMvfg\":false},{\"name\":\"ECF Order Flattened\",\"values\":[\"Processed\"],\"isMvfg\":false},{\"name\":\"ECF Order Id\",\"values\":[\"36432\"],\"isMvfg\":false},{\"name\":\"ECF Order Number\",\"values\":[\"755282\"],\"isMvfg\":false},{\"name\":\"ECF Pending Order Status\",\"values\":[\"Completed\"],\"isMvfg\":false},{\"name\":\"ECF Relief Types\",\"values\":[\"Pooling\"],\"isMvfg\":false},{\"name\":\"Entry ID\",\"values\":[\"20572318\"],\"isMvfg\":false},{\"name\":\"Hearing Date\",\"values\":[\"1/27/2026\"],\"isMvfg\":false},{\"name\":\"Optional Procedure?\",\"values\":[\"No\"],\"isMvfg\":false},{\"name\":\"Order Status\",\"values\":[\"Finalized\"],\"isMvfg\":false},{\"name\":\"Order Title\",\"values\":[\"ORDER OF THE COMMISSION\"],\"isMvfg\":false},{\"name\":\"Order Type\",\"values\":[\"Final\"],\"isMvfg\":false},{\"name\":\"Range\",\"values\":[\"11E\"],\"isMvfg\":false},{\"name\":\"Region\",\"values\":[\"OKC\"],\"isMvfg\":false},{\"name\":\"Relief Type\",\"values\":[\"Pooling\"],\"isMvfg\":false},{\"name\":\"Section\",\"values\":[\"7\"],\"isMvfg\":false},{\"name\":\"Signing Agenda Date\",\"values\":[\"2/12/2026\"],\"isMvfg\":false},{\"name\":\"Township\",\"values\":[\"14N\"],\"isMvfg\":false},{\"name\":\"Version\",\"values\":[\"New\"],\"isMvfg\":false}],\"thumbnailPageCount\":5,\"mediaMimeType\":null,\"mediaHandlerUrl\":null,\"tags\":[],\"data\":[\"755282\",\"\",\"\",\"\",\"\",\"Okmulgee\",\"\",\"\",\"\",\"\",\"1\",\"2/3/2026 9:14:38 PM\",\"Document\",\"20572318\",\"\",\"-2\",\"ECF Document\",\"2/12/2026 9:35:10 PM\",\"\"]},{\"name\":\"757943\",\"entryId\":20913763,\"type\":-2,\"shortcutTargetId\":0,\"targetType\":-2,\"pathToImage\":\"~/images/batch-icon.gif\",\"iconClass\":\"DocumentBrowserNameImage\",\"extension\":\"\",\"multiValueFields\":null,\"isEdoc\":false,\"entryProperties\":\"12 pages \",\"contexthits\":[],\"metadata\":[{\"name\":\"Administrative or Judicial?\",\"values\":[\"Judicial\"],\"isMvfg\":false},{\"name\":\"Case Number\",\"values\":[\"PUD2026-000031\"],\"isMvfg\":false},{\"name\":\"ECF Case Number\",\"values\":[\"2026-000031\"],\"isMvfg\":false},{\"name\":\"ECF Case Type\",\"values\":[\"Public Utility Docket\"],\"isMvfg\":false},{\"name\":\"ECF Confidential\",\"values\":[\"Non-Confidential\"],\"isMvfg\":false},{\"name\":\"ECF Division\",\"values\":[\"PUD\"],\"isMvfg\":false},{\"name\":\"ECF Docket Date\",\"values\":[\"5/27/2026\"],\"isMvfg\":false},{\"name\":\"ECF Document Type\",\"values\":[\"Other Motion Order\"],\"isMvfg\":false},{\"name\":\"ECF Order Flattened\",\"values\":[\"Processed\"],\"isMvfg\":false},{\"name\":\"ECF Order Id\",\"values\":[\"39162\"],\"isMvfg\":false},{\"name\":\"ECF Order Number\",\"values\":[\"757943\"],\"isMvfg\":false},{\"name\":\"ECF Pending Order Status\""
+   "len": 144948,
+   "body": "{\"data\":{\"command\":\"({[]:[ECF Case Number]=\\\"2026-000031\\\"} \\u0026 ({LF:LOOKIN=\\\"\\\\AJLS\\\\Judicial \\u0026 Legislative\\\\ECF\\\"}) \\u0026 {LF:templateid=52})\",\"columns\":[{\"displayName\":\"Name\",\"name\":\"Name\",\"type\":2,\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Form Number\",\"name\":\"f_Form Number\",\"type\":\"Form Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"API Number\",\"name\":\"f_API Number\",\"type\":\"API Number\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Well Name\",\"name\":\"f_Well Name\",\"type\":\"Well Name\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Location\",\"name\":\"f_Location\",\"type\":\"Location\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"County\",\"name\":\"f_County\",\"type\":\"County\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Effective Date\",\"name\":\"f_Effective Date\",\"type\":\"Effective Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Scan Date\",\"name\":\"f_Scan Date\",\"type\":\"Scan Date\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"DocID\",\"name\":\"f_DocID\",\"type\":\"DocID\",\"isNumeric\":false,\"hidden\":false,\"multiValue\":false,\"width\":0},{\"displayName\":\"Relevance\",\"name\":\"RelevanceRanking\",\"type\":93,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Flags\",\"name\":\"Flags\",\"type\":7,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Date created\",\"name\":\"CreationDate\",\"type\":8,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Entry type\",\"name\":\"EntryType\",\"type\":39,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"ID\",\"name\":\"Id\",\"type\":1,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false,\"width\":0},{\"displayName\":\"Shortcut target\",\"name\":\"LinkTo\",\"type\":6,\"isNumeric\":false,\"hidden\":true,\"multiValue\":false"
+  },
+  {
+   "method": "POST",
+   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
+   "req": "{\"repoName\": \"OCC\", \"documentId\": 21812982, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
+   "status": 500,
+   "ctype": "text/plain; charset=utf-8",
+   "len": 83,
+   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+  },
+  {
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21812982&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 672746,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Pages 2 0 R\n/Type/Catalog\n>>\nendobj\n2 0 obj\n<<\n/Count 3\n/Kids[3 0 R 26 0 R 38 0 R]\n/Type/Pages\n>>\nendobj\n3 0 obj\n<<\n/Contents[24 0 R 48 0 R 51 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 2 0 R\n/Resources 25 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n4 0 obj\n(Identity)\nendobj\n5 0 obj\n(Adobe)\nendobj\n6 0 obj\n[\n-943 -216 943 891\n]\nendobj\n7 0 obj\n943\nendobj\n8 0 obj\n<<\n/Filter/FlateDecode\n/Length 21362\n/Length1 49340\n/Type/Stream\n>>\nstream\nx��\tt\u001cŵ0\\U=�ڳo���Y�\u0019�F�h���jy�-�1����\to`�6\u0006ۀ�j0\u0004;@0[�C�\u0002I<\u001e�\u0019�\u0010\u0014 ,\t���\u0004'�a'8\u0004\u0012\u0004N�q\u0012�4߭$������\u001d׸����U��ݪKF\u0018!�GÈA�s/N���^ւ\u0010���eW.\u0019\\��B(�\u0016�\u001e[�i�����u�Z�\b��\u0007\u0006����\u001bײ\b\u0015AT4]�v��؎]F�f\u001eGhƇ+W,Y������X��X�\u0012*,2�^\u0018�\n���+7^��?h�\ne\u0018/�Y�nْ��?5 t�����+�\\;�\u0019�|\b�5��Ւ+W�޷�\u0012�\u000e�\u0006�{wp݆��\u0010z\u0015��Gh���\u0015�dq!B�n�,+\u0011]�җ]Zk;����ʥB4<�Ae\u0007��h��/�X�\"�z�\u0016��\u0000P\u0019�lG����;�в�L�T��֘��.�\u001b\r\u0004�(�\u0016\u0000V\u001e��� cV�\u0017�\u001c��\u000f�+`��\u0004�=h����\u0010\u0015���\t#;�Jr�����\u00195}p~W�\u001f��\u001e���\u000e\\�\f�C\u0002¹\\\u000e�~J>��\u0014�\u0014��@z�\u0014�W\u000e�4�\u001f\u0004���?��/�=���Wm�7\u0010+_��\u0000�A�@�H�\u0001*�m�Z\u0014g��(�/����+�\b�y��\r�R�1\"�\rh5�τ|)\u001d�:7\u0019B�(d����\u0018s\u0001΅��@}\u0017�;H-��Y\u0007�G�\f�M�}&�h��Y0�y�\u001c�G\u0013�Y`\u000e�����\r�.�\u000b�B�\u0010.�\u000b�B�\u0010.�\u000b�B�\u0010.�\u000b�B�\u0010.�\u000b�B�\u0010.�\u000b�B�\u0010.�\u000b�B�\u0010.�\u000b�B�\u0010.�\u000b�B�&��M2+bh\u000e�!*�^/Ä���5\u0015��A�3E�y�^\t�ha\u0011�\u0017��diYy\u0005�����=ۭ\ruL�1s�l��vϻ�btɂK{z\u0017Jw���\f���1\u0019�\u001dR\u001fba\u0000\u0003� *Fu�\u0003�@�h\u0001Z�V�At\rڌ��[pgڛQ'��.��eh-Z/��>�/���\u001e߿\u0004���BS㴆��ښ��TEyYi�$Q\u001c�\u0015\u0015F#�\u0010\u001f\f�9����v9\u001dv��b6�F�^�ըUJ�\\�\u0010�����~:ҟ�E���\u0004-�K�b�9\u0015�i?Tu��'��\u0017����)@ρ�)H=�3=1�o@\r�b;�O����g��y=��J\u001b��O���.1�K��!\u001f\b�\u0003�v��6\u001a����\u001d�V�h�o���i5�|�\nM�\u0018��h!��\\��\u000f�ÎF,f���n\u001fA*=L*�����.��� ̈́ۗ,Ow��io�\u0004\u0002���4n]�/M#�%m��]P�����5�\u0014_�_EW����+\u001e�qW�EK�����%�z�̒^�\u000eS\u001c�ۖvl9�<[��ͭ=��m�0;ڝ����c�vzϼ�s[\u00034��1�Y\u0012����\u0001��\u000b�8�b?����ۓƷ�+�t%tU��V�����?��[��;V�\u0003i�;��́��-\u001c�\u001dC�v���=| ���{��\u0015쳢\u001d\u0017m\u001eq\t~��-��}�IB�>�1����ͬ8�&���47�3��tF�\f�\u0010i�2?̤��5��dE\rڱ�\u0006�A���Tz9PdUZ�ڿ�������<���\u001d�#�\u0001��'��,��(���f�>9�ՠ}*���ӱ\u0018�\"�V�)̱Q,W&�7eɣ� �\u0007\u0000�C݀�%�uI@ @\t|gV@K��\u001e��#��h�'��d�7M�i��T��\u0012�2<�r��~\u001ev�s\"�ҪșF�ni_Y�����y��>�b~ּ�=��\u001d�y�Κ^Ij�9Ӗϥ-�=���s�È��)\u0017��L\u000b=��,\f�\u0014�^�U�`W�5�ߑf�;��W\u0013\b�\u000f\u001f��NЧDp���4�u�����ϛ�n\u0007\u0003\u0013�EȬ�\u000bw�"
+  },
+  {
+   "method": "POST",
+   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
+   "req": "{\"repoName\": \"OCC\", \"documentId\": 21796831, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
+   "status": 500,
+   "ctype": "text/plain; charset=utf-8",
+   "len": 83,
+   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+  },
+  {
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21796831&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 970852,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Pages 2 0 R\n/Type/Catalog\n>>\nendobj\n2 0 obj\n<<\n/Count 1\n/Kids[3 0 R]\n/Type/Pages\n>>\nendobj\n3 0 obj\n<<\n/Contents[17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 48 0 R 49 0 R 52 0 R 53 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 2 0 R\n/Resources 50 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n4 0 obj\n<<\n/BitsPerComponent 8\n/ColorSpace/DeviceGray\n/Filter/FlateDecode\n/Height 110\n/Length 736\n/Subtype/Image\n/Type/XObject\n/Width 594\n>>\nstream\nx���[n�0\u0014D���3��a#PlQ$U|t���s~��_\u0001�֘A.*��EE[��(Sr1-��Fo��h+\u0017\u0015m墢��\u0017t��$j��9�7�\u001a�z��M����#z�(�ϥ�^+��7RF�\u0015��\u001b)�׊���k�1}\u0017m�\u0015�E�B\u001bz�xѷІ^1^�-��Wܝ�ߗ^wG�y_z�\u001d��}�uw�����݉n}/��\u000et�{�w�\u001b�K��\u0003��^z�鶞.�\u001a���\u0005V�{z��jtOO\u0017X��8\u001e]dv��xt���~��Ef���G\u0017���66]gF���t�\u0019�fc�uf���Mי�n5\u0017]k\u0006��\\t�\u0019�Fsѵf�\u001b�E�\u001a��3/]nT�˼t�Q�.���F���K�\u001b��\u0006]q$��\u001atő�\u0016k�\u0015G�[�AW\u001c��\u001e]T���G\u0017�����E5��ztQE�6]WЛ�M�\u0015��k�u\u0005���tݻ���K�E�\u000f]�.z�}��w�;�C��M�']�'��t����{��{���IW�E�7]�\u0007���t�\u001e��{��{Л�M�oM�\u0019\u000f�\nZ�[ƃ�����񠯠%�e<�+hE�\u0018��5��7�w�\u001aZ�\u001b�;}\r-�\r㝾�Zz�8�����.�諨���#�*j��∾���n񉾎+�f񉾎+�f񉾎+�f񉾎Rz�8C_I\t�U������*��WRBo\u0015g�+9K�\u0014%����7�\u0012�Z��\u001bE\t}-g荢���o�>q�����]�*}9ѻ�U�r��w����\u001cћD-}A��=������\u001eQK_�oz���/��\"Zї��w�V�%=�\u001d�\u0015}IOz�hE_ғ�!Zї��w�V�����\u0013e\nendstream\nendobj\n5 0 obj\n<<\n/BitsPerComponent 8\n/ColorSpace/DeviceRGB\n/Filter/FlateDecode\n/Height 110\n/Length 5269\n/SMask 4 0 R\n/Subtype/Image\n/Type/XObject\n/Width 594\n>>\nstream\nx��wxTu��ٽ뮢�(ꚙ3-���`\u0001B\u000b%�\u0006,\u0014ŵ��U\u0014�NB \u0010Ez\u0012\b)�B\u0011\u0014D\u0011)J\u0004�\u0001)�aa�k\u0003\u0015�\u001a\u0005i\u0002�\u0017�����}��\f��Lf>����\u00033��9��<\u000f��;ժ\t!�̓C���\u0016�ph�\u0017\u000ek�;k�4u����\u0004��\f�\u0010BD\u000b��\u0010B��A�\u0013B\b\u0011=�zB\b!\t=��:��\u000b��D�*\u0017v܍͡�ߧ\u0010B��B�S��\u0010\"zP�T=!��\u001eT=UO\b!�.��\u001a���\u0012�\u0015\\ɛZ���cG\b!�\u001e�^x��\t!D(P��SUO\b!B��\u0017��zB\b\u0011 �\u0013����8\u000f�}U�\u0015�f�Rӻ6�v\u001f�B\bQ\u0019�zQ��'��ZT�(T�\u0013BD-�^\u0014��\t!\"��]n��f\u001eh˪;�\u0006ә��o�9ࡍ�߭�\u001c\u000fn0=���Ӄ�p��>ho\u0016UF!D\u0015B�\u000bCU=!�\b\u0011�^\u0018��\t!D�P��PUO\b!΂�m��5�7�\u000f��4��\u0017~��\u0001#�V�&\u0017�N����C��V���G�ȶWA��\f!Dd��E���\u0010\"�P��\\UO\b\u0011U�zQ��'��HF%\\\r+�hC�Ly�dM�\u000b\u001e�ꀶ��2pyZ���M��x ��\n���\u0003�WS�����3I\bQ5P�dP�zB�*��'"
+  },
+  {
+   "method": "POST",
+   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
+   "req": "{\"repoName\": \"OCC\", \"documentId\": 21760042, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
+   "status": 500,
+   "ctype": "text/plain; charset=utf-8",
+   "len": 83,
+   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+  },
+  {
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21760042&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 2711624,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 54 0 R 71 0 R]\n/CropBox[0 0 614.400024 792]\n/MediaBox[0 0 614.4 792]\n/Parent 38 0 R\n/Resources\n<<\n/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]\n/XObject\n<<\n/img5 3 0 R\n>>\n/ExtGState\n<<\n/GS0 66 0 R\n>>\n/Font\n<<\n/F0 70 0 R\n>>\n>>\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 59\n>>\nstream\nx�+�\u0002B\u00053C\u0013=\u0013\u0003\u0003\u0003#\u0013\u0005\u0003 4�4\u0002�ɹ\n����\n.�\n�\\�@�N!\\\u0010�\u0014.�\u0010�\u0010\u0000��\r�\nendstream\nendobj\n3 0 obj\n<<\n/BitsPerComponent 1\n/ColorSpace/DeviceGray\n/DecodeParms\n<<\n/Columns 2560\n/K -1\n/Rows 3300\n>>\n/Filter/CCITTFaxDecode\n/Height 3300\n/Length 78617\n/Subtype/Image\n/Type/XObject\n/Width 2560\n>>\nstream\n&�s\u0005C�h\u0004\u001e\f������i�\u0005��h\u001a�\u0003�\bx0k\u0019�3\r�Y��%�� �\b\u001c��\u001c�s\u000ea�.91�g\u001c�r\u0014r\u000b�\r\u0003��C4r\u0019��9\r!ɎC\u0003��rNX�\u001b�\b9\u0006 Ðx-�A7%\u0004��\u0012����w%\u0005�nHs�����\u0005\u000e{3��f���w+�q��l8����|&9N~<\u0018r��s���g$9���A��{%g�'4\u0015gsL�+�\u0019IG��|)�3\u0005\u0015�Cg���ʡT*\tY�SqB����\b*�l��\u0002���T\u0004t�dx�N�<DDDDDDDDD�\u001bB\"\"&hDDE��\"��\u0016�DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDG��������������������������������������������������������������������������Ƞ2\u0001L�\u001b\b�G\r\u0005��\u001cR<G\bGDr#�r<G\u0019vc5#h�h֌#h����\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0012\u0004�S\u001c��� 㐣�\u001c�\u001c�;�rnw<\u00169c�9��\u0004nX�\u001c�(r��w+����;�\u000e9\u001b����vT\u0015��ܩ�ey��\u0014PT\u001c��\u0005yJ\u000f���)\u0005\n��Bey��P�qVn5�\u000e9�8�\u000ex)ɹN[��97#��Hr�!ܸ0�\u000eS�\u0006r7'\u0005��*��;�9nM�*\u000eHr\u001dɹ\u0014r\r�!�$�h\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011�Ƒ�J>��^1�Ѵa\u0018�f��_/���<]\u0018��<m��\u0011Ȏ!\u001c��A\u001c0G\u0003 2\u0011��\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"Y�\b�?�F\f�b1��\u0006`9\u001cdqH�G\u0002B8\u0019�ApnGdq�\fÑ\u001d\u0018�\u0011�^.���\u0011��g�\u001f#��x�7��e��1\u001cg��a\u001cD|�6��\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u0011\u001f��������������Ȗ��c����6Ze�\u001c˳��_#��)њ\u0019&\u000ePgA�\f�\b��\u001f�DhDE��A�\u0013RQ\u0002\f��\"��\u0007ރ�\u0006��u�F?A\u0006�\u0011!ڤ��UD^k�D�i�gL�\u0014&���$_� �]\u0002o�\u0004\f�.1�#I7�j���zo�\u0004\r\u000f�ޅ/�?I�����w�K~����^��O�J�{z����_U����S�;�-�\u000b�\u0011��������8(^�\u000f�C���\u0014�~6����\u001d��M\u0014\u0011#8G�>O\u001c3�jGܘ�:=\u0003_L�[��V�_�!>\b��!�\f\u0011\u000f@h\u0019���� y�g\rO�H\bN)�P�סl?�z\r�7ܧ&��=5�h\u001a���a\u000fTA=�h\u001cZ���\u0014Et�I�B��?��q|z��i��ȹ��q�\u0018�W�� �����\"\u000e�\u0015�����Q��\b6�Pm���\u0019\u0005���A�[\"ۄ\u001d�nD����%\u0019\u0010| �M$�7IB�z�%���O�������/N�zu}���-�\u0006\u000f��.��\u0007���Տ[�����8о�iȠG�^�*\u0017�����������pn�Al��\u0012�����?��/�a�ޖ���������C�v�^��6B��\u0005���d16����]_��m�S���\u0016S��w����\"?ۤ?�m�Mt��"
+  },
+  {
+   "method": "POST",
+   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
+   "req": "{\"repoName\": \"OCC\", \"documentId\": 21748051, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
+   "status": 200,
+   "ctype": "application/json; charset=utf-8",
+   "len": 430,
+   "body": "{\"data\":{\"text\":\"BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA\\r\\nKim David, Chairman\\r\\nJ. Todd Hiett, Commissioner\\r\\nBrian Bingman, Commissioner \\r\\nORDER NO. 761807\\r\\nCORPORATION COMMISSION OF OKLAHOMA\\r\\nDONE AND PERFORMED THIS 3rd DAY OF NOVEMBER 2026.\\r\\nBY ORDER OF THE COMMISSION:\\r\\nCara Parent, Acting Commission Secretary\\r\\ni\",\"matches\":[],\"matchLocations\":[]}, \"__breach\": \"w5Vwh0FwvJnAJ6nPoFl05fTq9G\"}"
+  },
+  {
+   "method": "POST",
+   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
+   "req": "{\"repoName\": \"OCC\", \"documentId\": 21745867, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
+   "status": 500,
+   "ctype": "text/plain; charset=utf-8",
+   "len": 83,
+   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+  },
+  {
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21745867&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 3091815,
+   "body": "%PDF-1.4\n%����\n1 0 obj\n<<\n/Type/Pages\n/Count 4\n/Kids[7 0 R 11 0 R 15 0 R 19 0 R]\n>>\nendobj\n2 0 obj\n<<\n/Type/Catalog\n/Pages 1 0 R\n>>\nendobj\n3 0 obj\n<<\n/CreationDate(D:20261102140448-06'00')\n/ModDate(D:20261102142140-06'00')\n/Creator(SAVIN IM C4500)\n/Producer(PDFsharp 1.50.4000-netstandard \\(https://github.com/ststeiger/PdfSharpCore\\) \\(Original: SAVIN IM C4500\\))\n>>\nendobj\n4 0 obj\n<<\n/Type/XObject\n/Subtype/Image\n/Width 3300\n/Height 2550\n/BitsPerComponent 8\n/ColorSpace/DeviceRGB\n/Filter/DCTDecode\n/Length 863071\n>>\nstream\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0001\u0001,\u0001,\u0000\u0000��\u0000�\u0000\u0007\u0005\u0005\u0006\u0005\u0004\u0007\u0006\u0006\u0006\b\u0007\u0007\b\n\u0010\u000b\n\t\t\n\u0014\u000e\u000f\f\u0010\u0018\u0015\u0019\u0018\u0017\u0015\u0017\u0016\u001a\u001d% \u001a\u001c#\u001c\u0016\u0017 ,!#&(***\u0019\u001f.1-(0%)*(\u0001\u0007\b\b\n\t\n\u0013\u000b\u000b\u0013(\u001b\u0017\u001b((((((((((((((((((((((((((((((((((((((((((((((((((\u0002\u0007\b\b\n\t\n\u0013\u000b\u000b\u0013(\u001b\u0017\u001b((((((((((((((((((((((((((((((((((((((((((((((((((��\u0001�\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz�������������������������������������������������������������������������\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\u0011\b\t�\f�\u0003\u0000\"\u0000\u0001\u0011\u0001\u0002\u0011\u0002��\u0000\f\u0003\u0000\u0000\u0001\u0011\u0002\u0011\u0000?\u0000�F�\u001c��\u000e��\u0016�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�"
+  },
+  {
+   "method": "POST",
+   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
+   "req": "{\"repoName\": \"OCC\", \"documentId\": 21480631, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
+   "status": 500,
+   "ctype": "text/plain; charset=utf-8",
+   "len": 83,
+   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+  },
+  {
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21480631&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 306034,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[148 0 R 161 0 R 168 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 132 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 147 0 R\n/TT1 143 0 R\n/TT2 145 0 R\n/F0 167 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 149 0 R\n>>\n/ExtGState\n<<\n/GS0 163 0 R\n>>\n>>\n/Rotate 0\n/StructParents 1\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Length 4025\n/Subtype/XML\n/Type/Metadata\n>>\nstream\n<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 9.1-c001 79.675d0f7, 2023/06/11-19:21:16        \">\n   <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n      <rdf:Description rdf:about=\"\"\n            xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n            xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\"\n            xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n            xmlns:pdf=\"http://ns.adobe.com/pdf/1.3/\"\n            xmlns:pdfx=\"http://ns.adobe.com/pdfx/1.3/\">\n         <xmp:ModifyDate>2026-10-13T09:46:29-05:00</xmp:ModifyDate>\n         <xmp:CreateDate>2026-10-13T09:21:31-05:00</xmp:CreateDate>\n         <xmp:MetadataDate>2026-10-13T09:46:29-05:00</xmp:MetadataDate>\n         <xmp:CreatorTool>Acrobat PDFMaker 26 for Word</xmp:CreatorTool>\n         <xmpMM:DocumentID>uuid:0678ed93-e108-4505-bea9-4f1420694c0c</xmpMM:DocumentID>\n         <xmpMM:InstanceID>uuid:7f534baf-12d6-441f-988c-cbbc3c18b311</xmpMM:InstanceID>\n         <xmpMM:subject>\n            <rdf:Seq>\n               <rdf:li>26</rdf:li>\n            </rdf:Seq>\n         </xmpMM:subject>\n         <dc:format>application/pdf</dc:format>\n         <dc:title>\n            <rdf:Alt>\n               <rdf:li xml:lang=\"x-default\"/>\n            </rdf:Alt>\n         </dc:title>\n         <dc:description>\n            <rdf:Alt>\n               <rdf:li xml:lang=\"x-default\"/>\n            </rdf:Alt>\n         </dc:description>\n         <dc:creator>\n            <rdf:Seq>\n               <rdf:li>Jackson Young-Brantley</rdf:li>\n    "
+  },
+  {
+   "method": "POST",
+   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
+   "req": "{\"repoName\": \"OCC\", \"documentId\": 21395315, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
+   "status": 500,
+   "ctype": "text/plain; charset=utf-8",
+   "len": 83,
+   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+  },
+  {
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21395315&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 1046121,
+   "body": "%PDF-1.4\n%����\n1 0 obj\n<<\n/Contents[3 0 R 14 0 R 21 0 R]\n/CropBox[0 0 792 612]\n/MediaBox[0 0 792 612]\n/Parent 5 0 R\n/Resources 2 0 R\n/Rotate 270\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/ProcSet[/PDF/ImageC]\n/XObject\n<<\n/Im2 4 0 R\n>>\n/ExtGState\n<<\n/GS0 16 0 R\n>>\n/Font\n<<\n/F0 20 0 R\n>>\n>>\nendobj\n3 0 obj\n<<\n/Filter/FlateDecode\n/Length 47\n>>\nstream\nx�+�*�2�36300P\u0000C$vr.P��\b�34G\b�{�\u001a)��s\u0005*\u0004r\u0001\u0000��\r \nendstream\nendobj\n4 0 obj\n<<\n/BitsPerComponent 8\n/ColorSpace/DeviceRGB\n/Filter/DCTDecode\n/Height 1700\n/Length 534166\n/Subtype/Image\n/Type/XObject\n/Width 2200\n>>\nstream\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0001\u0000�\u0000�\u0000\u0000��\u0000�\u0000\u0007\u0005\u0005\u0006\u0005\u0004\u0007\u0006\u0006\u0006\b\u0007\u0007\b\n\u0010\u000b\n\t\t\n\u0014\u000e\u000f\f\u0010\u0018\u0015\u0019\u0018\u0017\u0015\u0017\u0016\u001a\u001d% \u001a\u001c#\u001c\u0016\u0017 ,!#&(***\u0019\u001f.1-(0%)*(\u0001\u0007\b\b\n\t\n\u0013\u000b\u000b\u0013(\u001b\u0017\u001b((((((((((((((((((((((((((((((((((((((((((((((((((\u0002\u0007\b\b\n\t\n\u0013\u000b\u000b\u0013(\u001b\u0017\u001b((((((((((((((((((((((((((((((((((((((((((((((((((��\u0001�\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz�������������������������������������������������������������������������\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\u0011\b\u0006�\b�\u0003\u0000\"\u0000\u0001\u0011\u0001\u0002\u0011\u0002��\u0000\f\u0003\u0000\u0000\u0001\u0011\u0002\u0011\u0000?\u0000�F�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�(�\u0002�"
   },
   {
    "method": "POST",
@@ -168,22 +398,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21347448, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21347448, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21347448&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 1418276,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Contents[2 0 R 3 0 R 4 0 R 359 0 R 391 0 R]\n/CropBox[0 0 612 792]\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n/MediaBox[0 0 612 792]\n/Parent 298 0 R\n/Resources 259 0 R\n/Rotate 0\n/Type/Page\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 3711\n>>\nstream\nx��]�n�8\u0012��)�\u0002��W$����=9�m��\u0016}Z`�4���?�lI\u0016�E�v��\f\u0010�,�,�U_��X�����\u001a�W��jP\n��@�d��������h\"�pkz�}~����}y�|Q�����C�Z\u0013�1�����^�kN�~�i\u001c\u00075���Q:�!)e�~����_?�2?�vy|���8�u��!�Q��\u0001����G;2���'}���\u0001�t\r�_H�i�;]޺���\u0011\u0011�\"\u0018\u0010l{�\fYO�\u001a��:���\u000bq���?\u001et����\u0010z�Ӱ�_���|�������4S�4�S\u001c���̳����\u0012�'\u001a>�aL��t\u0015��xp�YGaM\u0017>�ཙ�u��v�\u001b�\u00157!����������t������߃V��E$��\u0017�\u0018���E���\u00045Đb�W>qـ/��\u0002I[F\u0015�\u0019�~�4�ށ�Ͱq\u0002�����a��q�d0��LC\u0000k�\u0005�`\u001ca����h!߷ـ�@��F��]P�\u000b\u0010�\u00063���� r�t·\u0011�\u0012jf=�@��!�\u0017ޏ�f���P�\"'���B[8��|qzq�z�\u0005�\"�O���\u0010�'�;�\u0003�ǹ����0�1���&��/'%�\u0011Y\u0019�\u0013FD�\u0018��~�+Z7��IeV�r��\r��\u0002$n��\u0007�.�u��*��H&\\\u000f�\u000e]-\u000f�\rP\bm��\u0001\u0007��\"���I�m�}B\u001e�\t,<ō�7���\u0012�A�#\u001dǢ�@� ���\t���'6H��¨\u0019at�\u0010��ԗ^��\u000f�Aߜ҈\u000b�I�2\u0003�(�(�]\u0005�:1�\f�\u0012��f\u0002�:x\u0013-.�ӫKɠw\u000b��)=�x��\u0015\u0006Kz��\u001e���\u0014acg�S\u0011��I��p��PoV�+o�p\u0019?9��$�=�:�UԧG��\u0007�d��\u001aZ\u000b\f=\u0002�O����R��D'/\u000b\u000b�OU,�rT\u0001Q3yj�*m��Mu&�a�DΆ��\n�f���#��r[-B+��\nt��`\u0010�U��ɪ�Æ�e�k\" B�;.ʱ��<N��\u0003®���@z\u001c�\u001f��\u0018@qlc\r@W�\u0006\u0013X8\u0013�t�Y�J�\u0012��\u0000ڳL�\u000e*w�j�_��\u0006��t\t�$�8���\u0005s:j\u0001\u000f�hmU�\u0006�G��.�w�Gy�\\���<X�H�}6�4᯽�L.����j3���t\"�����0�l�3ߙ�}<\u0006e��>����VsS�\u0010C��`ߎ�\u001d� 5\u001a�=�N�4���(�=V�C5\u001b������\u001cK:��1�܆ͣ�\n�z�pA���]�@��\u0001�\u0004��1=}�bR.����MbŚ��)ؔ\u0018*Z#\u001a��8��D�;o\u0000]�co�\u0002{tČ費��|8V\u0002M��\u001a����x\f��[�\rt��nW�\u0017Ld����~H\u000e\u0017�T�����L\u001b��i%��\"1��<\u001bf礢0\u0007�\u0006\u0016F�M�*�\u0013�#QK�oJH�{RB�E�\u0014ӐtJ溹\u0000���-�\t�ͤ�C�E�$K���xV�}0.���K�\u000e:��\u000bsE��\u001b�S�ۚFXRAf:ߋ\u0006�2\\1nu�*ɳ\u0003v\u001c�\u001acԃ\t)D��Q�F�]M�L\\\u0011�#��_j��(�w5�9\\0tO~\u0002�\u001cX���A-9\u001e&�\u001a�e*?k�޾�\rj��\u001d��nT��\u0006`�\u000f\u0004̖\u0011f>��C$;\u0000F�Hd������d�@J�d^\u0001�č:6�.Z�\u0015X%{iyfC�u�\u0006�1��8\u0019hK1\u0019�#�\u0003Mn�\u000eqМ\u001eY��'�\u0012R�z\u0007��:�\u001d�7�լ��<ۢ��8�Q�I%��o�b�E\u0000'\u0014����3z�A��n��\u0003��Bj�\b0�r!^]gX�6�Z�3`\u0015�\r��[�\u0006m����\u0006����^��.:�\u0004\u0003\u0016 vP��h�����\u0005\u0016HN��1��\rs5֯�\u0012�k�MP�\u00193Z\u000fS:a\u000exT�V�����6�M�Q�\nt]��\u0016\u001d�R�M��s}I#_h��x��#ǫuWa[�\b\u0010�\u000eP:��'\u0006$Mϡ\u001bKv~>\u0003�\u0016˘�)��\\49۷#\u001d���`h@4M��p�|b��m7�HD�!x+&�6DD*��$\u0019\u00140���H:`�\u0017\u001e�m}\u0015\u001c����8\u000fm��\f�\u0005�h���C\u001c�N�l�\u001ab�x������|�OإDg*���фkꤠ��O\u0004�]q�UpK�^�U�1�\u0016�E!�jg#��eOTE�E���X"
   },
   {
    "method": "POST",
@@ -195,22 +416,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21347415, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21347415, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21347415&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 153070,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 45 0 R 59 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 28 0 R\n/Resources 18 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 2964\n>>\nstream\nx�}Y�r��\u0011}�W�S\nL�0�\u0017�I�h�\u001d���t�R�>���8Y\u0010�\u0002�\u0014�F֥_�o��\\\u0000��bך\u0004�i���9}����?��}\\��={�<{�\\\u0006�g���\u001f0\u000f�\u0006,\u000e�0c���\u001e�߲��ξ;3�\n��v�����\u000b���?��&�4�b\u0007�~�ƞ\u0013��o��X5�]?f��3\u0017\u000f�di�o~J�ۦ�խX�ϵ�:�AV+Y=��^���_g>�&1��r�_\u001a��\u001fx�1^�ج��r�ʺR��'�\u0016\u001bK�Ʀ�L\u001c�Y�IL�\\/�\u0012��\u001fN�.\u0017�qYz�g/A|ɲ\u000b�ŏ.Y~�{/�؍\u001d?QW����d���\u0002��1Q;\u000eB7\u000e���\u001dƖ\u001bav���n_�\u000e��q�z�\u0016��J�\u0015����n���M���\u0000�}\u0014r���C#����l\u0019�:^l\u0010Ӎ�'&S\u0018nDW3�j�~�z�qQ�ʌ-�\u0012�:���O\u0015\\ؓd;q����\r��Jۈ�(26ȱ�:\u0016h[�2�f��غ���i:�0r�|��QJ��\\7l�/�g�\u0011�����aF�0s7L)(���2\u0012��T_`�\u0013���f6��vw����i�����aR���y��R��\u001c�-q#zW�\u0013G�<�޳|t0ʅĸ�G:\u0000�o�\\��\u0000\u0017���d��9_��wl�n'SXp�&>�z�&[ް��i���x rا����r��]�G���b9l'��4{c;�0r�|pW�U�LF7��\u0006�'4�\u0012ǡ�\u000evۈ�/�7�(�n�\u0013�\n��p�\u001bQ�T����u~�n���#����\\)\u000b\u0018٪l#\u000b\u001d�]T\f�X�]'���a�9#�qA*qܣ�S�_ӊ\u001b\u0004�\u0001\u0005a�:\n�\u001d.\u0015�����{��\u001ba�A�*'� �/j뫭�d�!��P\u0014�y�z\u0010l��O\u0015\u0017쮾\u0017��*��1x�c��#ȍ�a���&�ꔯ']?׶i����@�\r5�\u001cZ��M'E�v�h\u0011^PA�\u0006\t�t�\u0018�c{X����\u0012U\u0002��i�.�N'Z�<p:��q�z\u0006o��&�\u001f��\u0004\u0003��N�߁Y��\u001bQ�\u0011\u0007���Á��@�x\u0001���0��\u0006�n\u001a�ǌ\u0010ZF\b5#�\u0012��,?���UuH���򱏑g|D\n\u0006i�9�N#�\u0015��jEI�g\u0012+\u000f��'֪oH�a7\u001f�2G�*�+�9�Uu'\u0001+\u0010�:��=Ae�WCr��An�\u001c\b��\u0010��\u0000�vM�(W0��(����\\�Uv\u001bvӬ�x_���@\u001dC�`,��P��8\u000b�D�3\\�m[\u0017�J\u0001��ۮޒ-�4���\u0016����\u001f\u001an�Z��?��=md���(�+�,���g���\"m\u0014;����h�ahpd6�h\u0015�\u0017@�`��%��R#P�V\u0003:��Q\u0000�(=�d�c�����g��V��\u0001ml=%�\u001c��ۣF�\u0004/t����9\r\u0014�1�e��C������s!*��$\u0002HH\n�f_����!TP�\"_�%x�z\u0012X\u0016�~��\n���\u0003�������l~T@�#m6�8$]2]8\u000f9:\u0004����u�'�\u0007%�� 7H`��� x�\u001c\u0005z\u0006���-\f5<\u001d\u0010�T[��8m�՝hw\u0010���\u0014�;q���)�w>Y;� /K\f���%&���\u0019G�(�㲲n\n�UA�7�d\u0016\u001b3�x-�b�Y~�����=\bO��0\u0018I1k��oV��w����\u0015��\u0013\u0015 K�\u0012J\u0004�\u0001��'��!te|�\"E6��j%U]���G�\u001b�qX[z�K�\t\u001evC\u0013\u0004≒N�7\u0003��v�\u001b�\\�\u0006\bBπ\u0000�a��\t�Q��!\u000e��?\u0015/\u0010�\u000e��3�7!xՒ\u001c\f�k��.~�SQ�z(\u0003���\u0013��Ʋ/1Z��n����ĳ\u0018\u000f=蕣�٪���)1{:q\u0010*���/MV�?�#�\fY��c\u0017G��|Ց\u001a(vH-�f+\u000bQ����v�R��hW�Ld�ہ\u0006]\u000e�\u0015��`�\r�XY?����.�%@��F̀ޞ�f��\u0018�X�\u0016�{#w����X\u001f���\u000f�W\u0013<C���t͗D��#�R[ �\u001dc9��a\u0010�7�Q�'#�\u0004\u001dp�I:\u0000]c�G)hy\u000bz�;b�$2�\u001c���6�T�u8\u001f��\u0011���\u000e��n\u001f�7��^\u0004�m/Mv�Q�lΠ3�w�Z\u001eo$�L�岛�K����}���$��cs:�F\u000b�\u001d����>����|{R=j^B\bG�"
   },
   {
    "method": "POST",
@@ -222,22 +434,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21347067, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21347067, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21347067&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 598608,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 1288 0 R 1301 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 1274 0 R\n/Resources 1155 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 1140\n>>\nstream\nx��Vˊ$7\u0010��W�l\u0018�������h|�\u000fh��a�ˬ�\u001f\u001c����gva\u0017<\u0003݊,)\u0015\u0019��z=^�(��\u0012\u001e��~>>��g\u000e��=z\u000b�s�\u001ez\u001a����׿�OG\u001c\u0015��\u000b'�w�s�;\u001c�!��<�\u0012�v}{q�ˑ�\u0013���ϻ�\\}:��.�;ϼ�����\r�i��\t�D�?\u0011���\u000f�\rp���\u0003\u0014�?\u001e��!\u001aE%hKq��Hט;�-�1��\u000bhf\u0018zԢ�\u0006��?\u00184��\u0010^l�\u000e�\u0014B�\u0015�b\u0012�{ �!\u0003W��j�y�qB�\u0016�ǜ�\u0005\u0005�ʹ������1��\f���\u0019�=̂�'|6��L|�\u0005\u0007RPh'��'\u001d9\u000e�'x�z��zq�,z0���0�z|��%�_�@;W�#�6��ߋ\u001btbmN~Œz{\u001f��h��4t\u0003%�P*�c�.핍�\n���P�uD��\u0000�\"��~�\f\u0006�\u0018r\u000fo��v��{F�S\u0004M^R�+�r\u0017b�K>M��Qܷ\u001ce�4�o\u0013Y�1�*�au¨\u0015ne�`�Se6�l&3׼|���b�\u0012s�U<6\r����=��l��^��9��6�xe�Z�\u000f��[��f�P� �)I}�$�i\u0011f\u001c{�8\u0000;螆�}s�X��\r\rD�\u0019��\u0015�64�\u0003=M�0Y(�'\t�X�]�Fu�mx\u0017��>\r�ŖQ��/�/��̕�\u0006�'�Ý�3�\u000b�v�\u0004zn�3̽�\r�M{�\b3u�,}�\u000b�CN��t3;\r><�L�DTIq��\u0014��=j�F:'���QsW��\u0001����\u000e���̻\u0007w�)\u0011J\u0017H�L��<\u001b��L標\u0006�i��5�E�M�ߓj\r�S�~iž��ʙ\u0005I�L��e\u0015\u0007��\u0013��\u0016ptshZf\u001dd�\u0013B�\u001a�6u(�\b{\u0012������@�>@�\"�\u0017@z�Z��9����,8i�$���ًi՝�<�.���q�\u0013\u0003y���m���\u000b��_��\u00003f�&Ϛ\u001d��=8f�z�\u001e:��vJ\u0003(�f��t0�V�\u0016�0l�\u001d��T8�2\u001bN�\u0010`w2�\u0000��u\r\f$�i\u0000��&ٻ�������A\u0002�Ԗ\u0000P��I\u0004\u0003o�\u0012\u0012��.0��[Ϥ<_�O\u001a�f%r_s&z�X��I�2�A�e��\\e�%XE�%:�tK��x��x�\u001e�\u001d\u0004]�\u001b���c=M�@�\u001b(\u0007�?����k�7J�ރ��@;\u001b�x?�\u0005C�oF��^I|��C�\u0019�D\u0002@A�rC�\u0000�>�O8Ԃ�ʡ��C\f6(�ÇwAɆ_I8�|׀X�\u001e�\u0006{y��X\u001e\u000b`�6�߸���T���\u000f\u0003��YT��r��\u0012]}\u000f\u0011�\u0005n'{�|\u0000��\u0018\u001b��\u0002�b�8Fֺk��!�\u0003�ـR�����I�\u0004��,�u\u0011�\u0015�\u0003$�\\�\nendstream\nendobj\n3 0 obj\n<<\n/Filter/FlateDecode\n/Length 853\n>>\nstream\nx��VW�\u00141\fFt\u0006D�p\u0010�\u001e�!��{{C\u001a�\u0007��\u0015 !�\u0004/�}��\u0019f�\r�!��|Il�c'\u0002��T)��k\r_�\u0003|��46�*-\u0016]C1�\"���R\u001b+dJ\u0006�6�\u001e\u0019��q\u0000 m.�\u0018���9\u001a.���:\u0010�ˠB�oa��/zBQ4\u0007\u000b�@��\u0000��/��;\u0000kp_A�7&AB��ɤOK\u0013u�Z,��.V�q�v\u0006f:�h�}��t�:%b6\"h#�1k�����{+�v���V\u000f�\u0011��\u000eV\u0015��O�\"���K����O`ʸ(�\u0005��?�ٖ���g\b��\t���ez�Ͷ�Yi-MζWl�!��b��\u0004�Y��{\u001e�ԑw\"\u0000i_��v���q7j0�,N�\u0013�ƶcMi���^\u0016ґ�^�1$\u0002�B�?�@أ��.y�����<=�x\u001dDϣ��£\u0015���!�\tz\u0019{ߔ\u001eF��m8B�\u0013\n���\u0001\u001f��9N�\u001f���\t�'h�'��)�H5�O3���\u0019\fZ�0w��0A.��5�++52Xã�l\u0014���;WqTM�<��\b:G��^`��_$��y\t�o���,���34�Z=u�C)�\u0010T\u0001����̐�k-Fi��CtX\f+k3,\u0005�[�0�k�T�M�u�Ӹ1~�C+\u001a��e�9�\u001c����{ԯ�s�5��hi��K,�-"
   },
   {
    "method": "POST",
@@ -249,22 +452,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21330509, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21330509, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21330509&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 142125,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Pages 2 0 R\n/Type/Catalog\n>>\nendobj\n2 0 obj\n<<\n/Count 1\n/Kids[3 0 R]\n/Type/Pages\n>>\nendobj\n3 0 obj\n<<\n/Contents[28 0 R 31 0 R 32 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 2 0 R\n/Resources 29 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n4 0 obj\n(Identity)\nendobj\n5 0 obj\n(Adobe)\nendobj\n6 0 obj\n[\n-600 -300 600 832\n]\nendobj\n7 0 obj\n600\nendobj\n8 0 obj\n<<\n/Filter/FlateDecode\n/Length 47735\n/Length1 126072\n/Type/Stream\n>>\nstream\nx��y|\u0014E�?�����$�93��d�̑c2�\u0013\u0002$dB8\u0014D@9\u0012 \u0012@\u0004\u0015\u0004\u0004�\u0003�U\u0014P�>P��\u0016�pi\b*��z��Ǫ���-���j2�w�̄��������}=�vQ�������ܟ�@��l\u0000*U�\u001c6|�Qߌ\b\u0011�j'RN\u00189n챑�+�\u0012�q.�3���N\u001c���3\n��_C4���ǖW�b�N%b]��cҰ1�U��\u0014\u0012�V\u0011Y��5�B�+Ӧ\u0010U����Y�/�ߗ=\u001bs\u000f;@��ꄅs�O��l��㉴�Ι�x!EIO��2�g�3�\u0013&g_��\u001c��#W̝=��\u0003�\u000f���5��n.\u001a\f\u000f��8_�����K�|郮����ȳdނY3L]�\u000f�������3�\\hsgb,�\u0001���g/�qѭ�]���y�\u000f�̘?���\rc���y}\u001f,\\�xIo!MD�\u0018����\u000b\u001fܕ;�hP\u0005��\t\u0012��~W���\u000fM75|���H\u001c����\u0010�oL\u001e����\u001a�g]\u0014�z9^\u001c(����\b��Id$��?���\u000fE�d?L��,�9�rjC�g��8Tu\u000f[C\u001a�in�TcJO�Tf�\tܪ��\fEϹ���^*K�3[�\npL\u0018��8��ϫ\u001f��/V��ĉ%\u0012\t\\=S�J<)�{h���\u001e��ϙ�v�>�^�\u001eog1z�ְ(u�=�\u0011}��\r�\u0004�N���^�����a�4�f�5�Fo��&�R��Zi\u001d��d\\�\u0001O���TFsi\u000br+m��t,�3L�h\u0016��\u001b�\u0003�y\u001f��\b��\u0018�8\u001fW�A�\"��Vډ���<�\u0012}���\u0002]ESi0����~v-o`�`�\u0005i)�\u0017w:\u00163\u001dL\u001bp]2u���-����/l<Vq.�f\u000b�%Z�\u000eք�X����i&]�<�:��ut7�ǊX�\u001a�4\u000b�#�9��2ڄ�\u001c�'[��Ě�\"[���7x��Y\u000f\u000bc��X�,`>�N�\u0013(�l�30\u0019���˂g\u0010�\u0015�K��2\u001d+S7k�=\u001b� Nl\u0013�f�٫��$�s;0�\u001a��\r�\u001e�\u0000�_���@�lv:��f�8N��<�)F/�s�|~�C�\u001b�\\#�8��ݗɼ\f3�s\u0019�&�\\`�\u0015׉,�Y\r��|,�(2V!�R<�\u0014�k\u001bs�\r�\"����YQ�&��Kg\u0001�^��FZ�=B@��{\u0004L����C�\u0018�\u0014�ߩ����+H�T~\u0000�@\n\u0015�����\u001cϷ���n=��f�k\u0007�8;��H\u000f�7\u0004�ҘKc)�������ݓi\b�_~\u0014Wl\u0005g�\u0004���\\��g\u001a�I|�݇�t\u000e��\u0005Mߐ������BH�hOg�\u001a�R�>\u000b�2��u��\u001dLG��/x���\u000fT�x����:\u001bw|MJi\u001b�!d�j��x��n�a\u0016��\u0006�΢���J��&3�F�I���p\u00138��&�(6\u001ck\u0016�\f\u001a\u000e��X\u0011jW\"�&9y)�v��\u001b(\b�[�\f*�]�\n��\u0018E����T*B:\u0003#�XQr\u0015K��R��6*��R%�&��\u001dX�\u001a��\u001c��\u0014�v�\rB:��ɇ�D\u0016��.��\f<�\u0018\u001aA\u0001�ј�.��Bt\u0011��\u0002W\u000b}�(4�V�N|\t���+NƝo��W�\\����9\u0006���7(\u0017�}�y���,�n���\fv$�;�-\u0006���.h��!�4\u0016�o��w�#=I���\u001eT�\u0018�;�\u001f4�����&�'�c�����/ʔ�y\u000e\u001b�oދ�bƾ�0ǭ��'��[�*��B�)�\u0014��!T�\u001dv=�;�v�g����xh�\u0003l)��\u00060\u001d�`�t\u001d��>��K�;fd��\u0002�\u001e��g��\u0019W�\u001f�\u001dl\u0003�ώA��l&�\u0000��L�ʑf�C\u001ck�y![�0 ��>hʯ�z�1�V�\u0002\u0012V\"�t��zv\u0011{\r+��=��\u001e�!�W���\u0017\u000e��ff`b"
   },
   {
    "method": "POST",
@@ -276,22 +470,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21319880, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21319880, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21319880&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 1099356,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Pages 2 0 R\n/Type/Catalog\n>>\nendobj\n2 0 obj\n<<\n/Count 9\n/Kids[3 0 R 38 0 R 41 0 R 52 0 R 55 0 R 113 0 R 216 0 R 225 0 R 228 0 R]\n/Type/Pages\n>>\nendobj\n3 0 obj\n<<\n/Contents[36 0 R 232 0 R 241 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 2 0 R\n/Resources 37 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n4 0 obj\n(Identity)\nendobj\n5 0 obj\n(Adobe)\nendobj\n6 0 obj\n[\n-1000 -216 1000 891\n]\nendobj\n7 0 obj\n1000\nendobj\n8 0 obj\n<<\n/Filter/FlateDecode\n/Length 26955\n/Length1 57120\n/Type/Stream\n>>\nstream\nx��\u000bxTչ0���{���d�3�=��%�$��&\t��\r�\u0005��$H$� \u0017�\u0004\u0010\u0004/D\u0005QԂՊ�Ul�ۖ0A\u0018�\u000bUO�U\u000b�z��\u0015�Tk�(�)b�d�מ\t`O����?��|��?�q�ߵ�Z�}���\b#�th\u00101�kڌx���\r/!����o�5������x��.h��µk�5���\u0011j�~�dq�U��>|��Pd\b!E�UW�_���S7\"4y\u0013BW=�d��+����c��\u0003�5K���U)a�B�\u0007�\\��:q��N��\u0011\n-�z����\u0014��\b��r���5��w\u000e\u0016|\u0002�u\u0000/��͢�[�^���ax�{�+W��\u0006�+\b\u001dG��բ~2�\u000f��\u0010*X��ޔE���>��<C㗼��p�\u0007\u001fW���\u001f����7w��\u0017\u0010�\n`U2<\r�+��\u000e4[@���F@�z��~�b�\u001eu\u0002�h H@q\u0004+�\u001f����2���C<��K�\u0004�\\��F��\ts�����\bÞ@e�#��a��\u000e���&\"��nnyf<N(����p6���OrS�N�Y�Į܃sQ~�\u0000\u001aB��\u0000��\u0019T\t�\u001cy\u001cB� n�X\t�\u000b1\u0001�\u0003�|>\u0001b�7'�\u001a\u0012��P\f��\u0010�P��\u001f�2E\u0012̀\u0018c�PG�\u0002�2�\u000b)�F\u0011�sC�\u000b��s���h\u0019�O�r9�\u0013(f�\\���\u0013�=\u0017�Ƙ��TȧA>\r��\n�P\u001fO�(*íF�P�)���A���ը\u0018�T\u00183\u0019�9\u001d��u4C_A~�8D��\u0004�\u0017��y\u0000�N�8���:.���b�\u0018.���b�\u0018.���b�\u0018.���b�\u0018.���b�\u0018.���b�\u0018.���b�\u0018.���b�\u0018.����g��|+D\f-a\u0007D����0!�??\u001b\u000b�� �\\� \u0018QA��b��\u001dNW�1\u0010\f\u0015�#�XIiY���2��kj��\rc��;�_2a��S��i]�/�1s�e��{��s��� �χ��\u001f\rc�u�:�\u0000\u0013���|�\f%Q\u0017�FK�Z�\u001e�F?\u0016��=��\u0004��\u0016t)����8���f�\u001f������\u0013;�ӷ��\nR묙RsӸƆ�d]muU���<^VZ\u0012�F�š`���\"���۬\u0016sa��(\u0018�:�F��\n�e\bF%\u001d��}�P�o�\r�'L(�u�|h�ACߐ\bM�\r3$��`�!%�\\�O�R\u000eR:\u0007�\u0005�\u00115���\u001d~q�v���s�wC��v�84\"�;��v�����\u000b\u0003�\u000eےvq\b��\u001dC��.����\u000e��ը��m�ԥ%h�Z\u0003E\r�������ڄ�\u0002�v��%�����\u001c���!����`�\tv̿r�kzwG����)-\u0019�m\u000b�\u000b���u�\u0010�AP���!EېR~����\u0006�)�-9�����\u0016�ŴW���?�{���C�a��sۇ�\u001bN��WarS[��\u000b{���\u000e�R�V�n�\"\u000e��}a���==0\u0007�%��}[�ã�\u0002$N�!�����!�\u0019\u001e)ҝ�]�����A[���C*���e}@\u001a��!t�zo��\u000efO G��uf��;�����ow�-D[/]?l�D��{JK�\n�\u001cb��\r��Vwaaѹ>�$����K�a\u0016�\u0015�'\u0002C\f�\u000bEXI�\u001f�TG�Euh��:\u0000�Ѓa�Е@��C����B=m�ㇸ��\u0017�~��\u0003�#�v��|�\"(|�h���9V����P,6\u0014�R\u0016Q�\u0001Ma�Mr���dm�<��\u0017D�\u0000}�\u000bp;��>\u000e��z)��LKh\u0001T�\u0006�w��\"Z�L!)\u001e�\u0019\"}���X�y\u0016�\u0019\u001c�97��\u000f"
   },
   {
    "method": "POST",
@@ -303,22 +488,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21317734, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21317734, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21317734&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 241549,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Contents[2 0 R 55 0 R 62 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 34 0 R\n/Resources 10 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 4073\n>>\nstream\nx��]=��8\u0012��+:>�>�\")\t\u001840��\u000e.[���E\u0007�m0\u0013����H�jW=��b��ى�mK�G}��z,�y��`Nc0�ߓ9\u0019��s,�\u001bg����?��������÷��yz����W�d�i��x�~�O�1�i��\u0007k����?������/fx��i ���`�>\u001f_��Ѻ�>_�\u0019���_��������η�az&ߎ���1�ȅt�o/��r��oɭ���nen�_}��\u0014��s�5��\u000e˨�\u001b\u0007�\u0017�q�ߖ�\r󔿆�80�\u001b�\u0004�cy�x\u001b�#��N?+-����u8�\u001d~�En\u0007s\na���*�Y$�$\u0001Y>�r��u�.\r��c�>\u0014���98}\u000e�\u001bq\u0012֍0�<\u0012ob\u0016\\;�e��\rDz�*zq���)ِ�0\u0011�p�\u0016�I�6L�:e�6�y���]���Aŭ���q�Ӵ�\u001e;7���a(�\u0007��G�u(�CCI[����Xߪ��6��y�+?�\u0018�u�&Q�/{弳�T*�e�\\\u0018�|��啊�u�²ѥ}���:H�I�\u0006\u0006M\u0017���E��\f�5�e-fs\u0015Ԭ}s�A;ȏ���\u0000Y[n�\u001f\u00072�\u000eM��ä�h���y`\u000f~��\u000f�{̗\u000e��p����q����\f��Y��j3�[�b\b6\u000b-�9H)x��ռ9$�u�R3]][ŋ�dx8\u001b�\u0000ɋ�x��6.�<,�\n�\u0018.M�_�@?U\u001eJ\u001cj�7˒>�Wv#�e\b�c�Ɔ݉}�%M\u000f=�H~<�gx\u0007]P�\u0004\u0005��-S(%�����g�w;(�P�USK)�\u0002`�/�\u001cq>e�6q\u001dٴ��9o�*��ݔ�\u001c�zY�o.\u0001�!\u001aM�|\u001aF)Wh\u001e�ҧ�0i\f\u000b�u\u0013s���a���L\r���3�`�؏��S�$�\u001fG�i�q��������}\u000e�[�\u001bL\u0001\u0017\u0003��p!���g2BX����޾�\u0016\u001d�ø@�bi�Z����\u0002>\u0018f�,/y\u0012\u0006\u0006 *ńٓ\u0001�o�k�\u000b��\u0017\\hf�\u0002�?4��hk!��\u0017�W�+~dF�q�k>���5\u0005�|�6٫��\u0002.��\t���\rc-A�Ÿ{\u0004��g��kwE���!\u0006�h�\u0012ˬ�\u0005`�\u0017\u000f,#|\\�;M_�\u0018\u00100hC\u001eT\u0016�1T�\u001d_n��#ҙC\u0012����r_2R�r�1�\n;?����<������>g�.\r���>��AUg�S\u001cҨ�Z���\u0018\u000637\u001f�Sp�~�jW�/\t���\f{%\u0011A�!$� �\u0002D�N�\u0012Ueg�J(��\r�\u0011\u00193wFy�l̎�oY�Ĵ\u0014�]�y`�x\u000fu����Ef�=|�gpѝ�iя�K�d����4��r�\u0002۞e�Zo\u0010\u0019j�.\u001b\u001dE\u0001◢\u001c��W�\t��$�v��3o\u001c\u0006$)�c�d�x'>\n=\u0017k�7��\u0018����p\u0006~A�\u001e\u000f'`�|\u0002��۵X��/*7h8Y��\u0014\u0014�\u0006�H�`�_yV\fM\u0018�`�;<g\u0000r�\u0005+W��>�L����7\n�\u000e��f�=��mt�|!0�ݬ\u0003�5OF�\u0014~k?�j�!�>�\u001a���w��r$�YSڇX���5�w���Vm��f��\u0011��M6Ĕ��-؄\u001b�\u0000\f�\u0006D5�h�K\u000b���l�8|������\f�(�\u0002�M\u0016]Y\fX9�����؈\u0014��-��C�\\���\u0018\u0013��'e�2J���E�zU�Z\u0005�P��\tG4I���ͧ�;\u0007��\u0011<�L�|��~\u0004e���\rjK\u0011\n��5M�h�4�\u0006��\u0018\u0004d\u0001�N\u001a\u0006�L�|.��5��W��Xk;�r�`��ֺ�-�Җj&�\u0015\u0018\\=n\u00045+0�:[�d)\u000b���\u0014��\u0015�$��\u0015��G�hx��� -ԣ�k\u001b�\f�HG^��\n\u0005\u0005�\u000eC���\u001cٝ��\"���\u001d\u0013\f@\u001aU��\u0014x�\u0001_��d���\u0002��>$�Ջ��$�$gS!��\u0011���\u0015Ʌ�U\u000eu�����ᾆe�����+���^��d\u001d��\u001d�Ӝ,�\u001dVëa��z�\u0019�N\u0018\"G'e\u0000EuF��:\u0006�J��u\u001b̚��k`O�o��ѱ�����=��QwhXb\u0000)\u0018\u0017t�#[�}#O���$m/�%�1�\u001f��#3m��\n�*���\u0003�{(1�H��\u0010�\u0011�o�\u0012��jS�6fJv\u0004\\P������˻\u0017�c7Q��E�\u001dr�q�N.�`*���~!�4��h�O\u0017�&����M\u0017��Y���\u0013�|�Ʌ�>\u000f�"
   },
   {
    "method": "POST",
@@ -330,22 +506,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21310595, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21310595, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21310595&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 141675,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 194 0 R 202 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 172 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 190 0 R\n/TT1 8 0 R\n/TT2 192 0 R\n/F0 201 0 R\n>>\n/ExtGState\n<<\n/GS0 197 0 R\n>>\n>>\n/Rotate 0\n/StructParents 2\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 1718\n>>\nstream\nx��Xms�8\u0010�ί�O7�\u0013\u000bK�m|�锼�5!���%�\u000f\u000e\u0010�!�$�����v�\"C\u00107��]g2ƖW�gW�>Z���:LZ��c>�M\u00079�|���y:���p�I�\u0005|�\u001c\u001ef��:\f\u0018�J����~\bqȂ@@\u0014\u0005��l��7�z1���Q:\u001c=B'���t<���4�ëW��G��$�\u0007\u001c��\u0016\u0017�z�\u001e�W�_�3_@r�j��|i��i�\u001d�\u000e�<��+h��1�\u0007�C\u0016�\u0001�B���h�:Ͳ|\u000f.N�b�\u0015���c\u0016o���pΎ�\u001d+�z�����)\u0003(n��\u0011�\u0010�\u000e3�*�R��}t�\u0001�/\u0013�y�>�O\u001d���G=zCf�w\\Y\u001a��������0/������84\u0006\u0003��Ƃc$���B\u00181����V�͙��Q��\u0005}AS�N�_N�XQ_QC�ΝܦD�:�ʝ\u000f.gjm��JU�\u0000'�������\u0017?y��`�d���QgDE���.�i�~�\u0003�ύq���2�ak$a�)�/�̓\u0014)�\t��*�P]u��z^�\u001ds�����V�Uj����Q����V�HHС,�$����jŻ\n�\u0002Y������\u0006�F�\u001bQDL��N��\u0000\u0014m<h\u000bO�\u0007�.A}C�)��\u0011���|X�\u000e�S��\u001f\u001d7ҹ��(MUi��E���'�5\nE\u0005\u001c\ns)��M�j���\u00199F��z�M��1|����I���G�{4�q���\u0015�\r�P�C#�', ��U\u0001;�\u001d\u0011���Eޞ�oP��U��L�؞7\u000fK�g8�6H~�t\u000b�N����3M�i�\u0014�);�m�v����:����\u0006�cL'�@o�j\r\u0007\u000f\u0010�\u0005�m��o�e6E;�\u0013)2�Ms�@�ڪ��iQ��\b�`���Э\u0012���.�6b���k�{�?C}��\u0011\nd�\u0012.����\\�!C��%��`�7a�L\n\u001b̸�\u0007�\u001a��#\"�)\u0011\u0017\u0012�cBe���8D�K��ò\u000e\u0010L���\r\u0001�v'\u0017M\r\u0004�{\u001c�u�\u0019|t*0s*vr6g\u0005\u0004z\\\r\u0019z���?��ϱξvq7��s�\u0019���헾���\u0007�s> e\"�{�ͫ(�&/���r����\u0015s9^���e���ewl����1\u000b�y�68\u0017M�T:�\r�6\u0005\u001cq�S\nH��'$�\u0004�;\u0005��Af�{�U�{�\u0006\u0016\u0000n�\b�Z�<�5P��h\u000b�K��5A�,P�ddu\u001f���l��\u0007Zvt5��\f>Q~�?��R��F�}+\r�U�y�u.�\u001aNO4'\u0018�!+k� �\u0013��,�\u0007Z+\u0011�6���|\u0016˂��\u001aS�tÂ��oVɏ���sc[�\u0015\u0014��c�m���\u0005M\u0014��.���w�(���/���\u001b��iݢ�u�3�{F\u000f\u0014Yn�$����\u0010J�ϕͻlx��(\u0018�\u000e�\u001d�lg��k��l\"�\u000f|\u0007\r�wk��c+��]_\u001e�Tx��㑆\ro��\u000b�T4�M)щ.�=��p�̈��~x�o�\u0011�\u0006�\u001e��51 Q=]��γ�V��5�r���d\u0015\u001e�m\u0017\u001e���\u001e�d�7�\u0003'hF�tO2���eqR��x�RlS��=�}�l�h}Q��[�\\OLӊP��̆)��\f;P����QW�����<\u000b�|��eBؼ5E�\u0016�\"@MQ��؈��\\���#\u0016[\u000f\u001a~�4���W�`W(,\u001d�p|�� ����[e��X��r���MV��D�C�V����e󲊭�\u0016?4�X6[��1�ε�\u0011(j7����q-t��b���R�\u00188�UY���SE��!��6��G�2�4M\u0019r������v���7]�Eh\u0012�\u0002Ł�)-�\u000fg� ��oe|���+�\u0016o�kx\u001bn�\t)nn�H�i�\u0018����U�\r�l�5�n��8\u0013\u0015��\u0011\u0004��g�\r�0*�+�U�����ޣ��\u0003:�hnu�)�\u000f��(�,����\u000e)�\u001d�4z��Q�q���B�I���t��<�U�F��5�m�\b~2\u0019�mk��,��ݖ�w�����+�7�`ɊNi)�at8+Ϋ�[�{�\u0017��vl\u0012;���"
   },
   {
    "method": "POST",
@@ -357,22 +524,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21308655, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21308655, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21308655&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 207182,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 67 0 R 75 0 R]\n/CropBox[3.12 2.39999 615.12 794.4]\n/MediaBox[0 0 618.24 796.8]\n/Parent 44 0 R\n/Resources\n<<\n/Font\n<<\n/C0_0 39 0 R\n/C0_1 43 0 R\n/C0_2 40 0 R\n/C0_3 41 0 R\n/C0_4 42 0 R\n/F0 74 0 R\n>>\n/ProcSet[/PDF/Text/ImageC]\n/XObject\n<<\n/Im0 13 0 R\n/Im1 14 0 R\n>>\n/ExtGState\n<<\n/GS0 70 0 R\n>>\n>>\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 2758\n>>\nstream\nx��Zݎ+I\r��S�\u0005ҧ���\u0010R�� ��@;\\!�\u0017g�\u0015G�A�\u0016���eW���3âU6���v�����������,\u0018\u001c�\u001d��kZJ���ӧ_~q��O��U\u0018��S�%��#��Z����\u0003��� �\u001d���_�{M�\u001fϧ�g\u0011O�b^\\8g��\u0018k�m�×\u0013��b���oH��6C��O���[ڊ�?�w\u000e0��>�  Ae\t��w��9�^�^Wz���\u0015��\u0003���`������\u0012���v�.��ξ��Zx\u0015�%ı�f��\u0018=���������������۷?����w�������E=\u001e����5\u001d��LI�B\u0011T\u0013����\u0012/dLH���Ǻ��_�Ez#�;���.�����$�c\u0013��=6�*Ǹ+��V��HG\f�>�bD�&\u0012\u0016:�*2��\u0016+\u0016]%yq���,Vs(�\u0016\u0006�\u000b�2�q\u0018���b\u000fiqu�!�L�B]0��1D\u0006�\u001b�ݔ�P����\fnIdA\u0017\t������󺴄2�$�IsvKqy�\u0019�rL����⥐y���{*�5�\u0017*\u0001���%�l�g\t{K���ڲd\u0018�\u0017}�I��6��%�-�m��r\u000fK\fM\u0011�\u0002�\u001a{�sq#v��Z3..�M4�b��\u0012��[�� �\u0011�\u000fk�!\u0018�\u0011a\u0015��%>I>� ����Di�q�\u0015��\u0019��b\b&\u000b��\u001e\u0004?�\u001c��\u001cG1qJ\u000fy�ɣ�w#�\u0018\u001eİ�\"�gk\nַ��\u0016�#�r\u0015[�\u00060�\u001f\u001c{k\u00016�\b��&=`\u001b�@U_\b�fߤiI�K-q_RMZ���t��\u0002�R+-: ��H�B���\"\u0007-\\\u0016&�\r�֣#r�x�W\u0011�R�\t�k��k+5h\u0015�I�`�*�E\u0018\u000b!�@�\u0010���H\u0005[�)�\u0003}�C���\u001482����v\u0017�N�H�P�:�0�m�B�\u0002D\nZ\u0002�\u0004v'�iM$7Bܬ��P2�S(F%��!��v�Z�c��PT_\u0001%����*�R\u0019��Q���cĲ�K��?l��i\u001c�\n4&\u0007�ο�2@�W\u0006�\u000e�U�\u0003\\�.����Ч�g!f\u0014�k*����:�XX�ߞ�VG��o ߯~�^\u001eh�\u001fg��\r8��%��\u000b�5�l�Q���#�p�D�\u001e�\ruM��:�v�\u001d�\u0016?*�B9�2#.�\u000b��P��f�%\u0012��ֽ��(1:�\u0001�X'ġ��u��ζ�*\u0000ke�(��M,1�\u001cFj�\t\rlHq\u000e\u000e\"�\u0012��\u0006�\u0019�\u0019��w\u0011���=��K+A\u000b�\\/SD��K�ۈrn�l^�\u0012�ٯ\reJWA���Y\u0013V_\u0000�Ie��\u0013:TO\bC\u000e\u000e\u001cظ���A��\u0019�-h�ң,ľ�g^9ʼ�x��N��3n�3�d�R\u000f\u000e�z{\u001c�\u001fć�{Ȋ��΀\r�~�\u0006q/3\u0014ѷ��\u001f�UK��\u0003\u0000h��\u0002��5�T\u0019�ؒ)��҄��m��\f�V��\\(HYoP��Q��a����\u0010���\"�\u001a΢�H�)�\u001e�#/G\u00181�e�\u001d�\r���`R�\u000e��\u001a4\u0005���x���X\u001e0�z(k�I���u��o�4\u001a8�\u0000\u0003�}[�\"�V���t���wW;\u0015\n`P�մ�T��;_���2\u0011{@�$*]�0���ݓ\"F��E�a^ʈ\u000eh�i�\fc*l\u0011���v!H���X?\"��l-�W�oW���\u001c��\u0015�_j�V�!� �����弱9$ˎA\u0010;\u0010�M\n�D\u000f��� \u001a�G�c���yv\u0004'#�%�~�\u001c\f>���\"\u001e����fjgFE\u0012��T�\r7���3[;\u0006��i����^�qG\u0007�_�=��R,�m^�\u0015ל~f��ߝw�`��u� \u0007L&�{���i�F��2\u0001�j��\u000b�\fJ�ꞱN/\u001fl4w�Q_��\u000b�kEei.�s���Pއ\u001bvz�����\u000e��� ��w�̊�\u001fE3<�qt'�E�\u0005�\b�Q�(*��t�%�\u0000\u0012\\��I6��Z"
   },
   {
    "method": "POST",
@@ -384,22 +542,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21302093, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21302093, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21302093&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 341032,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[164 0 R 171 0 R 179 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 141 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 157 0 R\n/TT1 153 0 R\n/F0 178 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 165 0 R\n>>\n/ExtGState\n<<\n/GS0 174 0 R\n>>\n>>\n/Rotate 0\n/StructParents 1\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Contents[158 0 R 172 0 R 180 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 141 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 157 0 R\n/TT1 153 0 R\n/TT2 155 0 R\n/F0 178 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 159 0 R\n>>\n/ExtGState\n<<\n/GS0 174 0 R\n>>\n>>\n/Rotate 0\n/StructParents 2\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n3 0 obj\n<<\n/Length 4053\n/Subtype/XML\n/Type/Metadata\n>>\nstream\n<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 9.1-c001 79.675d0f7, 2023/06/11-19:21:16        \">\n   <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n      <rdf:Description rdf:about=\"\"\n            xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n            xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\"\n            xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n            xmlns:pdf=\"http://ns.adobe.com/pdf/1.3/\"\n            xmlns:pdfx=\"http://ns.adobe.com/pdfx/1.3/\">\n         <xmp:ModifyDate>2026-09-01T12:31:30-05:00</xmp:ModifyDate>\n         <xmp:CreateDate>2026-09-01T12:28:38-05:00</xmp:CreateDate>\n         <xmp:MetadataDate>2026-09-01T12:31:30-05:00</xmp:MetadataDate>\n         <xmp:CreatorTool>Acrobat PDFMaker 26 for Word</xmp:CreatorTool>\n         <xmpMM:DocumentID>uuid:404c5c00-580e-45e6-8c59-283aaaa031bf</xmpMM:DocumentID>\n         <xmpMM:InstanceID>uuid:14922aab-4ee4-44fa-a25d-892a75dd8281</xmpMM:InstanceID>\n         <xmpMM:subject>\n            <rdf:Seq>\n               <rdf:li>4</rdf:li>\n            </rdf:Seq>\n         </xmpMM:subject>\n         <dc:format>application/pdf</dc:format>\n         <dc:title>\n         "
   },
   {
    "method": "POST",
@@ -411,22 +560,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21300387, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21300387, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21300387&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 279939,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 74 0 R 82 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 55 0 R\n/Resources 23 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 3614\n>>\nstream\nx��Zے�D\u0012}�W�ӆL`���JҾ\u0001�L@�0@�%\b�A#�m1������~�~��d�2L�pݍe\u0002+K�KV�ɓYR�\u000e^\u0007\u001f=���\u000f>Y\u0004\u001f-\u0016Fi�X\u0005ڨ\u0018��E�\\Y�\u0016� V\u000fxQ��x\fB�f����\u00054�D�LE\u000e�S\u001d�R�\n^�L4��L\u0004���jK7���R\\c�B�� ��I�Q��s���0��.\u0013�F�Q��]�9����\n����G\t�V�\f�j��*�a�#�4Qs\u001dYCR\u0015�Aߜ�Z�d���\u0014;p\u0003\u0016W�\u0017n�\u001a8����L��\r�[\u0001\u000b�4*s���\u0000�L�#��}�Q\u0001?v��53$��\u001b%M�E5n�$��4\u0001J�\\G��\u0005_��`\u001aR���]\u001e�\"��s�\u0015�#\\/�daY\u001c/d\u0015�bq��/U�v&�t�>$�8�\u000f��^1���58t����s����\u0002�#�\u001f]����n\u0016�\u001e�42,�9℺�4�\u000bdq��5d�+[X��9�y�\r]->AH:�\u0007 \u0019��L��TF\u001f�h�.\u0010�\u0005���\u0011d.�<I�+���$\u0011gx۟�QxgH���q6r�\r_�'��\\{�{�\t���~�/\nb�K_8v��\u0000m<�\u0018#�8��z�%\u0018\u0011� �?s�V\u0018�\u001b\u0001񵟊��F���q��iW���:���+*r�\\�O��<��\\�\u0016.JF�\u0012\u0012B:��\tt�\u000e�m�(*\u001f��|��\fA�V2��[d\u000ea�\r8�oj��Ln��3�����[�\\[.s'�enb9\u001aJ\u000f\u0001��r�[\u000e��t�\u0015\u0011e�ߜ@R�t���wf���|2v>N�n��\u001a�&\u0012�gNx#1'a�<?���\t���Y�\u000e^��\u0011�\u001dmsTŲ\u0017q���$�X\u0012+͹4B��\u001b�`q�\u0019\u0012�J�\u0010<\n�*`)C�X2��\tsj�UAwB\u001b����\u0002Iǀ�j�y9�m�^�� \u001b\u0010�<-3�@\n���EN\u0015|\u0001��ޚ���\tIɦ\u0005o\"�\u000e���\u0002�.H�\u0002G�\u0006��M���#�!�ر`\u000f�\u0000\t\u0015��${��2�\n0���G_��E��$'�t��j�Fr�\u0018�+�w�js�D�\u0019+�=^n�X4�U�\r\u0006����,�߁I�0��=�R�-���4��Գ\u0006�����i�c��9�\u0016Eq;g��ɱ�-w\u0012N�i�d\u001f��]���\u0001�6G�M�4��#�!I��w�\t�zDˁ�\u0010�(d�db\u0012���m�O�a�\"GF80\u0015�R��d��'\t�b\u0012\u0016#\t\u001e�\u0010\u0018\u0007\u0001ݾ�9\u0006�\u0006\u0005\u001c���l9�fY��\u0002�\u0004�\fɬ\u0002�\u0003D\u001b���\u0014��\u0011�73\u0006��� 9Vr�\u0004w�`��dv.���\u0018�\u001cx�\r\u0007� ��s\u0015��b\u001c'�')\u0017�V$<߲�G�R\u000e1����q��\u0012.hEv\u0018u4��\u00047�kj��\u0004�H�*I��iI\u0012�\u000bJ�ϰ��s\u000b7&�\u0011�E�S��\u001d8���:\u0006�\" \u00196�\u0011�@��rh��2>e�\rrN\f�t�::|Nr\u0006\bu\u0018.9�\t�$_���DqU\u0000�\u0003�k\u0018�\n&\u0006%\b��>P;�l\u0006Ezl�ú\u0004dzB\u000f�o\u0012�y\u00067�\u0000���\"SX�\b��~�\t�,�T,܏k\u000b*&+�\n���\"f$pԲ���r��H�\u0000��\u0012ÄDZ�$=_^0�\u0013tԨDJlǿGpbA���\u000f�\f��cn�.(-��\u000b�&\u0019�@�\u0015�>\u001d�\u0006�z�p��V��O�\r�\u000b�Q�p`�\u0000N��\u001e�\u001e`r}�u\u0019��ɠ� 舴a~����!NR�g\u0018�ۀ�uj@��\u001a�\"j\u0013�1�7\u0018��\rL\u0000�۷\u0012�6ܤ$I�\u0011�������˓\u001dN\u0012��'T�O��\u0002�\u0010�p�2p@\u0002���nt�\u0014)�\u001b�ŉ �%\u001d%���\u000e\u0000��f\u0001\u0018��2#G�E���^X�)�^�\u0015��9_\u00150��v(`r�����\u0019R�\u0006�\u001f��\u0002�_zMeQ\u0000:���!\u001aǣ���в��\u000e��\t�'%#*\u0003\u001c&\u000f�>�Y�&\"R�1���89\u0005j9k8�)혒��\u001d.A\u0012hfs*�\u000b\u001a����tc�ΈbY�|��L,��UPYC��\n|�\\1��L�`���\u0011�.���|\fa�Q\u0003�ɳ�$\u001a�L��r�\u000e측��-���$?��R�%��h��w\r�O�L�����9�����ǩ0�\u0016ߍ8\u0003�\u0000�'��\u001e�u\u000e$i�І����\u001eR|�\u0000J�1.%cJ��.\u001c��>\u001f �"
   },
   {
    "method": "POST",
@@ -438,22 +578,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299522, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299522, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299522&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 167841,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 53 0 R 61 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 34 0 R\n/Resources 12 0 R\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 3614\n>>\nstream\nx��Zے�D\u0012}�W�ӆL`���JҾ\u0001�L@�0@�%\b�A#�m1������~�~��d�2L�pݍe\u0002+K�KV�ɓYR�\u000e^\u0007\u001f=���\u000f>Y\u0004\u001f-\u0016Fi�X\u0005ڨ\u0018��E�\\Y�\u0016� V\u000fxQ��x\fB�f����\u00054�D�LE\u000e�S\u001d�R�\n^�L4��L\u0004���jK7���R\\c�B�� ��I�Q��s���0��.\u0013�F�Q��]�9����\n����G\t�V�\f�j��*�a�#�4Qs\u001dYCR\u0015�Aߜ�Z�d���\u0014;p\u0003\u0016W�\u0017n�\u001a8����L��\r�[\u0001\u000b�4*s���\u0000�L�#��}�Q\u0001?v��53$��\u001b%M�E5n�$��4\u0001J�\\G��\u0005_��`\u001aR���]\u001e�\"��s�\u0015�#\\/�daY\u001c/d\u0015�bq��/U�v&�t�>$�8�\u000f��^1���58t����s����\u0002�#�\u001f]����n\u0016�\u001e�42,�9℺�4�\u000bdq��5d�+[X��9�y�\r]->AH:�\u0007 \u0019��L��TF\u001f�h�.\u0010�\u0005���\u0011d.�<I�+���$\u0011gx۟�QxgH���q6r�\r_�'��\\{�{�\t���~�/\nb�K_8v��\u0000m<�\u0018#�8��z�%\u0018\u0011� �?s�V\u0018�\u001b\u0001񵟊��F���q��iW���:���+*r�\\�O��<��\\�\u0016.JF�\u0012\u0012B:��\tt�\u000e�m�(*\u001f��|��\fA�V2��[d\u000ea�\r8�oj��Ln��3�����[�\\[.s'�enb9\u001aJ\u000f\u0001��r�[\u000e��t�\u0015\u0011e�ߜ@R�t���wf���|2v>N�n��\u001a�&\u0012�gNx#1'a�<?���\t���Y�\u000e^��\u0011�\u001dmsTŲ\u0017q���$�X\u0012+͹4B��\u001b�`q�\u0019\u0012�J�\u0010<\n�*`)C�X2��\tsj�UAwB\u001b����\u0002Iǀ�j�y9�m�^�� \u001b\u0010�<-3�@\n���EN\u0015|\u0001��ޚ���\tIɦ\u0005o\"�\u000e���\u0002�.H�\u0002G�\u0006��M���#�!�ر`\u000f�\u0000\t\u0015��${��2�\n0���G_��E��$'�t��j�Fr�\u0018�+�w�js�D�\u0019+�=^n�X4�U�\r\u0006����,�߁I�0��=�R�-���4��Գ\u0006�����i�c��9�\u0016Eq;g��ɱ�-w\u0012N�i�d\u001f��]���\u0001�6G�M�4��#�!I��w�\t�zDˁ�\u0010�(d�db\u0012���m�O�a�\"GF80\u0015�R��d��'\t�b\u0012\u0016#\t\u001e�\u0010\u0018\u0007\u0001ݾ�9\u0006�\u0006\u0005\u001c���l9�fY��\u0002�\u0004�\fɬ\u0002�\u0003D\u001b���\u0014��\u0011�73\u0006��� 9Vr�\u0004w�`��dv.���\u0018�\u001cx�\r\u0007� ��s\u0015��b\u001c'�')\u0017�V$<߲�G�R\u000e1����q��\u0012.hEv\u0018u4��\u00047�kj��\u0004�H�*I��iI\u0012�\u000bJ�ϰ��s\u000b7&�\u0011�E�S��\u001d8���:\u0006�\" \u00196�\u0011�@��rh��2>e�\rrN\f�t�::|Nr\u0006\bu\u0018.9�\t�$_���DqU\u0000�\u0003�k\u0018�\n&\u0006%\b��>P;�l\u0006Ezl�ú\u0004dzB\u000f�o\u0012�y\u00067�\u0000���\"SX�\b��~�\t�,�T,܏k\u000b*&+�\n���\"f$pԲ���r��H�\u0000��\u0012ÄDZ�$=_^0�\u0013tԨDJlǿGpbA���\u000f�\f��cn�.(-��\u000b�&\u0019�@�\u0015�>\u001d�\u0006�z�p��V��O�\r�\u000b�Q�p`�\u0000N��\u001e�\u001e`r}�u\u0019��ɠ� 舴a~����!NR�g\u0018�ۀ�uj@��\u001a�\"j\u0013�1�7\u0018��\rL\u0000�۷\u0012�6ܤ$I�\u0011�������˓\u001dN\u0012��'T�O��\u0002�\u0010�p�2p@\u0002���nt�\u0014)�\u001b�ŉ �%\u001d%���\u000e\u0000��f\u0001\u0018��2#G�E���^X�)�^�\u0015��9_\u00150��v(`r�����\u0019R�\u0006�\u001f��\u0002�_zMeQ\u0000:���!\u001aǣ���в��\u000e��\t�'%#*\u0003\u001c&\u000f�>�Y�&\"R�1���89\u0005j9k8�)혒��\u001d.A\u0012hfs*�\u000b\u001a����tc�ΈbY�|��L,��UPYC��\n|�\\1��L�`���\u0011�.���|\fa�Q\u0003�ɳ�$\u001a�L��r�\u000e측��-���$?��R�%��h��w\r�O�L�����9�����ǩ0�\u0016ߍ8\u0003�\u0000�'��\u001e�u\u000e$i�І����\u001eR|�\u0000J�1.%cJ��.\u001c��>\u001f �"
   },
   {
    "method": "POST",
@@ -465,22 +596,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299516, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299516, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299516&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 330343,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[150 0 R 161 0 R 170 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 125 0 R\n/Resources\n<<\n/Font\n<<\n/C2_0 23 0 R\n/TT0 147 0 R\n/TT1 145 0 R\n/F0 169 0 R\n>>\n/ProcSet[/PDF/Text]\n/ExtGState\n<<\n/GS0 165 0 R\n>>\n>>\n/Rotate 0\n/StructParents 1\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Contents[149 0 R 162 0 R 171 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 125 0 R\n/Resources\n<<\n/Font\n<<\n/C2_0 23 0 R\n/TT0 147 0 R\n/TT1 145 0 R\n/F0 169 0 R\n>>\n/ProcSet[/PDF/Text]\n/ExtGState\n<<\n/GS0 165 0 R\n>>\n>>\n/Rotate 0\n/StructParents 2\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n3 0 obj\n<<\n/Contents[151 0 R 163 0 R 172 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 125 0 R\n/Resources\n<<\n/ExtGState\n<<\n/GS0 17 0 R\n/GS1 159 0 R\n/GS2 165 0 R\n>>\n/Font\n<<\n/C2_0 148 0 R\n/TT0 26 0 R\n/TT1 27 0 R\n/TT2 28 0 R\n/F0 169 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 11 0 R\n>>\n>>\n/Rotate 0\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n4 0 obj\n<<\n/Filter/FlateDecode\n/Length 18500\n/Length1 53748\n>>\nstream\nh��{{`MW����uo\"M�\u0011A�\u001bW�\u0010R)\u0011$�\u0012�G\u0010��VH(U��J���\u001a̘>�VM\u001f�*�q��(����V[�0\u001dZ\u0014�(Z3��C���Y��\u0013�\r������/������k���� ��h6�T�PrJ���� �};B��Ǐ��lA���v�G$��O��r��\u0010�\u0005�;i��[�w^1=�(�Mdd�z�]��\u000e>�#�x\u000fQ��1�FT�2?��D�� �\rc\u0010P_k�\u0001QD>�-ǌ�2=n�\u001b\u001a��\u0013����;�G��\u0017\u001b\u0012��9�gǏ�>1�/�~�_���\t#Əj�b>�\u0018�ϘxG�\u0014�����q��ɣ&*��Z\u0013��\u0010�\u001f�����}$���R\f��\u0015p\u00148�/0/�����<��G�ZZ���i.��\u0013������R�hO%��FԘ\u0014�F�\"��I\u0017�Ԛ�THE\u0014E\u0005�����RG�F��}\"���rjA��!��?�Ӣ�y����XZ�ܫD&��>\"�<H\u0003��|\u001du\u0010����\b��\t\u0015^�\u0000J��\u0007i3�%���R�i�RD\u0003i��:\r��b���lJ�i\u0002͢��\fm��b�خ�f\u0019��H�,\\��h��1WQ\u0017��\r��'\u0014��Ϡ��J��g~K�tB\u0013�\u0018�h}�\u001e�\t�,�F_�F\"Uͦpꄺn��i��\u001a<��Ch�f1S�U�͕hMg*�{鐘.�+q���Ys\u0006�C�:��*ZIo�;t\n��bu�?��G�ܔH��i.=@FϽ�߻\"Bĉ�(�-q@|�NP���\u0017�\f�@?��b���d(s�����\u001b(\u0001-�D\u0019��F��^\u0016\t\"S܄�˕;�Yʽ�k�\u0017Zk�;���\u000e\u0019���sh5��\u0011}F�x剾b�2K}U��\t~�i\fZ1���MtN�\"D��\u0006�#�\u0017�Ѳ�b��J�U�J�:R]�/4�2\u0017Q\u001cd�f\u001a�����4�^���0��3�\tr&#g�(\u0012���Ż����0u���-��hok\u0017�������C�u.�\u0003���f\u001aM3��\u001b�{��\tUĈf(��(@I��hq�X,\u001e\u0013ω\u0017�kb��D�\u0014߉��F�B�Q�\r�/���"
   },
   {
    "method": "POST",
@@ -492,22 +614,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299400, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299400, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299400&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 293378,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Annots[222 0 R 219 0 R 216 0 R 213 0 R 210 0 R 207 0 R 204 0 R 201 0 R 198 0 R 195 0 R 192 0 R 189 0 R]\n/Contents[2 0 R 273 0 R 281 0 R]\n/CropBox[0 0 612 792]\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n/Type/Group\n>>\n/MediaBox[0 0 612 792]\n/Parent 226 0 R\n/Resources\n<<\n/ExtGState\n<<\n/GS7 12 0 R\n/GS8 13 0 R\n/GS0 276 0 R\n>>\n/Font\n<<\n/F1 265 0 R\n/F2 268 0 R\n/F4 262 0 R\n/F5 271 0 R\n/F6 22 0 R\n/F7 14 0 R\n/F8 17 0 R\n/F0 280 0 R\n>>\n/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]\n>>\n/Rotate 0\n/StructParents 2\n/Tabs/S\n/Type/Page\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 4977\n>>\nstream\nx��][o\\�\u0011~\u0017��p\u001e��:��\u0002\b\u000b�VR�E��m\u001f�>8��\u0018p�DV\u001e��;3$ϕ�,�{��A��\u000b�\u001c~3\u001c΍ܟ/~�h^~�ӛ����˿\u001c^�5���|��\\��|���v�������₵\f��\\4�1���y|���h>���}����\u0003o����_\\ph�\u001a�\baZi\u001b�\\�T��?���l��+t�|�W.����ſ.\u000f�߾~uu-.\u001f^\u001d�W��5>����>4�]]+xe/��\u0007|��p�����^\\���{qQJ��R)�n�\u001eRI�E���(��_\u000e�������o�>5���ZwS�?0���t\ro����\u0010�8A����l\u001eV�L��x\r�<\u0016�0�DlJ\t\u0007(�\u0004�\u0000�\u0011%��+)/|\u0007�{��6����_�Mv���Z�k�\u0016�\u0012�O?^]s~�\u0006�|j���g����kG��5~��\u0007h����/�л��߆/s\u0017>�)\f��=��l%@µ�g����;�I\\���x\u0015&���G�\u0019�\u0002s�D�Wx�/�����(�ϛ���-{�\u0003��\u000f>�{\u000b�<=~��\u0011p\t3�\u000e>}�����m5�$Jƶj<�/͛O����<^�˧�\t�͗�\r�E�\b,���r%/?\u0013YO?Rӯ[�'�i\u0015��'��#�Ī��r4��w�\u0018�5vh�i^����ק�f$e�r3�\f2i�\u0003��2�+2p��,|OgF���ᗯOl\u0004\u0013f��'\u0015���X�f\u0003��\u0000\u0005JUVQ�Z��(%0���U-�-M\u0019�J�hx)�` h\u0004\u000b]��+\r-4Ȉn�i��U���y��y�u\u0016��\u001aΧ+���\u0018�:\u0000�\u001fL��1�w\u001a�(Ř�����]K|~��<��$�o�9<�����\u0015\u0015�N��9$�\f�\\�V�(.\u0011\u000e]\u0019D�[9\u0006Q8x�!B;!\u0010T��!J�`����\u0010���\u0004�\u0011�씦\u0012�Le�8��&X\u001cv��&H\u0011H��¥���Ӈ P$kz'\t�C/��W\u00104��Ō�\u0012\fm]\f���\u001d�d�\u0016�>�`)\u0017D�!�\u001e��\t���5ʣ��.����\u001a�ՙ9�%(��(:�.�X\u0012EP{�\u0003\u0014UZ�A���m�F\u0011�\u001ea�uЎZ�5�i}G%J\u001d\u001f�b�Oy�a\u0017�\n�H\u0003�_3��\tÛ~��N6g�\u0000���\u001c�\u0012���,�\r՘\t�$��\"\u000e�&��\u0004��uh߆�8�9\u0007��ezl/󊐛\u0011[\u0002 g�\u00114�h��>\b|'�i�?�\fv�\u001e��N=G\u001d3�=�,zI���]��\u0007H:W�a�K9쐌��(b\u0012��$��|$��Ho\u001a\u0006\u0002��_�m��!������V�f[�8n�%�(Σ�!�-ꭤ�z�\r\u0019#�:�f*n����>�\u001b\\pj\u001f��_Q^�9s:.%A�|�\u001dK�/��Zj��%_\u000f5��B\u0002�]\u0004#I\u0003ҩ�$ �\"K{+�[z���,�Ê�e��\"!7@\"+\u0016֡mV�D\u0001�;X5*\u0004�b\u000b>b\u0011�+{gZ�Sɏ1�Sч]oF��.H\u000e�I\u001d50�3X'd1\u0006\u0013ڟ�س\u0000�Z��\u0012M�\u0002���!Z%a0�jZ�փ����\u001e��O�?�����?q�w�Ԋ��~'j^�N�L�\u0019�d0<t�M�\u000b�Y�{S޵�(?ɇ@�m#�8-��@�\u0013��}�y�\\p��v.F:;������Z�N��\u0004�r6+oQ\u0007p\u00066�*S۾��\u0012E\u000e\fL[�ݚ��Xeʬ�ep\u0012e[\u0018�f�2�Z7�\fu\u0013\u0019��25CKU�+C"
   },
   {
    "method": "POST",
@@ -519,22 +632,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299398, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299398, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299398&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 129328,
+   "body": "%PDF-1.3\n%����\n1 0 obj\n<<\n/Type/Catalog\n/Pages 2 0 R\n>>\nendobj\n2 0 obj\n<<\n/Type/Pages\n/Kids[4 0 R 5 0 R 6 0 R 7 0 R]\n/Count 4\n>>\nendobj\n3 0 obj\n<<\n/CreationDate(D:20260831205456Z00'00')\n/Producer(PDFsharp 1.50.4000-netstandard \\(https://github.com/ststeiger/PdfSharpCore\\) \\(Original: iLovePDF\\))\n/ModDate(D:20260831160214-05'00')\n/Creator<FEFF0050004400460073006800610072007000200031002E00350030002E0034003000300030002D006E00650074007300740061\n006E00640061007200640020002800680074007400700073003A002F002F006700690074006800750062002E0063006F\n006D002F007300740073007400650069006700650072002F005000640066005300680061007200700043006F00720065\n0029>\n>>\nendobj\n4 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 9 0 R\n>>\n/Font\n<<\n/TT2 11 0 R\n/TT4 15 0 R\n/TT6 19 0 R\n/TT8 22 0 R\n/TT10 26 0 R\n/TT12 30 0 R\n/TT14 34 0 R\n/F0 74 0 R\n>>\n>>\n/Contents[8 0 R 66 0 R 70 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n5 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 9 0 R\n>>\n/Font\n<<\n/TT2 11 0 R\n/TT4 15 0 R\n/TT6 19 0 R\n/TT10 26 0 R\n/TT14 34 0 R\n/F0 74 0 R\n>>\n>>\n/Contents[37 0 R 67 0 R 75 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n6 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 9 0 R\n>>\n/Font\n<<\n/TT2 11 0 R\n/TT4 15 0 R\n/TT6 19 0 R\n/TT10 26 0 R\n/TT8 22 0 R\n/F0 74 0 R\n>>\n/XObject\n<<\n/X0 39 0 R\n>>\n>>\n/Contents[38 0 R 68 0 R 76 0 R]\n/Annots[40 0 R 43 0 R 46 0 R 49 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n7 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 9 0 R\n>>\n/Font\n<<\n/TT2 11 0 R\n/TT4 15 0 R\n/TT6 19 0 R\n/TT8 22 0 R\n/TT10 26 0 R\n/TT12 30 0 R\n/TT16 53 0 R\n/F0 74 0 R\n>>\n>>\n/Contents[52 0 R 69 0 R 77 0 R]\n/Annots[57 0 R 60 0 R 63 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n8 0 obj\n<<\n/Filter/FlateDecode\n/Length 2450\n>>\nstream\nx��[ys�6\u0016�_�B�\u0012Yr*\u00187��ش���eK�Wں���N���Φ3m��LA�|�(_"
   },
   {
    "method": "POST",
@@ -546,22 +650,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299397, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299397, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299397&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 299047,
+   "body": "%PDF-1.7\n%����\n1 0 obj\n<<\n/Annots[247 0 R 244 0 R 241 0 R 238 0 R 235 0 R 232 0 R 229 0 R 226 0 R 223 0 R]\n/Contents[2 0 R 287 0 R 295 0 R]\n/CropBox[0 0 612 792]\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n/Type/Group\n>>\n/MediaBox[0 0 612 792]\n/Parent 248 0 R\n/Resources\n<<\n/ExtGState\n<<\n/GS0 18 0 R\n/GS1 290 0 R\n>>\n/Font\n<<\n/C2_0 285 0 R\n/C2_1 24 0 R\n/C2_2 22 0 R\n/TT0 273 0 R\n/TT1 23 0 R\n/TT2 270 0 R\n/TT3 19 0 R\n/F0 294 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 5 0 R\n>>\n>>\n/Rotate 0\n/StructParents 1\n/Tabs/S\n/Type/Page\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 4728\n>>\nstream\nx��\\{o\u001bIr�_�b�\u0000\u0001y0���� ����\u0017�:�V�?|��lS�niiW���OU�g��\u001e�%9d��8��_=�����]�v����7�Ջ\u0017�_���&�����>����ˊT����e\u0005�\b<(�*ݰ�q}�_��/.�/���[R}z�x~}M*(����L�DV��ڈ���Ż�O�\u0019�����<����j�\u0001�oo�n6�mY����\u0017��n;�A�����_��tqu}���Ӹ����l�I5��\u001b���3,��c\u000b��\u0017��@�Ț�ؐ�\f�Y�@|�@J��\r����<�QFRUӼ���\u0010%ˠ��\bJ�Z�\u0007�7OFh��\u0019텨�9퍱d\u0018�>�1�7Y|���j��S]����������TV�g՛�E�O�tf�\t�L�ByӴ6{�>MV9�����up{O���=Y��\u000fd���M^����������Y㵫S�s��}y�/�n�H��Ϫׯ�3]M���В՚��iB�!�f��X�\b=��'�����C�\u0007B���&�\u0010R��`\u0005v��z}g��{�}>l���\f�}ݬ�YA�X*��\u0000�i��Ж��^VF���=m\u0007���\u001d�>�6�7y������/7�\u0012�\u001ex�\u000ej���m�9%�TRa\u0010�o���i\u0006PS6���\u0017Qsx{G���\u001d5\u0007���L��M�2\u0011D�e�BXIf�\b�5��&�Ϭl>Z�Mk=J�����A�y\u000f$�y�\u0019�;F�e�\ro�ygp{�;��{�\u0019�=*|M��O��-\u000e����OΘ�o����#�\u0004�$����w�S[���-y�\u0012\u0018�Ǥ��#�h-�1x\u0016�ۻۛ\u000f��\u0012_���E��QQn�\u0005R+\u001c��\u000f��I�\u001e�ZPi\u0007T\u0010�`V-�[�j������w��o\u001f\u001e�\u001e����Ț7��������X���R������R�����Ǝ�=`7�������V�\u000f�����,��_\u0006��D��K8���\u0007,\u0013�D%\u0005/�̨�;\u001a\u000bR\r\u0016\u0010\u0007�e\rR͢������En�j�@��ӕ�X�Y!\r\u0005>�M��b�W˫a���ơOJ̧4]U\u001b�\u0016\tMMEk�WZ�\u001c�@\t*kٔR��\u0003 \u0006YK��מ\n���:0�\f��|�zm������Zkؗ\u0000P��F{�f[��Ì�Z���\u000f�~����\t���֎\u0003��Y�\u0013N{n9\u0000��.f�&D���C��ᶽ\u0001\u0007H��Ӷl\u0003�\rX��S�\u0001*V\u0003Mr�>��(���\u0014�\u0006���q��\u0013��gУ ՄMa�\u0010�\n�*؋P\u0007\u000f])*<�f�\u001bG�\u0011�_�g�\u001fm��ǜ)\u001f�\u000e�x��<qE4\u0014�:\u00182�pkEeS�~^{η3y��m\b�za\u0017F�E��l\u0017F)�\u0015�C�(x��\u0001L\u0010,`��߭\u000b�d\u001f���Y��[l\u000b�iCP\u000f�w\u001flՍ�𾇞�ll��\u0015�8޷�\u001b�Պ�:|��d��G�r��m��:�\u0019I�`�ㆍ6M�����v�%L�\u0010\n��\u001f�ܸ\u0006'oy1����ja=�Ñ\u0006۝z���\"?��Z���ͦ�U\"d�e�[ߞս���BC�\\��'^�=9+�Y\u0005�s6�\u001dd����z=w���<��=����Ӄ� �?�K)�\n]s�-�d\u000f�\u0003�\u0010�ȁ���\u000bū\u0000�25\u0017\u00157 M2v�\u001b�F��eJ��c\\�BU�4�\u0016�ֱ\u0019g�t��p\u0005K�3,�z��u�\u0014�\u000f�\u0015�-s� �ӹ��\u0010�H=��\u00075�1�Wc_\\�)��*�\u0012\u000e�+�\u000e\u001f�����\u0018/"
   },
   {
    "method": "POST",
@@ -573,22 +668,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299378, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299378, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299378&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 138320,
+   "body": "%PDF-1.3\n%����\n1 0 obj\n<<\n/Type/Catalog\n/Pages 2 0 R\n>>\nendobj\n2 0 obj\n<<\n/Type/Pages\n/Kids[4 0 R 5 0 R 6 0 R 7 0 R 8 0 R]\n/Count 5\n>>\nendobj\n3 0 obj\n<<\n/CreationDate(D:20260831205054Z00'00')\n/Producer(PDFsharp 1.50.4000-netstandard \\(https://github.com/ststeiger/PdfSharpCore\\) \\(Original: iLovePDF\\))\n/ModDate(D:20260831160012-05'00')\n/Creator<FEFF0050004400460073006800610072007000200031002E00350030002E0034003000300030002D006E00650074007300740061\n006E00640061007200640020002800680074007400700073003A002F002F006700690074006800750062002E0063006F\n006D002F007300740073007400650069006700650072002F005000640066005300680061007200700043006F00720065\n0029>\n>>\nendobj\n4 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 10 0 R\n>>\n/Font\n<<\n/TT2 12 0 R\n/TT4 16 0 R\n/TT6 20 0 R\n/TT8 24 0 R\n/TT10 28 0 R\n/F0 64 0 R\n>>\n>>\n/Contents[9 0 R 55 0 R 60 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n5 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 10 0 R\n>>\n/Font\n<<\n/TT2 12 0 R\n/TT4 16 0 R\n/TT6 20 0 R\n/TT12 33 0 R\n/TT8 24 0 R\n/F0 64 0 R\n>>\n>>\n/Contents[32 0 R 56 0 R 65 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n6 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 10 0 R\n>>\n/Font\n<<\n/TT2 12 0 R\n/TT4 16 0 R\n/TT6 20 0 R\n/TT12 33 0 R\n/TT8 24 0 R\n/F0 64 0 R\n>>\n>>\n/Contents[36 0 R 57 0 R 66 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n7 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 10 0 R\n>>\n/Font\n<<\n/TT2 12 0 R\n/TT4 16 0 R\n/TT6 20 0 R\n/TT12 33 0 R\n/TT8 24 0 R\n/F0 64 0 R\n>>\n>>\n/Contents[37 0 R 58 0 R 67 0 R]\n/Parent 2 0 R\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n8 0 obj\n<<\n/Type/Page\n/MediaBox[0 0 612 792]\n/Resources\n<<\n/ColorSpace\n<<\n/Cs1 10 0 R\n>>\n/Font\n<<\n/TT2 12 0 R\n/TT4 16 0 R\n/TT6 20 0 R\n/TT8 24 0 R\n/TT14 39 0 R\n/TT10 28 0 R\n/TT16 43 0 R\n/F0 64 0 R\n>>\n>>\n/Contents[38 0 R 59 0 R 68 0 R]\n/Annot"
   },
   {
    "method": "POST",
@@ -600,22 +686,13 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299342, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299342, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299342&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 304087,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[2 0 R 193 0 R 201 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 156 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 169 0 R\n/TT1 173 0 R\n/TT2 171 0 R\n/F0 200 0 R\n>>\n/ExtGState\n<<\n/GS0 196 0 R\n>>\n>>\n/Rotate 0\n/StructParents 1\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Filter/FlateDecode\n/Length 719\n>>\nstream\nx�}T[o�0\u0014~ϯ8O�=-�v�HU�\u0010�e��ZOS���Rh�\u0006iK���~�q�\u0006�ȃ�}�߹��{�z��/�r1��pt�I�r:{��C��\u0015eY����\u0015!�\"�e\bA��$\u0002�\u0014K\f�B\u0016��(]��+ߞ��9)�r�\u0002\u001d����a����b\r�ǽ~\u0006^Gk\u000e\u0002���9�\\��Auy\u0005!���-�JP�\u00051蕗���\u0007�@\u0006�\u0017@���/��\u0012�ܯn���\u001fT\u0019�%��x�i\u0004d����J&j٦t>0�5횼���3��OO\b\u0016�6�\u0017\tS�\u000b&�e�$�\u0012�t���\u000eׅe\u0015\f&\b��}��!��0\u001e񭫘\u0005\\U���\u0002a�M\\��-$!K�c�dBM��üU\u0007\"߭sR,�/\u001bQ`�!Sq��`d�0��\u001ee�}#zz#��1��T1\t\u0017�x�\u0000S|=¥\u00151�\u0016�c�Bٓ+J��\u0004c+��#�\b�W@�2�\b�]�\u001dڽ�D��o\u001a������\u001b���b\u0018�c�0&W�~l�a\u001ba%�ϩ\u001f\u0000\u0019\u000eQQ�*�|2\u001c\"+ۙ\u000f\u0011�$T��(\u001b��nkV�ml�j��0;�B�\u0014\u0005�@�A�u+W���w�\u0013U��\u000b2��Q��\u0006�|�z�cD\r�-�n \f.��d�\u000e&\u001c�\u0013V[��\u0010�\u0019ruC�<J\u0011�6 d���\u0013aA��C��Pβ\u0015�~�\\~��\u0003\b��\u0017�����\\�̆��i]a|��ɡ��ֲ�zY\"k�`�o�ݚ��^��(�z�?�K�-\u0003$�W�A'H*\u0005p�+���\f��p�`g��c�\u000f`�\u001f\r�St�V\u0010ҋ�[���a���Y��\\ ���-��~�Ҹ��(�Bqp��\u0006V\u0010��N����z�=���\u0003z�w9\nendstream\nendobj\n3 0 obj\n<<\n/Contents[177 0 R 194 0 R 202 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 156 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 169 0 R\n/TT1 171 0 R\n/TT2 173 0 R\n/F0 200 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 178 0 R\n>>\n/ExtGState\n<<\n/GS0 196 0 R\n>>\n>>\n/Rotate 0\n/StructParents 2\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n4 0 obj\n<<\n/Length 3978\n/Subtype/XML\n/Type/Metadata\n>>\nstream\n<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 9.1-c001 79.675d0f7, 2023/06/11-19:21:16        \">\n   <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n      <rdf:Description rdf:about=\"\"\n            xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n            xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\"\n            xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n            xmlns:pdf=\"http://ns.adobe.com/pdf/1.3/\"\n     "
   },
   {
    "method": "POST",
@@ -627,162 +704,70 @@
    "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
   },
   {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299341, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299341, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299339, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299339, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299339, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299337, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299337, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299337, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299331, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299331, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299331, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299328, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299328, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299328, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299323, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299323, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
-  },
-  {
-   "method": "POST",
-   "url": "https://public.occ.ok.gov/WebLink/DocumentService.aspx/GetTextHtmlForPage",
-   "req": "{\"repoName\": \"OCC\", \"documentId\": 21299323, \"pageNum\": 1, \"showAnn\": true, \"searchUuid\": \"\"}",
-   "status": 500,
-   "ctype": "text/plain; charset=utf-8",
-   "len": 83,
-   "body": "Exception of type 'Laserfiche.RepositoryAccess.ObjectNotFoundException' was thrown."
+   "method": "GET",
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21299341&dbid=0&repo=OCC",
+   "req": "None",
+   "status": 200,
+   "ctype": "application/octet-stream",
+   "len": 309666,
+   "body": "%PDF-1.6\n%����\n1 0 obj\n<<\n/Contents[209 0 R 219 0 R 227 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 174 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 195 0 R\n/TT1 199 0 R\n/TT2 201 0 R\n/TT3 197 0 R\n/F0 226 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 210 0 R\n>>\n/ExtGState\n<<\n/GS0 222 0 R\n>>\n>>\n/Rotate 0\n/StructParents 1\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n2 0 obj\n<<\n/Contents[203 0 R 220 0 R 228 0 R]\n/CropBox[0 0 612 792]\n/MediaBox[0 0 612 792]\n/Parent 174 0 R\n/Resources\n<<\n/Font\n<<\n/TT0 195 0 R\n/TT1 197 0 R\n/TT2 199 0 R\n/F0 226 0 R\n>>\n/ProcSet[/PDF/Text]\n/XObject\n<<\n/Fm0 204 0 R\n>>\n/ExtGState\n<<\n/GS0 222 0 R\n>>\n>>\n/Rotate 0\n/StructParents 2\n/Tabs/S\n/Type/Page\n/Group\n<<\n/CS/DeviceRGB\n/S/Transparency\n>>\n>>\nendobj\n3 0 obj\n<<\n/Length 3978\n/Subtype/XML\n/Type/Metadata\n>>\nstream\n<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\" x:xmptk=\"Adobe XMP Core 9.1-c001 79.675d0f7, 2023/06/11-19:21:16        \">\n   <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n      <rdf:Description rdf:about=\"\"\n            xmlns:xmp=\"http://ns.adobe.com/xap/1.0/\"\n            xmlns:xmpMM=\"http://ns.adobe.com/xap/1.0/mm/\"\n            xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n            xmlns:pdf=\"http://ns.adobe.com/pdf/1.3/\"\n            xmlns:pdfx=\"http://ns.adobe.com/pdfx/1.3/\">\n         <xmp:ModifyDate>2026-08-31T13:44:19-05:00</xmp:ModifyDate>\n         <xmp:CreateDate>2026-08-31T13:41:38-05:00</xmp:CreateDate>\n         <xmp:MetadataDate>2026-08-31T13:44:19-05:00</xmp:MetadataDate>\n         <xmp:CreatorTool>Acrobat PDFMaker 26 for Word</xmp:CreatorTool>\n         <xmpMM:DocumentID>uuid:e85254f9-3eea-4769-9075-98d58cdf32b4</xmpMM:DocumentID>\n         <xmpMM:InstanceID>uuid:d0b27b92-31cd-44ae-81af-076d8c902ca4</xmpMM:InstanceID>\n         <xmpMM:subject>\n            <rdf:Seq>\n               <rdf:li>5</rdf:li>\n            </rdf:Seq>\n         </xmpMM:subject>\n         <dc:format>application/pdf</dc:format>\n   "
   }
  ],
  "adapter_state": {
   "case_format": "2026-000031",
-  "rejected": [],
-  "accepted": {}
+  "rejected": [
+   "21711273",
+   "21730674",
+   "21748051",
+   "21760042",
+   "21796831",
+   "21812982"
+  ],
+  "accepted": {
+   "21745867": "CASE PUD 2026-000031 ENTRY NO. 158 FILED IN OCC COURT CLERK'S OFFICE ON 11/02/2026 - PAGE 1 OF 4 ",
+   "21480631": "CASE PUD 2026-000031 ENTRY NO. 157 FILED IN OCC COURT CLERK'S OFFICE ON 10/13/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF OKLAHOMA GAS AND ELECTRIC COMPANY FOR COMMISSION APPROVAL OF ELECTRIC SERVICE AGREEMENTS AND PREAPPROVAL PUD",
+   "21395315": "CASE PUD 2026-000031 ENTRY NO. 156 FILED IN OCC COURT CLERK'S OFFICE ON 10/05/2026 - PAGE 1 OF 2 ",
+   "21347448": "CASE PUD 2026-000031 ENTRY NO. 153 149 FILED IN OCC COURT CLERK'S OFFICE ON 09/16/2026 09/09/2026--PAGE PAGE11OF OF 9 27 ATTACHMENT \"A\" BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COM",
+   "21347415": "CASE PUD 2026-000031 ENTRY NO. 152 FILED IN OCC COURT CLERK'S OFFICE ON 09/16/2026 - PAGE 1 OF 9 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21347067": "CASE PUD 2026-000031 ENTRY NO. 151 FILED IN OCC COURT CLERK'S OFFICE ON 09/16/2026 - PAGE 1 OF 8 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21330509": "CASE PUD 2026-000031 ENTRY NO. 150 FILED IN OCC COURT CLERK'S OFFICE ON 09/10/2026 - PAGE 1 OF 1 1 BEFORE THE CORPORATION COMMISSION 2 OF THE STATE OF OKLAHOMA 3 4 IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) 5 FOR COMMISSION APPROVAL OF ELECTRIC ) CASE NO PUD SERVICE AG",
+   "21319880": "CASE PUD 2026-000031 ENTRY NO. 149 FILED IN OCC COURT CLERK'S OFFICE ON 09/09/2026 - PAGE 1 OF 9 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21317734": "CASE PUD 2026-000031 ENTRY NO. 148 FILED IN OCC COURT CLERK'S OFFICE ON 09/08/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21310595": "CASE PUD 2026-000031 ENTRY NO. 147 FILED IN OCC COURT CLERK'S OFFICE ON 09/04/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR COMMISSION APPROVAL ) OF ELECTRIC SERVICE AGREEMENTS ) CASE NO. PU",
+   "21308655": "CASE PUD 2026-000031 ENTRY NO. 146 FILED IN OCC COURT CLERK'S OFFICE ON 09/03/2026 - PAGE 1 OF 3 ",
+   "21302093": "CASE PUD 2026-000031 ENTRY NO. 145 FILED IN OCC COURT CLERK'S OFFICE ON 09/01/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF OKLAHOMA GAS AND ELECTRIC COMPANY FOR COMMISSION APPROVAL OF ELECTRIC SERVICE AGREEMENTS PUD 2026-000031 AND",
+   "21300387": "CASE PUD 2026-000031 ENTRY NO. 143 FILED IN OCC COURT CLERK'S OFFICE ON 09/01/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE AGREEMENTS AND PREAPPROV",
+   "21299522": "CASE PUD 2026-000031 ENTRY NO. 142 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE AGREEMENTS AND PREAPPROV",
+   "21299516": "CASE PUD 2026-000031 ENTRY NO. 141 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) CASE NO. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21299400": "CASE PUD 2026-000031 ENTRY NO. 140 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21299398": "CASE PUD 2026-000031 ENTRY NO. 139 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR COMMISSION APPROVAL OF ELECTRIC ) CASE NO. PUD 2026-000031 SERVICE",
+   "21299397": "CASE PUD 2026-000031 ENTRY NO. 138 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21299378": "CASE PUD 2026-000031 ENTRY NO. 137 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 5 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR COMMISSION APPROVAL OF ELECTRIC ) CASE NO. PUD 2026-000031 SERVICE",
+   "21299342": "CASE PUD 2026-000031 ENTRY NO. 136 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21299341": "CASE PUD 2026-000031 ENTRY NO. 135 FILED IN OCC COURT CLERK'S OFFICE ON 08/31/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) Case No. PUD2026-000031 FOR COMMISSION APPROVAL OF ELECTRIC ) SERVICE ",
+   "21806062": "CASE PUD 2026-000046 ENTRY NO. 120 FILED IN OCC COURT CLERK'S OFFICE ON 11/29/2026 - PAGE 1 OF 1 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+   "21794388": "CASE PUD 2026-000046 ENTRY NO. 119 FILED IN OCC COURT CLERK'S OFFICE ON 11/20/2026 - PAGE 1 OF 17 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD",
+   "21794294": "CASE PUD 2026-000046 ENTRY NO. 118 FILED IN OCC COURT CLERK'S OFFICE ON 11/20/2026 - PAGE 1 OF 27 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD",
+   "21793790": "CASE PUD 2026-000046 ENTRY NO. 117 FILED IN OCC COURT CLERK'S OFFICE ON 11/20/2026 - PAGE 1 OF 40 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD",
+   "21793785": "CASE PUD 2026-000046 ENTRY NO. 116 FILED IN OCC COURT CLERK'S OFFICE ON 11/20/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+   "21793648": "CASE PUD 2026-000046 ENTRY NO. 115 FILED IN OCC COURT CLERK'S OFFICE ON 11/20/2026 - PAGE 1 OF 6 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+   "21745874": "CASE PUD 2026-000046 ENTRY NO. 114 FILED IN OCC COURT CLERK'S OFFICE ON 11/02/2026 - PAGE 1 OF 4 ",
+   "21741048": "CASE PUD 2026-000046 ENTRY NO. 113 FILED IN OCC COURT CLERK'S OFFICE ON 10/30/2026 - PAGE 1 OF 32 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING NEW EXTRA ) LARGE LOAD TAR",
+   "21741047": "CASE PUD 2026-000046 ENTRY NO. 112 FILED IN OCC COURT CLERK'S OFFICE ON 10/30/2026 - PAGE 1 OF 45 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING NEW EXTRA ) LARGE LOAD TAR",
+   "21740819": "CASE PUD 2026-000046 ENTRY NO. 111 FILED IN OCC COURT CLERK'S OFFICE ON 10/30/2026 - PAGE 1 OF 18 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING NEW EXTRA ) LARGE LOAD TAR",
+   "21740730": "CASE PUD 2026-000046 ENTRY NO. 110 FILED IN OCC COURT CLERK'S OFFICE ON 10/30/2026 - PAGE 1 OF 17 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF OKLAHOMA GAS AND ELECTRIC COMPANY FOR AN ORDER OF THE COMMISSION APPROVING ITS NEW PUD2026-000046 EXTRA LAR",
+   "21732952": "CASE PUD 2026-000046 ENTRY NO. 107 FILED IN OCC COURT CLERK'S OFFICE ON 10/28/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF OKLAHOMA GAS AND ELECTRIC COMPANY FOR AN ORDER OF THE PUD 2026-000046 COMMISSION APPROVING ITS NEW EXTRA LAR",
+   "21707782": "CASE PUD 2026-000046 ENTRY NO. 102 FILED IN OCC COURT CLERK'S OFFICE ON 10/20/2026 - PAGE 1 OF 42 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING NEW EXTRA LARGE LOAD ) TAR",
+   "21707772": "CASE PUD 2026-000046 ENTRY NO. 101 FILED IN OCC COURT CLERK'S OFFICE ON 10/20/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING NEW EXTRA LARGE LOAD ) TARI",
+   "21383386": "CASE PUD 2026-000046 ENTRY NO. 54 FILED IN OCC COURT CLERK'S OFFICE ON 09/30/2026 - PAGE 1 OF 20 BEFORE THE CORPORATION COMMISSION OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF OKLAHOMA GAS AND ELECTRIC COMPANY FOR AN ORDER OF THE COMMISSION APPROVING ITS NEW EXTRA LARGE LOAD TARIFF AND TERMS AND ",
+   "21379868": "CASE PUD 2026-000046 ENTRY NO. 53 FILED IN OCC COURT CLERK'S OFFICE ON 09/29/2026 - PAGE 1 OF 11 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA-LARGE LOAD ) ",
+   "21362576": "CASE PUD 2026-000046 ENTRY NO. 48 FILED IN OCC COURT CLERK'S OFFICE ON 09/22/2026 - PAGE 1 OF 40 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+   "21362552": "CASE PUD 2026-000046 ENTRY NO. 47 FILED IN OCC COURT CLERK'S OFFICE ON 09/22/2026 - PAGE 1 OF 34 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD ",
+   "21362467": "CASE PUD 2026-000046 ENTRY NO. 46 FILED IN OCC COURT CLERK'S OFFICE ON 09/22/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) T",
+   "21362465": "CASE PUD 2026-000046 ENTRY NO. 45 FILED IN OCC COURT CLERK'S OFFICE ON 09/22/2026 - PAGE 1 OF 6 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) T",
+   "21362458": "CASE PUD 2026-000046 ENTRY NO. 44 FILED IN OCC COURT CLERK'S OFFICE ON 09/22/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) T",
+   "21362455": "CASE PUD 2026-000046 ENTRY NO. 43 FILED IN OCC COURT CLERK'S OFFICE ON 09/22/2026 - PAGE 1 OF 6 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) T",
+   "21354473": "CASE PUD 2026-000046 ENTRY NO. 41 FILED IN OCC COURT CLERK'S OFFICE ON 09/18/2026 - PAGE 1 OF 77 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) CASE NO. PUD 2026-000046 APPROVING NE"
+  }
  }
 }
