@@ -196,7 +196,8 @@ def salvage(tb, adapter_file_names=("adapters.py", "adapters2.py", "adapters3.py
 
 AUTO_WATCH = os.path.join(DATA, "state", "auto_watch.json")
 AUTO_WATCH_RX = re.compile(r"data ?cent(er|re)|datacenter|large[- ]load|hyperscal|co-?locat", re.I)
-AUTO_WATCH_MAX = 12   # per jurisdiction; the oldest drops off
+AUTO_WATCH_MAX = 40   # per jurisdiction; the oldest drops off (12 until 2026-12-01: one day's FERC large-load
+#                       compliance filings filled it and pushed a CAISO docket off the list)
 
 
 def auto_watch(cfg, item, phits):
