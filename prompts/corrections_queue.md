@@ -26,15 +26,19 @@ address given and record what the slide states, as sweep.md 3.6 FIGURES describe
 to copy: each is what to look for and where.
 
 - **Duke** (deck dated 5 Nov 2026): `https://s201.q4cdn.com/583395453/files/content_files/Q3-2026-Earnings-Presentation_vF-_w-Reg-G_.pdf`.
-  Look for signed data-center ESAs (the reader gave about 7.8 GW, unchanged from Q2), the late-stage pipeline
-  (about 15.4 GW) and capacity under construction (about 5.2 GW, a figure the table has no measure for; record
-  it in the point's note, not as a new measure). Period 2026Q3, measures `esa_gw` and `late_stage_gw`.
+  A second reading on 1 Dec found, on slides 9 and 10: "~7.8 GW" labelled data-center / signed ESAs; "~15.4 GW"
+  labelled the high-confidence, late-stage pipeline (slide 9 speaks of signing "the rest of" it by 1H 2027, slide
+  10 says it "includes" the signed ESAs: record which the slide means in the note); "~5.2 GW ... of data centers
+  are under construction" (the table has no measure for it; put it in the point's note, not a new measure).
+  Neither slide prints an as-of date. Period 2026Q3, measures `esa_gw` and `late_stage_gw`.
 - **Dominion** (deck dated 30 Oct 2026): `https://s2.q4cdn.com/510812146/files/content_files/2026-10-30-DE-IR-3Q-2026-earnings-call-slides-vTC.pdf`,
-  the contracted-capacity slide (about slide 5). The reader's text suggested 32.8 / 9.8 / 12.2 GW for
-  `seloa_gw` / `cloa_gw` / `esa_gw` as of September 2026, but the order of the three numbers is not certain from
-  that text: take each from the slide's own labels, with `as_of` as the slide states it. The 30 Nov narrative
-  quoted about 48.5 GW as the current total; that is the December 2025 sum. If the brief repeats a total, it is
-  the sum the slide itself prints, or none.
+  slide 5, "Data center contracted capacity (updated)". A second reading on 1 Dec found the values printed with
+  their labels: for September 2026 "ELOA: 32.8 GW", "CLOA: 9.8 GW", "ESA: 12.2 GW", total "~54.9 GW", and
+  "~6.3GW/13%" against December 2025 ("ELOA: 27.4", "CLOA: 11.0", "ESA: 10.2", "~48.5 GW"). The text gives the
+  three date columns in an order that had to be matched by their sums, so confirm the September column against
+  the slide before recording `seloa_gw` / `cloa_gw` / `esa_gw` for 2026Q3 with `as_of` September 2026. The
+  30 Nov narrative quoted about 48.5 GW as the current total; that is the December 2025 sum. If the brief repeats
+  a total, it is the one the slide prints ("~54.9 GW"), or none.
 - **Entergy** (deck dated 2 Nov 2026): `https://s201.q4cdn.com/714390239/files/content_files/3Q26-Presentation.pdf`.
   The reader found no aggregate signed figure, which matches `known_absent`. Confirm, and record the issuer in
   the IR-2026Q3 obligation's `metric_not_stated` map with one sentence on what the deck does give (the range

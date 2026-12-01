@@ -96,6 +96,12 @@ def urlprobe(cfg, listfile):
             hs = http._robots(url)
             o["robots_status"], o["robots_note"] = hs.robots_status, hs.robots_note
             o["allowed"] = hs.robots.can_fetch(http.session.headers["User-Agent"], url)
+            try:    # the standard parser's verdict alone, to show where a wildcard rule changes the answer
+                from urllib import robotparser as _rp
+                o["allowed_std"] = _rp.RobotFileParser.can_fetch(hs.robots, http.session.headers["User-Agent"], url)
+                o["wild_rules"] = sum(len(v) for v in (getattr(hs.robots, "wild", None) or {}).values())
+            except Exception:
+                pass
             try:
                 o["crawl_delay"] = hs.robots.crawl_delay(http.session.headers["User-Agent"])
             except Exception:

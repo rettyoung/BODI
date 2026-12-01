@@ -1,0 +1,32 @@
+# Where does the wildcard-aware robots check (common.Robots, 2026-12-01) change a verdict? One or two addresses
+# per host the adapters read, with the query strings and file types they use.
+https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=59611&ItemMatch=0
+https://interchange.puc.texas.gov/search/dockets/?UtilityType=E&ItemMatch=Equal&ItemNumber=1&DocumentType=ALL
+https://interchange.puc.texas.gov/Documents/59611_1_1474663.PDF
+https://psc.ga.gov/search/facts-docket/?docketId=44280
+https://psc.ga.gov/search/facts-service/?q=Georgia%20Power&limit=5&type=Docket&industry=Electric&status=Any&date=Past%20Month&fromDate=&toDate=&isPublic=true&sortColumn=DocketDate&sortDirection=DESC&pageNumber=1&pageSize=5
+https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocketSearch
+https://efis.psc.mo.gov/Case/Search
+https://e360.prc.nm.gov/
+https://edocket.azcc.gov/search/docket-search
+https://www.kcc.ks.gov/minutesIndex.php
+https://www.kcc.ks.gov/commission_meetings_files/minutes_20261124.pdf
+https://public.occ.ok.gov/WebLink/CustomSearch.aspx?SearchName=ImagedCaseDocumentsfiledafter3212022&dbid=0&repo=OCC
+https://www.pscpublicaccess.alabama.gov/pscpublicaccess/RSS/PSC/DocumentSearchRssfeed.aspx
+https://efts.sec.gov/LatestSearch/rest/search-index?q=%22large%20load%22&forms=8-K
+https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=8-K&dateb=&owner=include&count=10
+https://webapi.legistar.com/v1/loudoun/matters?$top=1
+https://v3.openstates.org/bills?jurisdiction=tx&q=data%20center
+https://www.courtlistener.com/api/rest/v4/search/?type=o&q=%22large%20load%22
+https://www.ercot.com/mp/data-products/data-product-details?id=NP3-233-CD
+https://www.ercot.com/services/comm/mkt_notices/archives
+https://www.pjm.com/m/About-PJM/Newsroom
+https://www.iso-ne.com/system-planning/key-study-areas/large-loads
+https://s201.q4cdn.com/583395453/files/content_files/Q3-2026-Earnings-Presentation_vF-_w-Reg-G_.pdf
+https://investors.duke-energy.com/events-and-presentations/default.aspx
+https://investors.dominionenergy.com/events-and-presentations/default.aspx
+https://www.puc.pa.gov/docket/M-2025-3054271
+https://www.misoenergy.org/planning/resource-utilization/GI_Queue/
+https://www.spp.org/engineering/generator-interconnection/
+https://www.utilitydive.com/feeds/news/
+https://adams.nrc.gov/wba/search?q=%22data%20center%22

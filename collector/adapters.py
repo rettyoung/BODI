@@ -878,11 +878,15 @@ def watch_pages(ctx):
             ctx.record(p["id"], "error", f"HTTP {st} (an error page rendered)")
             continue
         rx = re.compile(p.get("link", "."), re.I)
-        links = re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', html, re.S | re.I)
+        links = re.findall(r'<a([^>]+href="([^"#]+)"[^>]*)>(.*?)</a>', html, re.S | re.I)
         n = 0
-        for href, label in links:
+        for attrs, href, label in links:
             u = urljoin(p["url"], href.replace("&amp;", "&"))
             text = re.sub(r"<[^>]+>|\s+", " ", label).strip()
+            if len(text) < 3:
+                # a link with no text of its own (an icon or "read more" arrow): its accessible name is the title
+                m = re.search(r'(?:aria-label|title)="([^"]{3,})"', attrs, re.I)
+                text = re.sub(r"^(?:read more (?:from|about)\s*:?\s*)", "", html_text(m.group(1)).strip(), flags=re.I).strip(" '\"\u2018\u2019\u201c\u201d") if m else text
             if not rx.search(u + " " + text) or len(text) < 3:
                 continue
             if p.get("title_filter") and not re.search(p["title_filter"], text, re.I):
