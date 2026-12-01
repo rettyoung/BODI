@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60530",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60530",
+ "title": "COMPLAINT OF PRIORITY POWER MANAGEMENT, LLC AGAINST THE ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.",
+ "filed": null,
+ "entity": "PRIORITY POWER MANAGEMENT, LLC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60530&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60530",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-01T01:57:29Z",
+ "run_id": "2026-12-01-0139",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60530_1_1705402.ZIP",
+   "name": null,
+   "bytes": 297232,
+   "sha256": "0e7c5745b0d5810c55c46920d6133b0ef2b6e84aa1819245278ef0764e898968",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== 2026.11.25 PPM Docket No. Request.pdf ===\n                                                  401 SOUTH 1ST STREET    AUSTIN          NEW YORK\n                                                  SUITE 1300              BRUSSELS        PALO ALTO\n                                                  AUSTIN, TEXAS           DALLAS          RIYADH\n                                                  78704-1296              DUBAI           SAN FRANCISCO\n                                                                          HOUSTON         SINGAPORE\n                                                  TEL +1 512.322.2500     LONDON          WASHINGTON\n                                                  FAX +1 512.322.2501\n                                                  BakerBotts.com\n\n\n\nNovember 25, 2026\n\n                                                                         Juliana Sersen\n                                                                         TEL: 5123222624\n                                                                         FAX: 5123222501\n                                                                         juliana.sersen@bakerbotts.com\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue, 7th Floor\nAustin, Texas 78701\n\n\n\nRe:    Request for Docket Number\n\n\nDear Filing Clerk:\n\n       Priority Power Management LLC requests the issuance of a docket number for an\napplication with the following style:\n\n       Complaint of Priority Power Management, LLC Against the Electric Reliability Council\n       of Texas, Inc.\n\n       Thank you for your attention to this matter. Please do not hesitate to contact me if you\nhave any questions about this request.\n\n\n                                             Respectfully,\n\n\n\n                                             Juliana Sersen\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60530_1_1705403.PDF",
+   "name": null,
+   "bytes": 94362,
+   "sha256": "3f134579896be1955c1b6d3504f86966b71ef3e7fec01c1612ed406317816110",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-11-30 10:41:10 AM\n\nControl Number - 60530\n\nItem Number - 1\n\f                                                  40 l SOUTH ]ST STREET   AUSTIN           1\\IEW YORK\n                                                  SUITE l 300             BRUSSELS         PALO ALTO\nBAKER BOTTS LLP                                   AUSTIN, TEXAS\n                                                  78704-] 296\n                                                                          DALLAS\n                                                                          DUBAI\n                                                                                           RIYADH\n                                                                                           SAN FRANCISCO\n                                                                          HOUSTON          SINGAPORE\n                                                  TEL +1 5]2.322.2500     LONDON           WASHINGTON\n                                                  FAX +1 5]2.322.250]\n                                                  BakerBotts.com\n\n\nNovember 25,2026\n\n                                                                          Juliana Sersen\n                                                                          TEL: 5123222624\n                                                                          FAX: 5123222501\n                                                                          iuliana.sersen@bakerbotts.com\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue, 7~h Floor\nAustin, Texas 78701\n\n\n\nRe:    Request for Docket Number\n\n\nDear Filing Clerk:\n\n       Priority Power Management LLC requests the issuance of a docket number for an\napplication with the following style:\n\n       Complaint of Priority Power Management, LLC Against the Electric Reliability Council\n       of Texas, Inc.\n\n       Thank you for your attention to this matter. Please do not hesitate to contact me if you\nhave any questions about this request.\n\n\n                                             Respectfully,\n\n                                             .f'Ui.*+4.,-@---\n                                            0\n                                             Juliana Sersen\n\f"
+  }
+ ]
+}
