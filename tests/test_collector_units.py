@@ -250,6 +250,63 @@ def test_robots_wildcard_rules_are_enforced():
     assert plain.wild == {} and plain.can_fetch(other, "https://h/y") and not plain.can_fetch(other, "https://h/x/1")
 
 
+NOTICE = """DEPARTMENT OF ENERGY
+Federal Energy Regulatory Commission
+Combined Notice of Filings #1
+
+    Take notice that the Commission received the following electric rate
+filings:
+    Docket Numbers: ER26-3515-002.
+    Applicants: PJM Interconnection, L.L.C.
+    Description: Compliance filing: Compliance Filing re Co-Located Load
+in Docket No. EL25-49 to be effective 12/31/9998.
+    Filed Date: 11/20/26.
+    Accession Number: 20261120-5123.
+    Comment Date: 5 p.m. ET 12/11/26.
+    Docket Numbers: ER27-610-000.
+    Applicants: Entergy Arkansas, LLC.
+    Description: Sec. 205(d) Rate Filing: Service Agreement with Amazon
+Data Services, Inc. to be effective 1/1/2027.
+    Filed Date: 11/20/26.
+    Accession Number: 20261120-5140.
+    Comment Date: 5 p.m. ET 12/11/26.
+    Docket Numbers: ER27-611-000; ER27-612-000.
+    Applicants: Some Wind Farm, LLC.
+    Description: Baseline eTariff Filing: Market-Based Rate Application to be effective 1/20/2027.
+    Filed Date: 11/20/26.
+    Accession Number: 20261120-5141.
+    Comment Date: 5 p.m. ET 12/11/26.
+    Docket Numbers: CP27-12-000.
+    Applicants: A Pipeline Company serving a data center.
+    Description: Application for a certificate.
+    Filed Date: 11/20/26.
+    Accession Number: 20261120-5150.
+    Comment Date: 5 p.m. ET 12/11/26.
+"""
+
+
+def test_ferc_combined_notice_entries_are_parsed_and_filtered_to_the_beat():
+    es = A.parse_combined_notice(NOTICE)
+    assert [e["accession"] for e in es] == ["20261120-5123", "20261120-5140", "20261120-5141", "20261120-5150"]
+    assert es[0]["dockets"] == ["ER26-3515"] and es[0]["filed"] == "2026-11-20" and "Co-Located Load in Docket" in es[0]["description"]
+    assert es[2]["dockets"] == ["ER27-611", "ER27-612"] and es[0]["comment"].endswith("12/11/26")
+
+    def resp(url, params):
+        if "documents.json" in url:
+            return _Resp(data={"results": [{"document_number": "2026-25001", "title": "Combined Notice of Filings #1",
+                                            "html_url": "https://www.federalregister.gov/d/2026-25001",
+                                            "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-25001.txt",
+                                            "publication_date": "2026-11-27"}]})
+        return _Resp(text=NOTICE)
+    ctx = _Ctx({"dockets": {"FERC": ["ER26-3515", "EL25-49"]}, "parties": ["Amazon Data Services", "Google"]}, _Http(resp))
+    out = A.ferc_combined_notices(ctx, {})
+    assert [(i["id"], i["meta"]["why"]) for i in out] == [("FERC:20261120-5123", "watched docket ER26-3515"),
+                                                         ("FERC:20261120-5140", "party Amazon Data Services")], out
+    assert out[0]["kind"] == "filing" and "new_docket" not in out[0]["meta"] and out[1]["meta"]["new_docket"] is True
+    assert out[1]["docket"] == "ER27-610" and out[1]["fetch"] == [] and out[1]["url"].endswith("accession_num=20261120-5140")
+    assert "1 notices, 4 filings listed, 2 kept" in ctx.sub["ferc_combined_notices"]["note"], "a gas docket is not on the beat"
+
+
 if __name__ == "__main__":
     n = 0
     for name, fn in sorted(globals().items()):
