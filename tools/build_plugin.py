@@ -64,6 +64,10 @@ def main(argv=None):
         f.write(commit + "\n")
     lines = []
     for top in PACKAGED:
+        if top == "config":
+            # data, not code (2026-12-01): the scripts read the clone's watch list, so a watch-list edit must not
+            # make a run report "tracker tools are older than the repo". Takes effect with the next build.
+            continue
         for rel in files_under(bodi, top):
             h = hashlib.sha256(open(os.path.join(bodi, rel), "rb").read()).hexdigest()
             lines.append(f"{h}  {rel}")
