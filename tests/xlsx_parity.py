@@ -51,7 +51,10 @@ def val(c):
 def main():
     a, b = load_workbook(sys.argv[1]), load_workbook(sys.argv[2])
     diffs = []
-    for name in ("Tracker", "Summary"):
+    if a.sheetnames != b.sheetnames:
+        diffs.append(f"sheets {a.sheetnames} vs {b.sheetnames}")
+    # every sheet both files hold: the table, the summary and the extra sheets (tracker/xlsx_sheets.py)
+    for name in [n for n in a.sheetnames if n in b.sheetnames]:
         wa, wb = a[name], b[name]
         if (wa.max_row, wa.max_column) != (wb.max_row, wb.max_column):
             diffs.append(f"{name}: size {wa.max_row}x{wa.max_column} vs {wb.max_row}x{wb.max_column}")

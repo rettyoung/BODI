@@ -78,6 +78,74 @@ def last_delivered(bdir, asof):
     return best
 
 
+def expected_quarter(asof, lag_days=45):
+    """The newest calendar quarter an issuer should have reported by `asof`: the last quarter that ended at
+    least lag_days earlier (large utilities report 30 to 45 days after quarter end)."""
+    x = asof - timedelta(days=lag_days)
+    q = (x.month - 1) // 3          # completed quarters in x's year
+    return f"{x.year - 1}Q4" if q == 0 else f"{x.year}Q{q}"
+
+
+def stale_pipeline(metrics, asof):
+    """Issuers whose newest pipeline figure is older than the quarter they have since reported (2026-11-30: the
+    30 Nov narrative quoted Dominion's December 2025 total as current, four weeks after the Q3 deck). ERCOT is
+    monthly and judged by month. An issuer whose missing quarter is covered by known_absent is not stale."""
+    if not metrics:
+        return []
+    want = expected_quarter(asof)
+    latest = {}
+    for r in metrics.get("data") or []:
+        if r.get("value") is None or not re.fullmatch(r"\d{4}Q[1-4]", str(r.get("period") or "")):
+            continue
+        cur = latest.get(r["issuer"])
+        if not cur or r["period"] > cur["period"]:
+            latest[r["issuer"]] = {"period": r["period"], "measures": {}}
+        if r["period"] == latest[r["issuer"]]["period"]:
+            latest[r["issuer"]]["measures"][r["measure"]] = r["value"]
+    absent = {(k.get("issuer"), k.get("period")) for k in metrics.get("known_absent") or []}
+    out = []
+    for issuer, v in sorted(latest.items()):
+        if v["period"] < want and (issuer, want) not in absent and (issuer, "any") not in absent:
+            out.append({"issuer": issuer, "latest_period": v["period"], "expected_period": want, "figures": v["measures"],
+                        "rule": f"quote only with its period ({v['period']}); the {want} figure has not been recorded"})
+    return out
+
+
+def compact_metrics(metrics, keep=3):
+    """The pipeline table as the writer needs it: per issuer and measure the newest `keep` periods, without the
+    table's own documentation. The full table stays in the store and the console."""
+    if not metrics:
+        return metrics
+    by = {}
+    for r in metrics.get("data") or []:
+        by.setdefault((r.get("issuer"), r.get("measure")), []).append(r)
+    data = []
+    for key in sorted(by, key=lambda k: (str(k[0]), str(k[1]))):
+        for r in sorted(by[key], key=lambda r: str(r.get("period")))[-keep:]:
+            r = {k: v for k, v in r.items() if k != "note" or len(str(v)) <= 160}
+            data.append(r)
+    return {"data": data, "known_absent": metrics.get("known_absent"),
+            "WARNING_not_comparable": metrics.get("WARNING_not_comparable"),
+            "trimmed": f"newest {keep} periods per issuer and measure ({len(data)} of {len(metrics.get('data') or [])} points)"}
+
+
+def compact_tariffs(tariffs, texts):
+    """Tariff terms the window touches (their docket or tariff name appears in a new event, a change or a
+    milestone) in full; the rest as one index line each."""
+    if not isinstance(tariffs, dict) or not isinstance(tariffs.get("data"), list):
+        return tariffs
+    hay = " ".join(texts).lower()
+    full, index = [], []
+    for t in tariffs["data"]:
+        dk = re.split(r"[ (]", str(t.get("docket") or ""))[0].lower()
+        if (dk and len(dk) > 4 and dk in hay) or (str(t.get("tariff") or "~").lower()[:30] in hay):
+            full.append(t)
+        else:
+            index.append({k: t.get(k) for k in ("utility", "jurisdiction", "tariff", "docket", "status", "threshold_mw", "term_years")})
+    return {"data": full, "others": index,
+            "trimmed": f"{len(full)} entries the window touches in full; {len(index)} others as an index"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--store", default="store_live")
@@ -89,6 +157,11 @@ def main():
     ap.add_argument("--run")
     ap.add_argument("--days", type=int, default=30)
     ap.add_argument("--out", default="work/brief_input.json")
+    ap.add_argument("--full", action="store_true",
+                    help="hand over the whole pipeline and tariff tables and every overdue milestone (before "
+                         "2026-11-30 this was the only behaviour; the file was 167 KB on a four-week window)")
+    ap.add_argument("--ids-out", help="also write the ids the email cites to this file (the window's event ids, "
+                                      "High first), so no second pass over the store is needed to collect them")
     a = ap.parse_args()
     try:
         _, rows = rowstore.load(a.store)
@@ -173,7 +246,7 @@ def main():
             r = json.load(open(rp, encoding="utf-8"))
             run = {k: r.get(k) for k in ("run_id", "status", "mode", "events_found", "rows_written", "rows_superseded",
                                           "documents_read", "DEFERRED_NEEDS_MANUAL", "CANARY_MISS", "SUSPECT_ZERO",
-                                          "ACCESS_REGRESSION", "CIRCUIT_OPEN", "read_backlog_size", "usage")}
+                                          "ACCESS_REGRESSION", "CIRCUIT_OPEN", "read_backlog_size", "usage", "models")}
             chk = r.get("check")
             # check should be check_run's JSON verdict or {"method": "hand", ...}; a run that wrote a sentence
             # (2026-11-02-1157) must not cost the writer the whole Sweep summary.
@@ -195,6 +268,18 @@ def main():
         metrics = json.load(open(mp, encoding="utf-8"))
 
     high = [e for e in new if e["mat"] == HIGH]
+    stale = stale_pipeline(metrics, asof)
+    overdue_cut = None
+    if not a.full:
+        texts = [json.dumps(compact(e, rows), ensure_ascii=False, default=str) for e in new] + \
+                [json.dumps(changes, default=str), json.dumps(ms, default=str)]
+        metrics = compact_metrics(metrics)
+        tariffs = compact_tariffs(tariffs, texts)
+        # overdue milestones: the 14 days before asof in full, older ones counted (they are in the console)
+        old = [m for m in ms if m["flag"] == "outcome needed" and m["days"] < -14]
+        if old:
+            overdue_cut = {"older_than_14_days": len(old), "oldest": min(m["date"] for m in old)}
+            ms = [m for m in ms if m not in old]
     out = {
         "asof": a.asof, "since": since, "since_from": since_from,
         "counts": {"new_events": len(new), "new_rows": sum(len(e["ents"]) for e in new), "new_high": len(high),
@@ -203,7 +288,9 @@ def main():
         "quiet": not new and not [c for c in changes if "error" not in c],
         "new_events": [compact(e, rows) for e in new_sorted],
         "changes": changes,
-        "milestones": ms, "milestones_stale": {"events_past_30d": stale_rows, "state_past_30d": stale_state},
+        "milestones": ms, "milestones_stale": {"events_past_30d": stale_rows, "state_past_30d": stale_state,
+                                                **({"overdue_not_listed": overdue_cut} if overdue_cut else {})},
+        "stale_pipeline": stale,
         "standing_facts": state.get("standing_facts_for_the_brief"),
         "pipeline_baselines": state.get("pipeline_baselines_for_delta"),
         "remaining_gaps": state.get("REMAINING_GAPS"),
@@ -214,11 +301,19 @@ def main():
     }
     os.makedirs(os.path.dirname(os.path.abspath(a.out)) or ".", exist_ok=True)
     json.dump(out, open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False, default=str)
+    if a.ids_out:
+        ids = {"asof": a.asof, "since": since,
+               "high": [e["id"] for e in new_sorted if e["mat"] == HIGH],
+               "other": [e["id"] for e in new_sorted if e["mat"] != HIGH],
+               "changed": sorted({c.get("event_id") for c in changes if c.get("event_id")}),
+               "milestone_events": sorted({m["event"] for m in ms if m.get("event")})}
+        json.dump(ids, open(a.ids_out, "w", encoding="utf-8"), indent=1)
     urgent = sum(1 for m in ms if m["flag"] == "URGENT")
     need = sum(1 for m in ms if m["flag"] == "outcome needed")
     print(f"BRIEF_INPUT {len(new)} new events ({out['counts']['new_rows']} rows; {len(high)} high) · "
           f"{out['counts']['changes_on_older_events']} changes on older events · {len(ms)} milestones "
-          f"({urgent} URGENT, {need} outcome needed) · quiet={out['quiet']} · {os.path.getsize(a.out):,} bytes -> {a.out} · window since {since} ({since_from})")
+          f"({urgent} URGENT, {need} outcome needed) · quiet={out['quiet']} · {os.path.getsize(a.out):,} bytes -> {a.out} · window since {since} ({since_from})"
+          + (f" · STALE PIPELINE: {', '.join(x['issuer'] + ' ' + x['latest_period'] for x in stale)}" if stale else ""))
 
 
 if __name__ == "__main__":

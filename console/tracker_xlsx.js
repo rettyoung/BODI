@@ -51,7 +51,33 @@
     return Math.min(320, Math.max(76, 12 * most + 8));
   }
 
-  function build(ExcelJS, inputRows, asof) {
+  // One of the extra sheets computed by tracker/xlsx_sheets.py (data.json "sheets"): a header row and plain
+  // rows. Same cells as tracker/build_tracker.py add_extra_sheet(); keep the two in step.
+  const LEFT_TOP = {horizontal: "left", vertical: "top", wrapText: true};
+  function addExtraSheet(wb, sh) {
+    const ws = wb.addWorksheet(sh.name);
+    const ncol = sh.header.length;
+    ws.addRow(sh.header.slice());
+    ws.getRow(1).height = 28;
+    for (let ci = 1; ci <= ncol; ci++) {
+      const c = ws.getRow(1).getCell(ci);
+      c.font = {name: "Arial", size: 9, bold: true, color: {argb: "FFFFFFFF"}};
+      c.fill = fill(NAVY); c.alignment = CENTER; c.border = BORDER;
+    }
+    (sh.rows || []).forEach(src => {
+      const vals = [];
+      for (let i = 0; i < ncol; i++) { const v = src[i]; vals.push(v === undefined || v === "" ? null : v); }
+      const row = ws.addRow(vals);
+      for (let ci = 1; ci <= ncol; ci++) {
+        const c = row.getCell(ci);
+        c.font = {name: "Arial", size: 9}; c.alignment = LEFT_TOP; c.border = BORDER;
+      }
+    });
+    (sh.widths || []).slice(0, ncol).forEach((w, i) => { ws.getColumn(i + 1).width = w === 9 ? 9.001 : w; });
+    return ws;
+  }
+
+  function build(ExcelJS, inputRows, asof, extras) {
     const rows = sortRows(inputRows);
     const n = rows.length + 1;
     const wb = new ExcelJS.Workbook();
@@ -132,6 +158,7 @@
     blank(); put("Flags (rows)", "Count", {bold: true});
     put("On appeal", `=COUNTIF(${A("P")},"Yes")`);
     put("Superseded", `=COUNTIF(${A("Q")},"Yes")`);
+    (extras || []).forEach(sh => addExtraSheet(wb, sh));
     wb.calcProperties.fullCalcOnLoad = true;
     return wb;
   }

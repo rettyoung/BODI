@@ -16,6 +16,33 @@ and what they produced is in the row store. Only the two standing backfills rema
 
 ---
 
+## C-09 — Third-quarter 2026 pipeline figures for Duke, Dominion and Entergy (added 2026-11-30; due the first Sweep on or after 2026-12-07)
+
+The pipeline table (`metrics.json`) stops at 2026Q2 for Duke and Dominion although both reported Q3 a month
+ago; the IR ledger shows them as FIGURE and the Brief lists them under `stale_pipeline`. An interactive session
+on 30 Nov located the three decks but could not read the slides to the standard the table needs (a web reader's
+summary, and for Dominion a slide whose text came through out of order). Read each deck's PDF text at the
+address given and record what the slide states, as sweep.md 3.6 FIGURES describes. Nothing below is a figure
+to copy: each is what to look for and where.
+
+- **Duke** (deck dated 5 Nov 2026): `https://s201.q4cdn.com/583395453/files/content_files/Q3-2026-Earnings-Presentation_vF-_w-Reg-G_.pdf`.
+  Look for signed data-center ESAs (the reader gave about 7.8 GW, unchanged from Q2), the late-stage pipeline
+  (about 15.4 GW) and capacity under construction (about 5.2 GW, a figure the table has no measure for; record
+  it in the point's note, not as a new measure). Period 2026Q3, measures `esa_gw` and `late_stage_gw`.
+- **Dominion** (deck dated 30 Oct 2026): `https://s2.q4cdn.com/510812146/files/content_files/2026-10-30-DE-IR-3Q-2026-earnings-call-slides-vTC.pdf`,
+  the contracted-capacity slide (about slide 5). The reader's text suggested 32.8 / 9.8 / 12.2 GW for
+  `seloa_gw` / `cloa_gw` / `esa_gw` as of September 2026, but the order of the three numbers is not certain from
+  that text: take each from the slide's own labels, with `as_of` as the slide states it. The 30 Nov narrative
+  quoted about 48.5 GW as the current total; that is the December 2025 sum. If the brief repeats a total, it is
+  the sum the slide itself prints, or none.
+- **Entergy** (deck dated 2 Nov 2026): `https://s201.q4cdn.com/714390239/files/content_files/3Q26-Presentation.pdf`.
+  The reader found no aggregate signed figure, which matches `known_absent`. Confirm, and record the issuer in
+  the IR-2026Q3 obligation's `metric_not_stated` map with one sentence on what the deck does give (the range
+  above the base case, if it restates it), or add the point if the deck now states one.
+
+If a deck does not open to WebFetch, queue it as a `priority_documents` request for the manual pass and record
+this item BLOCKED with the error.
+
 ## C-07 — Docket-activity backfill (ongoing until empty)
 - data/backfill/enriched.jsonl: the docket-history backfill (filings since 2025-11-07 in the collector states) with
   document text, added a few hundred documents per night by the collector (collector/backfill_text.py). Each line

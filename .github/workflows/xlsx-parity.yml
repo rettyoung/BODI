@@ -29,6 +29,14 @@ jobs:
         run: |
           mkdir -p data/tests
           python tests/xlsx_parity.py out/py/Utility_Tracker_MASTER.xlsx out/exceljs.xlsx data/tests/xlsx_parity.json
+      - name: Build and compare on a live-shaped store
+        # long cells, line breaks, typographic and astral characters, events after the last brief (so the
+        # "This week" sheet has rows); the baseline alone has none of these (tests/make_live_shape.py)
+        run: |
+          python tests/make_live_shape.py out/store_live_shape
+          python tracker/build_console.py out/pkg2 --asof 2026-12-14 --since 2026-12-07 --store out/store_live_shape --deliverables out/py2
+          node tests/xlsx_build.js out/pkg2/data.json out/exceljs2.xlsx
+          python tests/xlsx_parity.py out/py2/Utility_Tracker_MASTER.xlsx out/exceljs2.xlsx out/xlsx_parity_live_shape.json
       - name: Record result
         if: always()
         run: |

@@ -21,7 +21,14 @@ from urllib.parse import quote, urljoin
 
 from common import Blocked
 
-TRACKED_STATES = ["AL", "AZ", "GA", "IL", "KS", "LA", "MO", "NC", "NM", "NV", "OH", "OK", "PA", "SC", "TX", "VA", "WV"]
+TRACKED_STATES = ["AL", "AZ", "GA", "IL", "KS", "LA", "MO", "NC", "NM", "NV", "OH", "OK", "PA", "SC", "TX", "VA", "WV"]   # fallback only
+
+
+def tracked_states(cfg):
+    """The states on the beat: every jurisdiction in the watch list except FERC (was a fixed list here, so a
+    state added to the watch list was not picked up by the legislature, court and queue adapters)."""
+    js = [k for k in (cfg.get("jurisdictions") or {}) if re.fullmatch(r"[A-Z]{2}", str(k))]
+    return sorted(js) or TRACKED_STATES
 STATE_NAMES = {"AL": "Alabama", "AZ": "Arizona", "GA": "Georgia", "IL": "Illinois", "KS": "Kansas", "LA": "Louisiana",
                "MO": "Missouri", "NC": "North Carolina", "NM": "New Mexico", "NV": "Nevada", "OH": "Ohio", "OK": "Oklahoma",
                "PA": "Pennsylvania", "SC": "South Carolina", "TX": "Texas", "VA": "Virginia", "WV": "West Virginia"}
@@ -98,7 +105,7 @@ def _eia(ctx):
         ctx.record("eia", "ok", f"no new period (latest {period})")
         return []
     totals = {}
-    for st in TRACKED_STATES:
+    for st in tracked_states(ctx.cfg):
         offset = 0
         while True:
             q = (f"https://api.eia.gov/v2/electricity/operating-generator-capacity/data/?frequency=monthly"
@@ -183,9 +190,11 @@ def openstates(ctx):
     trx = ctx.cfg.get("openstates_title_filter",
                       r"data (processing )?cent|large[- ]load|electric|utilit|energy|power|grid|transmission|ratepayer|"
                       r"nuclear|generat|interconnect|public service commission|corporation commission|demand response")
-    for st in TRACKED_STATES:
+    for st in tracked_states(ctx.cfg):
         for q in queries:
-          pages = 3 if os.environ.get("BACKFILL_SINCE") else 1    # a history pull reads deeper than the nightly run
+          # up to three pages (the loop stops at the first short page). One page was enough outside session; in
+          # January to March a busy state can change more than 20 matching bills in a night.
+          pages = 3
           for page in range(1, pages + 1):
             url = (f"https://v3.openstates.org/bills?jurisdiction={quote(STATE_NAMES[st])}&q={quote(q)}"
                    f"&updated_since={ctx.since}&sort=updated_desc&per_page=20&page={page}&include=actions")
@@ -216,6 +225,8 @@ def openstates(ctx):
                               "meta": {"session": b.get("session"), "latest_action": last.get("description"), "query": q}})
             if len(j.get("results") or []) < 20:
                 break
+            if page == pages:
+                ctx.record(f"cap:{st}:{q}", "ok", f"{pages * 20} bills read and more remain; the rest were not read tonight")
     return items
 
 
@@ -363,7 +374,7 @@ def queues(ctx):
             if skip_id and skip_id.search(str(pid or "")):
                 continue   # e.g. PJM serial entries "AH1-681 - moved to TC2", which the cycle export carries
             state = str(_pick(row, qd.get("state_cols", [r"^state$", r"state"])) or "").strip().upper()[:2]
-            if state not in TRACKED_STATES:
+            if state not in tracked_states(ctx.cfg):
                 continue
             try:
                 mw = float(str(_pick(row, qd.get("mw_cols", [r"summer.*mw", r"capacity.*mw", r"^mw", r"\bmw\b", r"capacity"])) or 0).replace(",", ""))
@@ -428,7 +439,32 @@ def legistar(ctx):
                           "filed": (m.get("MatterIntroDate") or "")[:10] or None,
                           "url": f"https://{c['client']}.legistar.com/LegislationDetail.aspx?ID={m.get('MatterId')}&GUID={m.get('MatterGuid')}",
                           "fetch": [], "meta": {"county": c["name"], "status": m.get("MatterStatusName"), "body": m.get("MatterBodyName")}})
-        ctx.record(c["client"], "ok", f"{len(rows)} matters, {n} on-topic")
+        # Outcomes (2026-11-30). The list above is by introduction date, so a rezoning introduced in September and
+        # voted in November never came back. A second read takes matters changed since the last run that were
+        # introduced earlier; each status a matter reaches is offered once.
+        v = 0
+        try:
+            changed = ctx.http.get(f"https://webapi.legistar.com/v1/{c['client']}/matters?$filter=MatterLastModifiedUtc ge "
+                                   f"datetime'{since}' and MatterIntroDate lt datetime'{since}'"
+                                   f"&$orderby=MatterLastModifiedUtc desc&$top=500").json()
+            for m in changed if isinstance(changed, list) else []:
+                text = " ".join(str(m.get(k) or "") for k in ("MatterName", "MatterTitle", "MatterTypeName", "MatterBodyName"))
+                status = (m.get("MatterStatusName") or "").strip()
+                if not rx.search(text) or not status:
+                    continue
+                v += 1
+                when = (m.get("MatterPassedDate") or m.get("MatterEnactmentDate") or m.get("MatterAgendaDate")
+                        or m.get("MatterLastModifiedUtc") or "")[:10] or None
+                items.append({"id": f"LEG:{c['client']}:{m.get('MatterId')}:{re.sub(r'[^a-z0-9]+', '-', status.lower())[:40]}",
+                              "jur": c["jur"], "source": "legistar", "kind": "agenda", "docket": m.get("MatterFile"),
+                              "title": f"{c['name']}: {(m.get('MatterTitle') or m.get('MatterName') or '')[:230]} — status: {status}",
+                              "filed": when,
+                              "url": f"https://{c['client']}.legistar.com/LegislationDetail.aspx?ID={m.get('MatterId')}&GUID={m.get('MatterGuid')}",
+                              "fetch": [], "meta": {"county": c["name"], "status": status, "body": m.get("MatterBodyName"),
+                                                     "outcome": True, "introduced": (m.get("MatterIntroDate") or "")[:10] or None}})
+        except Exception as e:  # noqa
+            ctx.log(f"legistar outcomes {c['client']}: {e!r}"[:200])
+        ctx.record(c["client"], "ok", f"{len(rows)} matters, {n} on-topic; {v} status changes on earlier matters")
     return items
 
 

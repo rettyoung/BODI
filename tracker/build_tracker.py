@@ -14,6 +14,7 @@ import sys
 
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.utils import get_column_letter
 
 import rowstore
 from vocab import COLUMNS, HEADERS, LEVERS, SUBJECTS, VENUES, MATERIALITY, CONFIDENCE, JURISDICTIONS
@@ -49,7 +50,36 @@ def row_height(vals):
     return min(320, max(76, 12 * most + 8))
 
 
-def build(rows, out, asof=None, baseline_note=None):
+LEFT_TOP = Alignment(horizontal="left", vertical="top", wrap_text=True)
+
+
+def add_extra_sheet(wb, sh):
+    """One of xlsx_sheets.extras(): a header row and plain rows. console/tracker_xlsx.js addExtraSheet() draws
+    the same cells; keep the two in step."""
+    ws = wb.create_sheet(sh["name"])
+    ncol = len(sh["header"])
+    ws.append(list(sh["header"]))
+    ws.row_dimensions[1].height = 28
+    for c in ws[1]:
+        c.font = Font(name="Arial", size=9, bold=True, color="FFFFFF")
+        c.fill = fill(NAVY)
+        c.alignment = CENTER
+        c.border = BORDER
+    for vals in sh["rows"]:
+        vals = [(None if v == "" else v) for v in list(vals)[:ncol]] + [None] * (ncol - len(vals))
+        ws.append(vals)
+        rr = ws.max_row
+        for ci in range(1, ncol + 1):
+            c = ws.cell(rr, ci)
+            c.font = Font(name="Arial", size=9)
+            c.alignment = LEFT_TOP
+            c.border = BORDER
+    for i, w in enumerate(sh["widths"][:ncol]):
+        ws.column_dimensions[get_column_letter(i + 1)].width = w
+    return ws
+
+
+def build(rows, out, asof=None, baseline_note=None, extras=None):
     probs = rowstore.validate(rows)
     rows = rowstore.sort_rows(rows)
     n = len(rows) + 1  # last data row
@@ -172,6 +202,8 @@ def build(rows, out, asof=None, baseline_note=None):
             bad = sorted({str(r[idx]) for r in rows if r[idx] not in vocab})
             probs.append(f"{name} totals {counted} != {total} rows; out-of-vocabulary: {bad}")
 
+    for sh in extras or []:
+        add_extra_sheet(wb, sh)
     wb.active = 0
     wb.save(out)
     return {"rows": total, "events": distinct, "problems": probs, "path": out}
@@ -182,8 +214,23 @@ if __name__ == "__main__":
     ap.add_argument("out")
     ap.add_argument("--store", default=rowstore.STORE)
     ap.add_argument("--asof")
+    ap.add_argument("--since", help="'This week' sheet: events found after this date (default: seven days before --asof)")
     a = ap.parse_args()
     _, rows = rowstore.load(a.store)
-    res = build(rows, a.out, asof=a.asof)
+    ex = None
+    if a.asof:   # the extra sheets need the store's sub-tables beside the rows
+        import json
+        import os
+        import subtables
+        import xlsx_sheets
+        try:
+            metrics = json.load(open(os.path.join(a.store, "metrics.json"), encoding="utf-8"))
+        except Exception:  # noqa
+            metrics = None
+        try:
+            ex = xlsx_sheets.extras(rows, a.asof, since=a.since, metrics=metrics, tariff_terms=subtables.merge(a.store))
+        except Exception as e:  # noqa
+            print(f"extra sheets not built: {e}", file=sys.stderr)
+    res = build(rows, a.out, asof=a.asof, extras=ex)
     print(res)
     sys.exit(1 if res["problems"] else 0)

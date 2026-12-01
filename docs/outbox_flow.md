@@ -39,6 +39,17 @@ flow owned by Rett sends it. Claude never holds the recipient address.
   the outbox, the Brief wrote a record without uploading, or nothing ran). They read OneDrive and write nothing.
   A Power Automate version (below) would be independent of Claude altogether and is still worth building.
 
+- **Outbox emptied (30 Nov, night).** The 30 Nov edition and the 16:53 test file, both mailed before the move step
+  existed, were moved to `outbox_sent` by hand, so the rule holds from here on: a file in `/outbox/` is unsent.
+- **Tuesday retries.** Two more Claude tasks (Tue 03:54 and 08:54 PT) re-run the Sweep and the Brief when Monday's
+  did not complete or was not delivered; both stop at once otherwise. The Brief retry tests for the delivered file
+  in `outbox_sent`, which is one more reason the move step matters.
+- **Subject from the file's title (not done in the flow).** From 30 Nov the Brief writes `<title>` + the full
+  subject + `</title>` as the first line of the outbox file. To use it, change the Send step's Subject expression to
+  `if(contains(string(triggerBody()), '<title>'), first(split(split(string(triggerBody()), '<title>')[1], '</title>')), replace(triggerOutputs()?['headers']?['x-ms-file-name'], '.html', ''))`.
+  The subject then carries "—" and "·" as written; without the change the flow goes on using the ASCII file name,
+  which works.
+
 ## Additions (proposed 2026-11-30; the first is done)
 
 1. **Move the sent file.** After "Send an email (V2)" add **OneDrive for Business — Move or rename a file**: source =

@@ -35,6 +35,25 @@ def merge_additions(cfg, add_dir, log=print):
     return cfg
 
 
+def merge_auto_watch(cfg, path):
+    """Dockets the collector put on watch itself (run.auto_watch): {jurisdiction: [{docket, since, why, ...}]}."""
+    try:
+        import json
+        aw = json.load(open(path, encoding="utf-8"))
+    except Exception:  # noqa  (absent on a fresh clone)
+        return cfg
+    dockets = cfg.setdefault("dockets", {})
+    for jur, entries in (aw or {}).items():
+        have = dockets.setdefault(str(jur), [])
+        for e in entries or []:
+            n = str((e or {}).get("docket") or "")
+            if n and n not in {str(x) for x in have}:
+                have.append(n)
+                cfg.setdefault("_auto_watched", {}).setdefault(str(jur), []).append(n)
+    return cfg
+
+
 def load(root):
     cfg = yaml.safe_load(open(os.path.join(root, "config", "watchlist.yaml"), encoding="utf-8"))
-    return merge_additions(cfg, os.path.join(root, "config", "additions"))
+    cfg = merge_additions(cfg, os.path.join(root, "config", "additions"))
+    return merge_auto_watch(cfg, os.path.join(root, "data", "state", "auto_watch.json"))

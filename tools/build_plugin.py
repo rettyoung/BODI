@@ -57,6 +57,9 @@ def main(argv=None):
     for top in PACKAGED:
         shutil.copytree(os.path.join(ROOT, top), os.path.join(bodi, top),
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    # the prompts, as a fallback copy only (not in CODE_SHA256.txt: a run with a clone always reads the clone's
+    # prompts, and a prompt edit must not make the "copies are current" check say the code differs)
+    shutil.copytree(os.path.join(ROOT, "prompts"), os.path.join(bodi, "prompts"))
     with open(os.path.join(bodi, "BODI_COMMIT"), "w", newline="\n") as f:
         f.write(commit + "\n")
     lines = []

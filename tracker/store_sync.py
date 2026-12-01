@@ -312,6 +312,22 @@ def cmd_sizes(a):
         print(rel, os.path.getsize(os.path.join(a.dir, rel)))
 
 
+def cmd_ref(a):
+    """The file reference the connector accepts in place of content (store_io.md S0a): one line per file,
+    REF <path> bytes=<n> contentBase64=sha256:<hex>:<absolute path>. Nothing is typed, so nothing can drift."""
+    bad = 0
+    for f in a.files:
+        p = os.path.abspath(f)
+        try:
+            b = open(p, "rb").read()
+        except OSError as e:
+            print(f"REF {f} ERROR {e}")
+            bad += 1
+            continue
+        print(f"REF {f} bytes={len(b)} contentBase64=sha256:{hashlib.sha256(b).hexdigest()}:{p}")
+    sys.exit(1 if bad else 0)
+
+
 def _restore_newline(path, want):
     got = os.path.getsize(path)
     if want is not None and got == want - 1:
@@ -443,6 +459,7 @@ def main():
     p.set_defaults(fn=cmd_manifest)
     p = sp.add_parser("files"); p.add_argument("dir"); p.set_defaults(fn=cmd_files)
     p = sp.add_parser("sizes"); p.add_argument("dir"); p.set_defaults(fn=cmd_sizes)
+    p = sp.add_parser("ref"); p.add_argument("files", nargs="+"); p.set_defaults(fn=cmd_ref)
     p = sp.add_parser("load"); p.add_argument("dir"); p.add_argument("--top"); p.add_argument("--runs")
     p.add_argument("--manual"); p.add_argument("--manifest-text"); p.add_argument("--mirror")
     p.add_argument("--mirror-version"); p.add_argument("--mirror-error"); p.add_argument("--recheck", action="store_true")

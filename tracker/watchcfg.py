@@ -52,5 +52,19 @@ def load(data=None):
         for name in add.get("parties") or []:
             if str(name) not in parties:
                 parties.append(str(name))
+    # dockets the collector put on watch itself (collector/run.py auto_watch): <clone>/data/state/auto_watch.json
+    try:
+        import json
+        aw = json.load(open(os.path.join(os.path.dirname(os.path.dirname(p)), "data", "state", "auto_watch.json"),
+                            encoding="utf-8"))
+    except Exception:  # noqa
+        aw = {}
+    for jur, entries in (aw or {}).items():
+        have = cfg.setdefault("dockets", {}).setdefault(str(jur), [])
+        for e in entries or []:
+            n = str((e or {}).get("docket") or "")
+            if n and n not in {str(x) for x in have}:
+                have.append(n)
+                cfg.setdefault("_auto_watched", {}).setdefault(str(jur), []).append(n)
     cfg["_path"] = p
     return cfg

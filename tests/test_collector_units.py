@@ -107,6 +107,112 @@ def test_the_live_watch_list_loads_with_additions():
         assert p["url"].startswith("https://") and all(u.startswith("https://") for u in p.get("more") or [])
 
 
+class _Resp:
+    def __init__(self, text="", data=None):
+        self.text, self._data = text, data
+
+    def json(self):
+        return self._data
+
+
+class _Http:
+    def __init__(self, resp):
+        self.resp, self.calls = resp, []
+
+    def get(self, url, **kw):
+        self.calls.append((url, kw.get("params")))
+        return self.resp(url, kw.get("params")) if callable(self.resp) else self.resp
+
+
+class _Ctx:
+    def __init__(self, cfg, http, since="2026-11-20"):
+        self.cfg, self.http, self.since, self.sub, self.notes = cfg, http, since, {}, []
+
+    def record(self, sid, status, note=""):
+        self.sub[sid] = {"status": status, "note": note}
+
+    def log(self, msg):
+        self.notes.append(msg)
+
+
+TX_PAGE = """<table><tr><th>Control</th><th>Filings</th><th>Utility</th><th>Description</th></tr>
+<tr><td><strong><a href="/search/filings/?ControlNumber=60513&amp;UtilityType=E">60513</a></strong></td><td> 1 </td>
+ <td> LUPINUS SOLAR, LLC </td><td> APPLICATION OF LUPINUS SOLAR, LLC FOR A POWER GENERATION COMPANY REGISTRATION </td></tr>
+<tr><td><strong><a href="/search/filings/?ControlNumber=60524&amp;UtilityType=E">60524</a></strong></td><td> 1 </td>
+ <td> PUC OPDM </td><td> COMPLIANCE FILING FOR DOCKET NO. 59399 (JOINT APPLICATION OF COMANCHE PEAK POWER COMPANY LLC AND AMAZON DATA SERVICES, INC.) </td></tr>
+<tr><td><strong><a href="/search/filings/?ControlNumber=58481&amp;UtilityType=E">58481</a></strong></td><td> 1 </td>
+ <td> ONCOR </td><td> ALREADY WATCHED </td></tr></table>"""
+
+
+def test_texas_new_dockets_skip_registrations_and_watched_numbers():
+    ctx = _Ctx({"dockets": {"TX": ["58481"]}}, _Http(_Resp(text=TX_PAGE)))
+    out = A._tx_new_dockets(ctx)
+    assert [i["docket"] for i in out] == ["60524"], out
+    it = out[0]
+    assert it["id"] == "TXDKT:60524" and it["meta"]["new_docket"] and it["fetch"] == [{"tx_item": ["60524", "1"]}]
+    assert "AMAZON DATA SERVICES" in it["title"] and it["entity"] == "PUC OPDM"
+    assert ctx.sub["new_dockets"]["status"] == "ok" and "3 listed, 1 offered" in ctx.sub["new_dockets"]["note"]
+    params = ctx.http.calls[0][1]
+    assert params["ItemNumber"] == 1 and params["DateFiledFrom"].startswith("11/20/2026")
+
+
+def test_texas_new_dockets_empty_page_is_a_suspect_zero_not_ok():
+    ctx = _Ctx({"dockets": {"TX": []}}, _Http(_Resp(text="<html>No search criteria specified</html>")))
+    assert A._tx_new_dockets(ctx) == [] and ctx.sub["new_dockets"]["status"] == "suspect_zero"
+
+
+def test_georgia_new_dockets_are_listed_once_and_routine_matters_dropped():
+    rows = [{"recordType": "Docket", "id": 57454, "title": "Georgia Power Company's 2027 CARES RFP", "status": "Open",
+             "docketDate": "2026-11-25T00:00:00", "companyName": "Georgia Power Company"},
+            {"recordType": "Docket", "id": 57436, "title": "Request for Transfer of Retail Electric Service",
+             "description": "Sawnee EMC ...", "docketDate": "2026-11-26T00:00:00"},
+            {"recordType": "Docket", "id": 55378, "title": "watched", "docketDate": "2026-11-27T00:00:00"},
+            {"recordType": "Docket", "id": 50000, "title": "old", "docketDate": "2026-09-01T00:00:00"}]
+    ctx = _Ctx({"dockets": {"GA": ["55378"]}}, _Http(_Resp(data={"resultsItems": rows})))
+    out = A._ga_new_dockets(ctx)
+    assert [i["id"] for i in out] == ["GADKT:57454"], out
+    assert len(ctx.http.calls) == len(A.GA_NEW_QUERIES) and out[0]["url"].endswith("docketId=57454")
+
+
+def test_a_timed_out_adapter_keeps_what_it_gathered():
+    def adapter(ctx):
+        items = [{"id": "TX:1"}, {"id": "TX:2"}]
+        raise run.Timeout()
+    adapter.__code__ = adapter.__code__.replace(co_filename="/x/collector/adapters.py")
+    try:
+        adapter(None)
+    except run.Timeout as e:
+        assert [i["id"] for i in run.salvage(e.__traceback__)] == ["TX:1", "TX:2"]
+    try:
+        raise run.Timeout()
+    except run.Timeout as e:
+        assert run.salvage(e.__traceback__) == []
+
+
+def test_auto_watch_takes_a_new_docket_that_names_a_party_or_the_subject():
+    with tempfile.TemporaryDirectory() as d:
+        old = run.AUTO_WATCH
+        run.AUTO_WATCH = os.path.join(d, "auto_watch.json")
+        try:
+            cfg = {"dockets": {"TX": ["58481"]}}
+            new = {"id": "TXDKT:60524", "jur": "TX", "docket": "60524", "title": "COMPLIANCE FILING", "meta": {"new_docket": True}}
+            assert run.auto_watch(cfg, new, ["Amazon Data Services"]) == "party: Amazon Data Services"
+            assert run.auto_watch(cfg, {**new, "docket": "60600", "title": "Tariff for large-load customers"}, []) == "subject: large-load"
+            assert run.auto_watch(cfg, {**new, "docket": "60601", "title": "Fuel factor"}, []) is None
+            assert run.auto_watch(cfg, {**new, "docket": "58481"}, ["Google"]) is None, "already watched"
+            assert run.auto_watch(cfg, {**new, "meta": {}}, ["Google"]) is None, "only dockets the collector discovered"
+            merged = watchcfg.merge_auto_watch({"dockets": {"TX": ["58481"]}}, run.AUTO_WATCH)
+            assert merged["dockets"]["TX"] == ["58481", "60524", "60600"] and merged["_auto_watched"] == {"TX": ["60524", "60600"]}
+        finally:
+            run.AUTO_WATCH = old
+
+
+def test_tracked_states_come_from_the_watch_list():
+    import adapters2
+    assert adapters2.tracked_states({"jurisdictions": {"FERC": {}, "TX": {}, "IN": {}}}) == ["IN", "TX"]
+    assert adapters2.tracked_states({}) == adapters2.TRACKED_STATES
+
+
 if __name__ == "__main__":
     n = 0
     for name, fn in sorted(globals().items()):

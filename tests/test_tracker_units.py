@@ -10,6 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tracker"))
 
 import brief_check  # noqa: E402
+import build_tracker  # noqa: E402
 import brief_input  # noqa: E402
 import ir_ledger  # noqa: E402
 import proposals  # noqa: E402
@@ -85,7 +86,8 @@ def test_brief_window_opens_at_the_newest_delivered_record():
 
 
 C = "https://claude.ai/artifact/XYZ"
-GOOD = (f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p><p><a href="{C}#dl.pdf">Weekly narrative (.pdf)</a></p>'
+GOOD = ('<title>Utility Tracker — week of 7 Dec 2026</title>'
+        f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p><p><a href="{C}#dl.pdf">Weekly narrative (.pdf)</a></p>'
         f'<p><a href="{C}">Console</a></p><p>Links open in Claude for anyone at Blue Owl; each download asks once to confirm.</p>'
         '<h3>Upcoming milestones</h3><p>10 Dec: ERCOT report.</p><h3>This week</h3>'
         '<p><b>Duke</b>: signed ESAs 7.8 GW; a 75% minimum bill; $1,200 million plan. Reported.</p>')
@@ -100,6 +102,12 @@ def test_brief_check_passes_a_sound_email_and_names_each_fault():
     assert kinds == ["FIGURES", "READER", "SECTIONS"], probs
     assert any("9.1 GW" in p for p in probs)
     assert not any("READER" in p for p in brief_check.check(GOOD.replace("Reported.", "A bring-your-own-capacity rule."), INPUT))
+    assert any(p.startswith("TITLE") for p in brief_check.check(GOOD.replace("—", "&mdash;"), INPUT))
+    assert any(p.startswith("TITLE") for p in brief_check.check(GOOD.split("</title>")[1], INPUT))
+    stale = {**INPUT, "stale_pipeline": [{"issuer": "Duke", "latest_period": "2026Q2", "expected_period": "2026Q3",
+                                           "figures": {"esa_gw": 7.8}}]}
+    assert any(p.startswith("STALE") for p in brief_check.check(GOOD, stale)), "an old figure quoted as current"
+    assert brief_check.check(GOOD.replace("signed ESAs 7.8 GW", "signed ESAs 7.8 GW (Q2 2026)"), stale) == []
     nolinks = GOOD.replace(f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p>', "")
     assert any(p.startswith("LINKS") for p in brief_check.check(nolinks, INPUT))
     assert any(p.startswith("LENGTH") for p in brief_check.check(GOOD + "<p>" + "word " * 700 + "</p>", INPUT))
@@ -167,6 +175,109 @@ def test_workbook_row_height_follows_the_longest_cell():
     assert build_tracker.row_height(long) == 12 * 13 + 8
     huge = list(base); huge[9] = "x" * 5000
     assert build_tracker.row_height(huge) == 320
+
+
+
+def test_stale_pipeline_names_issuers_behind_the_reported_quarter():
+    import brief_input as B
+    import datetime as dt
+    assert B.expected_quarter(dt.date(2026, 12, 7)) == "2026Q3" and B.expected_quarter(dt.date(2027, 2, 1)) == "2026Q3"
+    assert B.expected_quarter(dt.date(2027, 2, 20)) == "2026Q4" and B.expected_quarter(dt.date(2026, 5, 20)) == "2026Q1"
+    m = {"data": [{"issuer": "Dominion", "period": "2026Q2", "measure": "esa_gw", "value": 12.0},
+                  {"issuer": "Dominion", "period": "2025Q4", "measure": "esa_gw", "value": 10.2},
+                  {"issuer": "AEP", "period": "2026Q3", "measure": "contracted_gw", "value": 84},
+                  {"issuer": "Entergy", "period": "2026Q2", "measure": "prospective_gw", "value": 17},
+                  {"issuer": "ERCOT", "period": "2026-09", "measure": "x", "value": 1}],
+         "known_absent": [{"issuer": "Entergy", "period": "any", "measure": "esa_gw"}]}
+    st = B.stale_pipeline(m, dt.date(2026, 12, 7))
+    assert [x["issuer"] for x in st] == ["Dominion"] and st[0]["figures"] == {"esa_gw": 12.0}
+    c = B.compact_metrics({"data": m["data"] + [{"issuer": "Dominion", "period": f"2025Q{i}", "measure": "esa_gw", "value": i} for i in (1, 2, 3)]})
+    assert [r["period"] for r in c["data"] if r["issuer"] == "Dominion"] == ["2025Q3", "2025Q4", "2026Q2"]
+
+
+
+def test_extra_sheets_are_plain_tables_both_builders_can_draw():
+    import datetime as dt
+    import xlsx_sheets as X
+    def row(date, eid, ent, nd="", mat="High / near-term", sup=""):
+        r = [""] * 26
+        r[0], r[1], r[2], r[3], r[7], r[8], r[11], r[12], r[13], r[16] = date, eid, ent, "TX", "Docket 1", "Headline", "Order due", nd, mat, sup
+        return r
+    rows = [row("2026-12-01", "E-20261207-001", "Oncor", "2026-12-20", "Medium / long-term"),
+            row("2026-12-02", "E-20261207-002", "ERCOT", "2027-06-01"),
+            row("2026-11-01", "E-20261102-001", "AEP", "2026-12-10"),
+            row("2026-12-03", "E-20261207-003", "Old", "2026-12-11", sup="Yes")]
+    sh = X.extras(rows, "2026-12-07", since="2026-11-30",
+                  state={"near_term_milestones": [{"date": "2026-12-15", "item": "ERCOT board", "status": "open"},
+                                                  {"date": "2026-12-16", "item": "closed one", "status": "RESOLVED"}]},
+                  metrics={"data": [{"issuer": "Duke", "period": "2026Q3", "measure": "esa_gw", "value": 8.0},
+                                    {"issuer": "Duke", "period": "2025Q3", "measure": "esa_gw", "value": None}]},
+                  tariff_terms={"data": [{"utility": "EPE", "jurisdiction": "NM", "tariff": "Rate 50", "threshold_mw": 30.0}]})
+    by = {s["name"]: s for s in sh}
+    assert list(by) == ["This week", "Milestones", "Tariff terms", "Pipeline"]
+    assert [r[1] for r in by["This week"]["rows"]] == ["ERCOT", "Oncor"], "High first; superseded and older events left out"
+    assert [(r[0], r[5]) for r in by["Milestones"]["rows"]] == [("2026-12-10", "Order due"), ("2026-12-15", "ERCOT board"), ("2026-12-20", "Order due")]
+    assert by["Pipeline"]["rows"] == [["Duke", "2026Q3", "esa_gw", 8, None, None, None, None]], "an integral float is written as an int"
+    assert by["Tariff terms"]["rows"][0][5] == 30
+    for s_ in sh:
+        assert len(s_["widths"]) == len(s_["header"]) and 9 not in s_["widths"]
+        assert all(len(r) == len(s_["header"]) and all(v is None or isinstance(v, (str, int, float)) for v in r) for r in s_["rows"])
+    with tempfile.TemporaryDirectory() as d:
+        out = os.path.join(d, "t.xlsx")
+        build_tracker.build([r for r in rows], out, asof="2026-12-07", extras=sh)
+        from openpyxl import load_workbook
+        wb = load_workbook(out)
+        assert wb.sheetnames == ["Tracker", "Summary", "This week", "Milestones", "Tariff terms", "Pipeline"]
+        assert wb["Milestones"].cell(2, 2).value == 3 and wb["Milestones"].cell(1, 1).font.b
+
+
+
+def test_manual_prep_worklist_since_dates_and_finish_counts_pass_the_check():
+    import manual_check
+    import manual_prep as M
+    with tempfile.TemporaryDirectory() as d:
+        md = os.path.join(d, "manual"); os.makedirs(md)
+        W = lambda p, o: json.dump(o, open(os.path.join(d, p), "w"))  # noqa: E731
+        W("manual_queue.json", {"states": {"VA": {"dockets": {"PUR-1": "2026-10-01", "PUR-2": "2026-10-20"}, "requests": [{"what": "x"}]},
+                                           "FERC": {"dockets": ["EL25-49"], "new_cases_since": "2026-11-12"}},
+                                "priority_documents": [{"state": "NC", "docket": "E-7", "document": "order", "event": "E-1"}]})
+        W("manual/manual_2026-11-14-0130.json", {"complete": True, "finished": "2026-11-14T02:30:00Z", "budget": {"stopped_by": "rett_stop"}})
+        W("manual/manual_2026-11-14-0130_VA.json", {"state": "VA", "dockets_checked": [{"docket": "PUR-1", "newest_filing_seen": "2026-11-10"},
+                                                                                           {"docket": "PUR-2", "newest_filing_seen": "2026-10-05"}]})
+        W("manual/manual_2026-11-20-0100_VA.json", {"state": "VA", "dockets_checked": [{"docket": "PUR-1", "newest_filing_seen": "2026-11-19"}]})
+        W("manual/pass_state.json", {"updated_by_run": "2026-11-14-0130", "new_cases_since": {"VA": "2026-11-13"},
+                                     "carry_forward": [{"state": "VA", "docket": "PUR-1", "what": "Exhibit 1", "reason": "time", "first_queued": "2026-11-07-0100", "runs": 2},
+                                                       {"state": "OH", "docket": "26-1", "what": "order", "reason": "captcha", "first_queued": "2026-11-14-0130"}],
+                                     "watching": [{"state": "NC", "docket": "E-7", "what": "order"}]})
+        w = M.worklist(d, M._now("2026-12-04T17:00:00Z"))
+        va = {x["docket"]: x for x in w["states"]["VA"]["dockets"]}
+        assert va["PUR-1"]["since"] == "2026-11-10" and va["PUR-1"]["from"] == "earlier manual run", "the abandoned run's date is not used"
+        assert va["PUR-2"]["since"] == "2026-10-20" and w["states"]["FERC"]["new_cases_since"] == "2026-11-12"
+        assert list(w["states"]) == ["VA", "FERC", "OH"] and w["backlog"]["abandoned_runs"] == ["2026-11-20-0100"]
+        assert w["backlog"]["ask_long_pass"] and not w["resume"] and [i["docket"] for i in w["needs_rett"]] == ["26-1"]
+        # this run: VA worked, one item still carried (third run -> escalate), one new; OH untouched
+        run = "2026-12-04-1700"
+        wd = os.path.join(d, "work"); os.makedirs(wd)
+        V = lambda p, o: json.dump(o, open(os.path.join(wd, p), "w"))  # noqa: E731
+        V(f"manual_{run}_VA.json", {"state": "VA", "status": "partial", "documents": [{"docket": "PUR-2"}, {"docket": "PUR-2"}],
+                                     "new_cases": [{"docket": "PUR-9"}], "new_cases_covered": {"from": "2026-11-13", "to": "2026-12-03"},
+                                     "gaps": [{"item": "Exhibit 1", "attempted": "3 attachments listed", "blocker": "time", "needs_rett": False}],
+                                     "carry_forward": [{"state": "VA", "docket": "PUR-1", "what": "Exhibit 1", "reason": "time"},
+                                                       {"state": "VA", "docket": "PUR-2", "what": "brief", "reason": "partial_read"}],
+                                     "watching": [{"state": "VA", "docket": "PUR-2", "what": "final order"}]})
+        V(f"progress_{run}.json", {"started": "2026-12-04T17:00:00Z", "minutes_budget": 60, "extensions": [], "deferred_open": 2,
+                                    "deferred_resolved_in_catchup": 1, "rett_asks": [{"at": "x", "items": ["OH 26-1"], "answer": "skipped"}],
+                                    "stop": {"at": "x", "reason": "rett_stop", "asked": True, "answer": "stop"}})
+        ps, man = M.finish(wd, run, "rett_stop", json.load(open(os.path.join(md, "pass_state.json"))), M._now("2026-12-04T17:48:00Z"))
+        assert ps["new_cases_since"]["VA"] == "2026-12-03"
+        cf = {(i["state"], i["docket"]): i for i in ps["carry_forward"]}
+        assert cf[("VA", "PUR-1")]["escalate"] and cf[("VA", "PUR-1")]["first_queued"] == "2026-11-07-0100" and cf[("VA", "PUR-1")]["runs"] == 3
+        assert ("OH", "26-1") in cf and cf[("VA", "PUR-2")]["first_queued"] == run
+        assert man["documents"] == 2 and man["new_cases"] == 1 and man["carried_forward"] == 3 and man["watching"] == 2
+        assert man["carried_forward_by_reason"] == {"captcha": 1, "time": 1, "partial_read": 1} and man["budget"]["minutes_used"] == 48
+        json.dump(ps, open(os.path.join(wd, "pass_state.json"), "w")); json.dump(man, open(os.path.join(wd, f"manual_{run}.json"), "w"))
+        problems, _ = manual_check.check(wd, run, None, M._now("2026-12-04T17:50:00Z"))
+        assert problems == [], problems
 
 
 if __name__ == "__main__":
