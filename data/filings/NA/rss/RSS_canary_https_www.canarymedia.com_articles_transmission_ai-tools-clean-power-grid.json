@@ -1,0 +1,27 @@
+{
+ "id": "RSS:canary:https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+ "jur": null,
+ "source": "rss:canary",
+ "kind": "news",
+ "docket": null,
+ "title": "These AI tools could help get clean power onto the grid faster",
+ "filed": "2026-12-02",
+ "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:canary",
+  "rto": null,
+  "summary": "Sluggish interconnection queues may be the single biggest barrier to bringing clean energy onto the U.S. power grid. AI tools could help pick up the pace.  In the past few months, a major grid operator and a large utility have shared promising results from their experiments using AI to expedite key parts of the …",
+  "feed": "canary",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-02T15:35:50Z",
+ "run_id": "2026-12-02-1519",
+ "keywords": [
+  "interconnection",
+  "queue"
+ ],
+ "party_hits": [],
+ "documents": []
+}

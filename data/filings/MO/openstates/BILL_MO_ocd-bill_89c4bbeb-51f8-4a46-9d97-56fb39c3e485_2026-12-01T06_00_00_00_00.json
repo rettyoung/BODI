@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/89c4bbeb-51f8-4a46-9d97-56fb39c3e485:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 321",
+ "title": "Creates provisions for electrical choice and competition",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/HB321/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled (H)",
+  "query": "large load"
+ },
+ "collected_at": "2026-12-02T15:47:32Z",
+ "run_id": "2026-12-02-1519",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

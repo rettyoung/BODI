@@ -1,0 +1,44 @@
+{
+ "id": "NRC:ML26327A068",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000331",
+ "title": "Duane Arnold (NextEra restart): Update to Duane Arnold Energy Center Regulatory Path to Reauthorization of Power Operations [['Letter', 'Schedule and Calendars']]",
+ "filed": "2026-12-02",
+ "entity": [
+  "NextEra Energy Duane Arnold, LLC"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2632/ML26327A068.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2632/ML26327A068.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Duane Arnold (NextEra restart)",
+  "accession": "ML26327A068",
+  "document_date": "2026-11-20"
+ },
+ "collected_at": "2026-12-02T15:22:47Z",
+ "run_id": "2026-12-02-1519",
+ "keywords": [
+  "emergency",
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2632/ML26327A068.pdf",
+   "name": null,
+   "bytes": 616794,
+   "sha256": "89302a087425b69305cc098a04d53bb6920ba2bbae4a38e94f06d7522a73dd72",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 4,
+   "truncated": false,
+   "text": "NEXTera®\nENERGY.                                                                         November 20, 2026\n                                  DUANE                                               L-2026-158\n                                 ARNOLD\n\n\nU.S. Nuclear Regulatory Commission\nATTN: Document Control Desk\nWashington, DC 20555\n\nDuane Arnold Energy Center\nDocket No. 50-331\nRenewed Facility License No. DPR-49\n\nUpdate to Duane Arnold Energy Center Regulatory Path to Reauthorization of Power\nOperations\n\nReferences:\n   1. Letter from NextEra Energy Duane Arnold, LLC to USN RC, \"Duane Arnold Energy Center\n       Regulatory Path to Potential Reauthorization of Power Operations\", dated January 23,\n       2025 (ADAMS Accession No. ML25023A265)\n\nNextEra Energy Duane Arnold, LLC (\"NextEra\"), is submitting to the U.S. Nuclear Regulatory\nCommission (\"NRC\"), an update to the letter dated January 23, 2025, describing the regulatory\npath for the potential reauthorization of power operations at Duane Arnold Energy Center (\"DAEC\")\n(Reference 1). The regulatory path remains consistent with the process described in NRC\nInspection Manual Chapter (\"IMC\") 2562, \"Light Water Reactor Inspection Program for Restart of\nReactor Facilities Following Permanent Cessation of Power Operations\". While the regulatory\npath to reauthorization of power operations outlined in Reference 1 remains unchanged, NextEra\nis submitting this updated letter to inform NRC Staff of changes to the original schedule provided\nin Reference 1.\n\nThe updated information in this letter involves a change in the projected submittal of an application\nfor Subsequent License Renewal (\"SLR\"). In Reference 1, NextEra communicated an anticipated\nSLR Application date of Fourth Quarter 2025. This schedule has been revised , and NextEra is now\nanticipating an SLR Application submittal in the First Quarter of 2027. All other target dates in\nEnclosure 1 of Reference 1 remain unchanged.\n\nThis letter contains no new and no revised regulatory commitments.\n\nIf you have any questions regarding this matter, please contact Ms. Maribel Valdez, Senior.\nManager, Operator Fleet Licensing, at 561-904-5164.\n\nSincerely,\n\n\n\n\n        ~~\nKenne:Mack\nDirector, Fleet Regulatory Affairs\n\nNextEra Energy Duane Arnold , LLC\n\n3277 DAEC Road, Palo, IA 52324\n\fDocument Control Desk\nL-2026-158\nPage 2 of 2\n\n\nEnclosure:     Duane Arnold Energy Center Indicative Schedule of Submittals\n\n\nCc:   NRC Region Ill Administrator\n      NRC Decommissioning Inspector\n      NRC NMSS Project Manager\n      Designated Iowa State Official\n\f           Enclosure to\n            L-2026-158\n  Duane Arnold Energy Center\nIndicative Schedule of Submittals\n\fL-2026-158\nEnclosure\nPage 1 of 1\n\n\n                                           Duane Arnold Energy Center\n                                         Indicative Schedule of Submittals\n\n\nThis enclosure provides an updated milestone schedule of submittals supporting the reauthorization of power\noperations at Duane Arnold Energy Center (DAEC).\n\n\nIndicative Schedule\n\n Submit Request for Exemption from 10 CFR 50.82                                         First Quarter 2025\n\n Submit LARs to update the Facility License and TS (including Administrative           Third Quarter 2025\n Controls such as Licensed Operator Requirements) to the previously\n approved state at the time of shutdown, thereby allowing the resumption of\n power operations.\n\n Submit LARs to reinstate the DAEC: Physical Security Plan; Cyber Security            Fourth Quarter 2025\n Plan for an Operating Reactor\n\n Submit LAR to reinstate the DAEC: Emergency Plan and Emergency Action                  First Quarter 2026\n Levels for an Operating Reactor\n\n Submit Application for Subsequent License Renewal                                      First Quarter 2027\n\n Submit Operational Readiness Letter to verify and document the completion              First Quarter 2028\n of plant restoration activities and serve as notice that the facility is ready to\n load fuel and to recommence commercial operations.\n\n NRC Authorization to support initial reactor fuel loading                           Second Quarter 2028\n\n Duane Arnold Restart                                                                 Fourth Quarter 2028\n\n\nCommunications Plan\n\nNextEra will continue to communicate progress towards finalizing plans to pursue reauthorization of power operations\nat DAEC through established meetings with the NRC Office of Nuclear Reactor Regulation, NRC Region Ill, licensing\naction pre-submittal meetings, and periodic DAEC NRC Project Manager status meetings.\n\f"
+  }
+ ]
+}
