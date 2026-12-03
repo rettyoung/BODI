@@ -1,0 +1,24 @@
+{
+ "id": "BILL:MO:ocd-bill/05ca5f3d-ce8a-478c-87ec-0d0ee7d3ceb5:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 53",
+ "title": "Creates provisions relating to large load data centers",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/SB53/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-03T07:35:11Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "data center",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

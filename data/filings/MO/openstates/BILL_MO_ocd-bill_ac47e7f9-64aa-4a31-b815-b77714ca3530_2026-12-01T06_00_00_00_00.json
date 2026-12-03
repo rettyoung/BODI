@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/ac47e7f9-64aa-4a31-b815-b77714ca3530:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 31",
+ "title": "Creates provisions relating to the regulation of large load electric customers",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/SB31/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled",
+  "query": "large load"
+ },
+ "collected_at": "2026-12-03T07:35:11Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

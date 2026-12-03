@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/4ddcf2aa-8f93-4676-86b9-3ab10d7b3399:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 73",
+ "title": "Enacts a moratorium on the construction of data centers",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/SB73/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-03T07:35:11Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": "TXDKT:60549",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60549",
+ "title": "REMAND OF DOCKET NO. 52715 (APPLICATION OF DENTON MUNICIPAL ELECTRIC TO CHANGE RATES FOR WHOLESALE TRANSMISSION SERVICE)",
+ "filed": null,
+ "entity": "PUC OPDM",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60549&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60549",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-03T07:15:40Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "ESA",
+  "transmission service"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60549_1_1706292.ZIP",
+   "name": null,
+   "bytes": 16601,
+   "sha256": "8b91e81aabb0d7ecaf93e1dcf57b169b763d211cfebb03367551922349bb6580",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== 52715 ControlReqForm.pdf ===\n                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n                                              12/2/2026\nDATE REQUEST FILED OR INITIATED: ________________                             CONTROL NO. ___________________________\n\n\nCompleted by Requesting Staff:\n                      Remand of Docket No. 52715 (Application of Denton Municipal Electric to Change\nSTYLE:                Rates for Wholesale Transmission Service)\n\n                  ____________________________________________________________________________________________\n\n\nUTILITY TYPE:             TELEPHONE __________ELECTRIC __________ WATER__________OTHER ____________\n\nUTILITY INVOLVED (if any) or PUC: ________________________________________________________________________\n\nKEY PUC STAFF:                   _________________           DIVISION:            _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\nCOMMENTS:\n\n\n                  ____________________________________________________________________________________________\n\nREQUESTED BY:\n                          Mark Hovenkamp\n                          _______________________            EXTENSION:        6-7242\n                                                                               ____________________\n\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classification, refer to AIS Classification Chart and/or SubClass Definitions Guide]\n\n\n\n              D\nAIS: CATEGORY _____________              REG\n                                CLASS _______________             Electric\n                                                        SUBCLASS ______________\n              121\nSTRATEGY CODE _____________\n\nAPPROVED BY:   Mark Hovenkamp\n               _______________________________ EXTENSION:     6-7242\n                                                              ____________________________\n\n\n\n\nCreated on 04/07/15\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60549_1_1706293.PDF",
+   "name": null,
+   "bytes": 94936,
+   "sha256": "23e70285e29f12abcee10dbd52b750b53c19ab848a3e57c310afb8a80b2d1c56",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-02 11:44:08 AM\n\nControl Number - 60549\n\nItem Number - 1\n\f                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED:\n                                               12/2/2026                      CONTROL NO.\n\n\nCompleted by Requesting Staff:\n                      Remand of Docket No. 52715 (Application of Denton Municipal Electric to Change\nSTYLE:                Rates for Wholesale Transmission Service)\n\n\n\n\nUTILITY TYPE:             TELEPHONE                 ELECTRIC        ~         WATER        L-1      OTHER\n\nUTILITY INVOLVED (if any) or PUC:\n\nKEY PUC STAFF:                                               DIVISION:\n\n\n\n\nCOMMENTS:\n\n\n\n\nREQUESTED BY:\n                          Mark Hovenkamp                     EXTENSION:        6-7242\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classijication, refer to AIS Classijication Chart and/or SubCLass Definitions Guidel\n\n\n\n\nAIS: CATEGORY D                            CLASS       REG                    SUBCLASS       Electric\nSTRATEGY CODE           121\nAPPROVED BY:             Mark Hovenkamp                         EXTENSION:              6-7242\n\n\n\n\nCreated on 04/07/15\n\f"
+  }
+ ]
+}

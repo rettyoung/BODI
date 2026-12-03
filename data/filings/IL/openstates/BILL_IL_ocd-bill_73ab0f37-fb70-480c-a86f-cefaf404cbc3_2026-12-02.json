@@ -1,0 +1,23 @@
+{
+ "id": "BILL:IL:ocd-bill/73ab0f37-fb70-480c-a86f-cefaf404cbc3:2026-12-02",
+ "jur": "IL",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 5844",
+ "title": "DATA CENTER MORATORIUM ACT",
+ "filed": "2026-12-02",
+ "url": "https://openstates.org/il/bills/104th/HB5844/",
+ "fetch": [],
+ "meta": {
+  "session": "104th",
+  "latest_action": "Referred to Rules Committee",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-03T07:35:11Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

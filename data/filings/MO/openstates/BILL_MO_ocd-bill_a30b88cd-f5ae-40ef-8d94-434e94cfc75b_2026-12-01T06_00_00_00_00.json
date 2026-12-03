@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/a30b88cd-f5ae-40ef-8d94-434e94cfc75b:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 144",
+ "title": "Modifies a provision relating to sales tax exemptions for certain data centers",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/SB144/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-03T07:35:11Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

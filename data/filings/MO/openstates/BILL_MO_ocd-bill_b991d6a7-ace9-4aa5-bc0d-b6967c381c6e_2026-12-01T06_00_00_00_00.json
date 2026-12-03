@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/b991d6a7-ace9-4aa5-bc0d-b6967c381c6e:2026-12-01T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 247",
+ "title": "Modifies and creates new provisions relating to solar energy projects",
+ "filed": "2026-12-01",
+ "url": "https://openstates.org/mo/bills/2027/SB247/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled",
+  "query": "electric service agreement"
+ },
+ "collected_at": "2026-12-03T07:35:11Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "electric service agreement"
+ ],
+ "party_hits": [],
+ "documents": []
+}

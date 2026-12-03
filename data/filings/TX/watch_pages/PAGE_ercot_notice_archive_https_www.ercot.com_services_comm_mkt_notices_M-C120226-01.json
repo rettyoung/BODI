@@ -1,0 +1,42 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-C120226-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-C120226-01 GREDP Performance Metrics Issue for Intermittent Renewable Resources and Intermittent Renewable Resource Groups",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-C120226-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-C120226-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-03T07:22:33Z",
+ "run_id": "2026-12-03-0707",
+ "keywords": [
+  "ESA",
+  "NPRR"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-C120226-01",
+   "name": null,
+   "bytes": 7269,
+   "sha256": "0fdc281adfb977d33f59c548972dbb786677869049f637f0ef887bae6f01cb1c",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Operations@lists.ercot.com,Notice_Extracts_Retail@lists.ercot.com,Notice_Extracts_Wholesale@lists.ercot.com,Notice_Settlements@lists.ercot.com,Notice_CRR@lists.ercot.com\n\nSent:\n\n12/2/26, 4:26 PM\n\nSubject:\n\nM-C120226-01 GREDP Performance Metrics Issue for Intermittent Renewable Resources and Intermittent Renewable Resource Groups\n\nNOTICE DATE:\n December 2, 2026\n\nNOTICE TYPE:\n M-C120226-01 Reports/Extracts\n\nSHORT DESCRIPTION:\n GREDP Performance Metrics Issue for Intermittent Renewable Resources and Intermittent Renewable Resource Groups\n\nINTENDED AUDIENCE:\n Qualified Scheduling Entities (QSEs)\n\nDAYS AFFECTED:\n Operating Months June 2024 through November 2026\n\nLONG DESCRIPTION: \nERCOT has identified an issue potentially impacting the results posted in the Monthly Generation Resource Energy Deployment Performance (GREDP) Report (EMIL ID: NP8-501-ER | Rpt ID: 11022) for Intermittent Renewable Resources (IRRs) and IRR Groups. The issue stems from Nodal Protocol Revision Request (NPRR) 1111, Related to SCR819, Improving IRR Control to Manage GTC Stability Limits, which became effective on May 31, 2024, and was designed to require infra-marginal IRRs behind GTCs to follow Security-Constrained Economic Dispatch (SCED) Base Points when instructed not to exceed their Base Points.\n\nPrior to NPRR1111, GREDP calculations were based on intervals in which a marginal IRR received a Base Point two MW or more below its High Sustained Limit (HSL) used by SCED.  Among other changes, NPRR1111 intended to revise language currently found in Protocol Section 8.1.1.4.1(7) to ensure infra-marginal IRRs were evaluated under the same two-MW criterion applied to marginal IRRs, but the language inadvertently changed the intervals evaluated for IRR GREDP to also include all intervals in which the IRR was instructed not to exceed its Base Point regardless of whether the Base Point was two MW or more below the HSL. From June 2024 through November 2026, the GREDP computation evaluated IRR performance using only intervals that met the two MW criterion, excluding some intervals when an IRR or IRR Group was instructed not to exceed its Base Point.\n\nERCOT is in the process of correcting the GREDP computation and will postpone future postings of the Monthly GREDP Report until the issue is resolved. ERCOT will recalculate GREDP for IRRs and IRR Groups that received failing scores and will re-post those reports for QSEs managing these impacted resources. In addition, ERCOT has sponsored NPRR1357 to align Protocol Section 8.1.1.4.1(7) with the original intent of NPRR1111.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}
