@@ -1,0 +1,32 @@
+{
+ "id": "REGS:comment:EPA-HQ-OAR-2025-0163-0272",
+ "jur": "US-Federal",
+ "source": "regulations_gov",
+ "kind": "filing",
+ "docket": "EPA-HQ-OAR-2025-0163",
+ "title": "Comment submitted by Sierra Club, Lone Star Chapter (EPA-HQ-OAR-2025-0163)",
+ "filed": "2026-12-03",
+ "entity": "Comment submitted by Sierra Club, Lone Star Chapter",
+ "url": "https://www.regulations.gov/comment/EPA-HQ-OAR-2025-0163-0272",
+ "fetch": [
+  {
+   "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2025-0163-0272/attachment_1.pdf"
+  }
+ ],
+ "meta": {
+  "docket": "EPA-HQ-OAR-2025-0163",
+  "agency": "EPA"
+ },
+ "collected_at": "2026-12-03T21:51:48Z",
+ "run_id": "2026-12-03-2148",
+ "keywords": [],
+ "party_hits": [
+  "Sierra Club"
+ ],
+ "documents": [
+  {
+   "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2025-0163-0272/attachment_1.pdf",
+   "error": "blocked: HTTP 403 for https://downloads.regulations.gov/EPA-HQ-OAR-2025-0163-0272/attachment_1.pdf"
+  }
+ ]
+}

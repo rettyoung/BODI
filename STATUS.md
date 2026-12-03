@@ -4,30 +4,31 @@ Generated 2026-12-03 by `collector/status_md.py` from `data/health/`. Do not edi
 
 ## Last run
 
-- Run `2026-12-03-0707`: started 2026-12-03T07:07:03Z, finished 2026-12-03T07:38:14Z (31 min), trigger schedule 17 6 * * *
-- 32 new items kept, 26 documents fetched, 15.3 h since the previous full run
+- Run `2026-12-03-2148`: started 2026-12-03T21:48:08Z, finished 2026-12-03T22:58:03Z (70 min), trigger schedule 41 22 * * *
+- 26 new items kept, 29 documents fetched, 14.2 h since the previous full run
 
 ## Adapters not ok
 
 | Adapter | Status | Runs | Detail | Accepted until |
 |---|---|---|---|---|
-| ferc | CIRCUIT_OPEN | 11 |  | 2026-12-28 |
+| ferc | ACCESS_REGRESSION | 12 | HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch | 2026-12-28 |
 
 ## Pages, feeds and investor sites failing inside a healthy adapter
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 8 | HTTP 403 for https://www.ferc.gov/news-events/news |
-| watch_pages/gov_tx | blocked | 1 | robots.txt disallows https://gov.texas.gov/news (ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'gov.texas.gov\', port=443): Max r |
-| rss/nrc_news | error | 1 | Blocked('HTTP 403 for https://www.nrc.gov/public-involve/rss?feed=news') |
+| watch_pages/ferc_news | blocked | 9 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| rss/nrc_news | error | 2 | Blocked('HTTP 403 for https://www.nrc.gov/public-involve/rss?feed=news') |
+| rss/pjm_insidelines | error | 1 | Blocked('block page (captcha) at https://insidelines.pjm.com/feed/') |
+| courtlistener/courtlistener | rate_limited | 1 | throttled after a retry; the rest next night |
 
 Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
 ## Jurisdictions where no document could be read
 
-- AZ: none of 3 read (3 refused, 0 failed), 4 such night(s)
+- AZ: none of 4 read (4 refused, 0 failed), 5 such night(s)
 
-Documents read last run: AL 2/2, AZ 0/3, CORP 1/1, MO 1/1, NA 2/2, NC 1/1, TX 15/16.
+Documents read last run: AL 1/1, AZ 0/4, FERC 2/2, GA 1/1, LA 1/1, MO 3/3, NA 2/2, NM 1/1, OK 2/2, TX 9/9, US-Federal 1/3.
 
 ## Dockets the collector put on watch itself
 
@@ -53,7 +54,7 @@ Documents read last run: AL 2/2, AZ 0/3, CORP 1/1, MO 1/1, NA 2/2, NC 1/1, TX 15
 | 2026-11-30 | 16:09 | 13 | 17 | 0 | ferc |
 | 2026-12-01 | 21:34 | 2 | 3 | 2 | ferc |
 | 2026-12-02 | 15:19 | 23 | 20 | 1 | ferc |
-| 2026-12-03 | 07:07 | 32 | 26 | 3 | ferc |
+| 2026-12-03 | 21:48 | 26 | 29 | 4 | ferc |
 
 Retention last ran 2026-12-03: text trimmed from 0 filing files older than 120 days (0.0 MB).
 

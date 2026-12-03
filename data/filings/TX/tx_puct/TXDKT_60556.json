@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60556",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60556",
+ "title": "COMPLAINT OF EOLIAN METALS LLC AGAINST THE ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.",
+ "filed": null,
+ "entity": "EOLIAN METALS LLC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60556&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60556",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-03T21:56:04Z",
+ "run_id": "2026-12-03-2148",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60556_1_1706850.ZIP",
+   "name": null,
+   "bytes": 30938,
+   "sha256": "2244f56e8a2bcf3b4557fbec9a58bff5714d18f081b24122ede8ba36bb3d18dc",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== 2026.12.03 - Eolian Docket Request Letter.pdf ===\n                                                  401 SOUTH 1ST STREET   AUSTIN           NEW YORK\n                                                  SUITE 1300             BRUSSELS         PALO ALTO\n                                                  AUSTIN, TEXAS          DALLAS           RIYADH\n                                                  78704-1296             DUBAI            SAN FRANCISCO\n                                                                         HOUSTON          SINGAPORE\n                                                  TEL +1 512.322.2500    LONDON           WASHINGTON\n                                                  FAX +1 512.322.2501\n                                                  BakerBotts.com\n\n\n\n\n                                                                         Juliana Sersen\nDecember 3, 2026                                                         TEL: 512.322.2624\n                                                                         FAX: 512.322.3624\n                                                                         juliana.sersen@bakerbotts.com\n\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue\nAustin, Texas 78701\n\n\nDear Filing Clerk:\n\n       Eolian Metals LLC requests the issuance of a docket number for a complaint with the\nfollowing style:\n\n       COMPLAINT OF EOLIAN METALS LLC AGAINST ELECTRIC RELIABILITY\n       COUNCIL OF TEXAS, INC.\n\n        Thank you for your attention to this matter. Please do not hesitate to contact me\nif you have any questions about this request.\n\n\n\n                                            Respectfully submitted,\n\n\n\n                                            Juliana Sersen\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60556_1_1706851.PDF",
+   "name": null,
+   "bytes": 94175,
+   "sha256": "0778e6111e6a8f4d3e49f87b55e8bbd5a2f19ae7b772b98ad34c5b9cbf0daacc",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-03 02:42:34 PM\n\nControl Number - 60556\n\nItem Number - 1\n\f                                                     40 l SOUTH ]ST STREET   AUSTIN           INEW YORK\n                                                     SUITE l 300             BRUSSELS         PALO ALTO\nBAKER BO1TS LLP                                      AUSTIN, TEXAS\n                                                     /8/04-] 296\n                                                                             DALLAS\n                                                                             DUBA\n                                                                                              RIYADH\n                                                                                              SAN FRANCISCO\n                                                                             HOUSTON          Sll\\IGAPORE\n                                                     TEL +1 5]2.322.2500     LONDON           WASHINGTON\n                                                     FAX +1 5]2.322.250]\n                                                     BakerBotts.com\n\n\n\n\n                                                                             Juliana Sersen\nDecember 3,2026                                                              TEL: 512.322.2624\n                                                                             FAX: 512.322.3624\n                                                                             iuliana.sersen@bakerbotts.com\n\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue\nAustin, Texas 78701\n\n\nDear Filing Clerk:\n\n       Eolian Metals LLC requests the issuance of a docket number for a complaint with the\nfollowing style:\n\n       COMPLAINT OF EOLIAN METALS LLC AGAINST ELECTRIC RELIABILITY\n       COUNCIL OF TEXAS, INC.\n\n       Thank you for your attention to this matter. Please do not hesitate to contact me\nif you have any questions about this request.\n\n\n\n                                                Respectfully submitted,\n\n\n                                                a\n                                                Juliana Sersen\n\f"
+  }
+ ]
+}

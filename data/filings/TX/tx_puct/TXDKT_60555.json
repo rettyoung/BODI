@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60555",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60555",
+ "title": "APPLICATION OF EL PASO ELECTRIC COMPANY TO AMEND ITS CERTIFICATE OF CONVENIENCE AND NECESSITY FOR THE BOVEE TO NORTH LOOP 115 KV TRANSMISSION LINE PROJECT IN EL PASO COUNTY",
+ "filed": null,
+ "entity": "EL PASO ELECTRIC COMPANY",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60555&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60555",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-03T21:55:55Z",
+ "run_id": "2026-12-03-2148",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60555_1_1706831.ZIP",
+   "name": null,
+   "bytes": 159402,
+   "sha256": "e0ee23f3831da084696e191d45d030609496c657d49db498993552acdbe39892",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Request for Assignment of Docket Number.pdf ===\n                                                                                  P.O. Box 982\n                                                                                  El Paso, Texas\n                                                                                  79960-0982\n\n\n\n\n                                                                               December 3, 2026\nCentral Records\nPublic Utility Commission of Texas\n1701 N. Congress Ave, 7th Floor\nAustin, Texas 78701\n\n       RE:     Request for Assignment of Docket Number\n\n\nDear Central Records:\n\nEl Paso Electric Company requests assignment of a docket number for a case styled as follows:\nApplication of El Paso Electric Company to Amend its Certificate of Convenience and Necessity\nfor the Bovee to North Loop 115 kV Transmission Line Project in El Paso County.\n\nThank you for your assistance with this matter. If you have any questions, please contact the\nundersigned counsel.\n\n\n                                             Sincerely,\n\n                                             /s/Rosanna Al-Hakeem\n                                             Rosanna Al-Hakeem\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60555_1_1706832.PDF",
+   "name": null,
+   "bytes": 93387,
+   "sha256": "e214bcaaa973471dcc16998f0f545fd85b973078f616ade972d244b813f89957",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-03 02:17:58 PM\n\nControl Number - 60555\n\nItem Number - 1\n\f                                                                                  P.O. Box 982\n                                                                                  El Paso, Texas\n                                                                                  79960-0982\n\n     CL\n      El Paso Electric\n\n\n\n                                                                               December 3,2026\nCentral Records\nPublic Utility Commission of Texas\n1701 N. Congress Ave, 7th Floor\nAustin, Texas 78701\n\n          RE:   Request for Assignment of Docket Number\n\n\nDear Central Records:\n\nEl Paso Electric Company requests assignment of a docket number for a case styled as follows:\nApplication of El Paso Electric Company to Amend its Certificate of Convenience and Necessity\nfor the Bovee to North Loop 115 kV Transmission Line Project in El Paso County.\n\nThank you for your assistance with this matter. If you have any questions, please contact the\nundersigned counsel.\n\n\n                                             Sincerely,\n\n                                             /.120*.:g Ae-5*46*\n                                             Rosanna Al-Hakeem\n\f"
+  }
+ ]
+}

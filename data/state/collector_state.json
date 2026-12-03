@@ -11734,11 +11734,47 @@
   "BILL:MO:ocd-bill/eb0ddc62-933e-4f1d-bcdb-84f10fb3abd6:2026-12-01T06:00:00+00:00": "2026-12-03",
   "BILL:MO:ocd-bill/ac47e7f9-64aa-4a31-b815-b77714ca3530:2026-12-01T06:00:00+00:00": "2026-12-03",
   "BILL:MO:ocd-bill/b991d6a7-ace9-4aa5-bc0d-b6967c381c6e:2026-12-01T06:00:00+00:00": "2026-12-03",
-  "BILL:OH:ocd-bill/e6e39c8c-4fcc-42cc-8733-1844ee61fa6d:2026-05-20T04:00:00+00:00": "2026-12-03"
+  "BILL:OH:ocd-bill/e6e39c8c-4fcc-42cc-8733-1844ee61fa6d:2026-05-20T04:00:00+00:00": "2026-12-03",
+  "AGENDA:tulsa_boa:https://tulsaplanning.org/agendas/december-8-2026-board-of-adjustment-meeting/": "2026-12-03",
+  "NRC:ML26328A179": "2026-12-03",
+  "REGS:comment:EPA-HQ-OAR-2025-0163-0272": "2026-12-03",
+  "FR:2026-24509": "2026-12-03",
+  "FR:2026-24504": "2026-12-03",
+  "TX:58796-110": "2026-12-03",
+  "TX:59475-6686": "2026-12-03",
+  "TXDKT:60555": "2026-12-03",
+  "TXDKT:60556": "2026-12-03",
+  "AZ:473153": "2026-12-03",
+  "AZ:473151": "2026-12-03",
+  "AZ:473150": "2026-12-03",
+  "AZ:473123": "2026-12-03",
+  "LA:doc:182965": "2026-12-03",
+  "NM:DOC-000579520-26": "2026-12-03",
+  "MODKT:EA-2027-0163": "2026-12-03",
+  "MO:660257": "2026-12-03",
+  "MO:660256": "2026-12-03",
+  "PAGE:grda_board:https://grda.com/2026-december-board-meeting/": "2026-12-03",
+  "PAGE:caiso_news:https://www.caiso.com/about/news/news-releases/iso-announces-organizational-changes-in-support-of-independent-markets-governance": "2026-12-03",
+  "PAGE:gov_tx:https://gov.texas.gov/news/post/governor-abbott-activates-state-emergency-response-resources-ahead-of-severe-weather-threat-across-east-texas": "2026-12-03",
+  "PAGE:gov_ga:https://gov.georgia.gov/press-releases/2026-12-03/gov-kemp-announces-appointments-superior-courts-state-court-and-district": "2026-12-03",
+  "PAGE:gov_al:https://governor.alabama.gov/newsroom/2026/12/governor-ivey-announces-rollout-of-historical-display-highlighting-americas-founding-documents-in-alabama-schools/": "2026-12-03",
+  "RSS:amazon_news:https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence": "2026-12-03",
+  "RSS:amazon_news:https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal": "2026-12-03",
+  "RSS:utilitydive:https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/": "2026-12-03",
+  "RSS:utilitydive:https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/": "2026-12-03",
+  "RSS:utilitydive:https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/": "2026-12-03",
+  "RSS:utilitydive:https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/": "2026-12-03",
+  "RSS:utilitydive:https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/": "2026-12-03",
+  "RSS:utilitydive:https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/": "2026-12-03",
+  "RSS:canary:https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes": "2026-12-03",
+  "RSS:canary:https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break": "2026-12-03",
+  "BILL:US:119-HR-2916:2026-12-02": "2026-12-03",
+  "BILL:IL:ocd-bill/87b44366-04a6-4a18-a54f-5c69d6cbdce3:2026-12-02": "2026-12-03",
+  "BILL:OH:ocd-bill/e6e39c8c-4fcc-42cc-8733-1844ee61fa6d:2026-12-02T05:00:00+00:00": "2026-12-03"
  },
  "sources": {
   "ferc": {
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "data": {},
    "last_ok": "2026-11-11",
    "last_error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
@@ -23052,7 +23088,8 @@
      "EO-2027-0159": "110990",
      "EO-2027-0158": "110980",
      "EO-2027-0157": "110978",
-     "EO-2027-0162": "111001"
+     "EO-2027-0162": "111001",
+     "EA-2027-0163": "111048"
     }
    },
    "last_ok": "2026-12-03",
@@ -25173,6 +25210,7 @@
     "tulsa_boa": {
      "known": [
       "https://tulsaplanning.org/agendas/17401/",
+      "https://tulsaplanning.org/agendas/december-8-2026-board-of-adjustment-meeting/",
       "https://tulsaplanning.org/agendas/october-13-2026-board-of-adjustment-meeting/",
       "https://tulsaplanning.org/agendas/october-27-2026-board-of-adjustment-meeting/",
       "https://tulsaplanning.org/agendas/september-22-2026-board-of-adjustment-meeting/"
@@ -25325,8 +25363,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 83,
- "last_run": "2026-12-03T07:38:14Z",
+ "runs": 84,
+ "last_run": "2026-12-03T22:58:03Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -28225,18 +28263,19 @@
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-03-0707",
-  "started": "2026-12-03T07:07:03Z",
-  "finished": "2026-12-03T07:38:14Z",
+  "run_id": "2026-12-03-2148",
+  "started": "2026-12-03T21:48:08Z",
+  "finished": "2026-12-03T22:58:03Z",
   "event": "schedule",
-  "cron": "17 6 * * *"
+  "cron": "41 22 * * *"
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 8,
-  "watch_pages/gov_tx": 1,
-  "rss/nrc_news": 1
+  "watch_pages/ferc_news": 9,
+  "rss/nrc_news": 2,
+  "rss/pjm_insidelines": 1,
+  "courtlistener/courtlistener": 1
  },
  "yield_failures": {
-  "AZ": 4
+  "AZ": 5
  }
 }

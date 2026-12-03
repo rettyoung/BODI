@@ -1,0 +1,23 @@
+{
+ "id": "BILL:OH:ocd-bill/e6e39c8c-4fcc-42cc-8733-1844ee61fa6d:2026-12-02T05:00:00+00:00",
+ "jur": "OH",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 948",
+ "title": "Regards electric bicycle operation, education, and traffic safety",
+ "filed": "2026-12-02",
+ "url": "https://openstates.org/oh/bills/136/HB948/",
+ "fetch": [],
+ "meta": {
+  "session": "136",
+  "latest_action": "Passed",
+  "query": "electric service agreement"
+ },
+ "collected_at": "2026-12-03T22:15:13Z",
+ "run_id": "2026-12-03-2148",
+ "keywords": [
+  "electric service agreement"
+ ],
+ "party_hits": [],
+ "documents": []
+}
