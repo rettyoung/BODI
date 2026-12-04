@@ -1,0 +1,23 @@
+{
+ "id": "BILL:IL:ocd-bill/708a7e2a-041d-4806-ae31-d87afa99da32:2026-12-03",
+ "jur": "IL",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 5846",
+ "title": "DATA CENTER OPERATING LICENSE",
+ "filed": "2026-12-03",
+ "url": "https://openstates.org/il/bills/104th/HB5846/",
+ "fetch": [],
+ "meta": {
+  "session": "104th",
+  "latest_action": "Referred to Rules Committee",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-04T15:12:59Z",
+ "run_id": "2026-12-04-1446",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "SEC:0001171843-26-007896",
+ "jur": "CORP",
+ "source": "edgar",
+ "kind": "disclosure",
+ "docket": null,
+ "title": "Fortis 6-K FORM 6-K items",
+ "filed": "2026-12-04",
+ "url": "https://www.sec.gov/Archives/edgar/data/1666175/000117184326007896/",
+ "entity": "Fortis",
+ "fetch": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1666175/000117184326007896/f6k_120326.htm"
+  }
+ ],
+ "meta": {
+  "form": "6-K",
+  "items": [],
+  "cik": "0001666175",
+  "market_participant": false
+ },
+ "collected_at": "2026-12-04T14:52:36Z",
+ "run_id": "2026-12-04-1446",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1666175/000117184326007896/f6k_120326.htm",
+   "name": null,
+   "bytes": 8009,
+   "sha256": "ad6d244ade4c00dab7d96d7117ac5fe0f7cd54c2e7e496d2ec3427f83e62cc1a",
+   "ctype": "text/html",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "6-K\n\n1\n\nf6k_120326.htm\n\nFORM 6-K\n\nUNITED STATES\n\nSECURITIES AND EXCHANGE COMMISSION\n\nWashington, D.C. 20549\n\nFORM 6-K\n\nREPORT OF FOREIGN PRIVATE ISSUER \n\nPURSUANT TO RULE 13a-16 OR 15d-16\n\nOF THE SECURITIES EXCHANGE ACT OF 1934\n\nFor the month of December, 2026\n\nCommission File Number: 001-37915\n\nFortis Inc.\n\nFortis Place, Suite 1100\n\n5 Springdale Street\n\nSt. John's, Newfoundland and Labrador\n\nCanada, A1E 0E4 \n\n(Address of Principal Executive Office)\n\nIndicate by check mark whether the registrant files or will file annual reports under cover\nof Form 20-F or Form 40-F:\n\nForm 20-F ☐ Form 40-F ☑\n\nEXHIBITS\n\nExhibit\n\nDescription\n\n99.1\n\nFortis Inc. Press Release, dated December 3, 2026. \n\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, the\nregistrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized.\n\nFortis Inc.\n\n(Registrant)\n\nDate: December 3, 2026\n\n  /s/ James R. Reid\n\nBy: \n\nJames R. Reid\n\nTitle:\n\nExecutive Vice President, Sustainability and Chief Legal Officer"
+  }
+ ]
+}
