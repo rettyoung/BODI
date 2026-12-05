@@ -1,35 +1,31 @@
 # Collector status
 
-Generated 2026-12-04 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
+Generated 2026-12-05 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
 
 ## Last run
 
-- Run `2026-12-04-1446`: started 2026-12-04T14:46:14Z, finished 2026-12-04T15:19:17Z (33 min), trigger schedule 17 6 * * *
-- 19 new items kept, 19 documents fetched, 15.8 h since the previous full run
+- Run `2026-12-05-1343`: started 2026-12-05T13:43:54Z, finished 2026-12-05T14:24:35Z (41 min), trigger schedule 43 4 * * *
+- 95 new items kept, 160 documents fetched, 22.4 h since the previous full run
 
 ## Adapters not ok
 
 | Adapter | Status | Runs | Detail | Accepted until |
 |---|---|---|---|---|
-| federal_register | ACCESS_REGRESSION | 1 | block page (captcha) at https://www.federalregister.gov/documents/full_text/text/2026/12/04/2026-24645.txt |  |
 | ferc | CIRCUIT_OPEN | 12 |  | 2026-12-28 |
 
 ## Pages, feeds and investor sites failing inside a healthy adapter
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 10 | HTTP 403 for https://www.ferc.gov/news-events/news |
-| rss/pjm_insidelines | error | 2 | Blocked('block page (captcha) at https://insidelines.pjm.com/feed/') |
-| watch_pages/nyiso_press | error | 1 | HTTP 404 (an error page rendered) |
-| ir_decks/ir:Evergy | suspect_zero | 1 | page loaded, 0 document links |
+| watch_pages/ferc_news | blocked | 11 | HTTP 403 for https://www.ferc.gov/news-events/news |
 
-Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); watch_pages/gov_oh (refused_known).
+Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
 ## Jurisdictions where no document could be read
 
-- AZ: none of 6 read (6 refused, 0 failed), 6 such night(s)
+- AZ: none of 15 read (15 refused, 0 failed), 7 such night(s)
 
-Documents read last run: AZ 0/6, CORP 1/1, NA 2/2, TX 9/9, US-Federal 1/1.
+Documents read last run: AZ 0/15, CORP 5/5, FERC 2/2, KS 1/1, MO 91/97, NC 1/1, NM 1/1, OK 6/6, TX 30/30, US-Federal 2/2.
 
 ## Dockets the collector put on watch itself
 
@@ -50,14 +46,14 @@ Documents read last run: AZ 0/6, CORP 1/1, NA 2/2, TX 9/9, US-Federal 1/1.
 
 | Date | Started (UTC) | New items | Documents | Sub-source problems | Adapters not ok |
 |---|---|---|---|---|---|
-| 2026-11-28 | 13:34 | 8 | 9 | 0 | ferc, ok_occ |
 | 2026-11-29 | 13:45 | 1 | 2 | 0 | ferc, la_lpsc |
 | 2026-11-30 | 16:09 | 13 | 17 | 0 | ferc |
 | 2026-12-01 | 21:34 | 2 | 3 | 2 | ferc |
 | 2026-12-02 | 15:19 | 23 | 20 | 1 | ferc |
 | 2026-12-03 | 21:48 | 26 | 29 | 4 | ferc |
 | 2026-12-04 | 14:46 | 19 | 19 | 4 | federal_register, ferc |
+| 2026-12-05 | 13:43 | 95 | 160 | 1 | ferc |
 
-Retention last ran 2026-12-04: text trimmed from 0 filing files older than 120 days (0.0 MB).
+Retention last ran 2026-12-05: text trimmed from 0 filing files older than 120 days (0.0 MB).
 
 The Sweep, the Brief and the manual pass report in the store mirror and the console, not here.

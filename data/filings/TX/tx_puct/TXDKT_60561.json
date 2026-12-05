@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60561",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60561",
+ "title": "APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY TO AMEND CERTIFICATE OF CONVENIENCE AND NECESSITY FOR THE T53 TAP TO CLAUDE 115-KV TRANSMISSION LINE IN ARMSTRONG AND CARSON COUNTIES",
+ "filed": null,
+ "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60561&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60561",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-05T13:51:43Z",
+ "run_id": "2026-12-05-1343",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60561_1_1707060.ZIP",
+   "name": null,
+   "bytes": 99018,
+   "sha256": "282c0adfa7077838150bf82cd0eb8aa19123eb027f048ce80c77474f016d1b93",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Docket Request Tap53 to Claude 1.pdf ===\n                                                                               790 South Buchanan Street\n                                                                                      Amarillo, TX 79101\n\n\n\n\nDecember 4, 2026\n\nFiling Clerk\nPublic Utility Commission of Texas\n1701 N. Congress Avenue\nP.O. Box 13326\nAustin, Texas 78711-3326\n\nDear Filing Clerk:\n\nPursuant to 16 Tex. Admin. Code 22.52(a)(1), Southwestern Public Service Company (\"SPS\")\nrequests the issuance of a docket number with the following style:\n\nAPPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY TO AMEND A\n  CERTIFICATE OF CONVENIENCE AND NECESSITY FOR THE T53 TAP TO\n    CLAUDE 115-KV TRANSMISSION LINE IN ARMSTRONG AND CARSON\n                        COUNTIES, TEXAS\n\nSPS's legal counsel in this matter are:\n\n               Patrick Pearsall                      Jake Brown\n               Mark Strain                           Xcel Energy Services Inc.\n               Balch & Bingham LLP                   919 Congress Ave, Suite 900\n               600 Congress Ave, Suite 2700          Austin, Texas 78701\n               Austin, Texas 78701                   (512) 987-1947\n               (512) 495-8832                        jake.brown@xcelenergy.com\n               ppearsall@balch.com\n               mstrain@balch.com\n\nPlease contact Mr. Pearsall, Mr. Strain, Mr. Brown, or me if there are any additional questions.\n\n\n                                                     Sincerely,\n\n\n\n                                                     Bobby Jones\n                                                     Case Specialist, SPS Regulatory\n                                                     790 S. Buchanan, 7th Floor\n                                                     Amarillo, Texas 79109\n                                                     Bobby.j.jones.iii@xcelenergy.com\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60561_1_1707061.PDF",
+   "name": null,
+   "bytes": 99184,
+   "sha256": "2df8b73a11cf0694f5854855ee3788a3ed246f1d9b0e10351ed855c15a430c68",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-04 11:12:58 AM\n\nControl Number - 60561\n\nItem Number - 1\n\f           tel Enerqy\n                                                                                 790 South Buchanan Street\n                                                                                        Amarillo, TX 79101\n\n\n\n\nDecember 4,2026\n\nFiling Clerk\nPublic Utility Commission of Texas\n1701 N. Congress Avenue\nP.O. Box 13326\nAustin, Texas 78711-3326\n\nDear Filing Clerk:\n\nPursuant to 16 Tex. Admin. Code 22.52(a)(1), Southwestern Public Service Company (\"SPS\")\nrequests the issuance of a docket number with the following style:\n\n APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY TO AMEND A\n   CERTIFICATE OF CONVENIENCE AND NECESSITY FOR THE T53 TAP TO\n    CLAUDE 115-KV TRANSMISSION LINE IN ARMSTRONG AND CARSON\n                        COUNTIES, TEXAS\n\nSPS's legal counsel in this matter are:\n\n               Patrick Pearsall                      Jake Brown\n               Mark Strain                           Xcel Energy Services Inc.\n               Balch & Bingham LLP                   919 Congress Ave, Suite 900\n               600 Congress Ave, Suite 2700         Austin, Texas 78701\n               Austin, Texas 78701                   (512) 987-1947\n               (512) 495-8832                       jake.brown@xcelenergy.com\n               ppearsall@balch.com\n               mstrain@balch.com\n\nPlease contact Mr. Pearsall, Mr. Strain, Mr. Brown, or me if there are any additional questions.\n\n\n                                                     Sincerely,\n\n\n\n                                                     Bobby Jones\n                                                     Case Specialist, SPS Regulatory\n                                                     790 S. Buchanan, 7~h Floor\n                                                     Amarillo, Texas 79109\n                                                     Bobby.jjones.iii@xcelenergy.com\n\f"
+  }
+ ]
+}

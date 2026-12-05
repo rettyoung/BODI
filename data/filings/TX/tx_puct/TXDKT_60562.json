@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60562",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60562",
+ "title": "APPLICATION OF ENTERGY TEXAS, INC. FOR A CONSULTING FEE RIDER",
+ "filed": null,
+ "entity": "ENTERGY TEXAS, INC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60562&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60562",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-05T13:51:52Z",
+ "run_id": "2026-12-05-1343",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60562_1_1707072.ZIP",
+   "name": null,
+   "bytes": 166447,
+   "sha256": "ce7d81af9eb1696e9db513d0a2d78c6fc0b3f8141d4864b3c89c48a234641860",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== PUCT Consulting Fee Rider - Request for Assignment of Docket Number.pdf ===\n                                                                 Navid Vazire\n                                                                 Senior Counsel\n                                                                 Legal Services – Regulatory\n                                                                 Entergy Services, LLC\n                                                                 512-487-3905 | nvazire@entergy.com\n                                                                 919 Congress Ave., Suite 701, Austin, TX 78701\n\n\n\n\n                                       December 4, 2026\n\nPublic Utility Commission of Texas\nCentral Records\n1701 N. Congress Avenue\nP.O. Box 13326\nAustin, Texas 78711-3326\n\n       Re:    Request for Assignment of Docket Number\n\nDear Central Records:\n\n       Entergy Texas, Inc. requests assignment of a docket number for a case styled as follows:\n\n       Application of Entergy Texas, Inc. for PUCT Consulting Fee Rider\n\n       Thank you for your assistance with this matter. If you have any questions, please contact\nthe undersigned counsel.\n\n\n                                                    Sincerely,\n\n\n                                                    ________________________\n                                                    Navid Vazire\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60562_1_1707073.PDF",
+   "name": null,
+   "bytes": 91452,
+   "sha256": "b4fce773095d2a311e8ff60e1febbc30add61b4f49717f61fe1474f1f936e8f8",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-04 11:34:52 AM\n\nControl Number - 60562\n\nItem Number - 1\n\f                                                                 Navid Vazire\n3 entergy                                                        Senior Counsel\n                                                                 Legal Services - Regulatory\n                                                                 Entergy Services, LLC\n                                                                 512-487-3905 I nvazire@entergv.com\n                                                                 919 Congress Ave., Suite 701, Austin, TX 78701\n\n\n\n\n                                       December 4,2026\n\n Public Utility Commission of Texas\n Central Records\n 1701 N. Congress Avenue\n P.O. Box 13326\n Austin, Texas 78711-3326\n\n        Re:    Request for Assignment of Docket Number\n\n Dear Central Records:\n\n        Entergy Texas, Inc. requests assignment of a docket number for a case styled as follows:\n\n        Application of Entergy Texas, Inc. for PUCT Consulting Fee Rider\n\n        Thank you for your assistance with this matter. If you have any questions, please contact\n the undersigned counsel.\n\n\n                                                    Sincerely,\n\n\n\n                                                    Navid Vazire 'r-\n\f"
+  }
+ ]
+}

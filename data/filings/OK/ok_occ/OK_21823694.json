@@ -1,0 +1,40 @@
+{
+ "id": "OK:21823694",
+ "jur": "OK",
+ "source": "ok_occ",
+ "kind": "filing",
+ "docket": "PUD2026-000046",
+ "title": "OCC PUD2026-000046 document PUD2026-000046_123_Notice_of_Withdrawal_of_Counsel_filed_on_behalf_of_OKLAHOMA_GAS_AND_ELECTRI (0 pages - 98.9 KB): CASE PUD 2026-000046 ENTRY NO. 123 FILED IN OCC COURT CLERK'S OFFICE ON 12/04/2026 - PAGE 1 OF 1 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN T",
+ "filed": null,
+ "url": "https://public.occ.ok.gov/WebLink/DocView.aspx?id=21823694&dbid=0&repo=OCC",
+ "fetch": [
+  {
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21823694&dbid=0&repo=OCC"
+  }
+ ],
+ "meta": {
+  "entryId": 21823694,
+  "pages": "0 pages - 98.9 KB ",
+  "case_match": "page1"
+ },
+ "collected_at": "2026-12-05T13:55:06Z",
+ "run_id": "2026-12-05-1343",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://public.occ.ok.gov/WebLink/ElectronicFile.aspx?docid=21823694&dbid=0&repo=OCC",
+   "name": null,
+   "bytes": 101275,
+   "sha256": "83ba4537805558e23e1f6032eca25de5088aab333f09e2b6b088d0641fe806fa",
+   "ctype": "application/octet-stream",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 1,
+   "truncated": false,
+   "text": "CASE PUD 2026-000046 ENTRY NO. 123 FILED IN OCC COURT CLERK'S OFFICE ON 12/04/2026 - PAGE 1 OF 1\n\n\n\n\n           BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA\n\n         IN THE MATTER OF THE APPLICATION OF                          )\n         OKLAHOMA GAS AND ELECTRIC COMPANY                            )\n         FOR AN ORDER OF THE COMMISSION                               )\n         APPROVING ITS NEW EXTRA LARGE LOAD                           )\n         TARIFF AND TERMS AND CONDITIONS OF                           )   CASE NO. PUD2026-000046\n         SERVICE FOR EXTRA LARGE LOAD                                 )\n         CUSTOMERS AND A REGULATORY ASSET TO                          )\n         RECOVER COSTS ASSOCIATED WITH                                )\n         PORTFOLIO OPTIMIZATION SOFTWARE\n\n\n                                 NOTICE OF WITHDRAWAL OF COUNSEL\n\n                COMES NOW Trevor S. Pemberton, and hereby submits this Notice of Withdrawal as\n         counsel for Oklahoma Gas and Electric Company. Oklahoma Gas and Electric Company will\n         continue to be represented by its other counsel of record.\n\n\n                                                      Respectfully submitted,\n\n                                                      /s/ Trevor S. Pemberton\n                                                      Trevor S. Pemberton, OBA No. 22271\n                                                      Pemberton Law Group, PLLC\n                                                      600 N. Robinson, Suite 308\n                                                      Oklahoma City, OK 73102\n                                                      (405) 501-5054\n                                                      trevor@pembertonlawgroup.com\n\n\n                                         CERTIFICATE OF SERVICE\n\n                 The undersigned hereby certifies that on December 4, 2026, a true and correct copy of the\n         above and foregoing was electronically served via the Electronic Case Filing System to those on\n         the Official Electronic Case Filing Service List.\n\n\n\n                                                      /s/ Trevor S. Pemberton\n                                                      Trevor S. Pemberton\n\n\n\n\n                                                          1\n\f"
+  }
+ ]
+}

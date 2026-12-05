@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60564",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60564",
+ "title": "JOINT APPLICATION OF AEP TEXAS INC. AND ONCOR ELECTRIC DELIVERY COMPANY LLC TO AMEND THEIR CERTIFICATES OF CONVENIENCE AND NECESSITY FOR THE BLUE GOOSE TO GRAY GANDER 345-KV TRANSMISSION LINE IN REEVES COUNTY",
+ "filed": null,
+ "entity": "ONCOR ELECTRIC DELIVERY COMPANY & AEP TEXAS INC.",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60564&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60564",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-05T13:52:01Z",
+ "run_id": "2026-12-05-1343",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60564_1_1707170.ZIP",
+   "name": null,
+   "bytes": 227751,
+   "sha256": "bec6c8cbf79e75b8d2ba8f07347f4465b7ea0ea0b0556d8827c80f0a4e011ce2",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Blue Goose - Gray Gander Docket Number Request.pdf ===\nDecember 4, 2026\n\nCentral Records\nPublic Utility Commission of Texas\n1701 Congress Avenue\nP.O. Box 13326\nAustin, TX 78711-3326\n\nRE:     Request of AEP Texas Inc. and Oncor Electric Delivery Company LLC for a\n        Transmission Line CCN Docket Number and Style\n\nTo Central Records:\n\n       Pursuant to the Public Utility Commission Procedural Rule 22.52(a)(1), AEP Texas Inc. and\nOncor Electric Delivery Company LLC are requesting a docket control number for a transmission line\nCCN case and the following style:\n\n        JOINT APPLICATION OF AEP TEXAS INC. AND ONCOR ELECTRIC DELIVERY\n        COMPANY LLC TO AMEND THEIR CERTIFICATES OF CONVENIENCE AND\n        NECESSITY FOR THE BLUE GOOSE TO GRAY GANDER 345-KV TRANSMISSION\n        LINE IN REEVES COUNTY\n\nSincerely,\n\n\n\n\nChad Tomanec\nAEP Texas Inc.\nRegulatory Case Manager\n539 North Carancahua\nCorpus Christi, Texas 78401\ncdtomanec@aep.com\n\n\n\n\nChristina Heck\nOncor Electric Delivery Company LLC\nRegulatory Manager\n1616 Woodall Rodgers Freeway\nDallas, TX 75202\nchristina.heck@oncor.com\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60564_1_1707171.PDF",
+   "name": null,
+   "bytes": 97583,
+   "sha256": "a99bdaf64f07c9cee91f20048abad5905691ad902c31ddcbd846bd7a314cf440",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-04 01:43:23 PM\n\nControl Number - 60564\n\nItem Number - 1\n\f                                                                                      1\n                                                                              Amp\n                                                                             TEXAS ~\n                                                                                          d*R\n                                                                     An AEP Conpqny\n\n\n\n\nDecember 4,2026\n\nCentral Records\nPublic Utility Commission of Texas\n1701 Congress Avenue\nP.O. Box 13326\nAustin, TX 78711-3326\n\nRE:     Request of AEP Texas Inc. and Oncor Electric Delivery Company LLC for a\n        Transmission Line CCN Docket Number and Style\n\nTo Central Records:\n\n       Pursuant to the Public Utility Commission Procedural Rule 22.52(a)(1), AEP Texas Inc. and\nOncor Electric Delivery Company LLC are requesting a docket control number for a transmission line\nCCN case and the following style:\n\n        JOINT APPLICATION OF AEP TEXAS INC. AND ONCOR ELECTRIC DELIVERY\n        COMPANY LLC TO AMEND THEIR CERTIFICATES OF CONVENIENCE AND\n        NECESSITY FOR THE BLUE GOOSE TO GRAY GANDER 345-KV TRANSMISSION\n        LINE IN REEVES COUNTY\n\nSincerely,\n\n\n\n\nChad Tomanec\nAEP Texas Inc.\nRegulatory Case Manager\n539 North Carancahua\nCorpus Christi, Texas 78401\ncdtomanec@aep.com\n\n\n  c..62-\nChristina Heck\nOncor Electric Delivery Company LLC\nRegulatory Manager\n1616 Woodall Rodgers Freeway\nDallas, TX 75202\nchristina.heck@oncor.com\n\f"
+  }
+ ]
+}

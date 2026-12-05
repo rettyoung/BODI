@@ -1,0 +1,44 @@
+{
+ "id": "SEC:0001104659-26-134787",
+ "jur": "CORP",
+ "source": "edgar",
+ "kind": "disclosure",
+ "docket": null,
+ "title": "NRG 8-K FORM 8-K items 8.01",
+ "filed": "2026-12-04",
+ "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/",
+ "entity": "NRG",
+ "fetch": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm"
+  }
+ ],
+ "meta": {
+  "form": "8-K",
+  "items": [
+   "8.01"
+  ],
+  "cik": "0001013871",
+  "market_participant": true
+ },
+ "collected_at": "2026-12-05T13:49:16Z",
+ "run_id": "2026-12-05-1343",
+ "keywords": [],
+ "party_hits": [
+  "NRG"
+ ],
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm",
+   "name": null,
+   "bytes": 29240,
+   "sha256": "7cdc9e3fb7729437a7b60b2256166d05f1b0c26c9519db240c3047bb2bf6c756",
+   "ctype": "text/html",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "false\n\n0001013871\n\n0001013871\n\n2026-12-03\n\n2026-12-03\n\n0001013871\n\nus-gaap:CommonStockMember\n\nexch:XNYS\n\n2026-12-03\n\n2026-12-03\n\n0001013871\n\nus-gaap:CommonStockMember\n\nnrg:NYSETexasMember\n\n2026-12-03\n\n2026-12-03\n\niso4217:USD\n\nxbrli:shares\n\niso4217:USD\n\nxbrli:shares\n\nUNITED STATES \n\nSECURITIES AND EXCHANGE COMMISSION \n\nWASHINGTON, D.C.\n20549\n\nFORM \n8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities\nExchange Act of 1934\n\nDate of Report (Date of earliest event\nreported): \nDecember 3, 2026\n\nNRG ENERGY, INC.\n\n(Exact name of registrant as specified in its\ncharter)\n\nDelaware\n\n(State or other jurisdiction of\n\n incorporation)\n\n001-15891\n\n(Commission File Number)\n\n41-1724239\n\n(IRS Employer \n\nIdentification No.)\n\n1301 McKinney Street\n, \nHouston\n, \nTexas\n\n77010\n\n(Address of principal executive offices, including\nzip code)\n\n(\n713\n)\n\n537-3000\n\n(Registrant’s telephone number, including area code)\n\nN/A\n\n(Former Name or Former Address, if Changed Since\nLast Report)\n\nCheck the appropriate box below if the Form 8-K filing\nis intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n¨\nWritten communications pursuant to Rule 425 under the Securities\nAct (17 CFR 230.425)\n\n¨\nSoliciting material pursuant to Rule 14a-12 under the Exchange\nAct (17 CFR 240.14a-12)\n\n¨\nPre-commencement communications pursuant to Rule 14d-2(b) under\nthe Exchange Act (17 CFR 240.14d-2(b))\n\n¨\nPre-commencement communications pursuant to Rule 13e-4(c) under\nthe Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant\nto Section 12(b) of the Act:\n\nTitle of each class\n\nTrading Symbol(s)\n\nName of each exchange on which\n\n    registered\n\nCommon Stock, par value $0.01\n\nNRG\n\nNew York Stock Exchange\n\nCommon Stock, par value $0.01\n\nNRG\n\nNYSE\n Texas\n\nIndicate by check mark whether the registrant is an emerging\ngrowth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of\nthe Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\n\nEmerging growth company  \n¨\n\nIf an emerging\ngrowth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with\nany new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \n¨\n\nItem 8.01 Other Events.\n\nCybersecurity Incident\n\nNRG Energy, Inc. (the “Company”) recently became aware\nthat an unauthorized third party had obtained company data, including certain customer information (the “Incident”). In response,\nthe Company promptly activated its cybersecurity incident response protocols, initiated an investigation with the assistance of third-party\ncybersecurity experts, and took steps to further protect the Company’s systems.\n\nThe Incident has not affected the Company's power generation facilities\nor its ability to serve its customers. Based on the investigation to date, the information obtained appears to consist primarily of limited\ncustomer and prospective customer information, including names, addresses, and dates of birth. The Company believes that other highly\nsensitive personal or financial information remains secure and was not compromised.\n\nThe Company is continuing to work with third-party experts to assess\nthe scope and impact of the Incident. The Company has reported the matter to law enforcement and regulatory authorities and intends to\nmake any additional notifications required by applicable law.\n\nWhile the investigation remains ongoing, as of the date of this filing,\nthe Company does not believe the Incident has had or is reasonably likely to have a material impact on the Company’s business operations,\nfinancial condition or results of operations.\n\nAsset Sale Update\n\nOn November 9, 2026, the Company announced that it had entered into\na definitive agreement to sell six natural gas generation assets totaling approximately 4.9 GW to an affiliate of LS Power Equity Advisors,\nLLC (the “Transaction”). On December 3, 2026, the Company received notification of early termination of the waiting period\nunder the Hart-Scott-Rodino Act in connection with the Transaction. The early termination satisfies one of the conditions to closing the\nTransaction, which remains subject to other customary closing conditions, including receipt of required regulatory approvals. The Company\ncontinues to expect the Transaction to close in the second quarter of 2027.\n\nForward-Looking Statements\n\nThis Current Report on Form 8-K includes forward-looking statements\nwithin the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, including statements\nregarding the scope and potential impact of the Incident, the Company's response efforts, and the expected timing and completion of the\nTransaction. Such statements are subject to risks, uncertainties and assumptions, and actual results may differ materially. Factors that\ncould cause actual results to differ materially include, among others: the discovery of additional information regarding the Incident;\nthe effectiveness of the Company's response efforts; potential litigation, regulatory actions, costs, liabilities, reputational harm or\nbusiness disruption; the failure to obtain required regulatory approvals or satisfy other closing conditions for the Transaction; delays\nin or failure to complete the Transaction; and the other risks and uncertainties detailed in the Company's most recent Forms 10-K, 10-Q\nand 8-K filed with or furnished to the SEC at www.sec.gov. The Company undertakes no obligation to update or revise any forward-looking\nstatements, except as required by law.\n\nSIGNATURES\n\nPursuant to the requirements of the Securities\nExchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nNRG Energy, Inc.\n\n(Registrant)\n\nBy:\n\n/s/ Christine A. Zoino\n\nChristine A. Zoino\n\nCorporate Secretary\n\nDated: December 4, 2026"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "TX:59142-99",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "filing",
+ "docket": "59142",
+ "title": "12/4/2026 | Melissa Jones | PC | Public Comments Regarding Data Center Growth, Grid and Water Impacts in Red Oak and Ellis County",
+ "filed": "2026-12-04",
+ "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=99",
+ "fetch": [
+  {
+   "tx_item": [
+    "59142",
+    "99"
+   ]
+  }
+ ],
+ "collected_at": "2026-12-05T13:50:10Z",
+ "run_id": "2026-12-05-1343",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59142_99_1707333.ZIP",
+   "name": null,
+   "bytes": 27767,
+   "sha256": "936fb39d74be4c465e8bda1e07c7abfd67caabf85cbf94047c71049c68595208",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== data-centers-comment-puct-filing.pdf ===\nDecember 4, 2026\n\nChairman and Commissioners\nPublic Utility Commission of Texas\nP.O. Box 13326\nAustin, Texas 78711-3326\n\nRe: Concerns about data center growth, grid and water impacts in Red\nOak and Ellis County — PUCT Project No. 59142\n\nDear Chairman and Commissioners of the Public Utility Commission of\nTexas,\n\nI am a resident of Glenn Heights, Texas, writing about the rapid growth of\ndata centers in Red Oak and Ellis County, including the Compass\nDatacenters campus in Red Oak, which the Red Oak City Council voted on\nNovember 17, 2026 to expand to about 886 acres.\n\nI am concerned about the impact of developments of this scale on the\nfamilies who live around them: the strain on our power grid and on\nhousehold electricity and water bills, noise from cooling systems, traffic,\nstormwater runoff, and the effect on nearby homes and property values —\nincluding homes near Red Oak High School and the junior high.\n\nGovernor Abbott directed the PUCT and ERCOT on August 3, 2026 to\nfreeze new data-center grid-connection approvals pending an audit, and\ndirected TCEQ on September 21, 2026 to halt data-center permits pending a\ngrid and water audit. I ask the Commission to keep that freeze in place until\nthe audit is complete, to require a full public accounting of grid and water\nimpacts and costs to residents before approving new data-center\nconnections, and to work with ERCOT and TCEQ so that no new large\ndata-center load is connected until its grid and water impacts are fully\nunderstood.\n\nThank you for your service and for considering the concerns of residents in\nRed Oak and the surrounding communities.\n\n\n\nSincerely,\nMelissa Jones\nGlenn Heights, Texas\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59142_99_1707334.PDF",
+   "name": null,
+   "bytes": 101676,
+   "sha256": "fce946bd7ff0a0c9c8572bbeb208fb38091a903f4c990929da811e37ce6380ba",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-04 07:59:53 PM\n\nControl Number - 59142\n\nItem Number - 99\n\fDecember 4,2026\n\n\nChairman and Commissioners\nPublic Utility Commission of Texas\nP.O. Box 13326\nAustin, Texas 78711-3326\n\n\nRe: Concerns about data center growth, grid and water impacts in Red\nOak and Ellis County - PUCT Project No. 59142\n\n\nDear Chairman and Commissioners of the Public Utility Commission of\nTexas,\n\nI am a resident of Glenn Heights, Texas, writing about the rapid growth of\ndata centers in Red Oak and Ellis County, including the Compass\nDatacenters campus in Red Oak, which the Red Oak City Council voted on\nNovember 17, 2026 to expand to about 886 acres.\n\n\nI am concerned about the impact of developments of this scale on the\nfamilies who live around them: the strain on our power grid and on\nhousehold electricity and water bills, noise from cooling systems, traffic,\nstormwater runoff, and the effect on nearby homes and property values -\nincluding homes near Red Oak High School and the junior high.\n\n\nGovernor Abbott directed the PUCT and ERCOT on August 3,2026 to\nfreeze new data-center grid-connection approvals pending an audit, and\ndirected TCEQ on September 21, 2026 to halt data-center permits pending a\ngrid and water audit. I ask the Commission to keep that freeze in place until\nthe audit is complete, to require a full public accounting of grid and water\nimpacts and costs to residents before approving new data-center\nconnections, and to work with ERCOT and TCEQ so that no new large\ndata-center load is connected until its grid and water impacts are fully\nunderstood.\n\nThank you for your service and for considering the concerns of residents in\nRed Oak and the surrounding communities.\n\n\n\n\nSincerely,\nMelissa Jones\nGlenn Heights, Texas\n\f"
+  }
+ ]
+}
