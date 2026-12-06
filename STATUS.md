@@ -1,11 +1,11 @@
 # Collector status
 
-Generated 2026-12-05 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
+Generated 2026-12-06 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
 
 ## Last run
 
-- Run `2026-12-05-1343`: started 2026-12-05T13:43:54Z, finished 2026-12-05T14:24:35Z (41 min), trigger schedule 43 4 * * *
-- 95 new items kept, 160 documents fetched, 22.4 h since the previous full run
+- Run `2026-12-06-1355`: started 2026-12-06T13:55:45Z, finished 2026-12-06T14:31:31Z (36 min), trigger schedule 43 4 * * *
+- 0 new items kept, 0 documents fetched, 23.5 h since the previous full run
 
 ## Adapters not ok
 
@@ -17,15 +17,14 @@ Generated 2026-12-05 by `collector/status_md.py` from `data/health/`. Do not edi
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 11 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| watch_pages/ferc_news | blocked | 12 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| rss/utilitydive | error | 1 | ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='www.utilitydive.com', port=443): Read timed out. (read timeout=60)")) |
 
 Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
 ## Jurisdictions where no document could be read
 
-- AZ: none of 15 read (15 refused, 0 failed), 7 such night(s)
-
-Documents read last run: AZ 0/15, CORP 5/5, FERC 2/2, KS 1/1, MO 91/97, NC 1/1, NM 1/1, OK 6/6, TX 30/30, US-Federal 2/2.
+None.
 
 ## Dockets the collector put on watch itself
 
@@ -46,14 +45,14 @@ Documents read last run: AZ 0/15, CORP 5/5, FERC 2/2, KS 1/1, MO 91/97, NC 1/1, 
 
 | Date | Started (UTC) | New items | Documents | Sub-source problems | Adapters not ok |
 |---|---|---|---|---|---|
-| 2026-11-29 | 13:45 | 1 | 2 | 0 | ferc, la_lpsc |
 | 2026-11-30 | 16:09 | 13 | 17 | 0 | ferc |
 | 2026-12-01 | 21:34 | 2 | 3 | 2 | ferc |
 | 2026-12-02 | 15:19 | 23 | 20 | 1 | ferc |
 | 2026-12-03 | 21:48 | 26 | 29 | 4 | ferc |
 | 2026-12-04 | 14:46 | 19 | 19 | 4 | federal_register, ferc |
 | 2026-12-05 | 13:43 | 95 | 160 | 1 | ferc |
+| 2026-12-06 | 13:55 | 0 | 0 | 2 | ferc |
 
-Retention last ran 2026-12-05: text trimmed from 0 filing files older than 120 days (0.0 MB).
+Retention last ran 2026-12-06: text trimmed from 0 filing files older than 120 days (0.0 MB).
 
 The Sweep, the Brief and the manual pass report in the store mirror and the console, not here.
