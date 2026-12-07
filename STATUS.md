@@ -1,30 +1,40 @@
 # Collector status
 
-Generated 2026-12-06 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
+Generated 2026-12-07 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
 
 ## Last run
 
-- Run `2026-12-06-1355`: started 2026-12-06T13:55:45Z, finished 2026-12-06T14:31:31Z (36 min), trigger schedule 43 4 * * *
-- 0 new items kept, 0 documents fetched, 23.5 h since the previous full run
+- Run `2026-12-07-1613`: started 2026-12-07T16:13:58Z, finished 2026-12-07T16:47:44Z (34 min), trigger schedule 43 4 * * *
+- 7 new items kept, 7 documents fetched, 25.7 h since the previous full run
 
 ## Adapters not ok
 
 | Adapter | Status | Runs | Detail | Accepted until |
 |---|---|---|---|---|
-| ferc | CIRCUIT_OPEN | 12 |  | 2026-12-28 |
+| ferc | ACCESS_REGRESSION | 13 | HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch | 2026-12-28 |
 
 ## Pages, feeds and investor sites failing inside a healthy adapter
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 12 | HTTP 403 for https://www.ferc.gov/news-events/news |
-| rss/utilitydive | error | 1 | ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='www.utilitydive.com', port=443): Read timed out. (read timeout=60)")) |
+| watch_pages/ferc_news | blocked | 13 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| legistar/pwcgov | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/maricopa | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/phoenix | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/mesa | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/columbus | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/sanantonio | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/fortworthgov | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/kansascity | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
+| legistar/washoe-nv | error | 1 | unexpected response {'Message': 'An error has occurred.', 'ExceptionMessage': 'A network-related or instance-specific error occurred while e |
 
 Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
 ## Jurisdictions where no document could be read
 
-None.
+- AZ: none of 2 read (2 refused, 0 failed), 8 such night(s)
+
+Documents read last run: AZ 0/2, LA 1/1, NA 1/1, PA 1/1, TX 2/2.
 
 ## Dockets the collector put on watch itself
 
@@ -45,14 +55,14 @@ None.
 
 | Date | Started (UTC) | New items | Documents | Sub-source problems | Adapters not ok |
 |---|---|---|---|---|---|
-| 2026-11-30 | 16:09 | 13 | 17 | 0 | ferc |
 | 2026-12-01 | 21:34 | 2 | 3 | 2 | ferc |
 | 2026-12-02 | 15:19 | 23 | 20 | 1 | ferc |
 | 2026-12-03 | 21:48 | 26 | 29 | 4 | ferc |
 | 2026-12-04 | 14:46 | 19 | 19 | 4 | federal_register, ferc |
 | 2026-12-05 | 13:43 | 95 | 160 | 1 | ferc |
 | 2026-12-06 | 13:55 | 0 | 0 | 2 | ferc |
+| 2026-12-07 | 16:13 | 7 | 7 | 10 | ferc |
 
-Retention last ran 2026-12-06: text trimmed from 0 filing files older than 120 days (0.0 MB).
+Retention last ran 2026-12-07: text trimmed from 0 filing files older than 120 days (0.0 MB).
 
 The Sweep, the Brief and the manual pass report in the store mirror and the console, not here.
