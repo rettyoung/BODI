@@ -1,0 +1,26 @@
+{
+ "id": "RSS:rtoinsider://www.rtoinsider.com/?p=152802",
+ "jur": null,
+ "source": "rss:rtoinsider",
+ "kind": "news",
+ "docket": null,
+ "title": "ERCOT Ready to Energize Batch Zero Loads",
+ "filed": "2026-12-07",
+ "url": "//www.rtoinsider.com/152802-ercot-ready-energize-batch-zero-loads/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:rtoinsider",
+  "rto": null,
+  "summary": "",
+  "feed": "rtoinsider",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-08T08:05:19Z",
+ "run_id": "2026-12-08-0751",
+ "keywords": [
+  "batch zero"
+ ],
+ "party_hits": [],
+ "documents": []
+}
