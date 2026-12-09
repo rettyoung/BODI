@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60581",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60581",
+ "title": "APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY TO AMEND ITS GENERATION COST RECOVERY RIDER TO INCLUDE THE CUNNINGHAM 2 SOLAR PROJECT",
+ "filed": null,
+ "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60581&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60581",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-09T04:02:27Z",
+ "run_id": "2026-12-09-0357",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60581_1_1708025.ZIP",
+   "name": null,
+   "bytes": 133770,
+   "sha256": "60e8e94e2540be74442672d7181b10a57d704b034cde792f0c3f5abeab1d5087",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== SPS 2026 GCRR Docket Request.pdf ===\nDecember 8, 2026\n\n   Filing Clerk\n   Public Utility Commission of Texas\n   1701 N. Congress Avenue\n   P.O. Box 13326\n   Austin, TX 78711-3326\n\n   RE: Request for Generation Cost Recovery Rider Docket Number and Style\n\n   Southwestern Public Service Company requests a Docket Number with the associated style\n   assigned as follows:\n\n   APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY TO AMEND\n   ITS GENERATION COST RECOVERY RIDER TO INCLUDE THE CUNNINGHAM\n   2 SOLAR PROJECT\n\n   Thank you for your attention to this matter.\n\n   Sincerely,\n\n\n\n\n   Michael K. Knapp\n   Regulatory Case Specialist\n\n\n\n\n                                                     Connected • Committed • Trustworthy • Safe\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60581_1_1708026.PDF",
+   "name": null,
+   "bytes": 91768,
+   "sha256": "fcf9c2d085cf1d7afeb7459aab97b38f52842f6f72fff10b16b113905520318d",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-08 04:30:30 PM\n\nControl Number - 60581\n\nItem Number - 1\n\f 'J Xcel Energy\n\nDecember 8,2026\n\n   Filing Clerk\n   Public Utility Commission of Texas\n   1701 N. Congress Avenue\n   P.O. Box 13326\n   Austin, TX 78711-3326\n\n   RE: Request for Generation Cost Recovery Rider Docket Number and Style\n\n   Southwestern Public Service Company requests a Docket Number with the associated style\n   assigned as follows:\n\n   APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY TO AMEND\n   ITS GENERATION COST RECOVERY RIDER TO INCLUDE THE CUNNINGHAM\n   2 SOLAR PROJECT\n\n   Thank you for your attention to this matter.\n\n   Sincerely,\n\n\n  « X 4/-\n   Michael K. Knapp\n   Regulatory Case Specialist\n\n\n\n\n                                                     Connected • Committed • Trustworthy • Safe\n\f"
+  }
+ ]
+}

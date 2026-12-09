@@ -1,0 +1,55 @@
+{
+ "id": "TXDKT:60576",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60576",
+ "title": "COMMISSION STAFF'S PETITION TO SET 2027 WHOLESALE TRANSMISSION SERVICE CHARGES FOR THE ELECTRIC RELIABILITY COUNCIL OF TEXAS INC.",
+ "filed": null,
+ "entity": "PUC LEGAL",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60576&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60576",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-09T04:02:18Z",
+ "run_id": "2026-12-09-0357",
+ "keywords": [
+  "ESA",
+  "transmission service"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60576_1_1707948.ZIP",
+   "name": null,
+   "bytes": 16275,
+   "sha256": "7c42a98f7b0c19bfaa08e2656ecd69e936a59b646ab271554a23212e13537477",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== ControlReqForm.pdf ===\n                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED: ________________                             CONTROL NO. ___________________________\n\n\nCompleted by Requesting Staff:\n\n                      Commission Staff's Petition to Set 2027 Wholesale Transmission Service Charges for\nSTYLE:                the Electric Reliability Council of Texas, Inc.\n                  ____________________________________________________________________________________________\n\n\nUTILITY TYPE:             TELEPHONE __________ELECTRIC __________ WATER__________OTHER ____________\n                                  PUC\nUTILITY INVOLVED (if any) or PUC: ________________________________________________________________________\n\nKEY PUC STAFF:\n                                 Juan Guajardo\n                                 _________________           DIVISION:            Legal\n                                                                                  _________________\n                                 Andy Aus\n                                 _________________                                Legal\n                                                                                  _________________\n                                 William Abbott\n                                 _________________\n                                                                                   Tariff and Rate Analysis\n                                                                                  _________________\n                                 Dylan Love\n                                 _________________\n                                                                                   Tariff and Rate Analysis\n                                                                                  _________________\n                                 Oliver Gault\n                                 _________________\n                                                                                   Tariff and Rate Analysis\n                                                                                  _________________\n\nCOMMENTS:\n\n\n                  ____________________________________________________________________________________________\n\nREQUESTED BY:             PUC Staff\n                          _______________________            EXTENSION:        ____________________\n\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classification, refer to AIS Classification Chart and/or SubClass Definitions Guide]\n\n\n\n              D\nAIS: CATEGORY _____________                CLASS      Reg\n                                                      _______________                  Elecminor\n                                                                              SUBCLASS ______________\n\nSTRATEGY CODE _____________\n\nAPPROVED BY:             Andy Aus\n                         _______________________________        EXTENSION:              ____________________________\n\n\n\n\nCreated on 04/07/15\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60576_1_1707949.PDF",
+   "name": null,
+   "bytes": 96586,
+   "sha256": "5aafdc2e1327c1a5d46c2d6f824dc216b34bc2a5d70ef730fc74488de8841d6e",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-08 02:56:40 PM\n\nControl Number - 60576\n\nItem Number - 1\n\f                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED:                                              CONTROL NO.\n\n\nCompleted by Requesting Staff:\n\n                      Commission Staffs Petition to Set 2027 Wholesale Transmission Service Charges for\nSTYLE:                the Electric Reliability Council of Texas, Inc.\n\n\n\nUTILITY TYPE:               TELEPHONE       ~       ELECTRIC        ~         WATER         L-1        OTHER\n\nUTILITY INVOLVED (if any) or PUC:          PUC\nKEY PUC STAFF:\n                                 Juan Guajardo               DIVISION:             Legal\n                                 Andy Aus                                          Legal\n                                 William Abbott                                    Tariff and Rate Analysis\n\n\n                                 Dylan Love                                        Tariff and Rate Analysis\n\n\n                                 Oliver Gault                                      Tariff and Rate Analysis\n\n\n\nCOMMENTS:\n\n\n\n\nREQUESTED BY:               PUC Staff                        EXTENSION:\n\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classijication, refer to AIS Classijication Chart and/or SubCLass Definitions Guidel\n\n\n\n\nAIS: CATEGORY           D                  CLASS       Reg                    SUBCLASS         Elecminor\nSTRATEGY CODE\n\nAPPROVED BY:             Andy Aus                               EXTENSION:\n\n\n\n\nCreated on 04/07/15\n\f"
+  }
+ ]
+}
