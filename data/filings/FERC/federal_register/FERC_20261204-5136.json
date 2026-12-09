@@ -1,0 +1,30 @@
+{
+ "id": "FERC:20261204-5136",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "filing",
+ "docket": "ER27-520",
+ "title": "PECO Energy Company: Tariff Amendment: PJM TOs Amendment to Revisions for Service to Co-Located Loads and Large Loads to be effective 12/31/9998",
+ "filed": "2026-12-04",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261204-5136",
+ "entity": "PECO Energy Company",
+ "fetch": [],
+ "meta": {
+  "why": "watched docket ER27-520",
+  "via": "combined notice of filings",
+  "notice": "2026-24951",
+  "notice_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24951/combined-notice-of-filings-1",
+  "notice_published": "2026-12-09",
+  "comment_date": "5 p.m. ET 12/28/26",
+  "accession": "20261204-5136",
+  "summary": "PECO Energy Company. Tariff Amendment: PJM TOs Amendment to Revisions for Service to Co-Located Loads and Large Loads to be effective 12/31/9998"
+ },
+ "collected_at": "2026-12-09T20:50:59Z",
+ "run_id": "2026-12-09-2049",
+ "keywords": [
+  "co-located",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

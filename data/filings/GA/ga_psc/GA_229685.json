@@ -1,0 +1,26 @@
+{
+ "id": "GA:229685",
+ "jur": "GA",
+ "source": "ga_psc",
+ "kind": "filing",
+ "docket": "56002",
+ "title": "Data Request from Commission Staff (STF-PIA-26)",
+ "filed": "2026-12-09",
+ "entity": "Staff",
+ "url": "https://psc.ga.gov/search/facts-document/?documentId=229685",
+ "fetch": [
+  {
+   "ga_document": 229685
+  }
+ ],
+ "collected_at": "2026-12-09T20:54:43Z",
+ "run_id": "2026-12-09-2049",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "{'ga_document': 229685}",
+   "error": "blocked: block page (captcha) at https://psc.ga.gov/search/facts-document/?documentId=229685"
+  }
+ ]
+}

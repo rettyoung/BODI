@@ -23,7 +23,8 @@
  "documents": [
   {
    "url": "https://images.edocket.azcc.gov/docketpdf/E000056246.pdf",
-   "error": "blocked: robots.txt disallows https://images.edocket.azcc.gov/docketpdf/E000056246.pdf (SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'images.edocket.azcc.gov\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_V)"
+   "error": "blocked: robots.txt disallows https://images.edocket.azcc.gov/docketpdf/E000056246.pdf (ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='images.edocket.azcc.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='images.edo)"
   }
- ]
+ ],
+ "enriched_at": "2026-12-09T21:18:56Z"
 }

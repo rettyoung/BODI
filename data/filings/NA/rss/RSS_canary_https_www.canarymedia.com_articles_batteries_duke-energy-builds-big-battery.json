@@ -1,0 +1,26 @@
+{
+ "id": "RSS:canary:https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+ "jur": null,
+ "source": "rss:canary",
+ "kind": "news",
+ "docket": null,
+ "title": "Duke Energy set to build battery bigger than its entire storage fleet",
+ "filed": "2026-12-09",
+ "url": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:canary",
+  "rto": null,
+  "summary": "Grid batteries are transforming the U.S. power sector and growing  faster than even their most enthusiastic boosters had hoped . But that growth hasn’t been evenly distributed.  The wholesale markets in  California and Texas host the lion’s share of U.S. batteries, and reap the benefits, while monopoly utilities…",
+  "feed": "canary",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-09T21:01:42Z",
+ "run_id": "2026-12-09-2049",
+ "keywords": [
+  "ESA"
+ ],
+ "party_hits": [],
+ "documents": []
+}

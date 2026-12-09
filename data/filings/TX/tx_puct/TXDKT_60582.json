@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60582",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60582",
+ "title": "APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY FOR AUTHORITY TO REVISE ITS FUEL FACTOR FORMULA AND RELATED RELIEF",
+ "filed": null,
+ "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60582&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60582",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-09T20:53:52Z",
+ "run_id": "2026-12-09-2049",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60582_1_1708111.ZIP",
+   "name": null,
+   "bytes": 53408,
+   "sha256": "96dbd97eda4c6162f2219cc664aa620c2c2263c47b00198b6e072b982ffb9450",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== SPS 2026 Fuel Formula Revision Docket Request.docx ===\n\n\n"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60582_1_1708112.PDF",
+   "name": null,
+   "bytes": 92007,
+   "sha256": "54c9f9a3aa9354eaee28d4b130a40abc273ff5ef534be707a3831efd9ba4dcda",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-09 08:57:17 AM\n\nControl Number - 60582\n\nItem Number - 1\n\f                erav®                                              790 South Buchanan Street\n                                                                   Amarillo, TX 79101\n\n\n\n\nDecember 9,2026\n\n   Filing Clerk\n   Public Utility Commission of Texas\n   1701 N. Congress Avenue\n   P.O. Box 13326\n   Austin, TX 78711-3326\n\n   RE: Request for Fuel Factor Formula Revision Docket Number and Style\n\n   Southwestern Public Service Company requests a Docket Number with the associated\n   style assigned as follows:\n\n   APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY FOR\n   AUTHORITY TO REVISE ITS FUEL FACTOR FORMULA AND RELATED\n   RELIEF\n\n   Thank you for your attention to this matter.\n\n   Sincerely,\n\n\n\n   «kakd\n   Craig Whiteside\n   Regulatory Policy Specialist\n\f"
+  }
+ ]
+}

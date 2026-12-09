@@ -1,0 +1,26 @@
+{
+ "id": "RSS:pjm_insidelines:https://insidelines.pjm.com/?p=210406",
+ "jur": null,
+ "source": "rss:pjm_insidelines",
+ "kind": "news",
+ "docket": null,
+ "title": "America Can’t Delay Its Way Out of an Electricity Shortage",
+ "filed": "2026-12-09",
+ "url": "https://insidelines.pjm.com/america-cant-delay-its-way-out-of-an-electricity-shortage/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:pjm_insidelines",
+  "rto": "PJM",
+  "summary": " A single artificial intelligence data center campus can require a gigawatt of power. Operating at full capacity around the clock, it would consume almost as much electricity in a year as Washington, D.C., including its homes, businesses and government buildings. Such a campus can be built in less than two years, while building and connecting [&#8230;]",
+  "feed": "pjm_insidelines",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-09T21:01:41Z",
+ "run_id": "2026-12-09-2049",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}
