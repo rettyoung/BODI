@@ -1,0 +1,41 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A120926-01 NPRR",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-A120926-01 NPRR Implementation details for NPRR936, NPRR1288, and bi-directional non-thermal constraints",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-A120926-01 NPRR",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A120926-01 NPRR"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-10T20:27:33Z",
+ "run_id": "2026-12-10-2011",
+ "keywords": [
+  "NPRR"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A120926-01 NPRR",
+   "name": null,
+   "bytes": 10233,
+   "sha256": "88e7a50f70b16b9a9242aad9711718a9df129c4ccac689ca2465ef16bb2cd086",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_CRR@lists.ercot.com\n\nSent:\n\n12/9/26, 4:29 PM\n\nSubject:\n\nM-A120926-01 NPRR Implementation details for NPRR936, NPRR1288, and bi-directional non-thermal constraints\n\nNOTICE DATE:  \nDecember 9, 2026\n\nNOTICE TYPE:  \nM-A120926-01 NPRR \n\nSHORT DESCRIPTION:  \nImplementation details for NPRR936, NPRR1288, and bi-directional non-thermal constraints\n\nINTENDED AUDIENCE:\n  CRR Account Holders and Counter-Parties\n\nDAY AFFECTED:\n  February 8, 2027\n\nLONG DESCRIPTION:\n  On February 8, 2027, Protocol language related to Nodal Protocol Revision Request (NPRR) 936, Congestion Revenue Rights (CRR) Account Holder Limits, NPRR 1288, Remove Multiple Month Transactions in CRR Auctions, and system enhancements to allow bi-directional non-thermal constraints will be implemented. \n\nFollowing the implementation of NPRR 936\n, CRR Auction transaction limits will apply at the Counter-Party level and the limit on the number of CRR Account Holders associated with each Counter-Party will be eliminated.\n\nFollowing the implementation of NPRR 1288, \nCRR transactions spanning multiple months will no longer be permitted.\n\nAdditionally, ERCOT will be enhancing the CRR system to support bi-directional limits for non-thermal constraints (Generic Transmission Constraints). Currently, a non-thermal constraint is modeled with a single limit. With this enhancement, each constraint can be defined with both a positive limit and a negative limit, so that flow in each direction can be limited independently.\n\nADDITIONAL INFORMATION:\n  Pursuant to Protocol Section 21.6, Nodal Protocol Revision Implementation, ERCOT is required to provide notice as soon as practicable, but no later than ten days prior to implementation.\n\nNPRR936\n and \nNPRR1288\n associated documents can be found on the ERCOT website.  \n\nCONTACT:\n  If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndsl"
+  }
+ ]
+}

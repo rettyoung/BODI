@@ -1,0 +1,43 @@
+{
+ "id": "NRC:ML26336A356",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000255",
+ "title": "Palisades (Holtec restart): Palisades Nuclear Plant, Correction to Typographical Error in Palisades Steam Generator Tube Inspection Report [['Inspection Report', 'Letter']]",
+ "filed": "2026-12-10",
+ "entity": [
+  "Holtec Palisades, LLC"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2633/ML26336A356.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2633/ML26336A356.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Palisades (Holtec restart)",
+  "accession": "ML26336A356",
+  "document_date": "2026-12-02"
+ },
+ "collected_at": "2026-12-10T21:14:00Z",
+ "run_id": "2026-12-10-2011",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2633/ML26336A356.pdf",
+   "name": null,
+   "bytes": 282148,
+   "sha256": "9a78704d827772eb9766a54c0b5648b8540b6c271d1bbe3287f598b7d842449d",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 4,
+   "truncated": false,
+   "text": "                                                          27780 Blue Star Highway, Covert, MI 49043\n\n\n\n\nPNP 2026-067\n                                                                                  10 CFR 50.36\nDecember 2, 2026\n\nATTN: Document Control Desk\nU.S. Nuclear Regulatory Commission\nWashington, DC 20555-0001\n                Palisades Nuclear Plant\n                NRC Docket No. 50-255\n                Renewed Facility Operating License No. DPR-20\n\nSubject:        Correction to Typographical Error in Palisades Steam Generator Tube Inspection\n                Report\n\n\nDear Sir or Madam:\n\nPalisades Nuclear Plant is submitting the enclosed correction to Table 4-14 Number and\nPercent of Tubes Plugged, contained in the Steam Generator Tube Inspection Report submitted\non October 12, 2026 (ADAMS Accession No. ML26287A239).\n\nDue to a typographical error, the Total Plugging Percentage in Table 4-14 was incorrectly\nreported as 10.1. The correct Total Plugging Percentage is 7.1.\n\nThis letter contains no new regulatory commitments.\nIf you have any questions regarding this submittal, please contact me at (269) 764-2375.\n\n\nRespectfully,\n\n  Kami J.\n                Digitally signed by Kami J. Miller\n                DN: C=US, CN=Kami J. Miller,\n                O=Holtec Palisades,\n\n  Miller\n                E=kmiller1@holtec.com\n                Director: Regulatory\n                Date: 2026.12.02 14:23:53 -05'00'\n\n\n\nKami Miller\nDirector, Regulatory\nHoltec Palisades\n\fPNP 2026-067\nPage 2 of 2\n\n\nEnclosure:   Correction to Table 4-14: Number and Percent of Tubes Plugged from Palisades\n             1D28 2024 180-Day Steam Generator Tube Inspection Report, Framatome Inc.,\n             Engineering Information Record, Document No.: 51-9410485-000\n\n\ncc:   NRC Region Ill Regional Administrator\n      NRC Senior Resident Inspector - Palisades Nuclear Plant\n      NRC Project Manager - Palisades Nuclear Plant\n\f                                   Enclosure\n                                 PNP 2026-067\nCorrection to Table 4-14: Number and Percent of Tubes Plugged from Palisades 1D28\n               2024 180-Day Steam Generator Tube Inspection Report\n                                 Framatome Inc.\n                         Engineering Information Record\n                         Document No.: 51-9410485-000\n\n\n                               (1 Page to Follow)\n\f                                                For Information Only\n                                                                                          Document No.: 51-9410485-000\n\n\n\n                         Palisades 1D28 2024 180-Day Steam Generator Tube Inspection Report\n\n\n4.6        f) The total number and percentage of tubes plugged or repaired to date\nTube Plugging\nThe number of tubes plugged prior to 1D28, the number of tubes plugged in 1D28, and the current total\nof tubes plugged, along with the corresponding percentages is presented in Table 4-14 below.\n                                Table 4-14: Number and Percent of Tubes Plugged\n                                                                    SGA                  SGB                 Total\n                        Total Tubes Installed                       8219                 8219                16438\n                     Tubes Plugged Prior to 1D28                     666                  493                1159\n                  In-Service Tubes Plugged at 1D28                  203 (1)\n                                                                                         80 (1)\n                                                                                                             283(1)\n                Total De-Plugged Tubes RTS at 1D28 (2)               139                 136                  275\n                    Total Tubes Plugged at 1D28                      730                 437                 1167\n                         Plugging Percentage                         8.9                  5.3                  7.1\n\n      Notes:\n      1.   Tubes that were in-service during Cycle 27.\n      2.   The total de-plugged tubes RTS at 1D28 included tubes that were plugged pre-service inspections (PSI) and tubes that\n           were plugged during in-service inspections (ISI) prior to 1D28.\n      Tube Sleeving\n      The number of tubes sleeved in 1D28 and returned to service (RTS) , along with the corresponding\n      percentages, is presented in Table 4-15 below.\n                 Table 4-15: Number and Percent of Tubes Sleeved and Returned to Service\n                                                                       SGA                SGB                Total\n                          Total Tubes Installed                       8219               8219               16438\n                De-Plugged Tubes Sleeved and RTS in 1D28                23                 19                 42\n                In-Service Tubes Sleeved and RTS in 1D28              509     (1)\n                                                                                         181  (1)\n                                                                                                            690(1)\n                   Total Tubes Sleeved and RTS in 1D28                 532                200                732\n                           Sleeving Percentage                          6.5                2.4                4.5\n\n      Notes:\n           1.   Tubes that were in-service during Cycle 27.\n\n\n\n\n                                                                                                                      Page 74\n\f"
+  }
+ ]
+}

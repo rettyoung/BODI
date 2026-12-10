@@ -1,43 +1,41 @@
 # Collector status
 
-Generated 2026-12-09 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
+Generated 2026-12-10 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
 
 ## Last run
 
-- Run `2026-12-09-2049`: started 2026-12-09T20:49:08Z, finished 2026-12-09T21:18:56Z (30 min), trigger schedule 17 6 * * *
-- 27 new items kept, 22 documents fetched, 16.4 h since the previous full run
+- Run `2026-12-10-2011`: started 2026-12-10T20:11:40Z, finished 2026-12-10T21:14:22Z (63 min), trigger schedule 43 4 * * *
+- 57 new items kept, 58 documents fetched, 22.9 h since the previous full run
 
 ## Adapters not ok
 
 | Adapter | Status | Runs | Detail | Accepted until |
 |---|---|---|---|---|
-| az_acc | ACCESS_REGRESSION | 1 | robots.txt disallows https://efiling.azcc.gov/api/edocket/searchByDocketDetailRequest (ConnectTimeout(MaxRetryError("HTTPSConnectionPool(hos |  |
-| ferc | CIRCUIT_OPEN | 13 |  | 2026-12-28 |
-| ok_occ | ACCESS_REGRESSION | 1 | robots.txt disallows https://public.occ.ok.gov/WebLink/CustomSearchService.aspx/GetSearchQuery (ConnectTimeout(MaxRetryError("HTTPSConnectio |  |
+| ferc | ACCESS_REGRESSION | 14 | HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch | 2026-12-28 |
+| ok_occ | ERROR | 2 | ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='public.occ.ok.gov', port=443): Read timed out. (read timeout=60)")) |  |
 
 ## Pages, feeds and investor sites failing inside a healthy adapter
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 16 | HTTP 403 for https://www.ferc.gov/news-events/news |
-| legistar/pwcgov | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$to |
-| legistar/maricopa | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$ |
-| legistar/phoenix | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$t |
-| legistar/mesa | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$top= |
-| legistar/columbus | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$ |
-| legistar/sanantonio | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc |
-| legistar/fortworthgov | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate de |
-| legistar/kansascity | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc |
-| legistar/washoe-nv | blocked | 4 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc& |
-| rss/nrc_news | error | 1 | Blocked('HTTP 403 for https://www.nrc.gov/public-involve/rss?feed=news') |
+| watch_pages/ferc_news | blocked | 17 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| legistar/pwcgov | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$to |
+| legistar/maricopa | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$ |
+| legistar/phoenix | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$t |
+| legistar/mesa | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$top= |
+| legistar/columbus | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc&$ |
+| legistar/sanantonio | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc |
+| legistar/fortworthgov | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate de |
+| legistar/kansascity | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc |
+| legistar/washoe-nv | blocked | 5 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-06'&$orderby=MatterIntroDate desc& |
 
 Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
 ## Jurisdictions where no document could be read
 
-None.
+- AZ: none of 22 read (22 refused, 0 failed), 11 such night(s)
 
-Documents read last run: CORP 3/3, FERC 1/1, GA 2/3, KS 1/1, LA 2/2, NA 1/1, NC 1/1, OK 2/2, SC 3/3, TX 4/4, US-Federal 1/1.
+Documents read last run: AL 2/2, AZ 0/22, CORP 4/4, FERC 2/2, MO 2/2, NA 3/3, NC 2/2, NV 1/1, SC 2/2, TX 13/14, US-Federal 3/3, VA 1/1.
 
 ## Dockets the collector put on watch itself
 
@@ -58,14 +56,14 @@ Documents read last run: CORP 3/3, FERC 1/1, GA 2/3, KS 1/1, LA 2/2, NA 1/1, NC 
 
 | Date | Started (UTC) | New items | Documents | Sub-source problems | Adapters not ok |
 |---|---|---|---|---|---|
-| 2026-12-03 | 21:48 | 26 | 29 | 4 | ferc |
 | 2026-12-04 | 14:46 | 19 | 19 | 4 | federal_register, ferc |
 | 2026-12-05 | 13:43 | 95 | 160 | 1 | ferc |
 | 2026-12-06 | 13:55 | 0 | 0 | 2 | ferc |
 | 2026-12-07 | 16:13 | 7 | 7 | 10 | ferc |
 | 2026-12-08 | 07:51 | 50 | 51 | 12 | ferc |
 | 2026-12-09 | 20:49 | 27 | 22 | 11 | az_acc, ferc, ok_occ |
+| 2026-12-10 | 20:11 | 57 | 58 | 10 | ferc, ok_occ |
 
-Retention last ran 2026-12-09: text trimmed from 0 filing files older than 120 days (0.0 MB).
+Retention last ran 2026-12-10: text trimmed from 0 filing files older than 120 days (0.0 MB).
 
 The Sweep, the Brief and the manual pass report in the store mirror and the console, not here.

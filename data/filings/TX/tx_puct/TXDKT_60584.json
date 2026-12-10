@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60584",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60584",
+ "title": "APPLICATION OF ENTERGY TEXAS, INC. TO UPDATE ITS GENERATION COST RECOVERY RIDER RELATED TO THE ORANGE COUNTY ADVANCED POWER STATION",
+ "filed": null,
+ "entity": "ENTERGY TEXAS, INC.",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60584&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60584",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-10T20:16:50Z",
+ "run_id": "2026-12-10-2011",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60584_1_1708577.ZIP",
+   "name": null,
+   "bytes": 44427,
+   "sha256": "b017c2b6fbd8ee449169befdcf50d355bf6c4ddc2893d075a9d08096bec45769",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== ETI Request for Docket Number - OCAPS.pdf ===\n                                                                            SCOTT OLSON\n                                                                            t: +1 (512) 495-8856\n                                                                            f: +1 (512) 583-1799\n                                                                            e: solson@balch.com\n\n\n\n\n                                          December 10, 2026\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 Congress Avenue\nAustin, Texas 78701\n\n        Re:    Request for Docket Number\n\nTo Whom It May Concern:\n\n        Entergy Texas, Inc. (“ETI”) requests a docket number with the associated style as follows:\n\n        APPLICATION OF ENTERGY TEXAS, INC. TO UPDATE ITS GENERATION COST\n        RECOVERY RIDER RELATED TO THE ORANGE COUNTY ADVANCED POWER\n        STATION\n\nETI intends to file its application in the near future. Please let me know if you have any questions.\n\n\n                                             Sincerely,\n\n\n\n\n                                             Scott Olson\nSO/bg\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60584_1_1708578.PDF",
+   "name": null,
+   "bytes": 94181,
+   "sha256": "e7526f9f521e04b574463518302ea84071f4fa517674e1814a848e5db9925907",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-10 11:15:26 AM\n\nControl Number - 60584\n\nItem Number - 1\n\fBALCH\n& BINGHAM                 LLP\n                                                                                               SCOTT OLSON\n                                                                                               t: +1 (512) 495-8856\n                                                                                               f: +1 (512) 583-1799\n                                                                                               e: solson@balch.com\n\n\n\n                                                December 10, 2026\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 Congress Avenue\nAustin, Texas 78701\n\n        Re :     Request for Docket Number\n\nTo Whom It May Concern:\n\n        Entergy Texas, Inc. (\"ETI\") requests a docket number with the associated style as follows:\n\n        APPLICATION OF ENTERGY TEXAS, INC. TO UPDATE ITS GENERATION COST\n        RECOVERY RIDER RELATED TO THE ORANGE COUNTY ADVANCED POWER\n        STATION\n\nETI intends to file its application in the near future. Please let me know if you have any questions.\n\n\n                                                     Sincerely,\n\n\n\n\n                                                     Scott Olson\n\nSO/bg\n\n\n\n\n    600 Congress Avenue\n    Suite 2700\n    Austin, TX 78701      ALABAMA I FLORIDA I GEORGIA I MISSISSIPPI I TEXAS I WASHINGTON, DC\n\n    balch.com\n\f"
+  }
+ ]
+}
