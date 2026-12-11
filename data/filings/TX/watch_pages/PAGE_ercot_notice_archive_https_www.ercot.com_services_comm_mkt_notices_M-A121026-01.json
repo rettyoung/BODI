@@ -1,0 +1,46 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A121026-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-A121026-01 Issuance of Batch Zero Eligibility Verification and Audit Report and Data Center State and Community Impact Report",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121026-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121026-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-11T11:58:00Z",
+ "run_id": "2026-12-11-1147",
+ "keywords": [
+  "ESA",
+  "batch zero",
+  "community impact",
+  "data center",
+  "interconnection",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121026-01",
+   "name": null,
+   "bytes": 9110,
+   "sha256": "8ec2fc8baa1d13e06585d7372b0cae1c1cd33ba42ba33e37368558679046e5e1",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Legal_Notifications@lists.ercot.com,Notice_Operations@lists.ercot.com,Notice_Release_Retail@lists.ercot.com,Notice_Release_Wholesale@lists.ercot.com\n\nSent:\n\n12/10/26, 5:33 PM\n\nSubject:\n\nM-A121026-01 Issuance of Batch Zero Eligibility Verification and Audit Report and Data Center State and Community Impact Report\n\nNOTICE DATE:\n December 10, 2026 \n\nNOTICE TYPE:\n M-A121026-01 Legal\n\nSHORT DESCRIPTION:\n Issuance of Batch Zero Eligibility Verification and Audit Report and Data Center State and Community Impact Report\n\nINTENDED AUDIENCE:\n All Market Participants, Interconnecting Large Load Entities, and Data Center Developers\n\nDAYS AFFECTED: \nDecember 10, 2026\n\nLONG DESCRIPTION:  \nToday, ERCOT issued the Batch Zero Eligibility Verification and Audit Report and the Data Center State and Community Impact Report.  ERCOT developed these reports in response to Governor Abbott's August 3, 2026 letter directing the Public Utility Commission of Texas (PUCT) and ERCOT to conduct a comprehensive verification and audit of Large Loads in ERCOT's interconnection process and to obtain information regarding the impacts proposed data centers could have on the State of Texas and local communities.\n\nERCOT's Batch Zero Eligibility Verification and Audit Report summarizes the results of the Batch Zero verification and audit process directed by Governor Abbott, identifying the total numbers of Large Load projects that ERCOT determined satisfied the criteria applicable to each Batch Zero eligibility path.  The report also provides additional details about the verification and audit process, including ERCOT's development and issuance of requests for information (RFIs), ERCOT's process of reviewing the RFI submissions, and a summary of the issues ERCOT identified in its evaluation of Large Loads under the applicable Batch Zero eligibility criteria. The Batch Zero Eligibility Verification and Audit Report is available \nhere\n.  The report was also filed in PUCT Project No. 59142, Review of ERCOT's Interconnection Processes for Large Loads.\n\nERCOT will notify Interconnecting Large Load Entities (ILLEs) of each project that ERCOT determined qualified through the Batch Zero verification process by communicating with the ILLE's Interconnecting TSP.  For Large Load projects that are disqualified as a result of the verification process, ERCOT will communicate that status to the Interconnecting TSP, the Interconnecting DSP, and the ILLE associated with the project.  Disqualification is effective upon written notice from ERCOT.  ERCOT further waives any Alternative Dispute Resolution (ADR) process under Protocol Section 20 with respect to any dispute of such disqualification.  ERCOT expects to notify all applicable entities of the results no later than 5 pm, Monday, December 14, 2026.  ERCOT will begin the Batch Zero study in January 2027 with the posting of the start cases to the Market Information Service (MIS) Secure Area.  Additional details regarding the overall schedule of the Batch Zero interconnection study will be provided next week as part of the December 17, 2026, PUCT Open Meeting discussion.\n\nERCOT's Data Center State and Community Impact Report presents ERCOT's analysis of approximately 56,000 data points drawn from responses submitted by developers of 433 data centers and virtual currency mining facilities seeking interconnection in the ERCOT Region.  The report addresses several key areas of public concern, including power and water usage, public financial support, foreign ownership, and impacts on local communities such as noise, light, and traffic.  ERCOT coordinated with the PUCT in developing the RFI questions and the report.  ERCOT also consulted with the Texas Water Development Board in developing the water-related RFI questions and the report.  The Data Center State and Community Impact Report is available \nhere\n.  The report was also filed in PUCT Project No. 59142.   \n\nERCOT anticipates presenting an overview of both reports at the December 17, 2026, PUCT Open Meeting.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}

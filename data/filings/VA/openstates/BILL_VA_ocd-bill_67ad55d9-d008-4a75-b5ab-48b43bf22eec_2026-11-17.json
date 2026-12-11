@@ -1,0 +1,23 @@
+{
+ "id": "BILL:VA:ocd-bill/67ad55d9-d008-4a75-b5ab-48b43bf22eec:2026-11-17",
+ "jur": "VA",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 93",
+ "title": "Data centers; taxes on banks that are tenants of a center.",
+ "filed": "2026-11-17",
+ "url": "https://openstates.org/va/bills/2027/SB93/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Left in Finance and Appropriations",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-11T12:10:01Z",
+ "run_id": "2026-12-11-1147",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

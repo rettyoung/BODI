@@ -1,0 +1,23 @@
+{
+ "id": "BILL:VA:ocd-bill/417fbfeb-2949-4bb1-8313-8484fc82f178:2026-11-17",
+ "jur": "VA",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 591",
+ "title": "Data centers; policy of the Commonwealth.",
+ "filed": "2026-11-17",
+ "url": "https://openstates.org/va/bills/2027/HB591/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Left in Finance and Appropriations",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-11T12:10:01Z",
+ "run_id": "2026-12-11-1147",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

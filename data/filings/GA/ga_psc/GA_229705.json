@@ -1,0 +1,26 @@
+{
+ "id": "GA:229705",
+ "jur": "GA",
+ "source": "ga_psc",
+ "kind": "filing",
+ "docket": "56002",
+ "title": "Request for Approval of Georgia Power Company’s Solar Plus Storage Tariff",
+ "filed": "2026-12-10",
+ "entity": "Georgia Power Company",
+ "url": "https://psc.ga.gov/search/facts-document/?documentId=229705",
+ "fetch": [
+  {
+   "ga_document": 229705
+  }
+ ],
+ "collected_at": "2026-12-11T11:51:42Z",
+ "run_id": "2026-12-11-1147",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "{'ga_document': 229705}",
+   "error": "blocked: block page (captcha) at https://psc.ga.gov/search/facts-document/?documentId=229705"
+  }
+ ]
+}
