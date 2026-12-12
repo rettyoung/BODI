@@ -1,0 +1,23 @@
+{
+ "id": "BILL:VA:ocd-bill/e9925358-6683-42b3-99c7-f81a3221f95f:2026-11-17",
+ "jur": "VA",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 393",
+ "title": "Virginia's Great Outdoors Act; established, creates data center land conservation tax.",
+ "filed": "2026-11-17",
+ "url": "https://openstates.org/va/bills/2027/SB393/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Left in Finance and Appropriations",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-12T10:21:56Z",
+ "run_id": "2026-12-12-0955",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

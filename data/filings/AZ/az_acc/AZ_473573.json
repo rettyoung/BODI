@@ -1,0 +1,29 @@
+{
+ "id": "AZ:473573",
+ "jur": "AZ",
+ "source": "az_acc",
+ "kind": "filing",
+ "docket": "E-01773A-26-0425",
+ "title": "Service List Change",
+ "filed": "2026-12-11",
+ "url": "https://edocket.azcc.gov/search/docket-search/item-detail/30171",
+ "entity": "Jennifer A. Cranston, Atty.",
+ "fetch": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/E000056369.pdf"
+  }
+ ],
+ "meta": {
+  "docketID": 30171
+ },
+ "collected_at": "2026-12-12T10:03:21Z",
+ "run_id": "2026-12-12-0955",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/E000056369.pdf",
+   "error": "blocked: robots.txt disallows https://images.edocket.azcc.gov/docketpdf/E000056369.pdf (SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'images.edocket.azcc.gov\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_V)"
+  }
+ ]
+}

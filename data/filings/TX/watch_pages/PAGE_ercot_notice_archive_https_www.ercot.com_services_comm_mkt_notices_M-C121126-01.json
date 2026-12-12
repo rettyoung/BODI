@@ -1,0 +1,41 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-C121126-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-C121126-01 Detailed view to be added to Supply and Demand dashboard",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-C121126-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-C121126-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-12T10:10:11Z",
+ "run_id": "2026-12-12-0955",
+ "keywords": [
+  "ESA"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-C121126-01",
+   "name": null,
+   "bytes": 133558,
+   "sha256": "475786ae1df63b55fdb7da16b8715456cddcadf056874d2e76902f8d6f323476",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Operations@lists.ercot.com,Notice_Release_Retail@lists.ercot.com,Notice_Release_Wholesale@lists.ercot.com,NOTICE_GENERAL@LISTS.ERCOT.COM\n\nSent:\n\n12/11/26, 11:39 AM\n\nSubject:\n\nM-C121126-01 Detailed view to be added to Supply and Demand dashboard\n\nNOTICE DATE:\n December 11, 2026\n\nNOTICE TYPE:\n M-C121126-01 General\n\nSHORT DESCRIPTION:\n Detailed view to be added to Supply and Demand dashboard\n\nINTENDED AUDIENCE:\n All Market Participants\n\nDAYS AFFECTED:\n December 16, 2026\n\nLONG DESCRIPTION: \nA \"Detailed View\" will be added to the \nSupply and Demand dashboard\n on ercot.com on the evening of December 16, 2026.\n\nThe new Detailed View will show the committed capacity broken down by the various resource types that comprise it, so users can see more clearly which resource types are showing committed capacity, which is especially of interest during periods of tight grid conditions.\n\nThe Supply and Demand dashboard shows current power supply (capacity) and demand using real-time data, along with projections from hourly and seasonal forecasts. The new Detailed View adds layers for wind, solar, power storage, other resource types, and offline available capacity. These sit alongside demand, committed capacity, and available capacity. The graph also shows the demand forecast and committed capacity forecast for the rest of the day.\n\n To access the Detailed View:\n\nVisit \nhttps://www.ercot.com/gridmktinfo/dashboards/supplyanddemand\n.\n\nOn the \nCurrent Day\n tab, select \nDetailed View\n from the drop-down menu below the graph.\n\nNote: The new Detailed View is only available for the Current Day, not the 6-Day Forecast.\n\nACTION REQUIRED:\n A Chromium browser should be used for best results when viewing ercot.com. Users may need to clear their browser's cache in order to view the dashboard updates.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}

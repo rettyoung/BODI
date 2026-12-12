@@ -1,0 +1,42 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B121126-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-B121126-01 ERCOT Market Operations Testing Environment for 2027 R1 NPRR1188 Testing",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121126-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121126-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-12T10:10:17Z",
+ "run_id": "2026-12-12-0955",
+ "keywords": [
+  "ESA",
+  "NPRR"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121126-01",
+   "name": null,
+   "bytes": 6943,
+   "sha256": "0d04e8dfcf0355be06c55c8bdfdd24164a6166a1ee07f2def366ec5cd3269df4",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Operations@lists.ercot.com,Notice_CRR@lists.ercot.com,Notice_Settlements@lists.ercot.com,Notice_Release_Retail@lists.ercot.com,Notice_Release_Wholesale@lists.ercot.com,Notice_PRR_SCR@lists.ercot.com\n\nSent:\n\n12/11/26, 10:13 AM\n\nSubject:\n\nM-B121126-01 ERCOT Market Operations Testing Environment for 2027 R1 NPRR1188 Testing\n\nNOTICE DATE:\n December 11, 2026\n\nNOTICE TYPE:\n M-B121126-01 Release\n\nSHORT DESCRIPTION:\n ERCOT Market Operations Testing Environment for 2027 R1 NPRR1188 Testing\n\nINTENDED AUDIENCE:\n All Market Participants\n\nDAYS AFFECTED:\n December 19, 2026, onwards\n\nLONG DESCRIPTION: \nERCOT Nodal Protocol Revision Request (NPRR) 1188, Implement Nodal Dispatch and Energy Settlement for Controllable Load Resources, is planned to be implemented in Production on January 28, 2027. In preparation for this release, the ERCOT Market Operations Testing Environment (MOTE) will be available for testing changes related to NPRR1188 beginning on December 19, 2026.\n\nNPRR 1188 changes how Controllable Load Resources (CLRs) are dispatched and settled for energy in the ERCOT market, shifting them toward nodal dispatch and locational marginal pricing (LMP) instead of zonal load treatment. Per the planned changes for NPRR1188, there will be submission changes for Energy Bids submitted by CLRs through the MMSUI as well as via APIs. Please plan to test these submissions in MOTE in preparation for this change in Production.\n\nACTION REQUIRED:\n It is recommended that Market Participants test NPRR1188 related submission changes in MOTE prior to go-live on January 28, 2027.\n\nADDITIONAL INFORMATION: \nThe ERCOT Developer Portal contains the updated External Web Services (EWS) specification (\nhttps://developer.ercot.com/applications/ews/ews/\n) as well as the updated XML schema definition (XSD) files (\nGitHub: api-specs/ews_NPRR1188/xsds\n).\n\nAdditionally, there are corresponding Market Manager UI (MMSUI) display changes to rename RTM Energy Bid to Energy Bid Curve as these submissions will be used in both Day Ahead as well as Real-time Markets.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}

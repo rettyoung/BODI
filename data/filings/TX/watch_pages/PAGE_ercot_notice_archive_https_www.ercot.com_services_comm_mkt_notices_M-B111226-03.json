@@ -1,0 +1,42 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B111226-03",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-B111226-03 ERCOT Emergency Alerts Email List to Be Retired; Subscribers Encouraged to Sign Up for TXANS Emails and Text Messages, Which Will Include Energy Emergency Alerts",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-B111226-03",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B111226-03"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-12T10:10:14Z",
+ "run_id": "2026-12-12-0955",
+ "keywords": [
+  "ESA",
+  "emergency"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B111226-03",
+   "name": null,
+   "bytes": 7136,
+   "sha256": "afc2a31884dcbcfdd3caefab7cd1b398e2a01fff43059f2be01a78f812f3e651",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNOTICE_GENERAL@LISTS.ERCOT.COM,Notice_Operations@lists.ercot.com,Notice_Release_Retail@lists.ercot.com,Notice_Release_Wholesale@lists.ercot.com\n\nSent:\n\n12/11/26, 11:32 AM\n\nSubject:\n\nM-B111226-03 ERCOT Emergency Alerts Email List to Be Retired; Subscribers Encouraged to Sign Up for TXANS Emails and Text Messages, Which Will Include Energy Emergency Alerts\n\nNOTICE DATE:\n December 11, 2026\n\nNOTICE TYPE:\n M-B111226-03 General\n\nSHORT DESCRIPTION:\n ERCOT Emergency Alerts Email List to Be Retired; Subscribers Encouraged to Sign Up for TXANS Emails and Text Messages, Which Will Include Energy Emergency Alerts\n\nINTENDED AUDIENCE:\n All Market Participants\n\nDAYS AFFECTED:\n December 14, 2026\n\nLONG DESCRIPTION: \nBeginning Monday, December 14, 2026, ERCOT will retire its Emergency Alerts email list sent from \nEMERGENCYALERTS@LISTS.ERCOT.COM\n.\n\nMoving forward, the Texas Advisory and Notification System (TXANS) will notify subscribers of Energy Emergency Alerts (EEAs), along with ERCOT Weather Watches, Voluntary Conservation Notices, and Conservation Appeals.\n\nERCOT will continue to post Operations Messages and Market Notices to ERCOT.com.\n\nACTION REQUIRED: \nIf you are a current subscriber to the ERCOT Emergency Alerts list, please visit \nhttps://www.ercot.com/txans\n to subscribe to receive TXANS notifications. Subscribers to the soon-to-be-retired Emergency Alerts list will receive an email notification that communications from the list will be discontinued. Subscribers will not be automatically moved. Until Monday, December 14, ERCOT will continue to send EEA emails from \nEMERGENCYALERTS@LISTS.ERCOT.COM\n if needed. (TXANS subscribers will receive them as well.)\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}
