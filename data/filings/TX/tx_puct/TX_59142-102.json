@@ -1,0 +1,54 @@
+{
+ "id": "TX:59142-102",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "filing",
+ "docket": "59142",
+ "title": "12/12/2026 | Melissa Jones | PC | Follow-up Public Comments Regarding ERCOT Audit Reports and Data Center Growth",
+ "filed": "2026-12-12",
+ "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59142&itemNumber=102",
+ "fetch": [
+  {
+   "tx_item": [
+    "59142",
+    "102"
+   ]
+  }
+ ],
+ "collected_at": "2026-12-13T07:47:52Z",
+ "run_id": "2026-12-13-0745",
+ "keywords": [
+  "batch zero",
+  "data center",
+  "emergency",
+  "large load",
+  "large-load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59142_102_1709306.ZIP",
+   "name": null,
+   "bytes": 26172,
+   "sha256": "9250ce2b71b4f4d3afc4ff25ddd383c18f8efb1e223741649fe0b98ceb8e5204",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== data-centers-followup-comment-puct-filing.pdf ===\nDecember 12, 2026\n\nChairman and Commissioners\nPublic Utility Commission of Texas\nP.O. Box 13326\nAustin, Texas 78711-3326\n\nRe: Follow-up comment on ERCOT audit reports — Project No. 59142\n\nDear Chairman and Commissioners,\n\nI filed a public comment in this project on December 4, 2026 (Item 99) about data center growth\nin Red Oak and Ellis County and its effects on our grid, water, and nearby families. I am writing\nagain after ERCOT's two reports filed December 10 (Items 100 and 101), ahead of the December\n17 open meeting.\n\nThe reports confirm the scale residents are being asked to absorb: 344 large-load projects\nqualified in Batch Zero, totaling about 180,000 megawatts. They also show why the Commission\nshould not treat these reports as the final word. ERCOT's Internal Audit role on eligibility was\nadvisory only, not a formal independent audit opinion. The community-impact figures —\nincluding roughly 4.4 billion gallons of water a year, about $214 billion in expected public\nassistance with only about $54 billion approved so far, and permanent jobs of about 74,000\nagainst a construction peak near 598,000 — come from data the developers reported themselves\nand were not independently verified. About half of the projects reported taking no emergency-\npreparedness steps, and few had done noise or traffic studies.\n\nBefore new large loads are connected, I ask the Commission to require independently verified\ngrid, water, and community-impact numbers — not self-reported ones — and a clear public\naccounting of what these projects will cost Texas families on their electricity and water bills.\nFamilies in Glenn Heights, Red Oak, and communities like ours should not bear risks that have\nnot been fully measured.\n\nThank you for considering these concerns.\n\n\nSincerely,\nMelissa Jones\nGlenn Heights, Texas\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59142_102_1709307.PDF",
+   "name": null,
+   "bytes": 103335,
+   "sha256": "4a21222d8125947a74505266b5b6e46abbf6eb44693f810b139c634e0c98edc6",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-12 12:58:45 PM\n\nControl Number - 59142\n\nItem Number - 102\n\fDecember 12, 2026\n\nChairman and Commissioners\nPublic Utility Commission of Texas\nRO. Box 13326\nAustin, Texas 78711-3326\n\nRe: Follow-up comment on ERCOT audit reports - Project No. 59142\n\nDear Chairman and Commissioners,\n\nI filed a public comment in this project on December 4,2026 (Item 99) about data center growth\nin Red Oak and Ellis County and its effects on our grid, water, and nearby families. I am writing\nagain after ERCOT's two reports filed December 10 (Items 100 and 101), ahead of the December\n17 open meeting.\n\nThe reports confirm the scale residents are being asked to absorb: 344 large-load projects\nqualified in Batch Zero, totaling about 180,000 megawatts. They also show why the Commission\nshould not treat these reports as the final word. ERCOT's Internal Audit role on eligibility was\nadvisory only, not a formal independent audit opinion. The community-impact figures -\nincluding roughly 4.4 billion gallons of water a year, about $214 billion in expected public\nassistance with only about $54 billion approved so far, and permanent jobs of about 74,000\nagainst a construction peak near 598,000 - come from data the developers reported themselves\nand were not independently verified. About half of the projects reported taking no emergency-\npreparedness steps, and few had done noise or traffic studies.\n\nBefore new large loads are connected, I ask the Commission to require independently verified\ngrid, water, and community-impact numbers - not self-reported ones - and a clear public\naccounting of what these projects will cost Texas families on their electricity and water bills.\nFamilies in Glenn Heights, Red Oak, and communities like ours should not bear risks that have\nnot been fully measured.\n\nThank you for considering these concerns.\n\n\nSincerely,\nMelissa Jones\nGlenn Heights, Texas\n\f"
+  }
+ ]
+}
