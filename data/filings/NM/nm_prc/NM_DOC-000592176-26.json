@@ -1,0 +1,42 @@
+{
+ "id": "NM:DOC-000592176-26",
+ "jur": "NM",
+ "source": "nm_prc",
+ "kind": "filing",
+ "docket": "25-00082-UT",
+ "title": "WRA Confidentiality Agreement of Erin Overturf [Confidentiality Agreement]",
+ "filed": "2026-12-14",
+ "entity": "EL PASO ELECTRIC COMPANY",
+ "url": "https://e360.prc.nm.gov/portal/public/#/public/nm-prc/en/CaseXscreen?screen=external-Case360&caseId=2416437c-f57b-4ad5-a058-17abb202963a",
+ "fetch": [
+  {
+   "nm_document": "86ab9d11-e535-4053-8ea6-b5200126d7b4",
+   "name": "DOC-000592176-26"
+  }
+ ],
+ "meta": {
+  "caseId": "2416437c-f57b-4ad5-a058-17abb202963a",
+  "document_number": "DOC-000592176-26",
+  "filed_by": "Caitlin Evans",
+  "document_type": "Confidentiality Agreement",
+  "source": "Online"
+ },
+ "collected_at": "2026-12-14T21:37:45Z",
+ "run_id": "2026-12-14-2134",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://e360.prc.nm.gov/core/api/document/v1/previewDocument#DOC-000592176-26",
+   "name": "DOC-000592176-26",
+   "bytes": 118542,
+   "sha256": "2c8b0710cf6cf3e78d2e1f642b937474d11055a2cb16150efa0fccd842bf003a",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 1,
+   "truncated": false,
+   "text": "          BEFORE THE NEW MEXICO PUBLIC REGULATION COMMISSION\n\nIN THE MATTER OF THE APPLICATION      )\nOF EL PASO ELECTRIC COMPANY FOR       )                      Docket No. 25-00082-UT\nREVISION OF ITS RETAIL ELECTRIC RATES )\nPURSUANT TO ADVICE NOTICE NO. 317     )\n\n\n                             CONFIDENTIALITY AGREEMENT\n\n         I hereby certify that I am familiar with the terms and conditions of the protective order\n\nentered by the Commission in the above-captioned case and agree to be bound by the terms and\n\nconditions of it. I also consent to the jurisdiction of the New Mexico Public Regulation\n\nCommission and the courts of the State of New Mexico for the resolution of disputes regarding\n\nalleged violations of the protective order and this confidentiality agreement.\n\n\n\nErin Overturf                                        Clean Energy Program Director\n  Name (print or type)\n\n                                                     1536 Wynkoop Street, Suite 300\n                                                     Denver, CO 80202\nWestern Resource Advocates\n  Representing                                          Business Address\n\n\nDecember 11, 2026                                            /s/ Erin Overturf\n  Date                                                  Signature\n\n\nerin.overturf@westernresources.org\nEmail Address\n\f"
+  }
+ ]
+}

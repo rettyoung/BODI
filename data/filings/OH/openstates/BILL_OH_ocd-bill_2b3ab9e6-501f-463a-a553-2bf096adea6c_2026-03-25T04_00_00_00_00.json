@@ -1,0 +1,23 @@
+{
+ "id": "BILL:OH:ocd-bill/2b3ab9e6-501f-463a-a553-2bf096adea6c:2026-03-25T04:00:00+00:00",
+ "jur": "OH",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 378",
+ "title": "Enact the Responsible Water Use by Data Centers Act",
+ "filed": "2026-03-25",
+ "url": "https://openstates.org/oh/bills/136/SB378/",
+ "fetch": [],
+ "meta": {
+  "session": "136",
+  "latest_action": "Referred to committee",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-14T21:53:44Z",
+ "run_id": "2026-12-14-2134",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

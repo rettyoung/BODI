@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60592",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60592",
+ "title": "APPLICATION OF SOUTHWESTERN ELECTRIC POWER COMPANY FOR APPROVAL TO AMEND ITS TRANSMISSION COST RECOVERY FACTOR",
+ "filed": null,
+ "entity": "SOUTHWESTERN ELECTRIC POWER COMPANY",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60592&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60592",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-14T22:05:42Z",
+ "run_id": "2026-12-14-2134",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60592_1_1709561.ZIP",
+   "name": null,
+   "bytes": 197250,
+   "sha256": "2f1967d5d43149244809a49b811297ae6d768970c6eb9950aa8b59b85fbb903a",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Request for Dkt No TCRF.pdf ===\n                                                                          Southwestern Electric\n                                                                          Power Company\n                                                                          400 W 15th Street, Suite 1700\n                                                                          Austin, TX 78701\n                                                                          www.SWEPCO.com\n\n\n\n\nDecember 14, 2026\n\n\nCentral Records\nPublic Utility Commission of Texas\n1701 N. Congress Avenue\nP. O. Box 13326\nAustin, TX 78711-3326\n\nRE:    Request for Docket Number and Style\n\nTo whom it may concern:\n\nSouthwestern Electric Power Company requests the issuance of a docket number with the\nfollowing style:\n\nAPPLICATION OF SOUTHWESTERN ELECTRIC POWER COMPANY TO AMEND ITS\nTRANSMISSION COST RECOVERY FACTOR\n\nThank you for your assistance with this matter. If you have any questions, please contact me at 737-\n351-3428 or jjfrederick@aep.com.\n\nRespectfully submitted,\n\n/s/ Jennifer Frederick\nJennifer Frederick\nSouthwest Electric Power Company\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60592_1_1709562.PDF",
+   "name": null,
+   "bytes": 94316,
+   "sha256": "3ed3d3e52253f8c943e4a5f05ed29aab61be45ca077720ee04e242b410f1cd67",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-14 01:17:13 PM\n\nControl Number - 60592\n\nItem Number - 1\n\f                 a\n    S©UwisWESTMRN                                                          Southwestern Electric\n    WUCM/€ POWER                                                           Power Company\n    CO'.p.Nyl                                                              400 W 15th Street, Suite 1700\n                                                                           Austin, TX 78701\nAn AEP Company                                                             www.SWEPCO.com\n\nBOUNDLESS ENERGY~\n\n\n\n\n December 14, 2026\n\n\n Central Records\n Public Utility Commission of Texas\n 1701 N. Congress Avenue\n P. O. Box 13326\n Austin, TX 78711-3326\n\n RE:        Request for Docket Number and Style\n\n To whom it may concern:\n\n Southwestern Electric Power Company requests the issuance of a docket number with the\n following style:\n\n APPLICATION OF SOUTHWESTERN ELECTRIC POWER COMPANY TO AMEND ITS\n TRANSMISSION COST RECOVERY FACTOR\n\n Thank you for your assistance with this matter. If you have any questions, please contact me at 737-\n 351-3428 or iifrederick@aep.com.\n\n Respectfully submitted,\n\n /sf Jennifer Frederick\n Jennifer Frederick\n Southwest Electric Power Company\n\f"
+  }
+ ]
+}
