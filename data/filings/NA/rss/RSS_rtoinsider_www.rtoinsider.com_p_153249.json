@@ -1,0 +1,26 @@
+{
+ "id": "RSS:rtoinsider://www.rtoinsider.com/?p=153249",
+ "jur": null,
+ "source": "rss:rtoinsider",
+ "kind": "news",
+ "docket": null,
+ "title": "ERCOT Batch Zero Reports Give ‘Clearer’ Picture",
+ "filed": "2026-12-13",
+ "url": "//www.rtoinsider.com/153249-ercot-releases-batch-zero-verification-audit/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:rtoinsider",
+  "rto": null,
+  "summary": "",
+  "feed": "rtoinsider",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-14T00:15:37Z",
+ "run_id": "2026-12-14-0007",
+ "keywords": [
+  "batch zero"
+ ],
+ "party_hits": [],
+ "documents": []
+}
