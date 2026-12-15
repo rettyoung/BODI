@@ -1,0 +1,23 @@
+{
+ "id": "BILL:TX:ocd-bill/994a4d38-45bd-4da4-9ace-aeb1f25ae345:2026-12-14",
+ "jur": "TX",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 1489",
+ "title": "Relating to requiring a permit issued by the Texas Commission on Environmental Quality for the construction of a large data center.",
+ "filed": "2026-12-14",
+ "url": "https://openstates.org/tx/bills/90R/HB1489/",
+ "fetch": [],
+ "meta": {
+  "session": "90R",
+  "latest_action": "Filed",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-15T14:45:49Z",
+ "run_id": "2026-12-15-1426",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

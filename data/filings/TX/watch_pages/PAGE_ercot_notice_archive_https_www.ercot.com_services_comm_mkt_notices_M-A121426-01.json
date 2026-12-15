@@ -1,0 +1,33 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A121426-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-A121426-01 Clarification of policy concerning projects submitted for RPG Review to address transmission needs associated with new Large Loads and update concerning ERCOT's economic planning activities",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121426-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121426-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-15T14:34:29Z",
+ "run_id": "2026-12-15-1426",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121426-01",
+   "error": "blocked: block page (incapsula) at https://www.ercot.com/services/comm/mkt_notices/M-A121426-01"
+  }
+ ]
+}

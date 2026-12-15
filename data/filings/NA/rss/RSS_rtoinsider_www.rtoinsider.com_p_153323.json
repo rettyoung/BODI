@@ -1,0 +1,26 @@
+{
+ "id": "RSS:rtoinsider://www.rtoinsider.com/?p=153323",
+ "jur": null,
+ "source": "rss:rtoinsider",
+ "kind": "news",
+ "docket": null,
+ "title": "NYPSC Orders Quantum Crypto Transition by March 2027",
+ "filed": "2026-12-15",
+ "url": "//www.rtoinsider.com/153323-nypsc-crypto-warning/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:rtoinsider",
+  "rto": null,
+  "summary": "",
+  "feed": "rtoinsider",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-15T14:35:27Z",
+ "run_id": "2026-12-15-1426",
+ "keywords": [
+  "crypto"
+ ],
+ "party_hits": [],
+ "documents": []
+}

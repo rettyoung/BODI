@@ -1,0 +1,26 @@
+{
+ "id": "RSS:rtoinsider://www.rtoinsider.com/?p=153259",
+ "jur": null,
+ "source": "rss:rtoinsider",
+ "kind": "news",
+ "docket": null,
+ "title": "AESO Cuts Large Data Center Threshold to 20 MW",
+ "filed": "2026-12-15",
+ "url": "//www.rtoinsider.com/153259-aeso-cuts-large-data-center-threshold/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:rtoinsider",
+  "rto": null,
+  "summary": "",
+  "feed": "rtoinsider",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-15T14:35:27Z",
+ "run_id": "2026-12-15-1426",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}
