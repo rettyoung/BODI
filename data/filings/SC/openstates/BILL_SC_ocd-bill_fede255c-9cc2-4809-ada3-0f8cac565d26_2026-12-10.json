@@ -1,0 +1,23 @@
+{
+ "id": "BILL:SC:ocd-bill/fede255c-9cc2-4809-ada3-0f8cac565d26:2026-12-10",
+ "jur": "SC",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "H 3252",
+ "title": "Data Center Community Protection Act",
+ "filed": "2026-12-10",
+ "url": "https://openstates.org/sc/bills/2027-2028/H3252/",
+ "fetch": [],
+ "meta": {
+  "session": "2027-2028",
+  "latest_action": "Referred to Committee on Labor, Commerce and Industry",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-16T09:09:27Z",
+ "run_id": "2026-12-16-0850",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

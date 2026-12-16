@@ -1,0 +1,23 @@
+{
+ "id": "BILL:SC:ocd-bill/34821d28-d54c-4dd8-ae53-66020262c145:2026-12-10",
+ "jur": "SC",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "H 3253",
+ "title": "Data Center Development",
+ "filed": "2026-12-10",
+ "url": "https://openstates.org/sc/bills/2027-2028/H3253/",
+ "fetch": [],
+ "meta": {
+  "session": "2027-2028",
+  "latest_action": "Referred to Committee on Labor, Commerce and Industry",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-16T09:09:27Z",
+ "run_id": "2026-12-16-0850",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

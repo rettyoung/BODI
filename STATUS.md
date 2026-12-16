@@ -1,41 +1,41 @@
 # Collector status
 
-Generated 2026-12-15 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
+Generated 2026-12-16 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
 
 ## Last run
 
-- Run `2026-12-15-1426`: started 2026-12-15T14:26:07Z, finished 2026-12-15T14:57:14Z (31 min), trigger schedule 43 18 * * *
-- 23 new items kept, 17 documents fetched, 16.3 h since the previous full run
+- Run `2026-12-16-0850`: started 2026-12-16T08:50:17Z, finished 2026-12-16T09:21:27Z (31 min), trigger schedule 43 18 * * *
+- 62 new items kept, 61 documents fetched, 17.9 h since the previous full run
 
 ## Adapters not ok
 
 | Adapter | Status | Runs | Detail | Accepted until |
 |---|---|---|---|---|
 | ferc | CIRCUIT_OPEN | 15 |  | 2026-12-28 |
-| ferc_forms | ACCESS_REGRESSION | 1 | HTTP 403 for https://ecollection.ferc.gov/api/rssfeed |  |
+| ferc_forms | ACCESS_REGRESSION | 2 | HTTP 403 for https://ecollection.ferc.gov/api/rssfeed |  |
 
 ## Pages, feeds and investor sites failing inside a healthy adapter
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 23 | HTTP 403 for https://www.ferc.gov/news-events/news |
-| legistar/pwcgov | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$to |
-| legistar/maricopa | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$ |
-| legistar/phoenix | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$t |
-| legistar/mesa | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top= |
-| legistar/columbus | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$ |
-| legistar/sanantonio | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc |
-| legistar/fortworthgov | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate de |
-| legistar/kansascity | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc |
-| legistar/washoe-nv | blocked | 11 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc& |
+| watch_pages/ferc_news | blocked | 24 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| legistar/pwcgov | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$to |
+| legistar/maricopa | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$ |
+| legistar/phoenix | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$t |
+| legistar/mesa | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top= |
+| legistar/columbus | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$ |
+| legistar/sanantonio | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc |
+| legistar/fortworthgov | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate de |
+| legistar/kansascity | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc |
+| legistar/washoe-nv | blocked | 12 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc& |
 
 Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
 ## Jurisdictions where no document could be read
 
-- AZ: none of 3 read (3 refused, 0 failed), 16 such night(s)
+- AZ: none of 30 read (30 refused, 0 failed), 17 such night(s)
 
-Documents read last run: AL 1/1, AZ 0/3, FERC 3/3, MO 2/2, NA 1/1, NM 4/4, TX 2/3.
+Documents read last run: AL 1/1, AZ 0/30, FERC 2/2, LA 2/2, MO 3/3, NA 1/1, NC 2/2, NM 2/2, SC 4/4, TX 12/13, US-Federal 1/1.
 
 ## Dockets the collector put on watch itself
 
@@ -56,14 +56,14 @@ Documents read last run: AL 1/1, AZ 0/3, FERC 3/3, MO 2/2, NA 1/1, NM 4/4, TX 2/
 
 | Date | Started (UTC) | New items | Documents | Sub-source problems | Adapters not ok |
 |---|---|---|---|---|---|
-| 2026-12-09 | 20:49 | 27 | 22 | 11 | az_acc, ferc, ok_occ |
 | 2026-12-10 | 20:11 | 57 | 58 | 10 | ferc, ok_occ |
 | 2026-12-11 | 11:47 | 25 | 28 | 16 | federal_register, ferc |
 | 2026-12-12 | 09:55 | 37 | 49 | 11 | ferc |
 | 2026-12-13 | 07:45 | 6 | 8 | 12 | ferc |
 | 2026-12-14 | 21:34 | 49 | 65 | 13 | ferc |
 | 2026-12-15 | 14:26 | 23 | 17 | 10 | ferc, ferc_forms |
+| 2026-12-16 | 08:50 | 62 | 61 | 10 | ferc, ferc_forms |
 
-Retention last ran 2026-12-15: text trimmed from 0 filing files older than 120 days (0.0 MB).
+Retention last ran 2026-12-16: text trimmed from 0 filing files older than 120 days (0.0 MB).
 
 The Sweep, the Brief and the manual pass report in the store mirror and the console, not here.

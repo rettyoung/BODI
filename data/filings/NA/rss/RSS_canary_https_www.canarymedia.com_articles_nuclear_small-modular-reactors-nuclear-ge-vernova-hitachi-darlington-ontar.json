@@ -1,0 +1,27 @@
+{
+ "id": "RSS:canary:https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
+ "jur": null,
+ "source": "rss:canary",
+ "kind": "news",
+ "docket": null,
+ "title": "Can small modular reactors overcome setbacks and revive nuclear power?",
+ "filed": "2026-12-16",
+ "url": "https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:canary",
+  "rto": null,
+  "summary": "America’s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is  crucial for deep decarbonization . They argue that SMRs are  cheaper, faster, and safer to build and operate than larger,…",
+  "feed": "canary",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-16T08:58:25Z",
+ "run_id": "2026-12-16-0850",
+ "keywords": [
+  "SMR",
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": []
+}

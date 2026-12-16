@@ -1,0 +1,43 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B121526-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-B121526-01 Test of ERCOT's automated emergency notification system",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121526-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121526-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-16T08:57:07Z",
+ "run_id": "2026-12-16-0850",
+ "keywords": [
+  "ESA",
+  "emergency"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121526-01",
+   "name": null,
+   "bytes": 9249,
+   "sha256": "ae145154c97a108df724330de216a637da6c6d38428db49c74afca3b62fb8cdc",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNOTICE_GENERAL@LISTS.ERCOT.COM,Notice_Operations@lists.ercot.com,Notice_Release_Retail@lists.ercot.com,Notice_Release_Wholesale@lists.ercot.com\n\nSent:\n\n12/15/26, 3:12 PM\n\nSubject:\n\nM-B121526-01 Test of ERCOT's automated emergency notification system\n\nNOTICE DATE:\n December 15, 2026\n\nNOTICE TYPE:\n M-B121526-01 General\n\nSHORT DESCRIPTION:\n Test of ERCOT's automated emergency notification system\n\nINTENDED AUDIENCE:\n All Market Participants\n\nDAYS AFFECTED:\n December 18, 2026, 10:30 a.m. - 11:30 a.m. CST\n\nLONG DESCRIPTION: \nOn Friday, December 18, ERCOT will conduct a performance test on\n\nERCOT.com\n\nas well as a test of its automated emergency notification system. This test will begin at approximately 10:30 a.m. CST and will result in the following:\n\nTemporary change of the \"Normal Conditions\" display on the\n\nGrid Conditions dashboard\n\non ERCOT.com;\n\nT\nest message posted to\n\nERCOT's X account\n;\n\nPop-up alert and notification message on the ERCOT mobile app;\n\nTest message to the Texas Advisory and Notification System (TXANS) email distribution list; and\n\nTest message on the\n\nOperations Messages\n and \nPublic Notices\n\npages on ERCOT.com.\n\nADDITIONAL INFORMATION:\n\nStay informed with ERCOT messaging by downloading the ERCOT mobile app, subscribing to \nTXANS\n, \nreviewing \nand viewing the\n\nERCOT Grid Condition Levels\n.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg/am"
+  }
+ ],
+ "enriched_at": "2026-12-16T09:21:27Z"
+}

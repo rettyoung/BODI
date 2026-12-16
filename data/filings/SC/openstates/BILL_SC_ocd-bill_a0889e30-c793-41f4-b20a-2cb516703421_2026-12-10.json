@@ -1,0 +1,23 @@
+{
+ "id": "BILL:SC:ocd-bill/a0889e30-c793-41f4-b20a-2cb516703421:2026-12-10",
+ "jur": "SC",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "H 3316",
+ "title": "Data Center Moratorium",
+ "filed": "2026-12-10",
+ "url": "https://openstates.org/sc/bills/2027-2028/H3316/",
+ "fetch": [],
+ "meta": {
+  "session": "2027-2028",
+  "latest_action": "Referred to Committee on Ways and Means",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-16T09:09:27Z",
+ "run_id": "2026-12-16-0850",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

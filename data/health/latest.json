@@ -1,67 +1,33 @@
 {
  "backfill_since": null,
- "run_id": "2026-12-15-1426",
- "started": "2026-12-15T14:26:07Z",
+ "run_id": "2026-12-16-0850",
+ "started": "2026-12-16T08:50:17Z",
  "sources": {
-  "ga_psc": {
-   "since": "2026-12-11",
-   "found": 0,
-   "new": 0,
-   "baselined_now": 0,
-   "repeats_dropped": 0,
-   "kept": 0,
-   "status": "ok",
-   "subsources": {
-    "new_dockets:Georgia Power": {
-     "status": "ok",
-     "note": "0 listed, 0 new"
-    },
-    "new_dockets:data center": {
-     "status": "ok",
-     "note": "0 listed, 0 new"
-    },
-    "new_dockets:large load": {
-     "status": "ok",
-     "note": "0 listed, 0 new"
-    }
-   },
-   "notes": [],
-   "doc_yield": {
-    "with_fetch": 0,
-    "docs": 0,
-    "text": 0,
-    "blocked": 0,
-    "error": 0,
-    "capped": 0
-   },
-   "seconds": 15.2,
-   "consecutive_failures": 0
-  },
   "la_lpsc": {
-   "since": "2026-12-11",
-   "found": 3,
-   "new": 0,
+   "since": "2026-12-12",
+   "found": 4,
+   "new": 1,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 0,
+   "kept": 1,
    "status": "ok",
    "subsources": {},
    "notes": [
     "la: U-37921 not found"
    ],
    "doc_yield": {
-    "with_fetch": 0,
-    "docs": 0,
-    "text": 0,
+    "with_fetch": 1,
+    "docs": 1,
+    "text": 1,
     "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 27.2,
+   "seconds": 33.4,
    "consecutive_failures": 0
   },
   "ok_occ": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 98,
    "new": 0,
    "baselined_now": 0,
@@ -81,11 +47,11 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 78.1,
+   "seconds": 83.3,
    "consecutive_failures": 0
   },
   "ks_kcc": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -102,16 +68,16 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 3.2,
+   "seconds": 3.1,
    "consecutive_failures": 0
   },
   "nm_prc": {
-   "since": "2026-12-11",
-   "found": 8,
-   "new": 5,
+   "since": "2026-12-12",
+   "found": 9,
+   "new": 2,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 5,
+   "kept": 2,
    "status": "ok",
    "subsources": {},
    "notes": [
@@ -121,39 +87,39 @@
     "nm 26-0000183: 0 documents in window"
    ],
    "doc_yield": {
-    "with_fetch": 4,
-    "docs": 4,
-    "text": 4,
+    "with_fetch": 1,
+    "docs": 1,
+    "text": 1,
     "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 54.9,
+   "seconds": 33.2,
    "consecutive_failures": 0
   },
   "mo_efis": {
-   "since": "2026-12-11",
-   "found": 57,
-   "new": 2,
+   "since": "2026-12-12",
+   "found": 54,
+   "new": 1,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 2,
+   "kept": 1,
    "status": "ok",
    "subsources": {},
    "notes": [],
    "doc_yield": {
-    "with_fetch": 2,
+    "with_fetch": 1,
     "docs": 2,
     "text": 2,
     "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 24.2,
+   "seconds": 27.3,
    "consecutive_failures": 0
   },
   "al_psc": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -170,16 +136,16 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 36.4,
+   "seconds": 36.5,
    "consecutive_failures": 0
   },
   "watch_pages": {
-   "since": "2026-12-11",
-   "found": 1467,
-   "new": 2,
+   "since": "2026-12-12",
+   "found": 1471,
+   "new": 16,
    "baselined_now": 0,
-   "repeats_dropped": 2,
-   "kept": 2,
+   "repeats_dropped": 4,
+   "kept": 11,
    "status": "ok",
    "subsources": {
     "grda_board": {
@@ -224,7 +190,7 @@
     },
     "wpp_news": {
      "status": "ok",
-     "note": "31 links"
+     "note": "32 links"
     },
     "gov_tx": {
      "status": "ok",
@@ -248,7 +214,7 @@
     },
     "gov_la": {
      "status": "ok",
-     "note": "1 links"
+     "note": "2 links"
     },
     "gov_nc": {
      "status": "ok",
@@ -260,7 +226,7 @@
     },
     "ercot_notice_archive": {
      "status": "ok",
-     "note": "20 links"
+     "note": "21 links"
     },
     "pjm_news": {
      "status": "ok",
@@ -312,7 +278,7 @@
     },
     "gov_nm": {
      "status": "ok",
-     "note": "581 links"
+     "note": "582 links"
     },
     "gov_nv": {
      "status": "ok",
@@ -369,20 +335,20 @@
    },
    "notes": [],
    "doc_yield": {
-    "with_fetch": 2,
-    "docs": 2,
-    "text": 1,
+    "with_fetch": 16,
+    "docs": 16,
+    "text": 15,
     "blocked": 1,
     "error": 0,
     "capped": 0
    },
-   "seconds": 262.8,
+   "seconds": 213.8,
    "consecutive_failures": 0
   },
   "rss": {
-   "since": "2026-12-11",
-   "found": 28,
-   "new": 9,
+   "since": "2026-12-12",
+   "found": 29,
+   "new": 16,
    "baselined_now": 0,
    "repeats_dropped": 0,
    "kept": 3,
@@ -450,11 +416,11 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 57.7,
+   "seconds": 57.0,
    "consecutive_failures": 0
   },
   "ir_decks": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 621,
    "new": 0,
    "baselined_now": 0,
@@ -536,11 +502,11 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 247.5,
+   "seconds": 243.8,
    "consecutive_failures": 0
   },
   "mirrors": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 32,
    "new": 0,
    "baselined_now": 0,
@@ -574,11 +540,11 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 12.9,
+   "seconds": 12.4,
    "consecutive_failures": 0
   },
   "eia": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -600,54 +566,12 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 3.1,
+   "seconds": 31.5,
    "consecutive_failures": 0
   },
   "congress": {
-   "since": "2026-12-11",
-   "found": 11,
-   "new": 3,
-   "baselined_now": 0,
-   "repeats_dropped": 0,
-   "kept": 3,
-   "status": "ok",
-   "subsources": {},
-   "notes": [],
-   "doc_yield": {
-    "with_fetch": 0,
-    "docs": 0,
-    "text": 0,
-    "blocked": 0,
-    "error": 0,
-    "capped": 0
-   },
-   "seconds": 19.2,
-   "consecutive_failures": 0
-  },
-  "openstates": {
-   "since": "2026-12-11",
-   "found": 17,
-   "new": 1,
-   "baselined_now": 0,
-   "repeats_dropped": 0,
-   "kept": 1,
-   "status": "ok",
-   "subsources": {},
-   "notes": [],
-   "doc_yield": {
-    "with_fetch": 0,
-    "docs": 0,
-    "text": 0,
-    "blocked": 0,
-    "error": 0,
-    "capped": 0
-   },
-   "seconds": 338.7,
-   "consecutive_failures": 0
-  },
-  "courtlistener": {
-   "since": "2026-12-11",
-   "found": 1,
+   "since": "2026-12-12",
+   "found": 7,
    "new": 0,
    "baselined_now": 0,
    "repeats_dropped": 0,
@@ -663,11 +587,53 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 208.1,
+   "seconds": 36.4,
+   "consecutive_failures": 0
+  },
+  "openstates": {
+   "since": "2026-12-12",
+   "found": 25,
+   "new": 8,
+   "baselined_now": 0,
+   "repeats_dropped": 0,
+   "kept": 8,
+   "status": "ok",
+   "subsources": {},
+   "notes": [],
+   "doc_yield": {
+    "with_fetch": 0,
+    "docs": 0,
+    "text": 0,
+    "blocked": 0,
+    "error": 0,
+    "capped": 0
+   },
+   "seconds": 338.1,
+   "consecutive_failures": 0
+  },
+  "courtlistener": {
+   "since": "2026-12-12",
+   "found": 0,
+   "new": 0,
+   "baselined_now": 0,
+   "repeats_dropped": 0,
+   "kept": 0,
+   "status": "ok",
+   "subsources": {},
+   "notes": [],
+   "doc_yield": {
+    "with_fetch": 0,
+    "docs": 0,
+    "text": 0,
+    "blocked": 0,
+    "error": 0,
+    "capped": 0
+   },
+   "seconds": 173.1,
    "consecutive_failures": 0
   },
   "queues": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -688,7 +654,7 @@
    "consecutive_failures": 0
   },
   "legistar": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -698,39 +664,39 @@
    "subsources": {
     "pwcgov": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "maricopa": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "phoenix": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "mesa": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "columbus": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "sanantonio": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "fortworthgov": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "kansascity": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     },
     "washoe-nv": {
      "status": "blocked",
-     "note": "HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500"
+     "note": "HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500"
     }
    },
    "notes": [],
@@ -742,11 +708,11 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 27.1,
+   "seconds": 27.0,
    "consecutive_failures": 0
   },
   "courts_state": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -767,7 +733,7 @@
    "consecutive_failures": 0
   },
   "agendas": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -777,7 +743,7 @@
    "subsources": {
     "atlanta": {
      "status": "ok",
-     "note": "33 links, 0 new"
+     "note": "31 links, 0 new"
     },
     "storey": {
      "status": "ok",
@@ -813,11 +779,11 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 88.0,
+   "seconds": 87.6,
    "consecutive_failures": 0
   },
   "ercot_large_load": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 3,
    "new": 0,
    "baselined_now": 0,
@@ -855,11 +821,11 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 19.4,
+   "seconds": 18.7,
    "consecutive_failures": 0
   },
   "nyiso_icap": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -881,16 +847,16 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 0.4,
+   "seconds": 0.3,
    "consecutive_failures": 0
   },
   "nrc_adams": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 3,
-   "new": 0,
+   "new": 1,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 0,
+   "kept": 1,
    "status": "ok",
    "subsources": {
     "nrc:05000255": {
@@ -936,14 +902,14 @@
    },
    "notes": [],
    "doc_yield": {
-    "with_fetch": 0,
-    "docs": 0,
-    "text": 0,
+    "with_fetch": 1,
+    "docs": 1,
+    "text": 1,
     "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 30.2,
+   "seconds": 30.8,
    "consecutive_failures": 0
   },
   "ferc_forms": {
@@ -952,10 +918,10 @@
    "error": "HTTP 403 for https://ecollection.ferc.gov/api/rssfeed",
    "subsources": {},
    "seconds": 3.0,
-   "consecutive_failures": 1
+   "consecutive_failures": 2
   },
   "ferc_eqr": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -981,8 +947,8 @@
    "consecutive_failures": 0
   },
   "studies": {
-   "since": "2026-12-11",
-   "found": 2,
+   "since": "2026-12-12",
+   "found": 1,
    "new": 0,
    "baselined_now": 0,
    "repeats_dropped": 0,
@@ -995,7 +961,7 @@
     },
     "osti:\"data center\" AND (electricity": {
      "status": "ok",
-     "note": "6 records"
+     "note": "5 records"
     },
     "osti:\"load growth\" OR \"large loads\"": {
      "status": "ok",
@@ -1015,7 +981,7 @@
    "consecutive_failures": 0
   },
   "regulations_gov": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 0,
    "new": 0,
    "baselined_now": 0,
@@ -1037,7 +1003,7 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 42.1,
+   "seconds": 43.6,
    "consecutive_failures": 0
   },
   "ferc": {
@@ -1046,33 +1012,33 @@
    "last_error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
   },
   "federal_register": {
-   "since": "2026-12-11",
-   "found": 10,
-   "new": 3,
+   "since": "2026-12-12",
+   "found": 9,
+   "new": 1,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 3,
+   "kept": 1,
    "status": "ok",
    "subsources": {
     "ferc_combined_notices": {
      "status": "ok",
-     "note": "6 notices since 2026-12-11, 67 filings listed, 0 kept"
+     "note": "5 notices since 2026-12-12, 69 filings listed, 0 kept"
     }
    },
    "notes": [],
    "doc_yield": {
-    "with_fetch": 3,
-    "docs": 3,
-    "text": 3,
+    "with_fetch": 1,
+    "docs": 1,
+    "text": 1,
     "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 69.1,
+   "seconds": 90.1,
    "consecutive_failures": 0
   },
   "edgar": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 4,
    "new": 0,
    "baselined_now": 0,
@@ -1089,89 +1055,146 @@
     "error": 0,
     "capped": 0
    },
-   "seconds": 117.8,
+   "seconds": 117.3,
    "consecutive_failures": 0
   },
   "tx_puct": {
-   "since": "2026-12-11",
+   "since": "2026-12-12",
    "found": 14,
-   "new": 1,
+   "new": 4,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 1,
+   "kept": 4,
    "status": "ok",
    "subsources": {
     "new_dockets": {
      "status": "ok",
-     "note": "5 listed, 3 offered"
+     "note": "3 listed, 2 offered"
     }
    },
    "notes": [],
    "doc_yield": {
-    "with_fetch": 1,
-    "docs": 2,
-    "text": 2,
+    "with_fetch": 4,
+    "docs": 8,
+    "text": 8,
     "blocked": 0,
     "error": 0,
     "capped": 0
    },
-   "seconds": 42.1,
+   "seconds": 72.7,
    "consecutive_failures": 0
   },
   "az_acc": {
-   "since": "2026-12-11",
-   "found": 43,
-   "new": 3,
+   "since": "2026-12-12",
+   "found": 58,
+   "new": 30,
    "baselined_now": 0,
    "repeats_dropped": 0,
-   "kept": 3,
+   "kept": 30,
    "status": "ok",
    "subsources": {},
    "notes": [],
    "doc_yield": {
-    "with_fetch": 3,
-    "docs": 3,
+    "with_fetch": 30,
+    "docs": 30,
     "text": 0,
-    "blocked": 3,
+    "blocked": 30,
     "error": 0,
     "capped": 0
    },
-   "seconds": 21.2,
+   "seconds": 21.3,
+   "consecutive_failures": 0
+  },
+  "ga_psc": {
+   "since": "2026-12-12",
+   "found": 0,
+   "new": 0,
+   "baselined_now": 0,
+   "repeats_dropped": 0,
+   "kept": 0,
+   "status": "ok",
+   "subsources": {
+    "new_dockets:Georgia Power": {
+     "status": "ok",
+     "note": "0 listed, 0 new"
+    },
+    "new_dockets:data center": {
+     "status": "ok",
+     "note": "0 listed, 0 new"
+    },
+    "new_dockets:large load": {
+     "status": "ok",
+     "note": "0 listed, 0 new"
+    }
+   },
+   "notes": [],
+   "doc_yield": {
+    "with_fetch": 0,
+    "docs": 0,
+    "text": 0,
+    "blocked": 0,
+    "error": 0,
+    "capped": 0
+   },
+   "seconds": 15.2,
    "consecutive_failures": 0
   }
  },
- "docs_fetched": 17,
- "new_items": 23,
+ "docs_fetched": 61,
+ "new_items": 62,
  "user_agent": "BlueOwl-RegTracker/4.0 (***)",
  "trigger": {
   "event": "schedule",
   "cron": "43 18 * * *"
  },
- "hours_since_previous_full_run": 16.3,
+ "hours_since_previous_full_run": 17.9,
  "collector_gap": false,
- "finished": "2026-12-15T14:57:14Z",
  "doc_yield": {
+  "LA": {
+   "docs": 2,
+   "text": 2,
+   "blocked": 0,
+   "error": 0
+  },
   "NM": {
-   "docs": 4,
-   "text": 4,
+   "docs": 2,
+   "text": 2,
    "blocked": 0,
    "error": 0
   },
   "MO": {
+   "docs": 3,
+   "text": 3,
+   "blocked": 0,
+   "error": 0
+  },
+  "FERC": {
    "docs": 2,
    "text": 2,
    "blocked": 0,
    "error": 0
   },
   "TX": {
-   "docs": 3,
-   "text": 2,
+   "docs": 13,
+   "text": 12,
    "blocked": 1,
+   "error": 0
+  },
+  "NC": {
+   "docs": 2,
+   "text": 2,
+   "blocked": 0,
    "error": 0
   },
   "AL": {
    "docs": 1,
    "text": 1,
+   "blocked": 0,
+   "error": 0
+  },
+  "SC": {
+   "docs": 4,
+   "text": 4,
    "blocked": 0,
    "error": 0
   },
@@ -1181,102 +1204,99 @@
    "blocked": 0,
    "error": 0
   },
-  "FERC": {
-   "docs": 3,
-   "text": 3,
+  "US-Federal": {
+   "docs": 1,
+   "text": 1,
    "blocked": 0,
    "error": 0
   },
   "AZ": {
-   "docs": 3,
+   "docs": 30,
    "text": 0,
-   "blocked": 3,
+   "blocked": 30,
    "error": 0
   }
  },
+ "finished": "2026-12-16T09:21:27Z",
  "subsource_problems": [
   {
    "id": "watch_pages/ferc_news",
    "status": "blocked",
    "note": "HTTP 403 for https://www.ferc.gov/news-events/news",
-   "nights": 23
+   "nights": 24
   },
   {
    "id": "legistar/pwcgov",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/maricopa",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/phoenix",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/mesa",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/columbus",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/sanantonio",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/fortworthgov",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/kansascity",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   },
   {
    "id": "legistar/washoe-nv",
    "status": "blocked",
-   "note": "HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-11'&$orderby=MatterIntroDate desc&$top=500",
-   "nights": 11
+   "note": "HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-12'&$orderby=MatterIntroDate desc&$top=500",
+   "nights": 12
   }
  ],
  "backfill_text": {
-  "queue": 30,
+  "queue": 57,
   "enriched": 0,
-  "docs": 29,
-  "errors": 29,
+  "docs": 56,
+  "errors": 55,
   "status": "ok",
   "doc_retry_filings": 1,
   "doc_retry_fixed": 0,
   "doc_retry_still_failing": 0,
   "not_document": 0,
-  "retry_later": 25,
-  "gave_up": 4,
-  "candidates_filled": 4,
-  "remaining": 30,
-  "seconds": 0.8
+  "retry_later": 34,
+  "gave_up": 21,
+  "candidates_filled": 22,
+  "remaining": 57,
+  "seconds": 3.6
  },
  "http_hosts": {
-  "https://psc.ga.gov": {
-   "robots": "404",
-   "note": ""
-  },
   "https://lpscpubvalence.lpsc.louisiana.gov": {
    "robots": "200",
    "note": "no robots.txt (HTML app shell)"
@@ -1458,7 +1478,7 @@
    "note": ""
   },
   "https://www.nrc.gov": {
-   "robots": "200",
+   "robots": "403",
    "note": ""
   },
   "https://gridstrategiesllc.com": {
@@ -1676,17 +1696,21 @@
   "https://images.edocket.azcc.gov": {
    "robots": "error",
    "note": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'images.edocket.azcc.gov\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_V"
+  },
+  "https://psc.ga.gov": {
+   "robots": "404",
+   "note": ""
   }
  },
- "seconds": 1867,
+ "seconds": 1870,
  "doc_yield_problems": [
   {
    "jur": "AZ",
-   "docs": 3,
+   "docs": 30,
    "text": 0,
-   "blocked": 3,
+   "blocked": 30,
    "error": 0,
-   "nights": 16
+   "nights": 17
   }
  ]
 }
