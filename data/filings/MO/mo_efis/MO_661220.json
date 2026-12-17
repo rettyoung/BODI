@@ -1,0 +1,36 @@
+{
+ "id": "MO:661220",
+ "jur": "MO",
+ "source": "mo_efis",
+ "kind": "filing",
+ "docket": "ER-2026-0291",
+ "title": "125 — NONDISCLOSURE AGREEMENT For Case No.: ER-2026-0291 (To Access Confidential Information) I, Brittany Iles, have reviewed the Commission's Rule at 20 CSR 4240- 2.135 on the 16th day of December, 2026. I have requested revi",
+ "filed": "2026-12-16",
+ "url": "https://www.efis.psc.mo.gov/Case/FilingDisplay/661220",
+ "fetch": [
+  {
+   "mo_filing": "661220"
+  }
+ ],
+ "collected_at": "2026-12-17T00:43:27Z",
+ "run_id": "2026-12-17-0037",
+ "keywords": [],
+ "party_hits": [
+  "Amazon",
+  "Amazon Data Services"
+ ],
+ "documents": [
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/902814",
+   "name": null,
+   "bytes": 76658,
+   "sha256": "3331ce1bb1f7859acb2150b5eaa83b9ccb46c644f7b887c73328597dea06e194",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "                    NONDISCLOSURE AGREEMENT\n                      For Case No.: ER-2026-0291\n                    (To Access Confidential Information)\n\n\n     I, Brittany Iles, have reviewed the Commission's Rule at 20 CSR 4240-\n2.135 on the 16th day of December, 2026.\n\n     I have requested review of the confidential information produced in Case\nNo. ER-2026-0291 on behalf of Amazon Data Services, Inc.\n\n     I hereby certify that:\n\n     (a)   Only employees of a party that are acting as an expert for that\n     party or that have been retained for this case as an outside expert for\n     that party may receive confidential information;\n\n     (b)   An employee is a person in the service of his or her employer whose\n     services are controllable by the employer.\n\n     (c)   I am employee of Amazon Data Services, Inc. acting as in-house\n     counsel and expert in this docket; and\n\n     (d)   I have read and agree to abide by the Commission's Rule at 20 CSR\n     4240-2.135.\n\n\n\n     Dated this 16th day of December, 2026.\n\f   /s/Brittany Iles\nBrittany Iles\nCorporate Counsel\n\nAmazon Services Inc.\nEmployer\n\nAmazon Data Services, Inc.\nParty\n\n2121 8th Avenue, Seattle, WA 98121\nAddress\n\n(888) 280-4331\nTelephone\n\nbeiles@amazon.com\nE-Mail Address\n\f"
+  }
+ ]
+}

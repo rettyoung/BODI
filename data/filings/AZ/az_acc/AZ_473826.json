@@ -1,0 +1,29 @@
+{
+ "id": "AZ:473826",
+ "jur": "AZ",
+ "source": "az_acc",
+ "kind": "filing",
+ "docket": "E-01773A-26-0123",
+ "title": "Miscellaneous Comments",
+ "filed": "2026-12-16",
+ "url": "https://edocket.azcc.gov/search/docket-search/item-detail/29858",
+ "entity": "From the Office of Chairman Nick Myers ",
+ "fetch": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/E000056517.pdf"
+  }
+ ],
+ "meta": {
+  "docketID": 29858
+ },
+ "collected_at": "2026-12-17T01:12:04Z",
+ "run_id": "2026-12-17-0037",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/E000056517.pdf",
+   "error": "blocked: robots.txt disallows https://images.edocket.azcc.gov/docketpdf/E000056517.pdf (SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'images.edocket.azcc.gov\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_V)"
+  }
+ ]
+}

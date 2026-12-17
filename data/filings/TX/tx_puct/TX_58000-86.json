@@ -1,0 +1,51 @@
+{
+ "id": "TX:58000-86",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "filing",
+ "docket": "58000",
+ "title": "12/16/2026 | Sarah Ghirardo | PC | Public Comment of Sarah Ghirardo",
+ "filed": "2026-12-16",
+ "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=86",
+ "fetch": [
+  {
+   "tx_item": [
+    "58000",
+    "86"
+   ]
+  }
+ ],
+ "collected_at": "2026-12-17T01:11:25Z",
+ "run_id": "2026-12-17-0037",
+ "keywords": [
+  "interconnection",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/58000_86_1710686.ZIP",
+   "name": null,
+   "bytes": 9092,
+   "sha256": "48af445c58dbf513533ae0ac14af9c53ad20b6b15647b4c2d705dec6e97b040d",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== puct-58000-comment-ghirardo-2026-12-16.pdf ===\nDecember 16, 2026\n\nPublic Utility Commission of Texas\nProject No. 58000 â€” Rulemaking to Amend 16 TAC Â§25.192 and\nÂ§25.195\n\nCommissioners â€”\n\nI'm Sarah Ghirardo, founder of Grid Neighbor and host of The\nTradeMarke podcast. I work with the trades who build AI\ninfrastructure and the communities asked to host it.\n\nTexas is asking the right question: who pays for the wires?\nMoving from four summer peaks to twelve monthly peaks, and\nrequiring large loads of 75 MW and above to stand behind their\ncontracted demand for 20 years, answers it the right way â€” the\nload that causes the build carries the build, even if it ramps\nslowly or never fully energizes. That protects residential and\nsmall-business customers, and it protects good projects too,\nbecause communities support what they can verify.\n\nTwo asks as you adopt: publish an annual plain-English\naccounting of what large loads paid versus what their\ninterconnections cost, and track the local workforce â€” the\nelectricians and contractors hired in the counties hosting these\nbuilds. \"Who pays?\" and \"who's hiring?\" are the two questions\nevery community asks. Texas can be the state that answers both,\non the record.\n\nThank you.\n\nSarah Ghirardo\nFounder, Grid Neighbor Â· Host, The TradeMarke Â· Founder, The\nX'es\n4973 Monaco Drive, Pleasanton, CA 94566 Â· heyroxy@muse.ai\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/58000_86_1710687.PDF",
+   "name": null,
+   "bytes": 100217,
+   "sha256": "e3bd984e25ee9894fb9a7b3ad6cb6d75d61e047bf5e2b3723e7ebf72be4facb9",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-16 01:27:46 PM\n\nControl Number - 58000\n\nItem Number - 86\n\fDecember 16, 2026\n\nPublic Utility Commission of Texas\nProject No. 58000 &€\" Rulemaking to Amend 16 TAC A§25.192 and\nA§25.195\n\nCommissioners &€\"\n\nI'm Sarah Ghirardo, founder of Grid Neighbor and host of The\nTradeMarke podcast. I work with the trades who build AI\ninfrastructure and the communities asked to host it.\n\nTexas is asking the right question: who pays for the wires?\nMoving from four summer peaks to twelve monthly peaks, and\nrequiring large loads of 75 MW and above to stand behind their\ncontracted demand for 20 years, answers it the right way &€\" the\nload that causes the build carries the build, even if it ramps\nslowly or never fully energizes. That protects residential and\nsmall-business customers, and it protects good projects too,\nbecause communities support what they can verify.\n\nTwo asks as you adopt: publish an annual plain-English\naccounting of what large loads paid versus what their\ninterconnections cost, and track the local workforce &€\" the\nelectricians and contractors hired in the counties hosting these\nbuilds. \"Who pays?\" and \"who's hiring?\" are the two questions\nevery community asks. Texas can be the state that answers both,\non the record.\n\nThank you.\n\nSarah Ghirardo\nFounder, Grid Neighbor A· Host, The TradeMarke A· Founder, The\nX'es\n4973 Monaco Drive, Pleasanton, CA 94566 A· heyroxy@muse.ai\n\f"
+  }
+ ]
+}

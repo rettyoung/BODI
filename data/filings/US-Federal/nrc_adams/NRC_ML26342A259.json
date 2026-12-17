@@ -1,0 +1,43 @@
+{
+ "id": "NRC:ML26342A259",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000255",
+ "title": "Palisades (Holtec restart): Palisades Nuclear Plant, Withdraw the One-Time Request Exemption from Requirements of 10 CFR 26.205(d)(3) and 10 CFR 26.205 (d)(7) [['Letter']]",
+ "filed": "2026-12-16",
+ "entity": [
+  "Holtec Palisades, LLC"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2634/ML26342A259.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2634/ML26342A259.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Palisades (Holtec restart)",
+  "accession": "ML26342A259",
+  "document_date": "2026-12-08"
+ },
+ "collected_at": "2026-12-17T01:05:53Z",
+ "run_id": "2026-12-17-0037",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2634/ML26342A259.pdf",
+   "name": null,
+   "bytes": 126730,
+   "sha256": "e36a8e3c555a18683a8e374ebb83198f5093ac54ecb934f2acdc41250df0ebaa",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "                                                           27780 Blue Star Highway, Covert, MI 49043\n\n\n\n\nPNP 2026-068\n                                                                                    10 CFR 26.9\nDecember 8, 2026\n\nATTN: Document Control Desk\nU.S. Nuclear Regulatory Commission\nWashington, DC 20555-0001\n\n\n                Palisades Nuclear Plant\n                NRC Docket No. 50-255\n                Renewed Facility Operating License No. DPR-20\n\nSubject:        Withdraw the One-Time Request Exemption from Requirements of 10\n                CFR 26.205(d)(3) AND 10 CFR 26.205 (d)(7)\n\nBy letter dated November 18, 2026, (ADAMS Accession No. ML26322A187) Palisades Energy,\nLLC (Palisades Energy), pursuant to Title 10 of the Code of Federal Regulations (10 CFR) 26.9,\nSpecific Exemptions, submitted a request for U.S. Nuclear Regulatory Commission (NRC) approval\nof a one-time exemption from the requirements of 10 CFR 26.205(d)(3) and 10 CFR 26.205(d)(7).\n\nThe exemption request sought NRC approval for the temporary use of the less restrictive work-hour\ncontrols of 10 CFR 26.205(d)(4) for personnel performing duties specified in 10 CFR 26.4(a)(1)\n(Operations), 10 CFR 26.4(a)(2) (Health Physics and Chemistry), and 10 CFR 26.4(a)(4)\n(Maintenance and Projects) for a period not to exceed 60 days or until the unit was synchronized to\nthe electrical grid, whichever occurred first.\n\nPalisades Energy hereby withdraws its November 18, 2026, request for a one-time exemption\nfrom the requirements of 10 CFR 26.205(d)(3) and 10 CFR 26.205(d)(7).\n\nIf you have any questions regarding this submittal, please contact Kyle Steffic, Manager,\nRegulatory, at (269) 764-2476.\n\nRespectfully,\n\n Michael\n                Digitally signed by Michael Schultheis\n                DN: C=US, CN=Michael Schultheis,\n                O=Holtec - Palisades, OU=Site Vice\n\n\nSchultheis\n                President, E=m.schultheis@holtec.com\n                Reason: I am approving this document\n                Date: 2026.12.08 11:45:36 -05'00'\n\n\n\n\nMichael Schultheis\nSite Vice President\nHoltec Palisades\n\fPNP 2026-068\nPage 2 of 2\n\n\n\n\ncc:   NRC Region III Regional Administrator\n      NRC Senior Resident Inspector – Palisades Nuclear Plant\n      NRC Project Manager – Palisades Nuclear Plant\n\f"
+  }
+ ]
+}
