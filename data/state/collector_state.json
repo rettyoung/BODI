@@ -12512,7 +12512,28 @@
   "AZ:473827": "2026-12-17",
   "AZ:473819": "2026-12-17",
   "AZ:473826": "2026-12-17",
-  "AZ:473857": "2026-12-17"
+  "AZ:473857": "2026-12-17",
+  "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-C121726-01": "2026-12-17",
+  "PAGE:pjm_news:https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261217-statement-from-adam-keech-pjm-sr-vice-president-market-services.pdf": "2026-12-17",
+  "PAGE:doe_news:https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving": "2026-12-17",
+  "RSS:pjm_insidelines:https://insidelines.pjm.com/?p=210439": "2026-12-17",
+  "RSS:pjm_insidelines:https://insidelines.pjm.com/?p=210420": "2026-12-17",
+  "RSS:rtoinsider://www.rtoinsider.com/?p=153425": "2026-12-17",
+  "RSS:rtoinsider://www.rtoinsider.com/?p=153515": "2026-12-17",
+  "RSS:rtoinsider://www.rtoinsider.com/?p=153500": "2026-12-17",
+  "RSS:canary:https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county": "2026-12-17",
+  "BILL:US:119-HR-11525:2026-12-16": "2026-12-17",
+  "BILL:US:119-HR-11492:2026-12-16": "2026-12-17",
+  "BILL:US:119-S-6005:2026-12-16": "2026-12-17",
+  "BILL:IL:ocd-bill/6159e496-8d06-4568-90d2-5ca366812aca:2026-07-02": "2026-12-17",
+  "BILL:IL:ocd-bill/dbe8974f-95f0-41c2-a2b7-e754f6f1369f:2025-05-09": "2026-12-17",
+  "ERCOTLL:https://www.ercot.com/files/docs/2026/12/16/LLI_Co-Loacted_Energization_Request_Form.docx": "2026-12-17",
+  "ERCOTLL:https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf": "2026-12-17",
+  "FR:2026-25689": "2026-12-17",
+  "FERC:20261214-5309": "2026-12-17",
+  "AZ:473925": "2026-12-17",
+  "AZ:473923": "2026-12-17",
+  "LA:doc:183121": "2026-12-17"
  },
  "sources": {
   "ferc": {
@@ -22924,7 +22945,7 @@
    "last_error": null
   },
   "ok_occ": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "data": {
     "case_format": "2026-000031",
     "rejected": [
@@ -23082,8 +23103,8 @@
      "21823627": "CASE PUD 2026-000046 ENTRY NO. 121 FILED IN OCC COURT CLERK'S OFFICE ON 12/04/2026 - PAGE 1 OF 55 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD )"
     }
    },
-   "last_ok": "2026-12-16",
-   "last_error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='public.occ.ok.gov', port=443): Read timed out. (read timeout=60)\"))"
+   "last_ok": "2026-12-17",
+   "last_error": null
   },
   "ks_kcc": {
    "consecutive_failures": 0,
@@ -23852,10 +23873,10 @@
    "last_error": null
   },
   "al_psc": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "data": {},
    "last_ok": "2026-12-17",
-   "last_error": null
+   "last_error": "robots.txt disallows https://www.pscpublicaccess.alabama.gov/pscpublicaccess/RSS/PSC/DocumentSearchRssfeed.aspx (ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.pscpublicaccess.alabama.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnec"
   },
   "watch_pages": {
    "consecutive_failures": 0,
@@ -26101,7 +26122,7 @@
    "last_ok": "2026-12-17"
   },
   "ferc_forms": {
-   "consecutive_failures": 3,
+   "consecutive_failures": 4,
    "data": {},
    "last_error": "HTTP 403 for https://ecollection.ferc.gov/api/rssfeed",
    "last_ok": "2026-12-14"
@@ -26147,8 +26168,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 100,
- "last_run": "2026-12-17T01:12:47Z",
+ "runs": 101,
+ "last_run": "2026-12-17T15:55:42Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -26588,6 +26609,36 @@
    "AZ:473707",
    "AZ:473716",
    "AZ:473727",
+   "AZ:473732",
+   "AZ:473734",
+   "AZ:473743",
+   "AZ:473747",
+   "AZ:473751",
+   "AZ:473753",
+   "AZ:473754",
+   "AZ:473756",
+   "AZ:473758",
+   "AZ:473759",
+   "AZ:473760",
+   "AZ:473761",
+   "AZ:473762",
+   "AZ:473763",
+   "AZ:473764",
+   "AZ:473766",
+   "AZ:473767",
+   "AZ:473768",
+   "AZ:473769",
+   "AZ:473770",
+   "AZ:473771",
+   "AZ:473772",
+   "AZ:473773",
+   "AZ:473788",
+   "AZ:473790",
+   "AZ:473806",
+   "AZ:473808",
+   "AZ:473811",
+   "AZ:473813",
+   "AZ:473815",
    "AZDKT:E-00000A-25-0235",
    "AZDKT:E-01345A-25-0257",
    "AZDKT:E-01345A-26-0006",
@@ -28891,50 +28942,22 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "AZ:473808": 2,
-   "AZ:473813": 2,
-   "AZ:473811": 2,
-   "AZ:473732": 2,
-   "AZ:473815": 2,
-   "AZ:473806": 2,
-   "AZ:473790": 2,
-   "AZ:473788": 2,
-   "AZ:473773": 2,
-   "AZ:473772": 2,
-   "AZ:473771": 2,
-   "AZ:473770": 2,
-   "AZ:473769": 2,
-   "AZ:473768": 2,
-   "AZ:473767": 2,
-   "AZ:473766": 2,
-   "AZ:473764": 2,
-   "AZ:473763": 2,
-   "AZ:473762": 2,
-   "AZ:473761": 2,
-   "AZ:473760": 2,
-   "AZ:473759": 2,
-   "AZ:473758": 2,
-   "AZ:473756": 2,
-   "AZ:473754": 2,
-   "AZ:473753": 2,
-   "AZ:473751": 2,
-   "AZ:473747": 2,
-   "AZ:473743": 2,
-   "AZ:473734": 2,
-   "AZ:473929": 1,
-   "AZ:473926": 1,
-   "AZ:473914": 1,
-   "AZ:473913": 1,
-   "AZ:473912": 1,
-   "AZ:473911": 1,
-   "AZ:473898": 1,
-   "AZ:473877": 1,
-   "AZ:473838": 1,
-   "AZ:473837": 1,
-   "AZ:473827": 1,
-   "AZ:473819": 1,
-   "AZ:473826": 1,
-   "AZ:473857": 1
+   "AZ:473929": 2,
+   "AZ:473926": 2,
+   "AZ:473914": 2,
+   "AZ:473913": 2,
+   "AZ:473912": 2,
+   "AZ:473911": 2,
+   "AZ:473898": 2,
+   "AZ:473877": 2,
+   "AZ:473838": 2,
+   "AZ:473837": 2,
+   "AZ:473827": 2,
+   "AZ:473819": 2,
+   "AZ:473826": 2,
+   "AZ:473857": 2,
+   "AZ:473925": 1,
+   "AZ:473923": 1
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -29248,32 +29271,32 @@
    "MO:660437": 4,
    "REGS:comment:EPA-HQ-OAR-2025-0163-0272": 4,
    "GA:229685": 4,
-   "GA:229705": 4
+   "GA:229705": 4,
+   "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A121426-01": 1
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-17-0037",
-  "started": "2026-12-17T00:37:40Z",
-  "finished": "2026-12-17T01:12:47Z",
+  "run_id": "2026-12-17-1522",
+  "started": "2026-12-17T15:22:10Z",
+  "finished": "2026-12-17T15:55:42Z",
   "event": "schedule",
-  "cron": "43 18 * * *"
+  "cron": "41 8 * * *"
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 25,
-  "legistar/pwcgov": 13,
-  "legistar/maricopa": 13,
-  "legistar/phoenix": 13,
-  "legistar/mesa": 13,
-  "legistar/columbus": 13,
-  "legistar/sanantonio": 13,
-  "legistar/fortworthgov": 13,
-  "legistar/kansascity": 13,
-  "legistar/washoe-nv": 13,
-  "watch_pages/nyiso_press": 1,
-  "rss/pjm_insidelines": 1,
-  "ir_decks/ir:Evergy": 1
+  "watch_pages/ferc_news": 26,
+  "legistar/pwcgov": 14,
+  "legistar/maricopa": 14,
+  "legistar/phoenix": 14,
+  "legistar/mesa": 14,
+  "legistar/columbus": 14,
+  "legistar/sanantonio": 14,
+  "legistar/fortworthgov": 14,
+  "legistar/kansascity": 14,
+  "legistar/washoe-nv": 14,
+  "rss/nrc_news": 1,
+  "ercot_large_load/ercot:public_api": 1
  },
  "yield_failures": {
-  "AZ": 18
+  "AZ": 19
  }
 }
