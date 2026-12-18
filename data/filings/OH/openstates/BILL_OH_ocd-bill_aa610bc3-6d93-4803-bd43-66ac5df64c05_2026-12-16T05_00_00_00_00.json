@@ -1,0 +1,23 @@
+{
+ "id": "BILL:OH:ocd-bill/aa610bc3-6d93-4803-bd43-66ac5df64c05:2026-12-16T05:00:00+00:00",
+ "jur": "OH",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 646",
+ "title": "Create the Data Center Study Commission",
+ "filed": "2026-12-16",
+ "url": "https://openstates.org/oh/bills/136/HB646/",
+ "fetch": [],
+ "meta": {
+  "session": "136",
+  "latest_action": "Passed",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-18T11:05:39Z",
+ "run_id": "2026-12-18-1047",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

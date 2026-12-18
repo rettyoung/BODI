@@ -1,0 +1,26 @@
+{
+ "id": "RSS:canary:https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
+ "jur": null,
+ "source": "rss:canary",
+ "kind": "news",
+ "docket": null,
+ "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
+ "filed": "2026-12-18",
+ "url": "https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:canary",
+  "rto": null,
+  "summary": "See more from  Canary Media’s ​“Chart of the Week” column  .  Patience is a virtue — one that data center developers in the U.S. don’t seem to have.  In their hurry to satiate the AI boom’s computing needs, many companies are looking to skip the line for grid connection and instead rely on gas-fired power plants…",
+  "feed": "canary",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-18T10:55:05Z",
+ "run_id": "2026-12-18-1047",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

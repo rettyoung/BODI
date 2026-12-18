@@ -1,0 +1,23 @@
+{
+ "id": "BILL:SC:ocd-bill/cdbc4da8-ac8b-4a1f-92f1-97f63f5c6ef0:2026-12-17",
+ "jur": "SC",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "H 3693",
+ "title": "Data Center Accountability Act",
+ "filed": "2026-12-17",
+ "url": "https://openstates.org/sc/bills/2027-2028/H3693/",
+ "fetch": [],
+ "meta": {
+  "session": "2027-2028",
+  "latest_action": "Referred to Committee on Labor, Commerce and Industry",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-18T11:05:39Z",
+ "run_id": "2026-12-18-1047",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

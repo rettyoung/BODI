@@ -1,0 +1,23 @@
+{
+ "id": "BILL:SC:ocd-bill/f52e5e99-6301-4b12-94b4-079efc9c3a98:2026-12-17",
+ "jur": "SC",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "H 3688",
+ "title": "Moratorium on data centers",
+ "filed": "2026-12-17",
+ "url": "https://openstates.org/sc/bills/2027-2028/H3688/",
+ "fetch": [],
+ "meta": {
+  "session": "2027-2028",
+  "latest_action": "Referred to Committee on Labor, Commerce and Industry",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-18T11:05:39Z",
+ "run_id": "2026-12-18-1047",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

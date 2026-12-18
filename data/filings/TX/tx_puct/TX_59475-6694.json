@@ -1,0 +1,48 @@
+{
+ "id": "TX:59475-6694",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "filing",
+ "docket": "59475",
+ "title": "12/17/2026 | PUC OPDM | PL | VOID LETTER",
+ "filed": "2026-12-17",
+ "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=59475&itemNumber=6694",
+ "fetch": [
+  {
+   "tx_item": [
+    "59475",
+    "6694"
+   ]
+  }
+ ],
+ "collected_at": "2026-12-18T11:16:24Z",
+ "run_id": "2026-12-18-1047",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59475_6694_1711331.ZIP",
+   "name": null,
+   "bytes": 150640,
+   "sha256": "42a8c0dad16c0090428c36b41c8d6732d15b49443cb626c13b86b8ce7aefeab3",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== 59475 void letter.pdf ===\n   Thomas J. Gleeson                                                                                                  Greg Abbott\n   Chairman                                                                                                                     Governor\n   Kathleen Jackson                                                                                               Connie Corona\n   Commissioner                                                                                                    Executive Director\n   Courtney K. Hjaltman\n   Commissioner\n   Morgan Johnson\n   Commissioner                       Public Utility Commission of Texas\n   Patrick Rhode\n   Commissioner\n\n ___________________________________________________________________________________________________________________________________\n\n\n          December 17, 2026\n\n\n\n          Central Records\n\n                       This letter is to request Central Records to void AIS Item No. 6693 in Docket No. 59475.\n\n          A correction was made and another order will be filed.\n\n\n\n\n          Thanks\n\n\n\n\n    Printed on recycled paper                                                                                   An Equal Opportunity Employer\n\n1701 N. Congress Avenue PO Box 13326 Austin, TX 78711 512/936-7000 Fax: 512/936-7003 website: www.puc.texas.gov\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/59475_6694_1711332.PDF",
+   "name": null,
+   "bytes": 92246,
+   "sha256": "8fddd968635a9e573f5116aa9203deefce9255853e4990f5aea66346d3609cf6",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-17 04:50:55 PM\n\nControl Number - 59475\n\nItem Number - 6694\n\f    Thomas J. Gleeson                                               *                                       Greg Abbott\n    Chairman                                                                                                          Governor\n\n    Kathleen Jackson                                                                                    Connie Corona\n    Commissioner                                                                                         Executive Director\n\n    Courtney K. Hjaltman\n    Commissioner\n\n    Morgan Johnson\n    Commissioner                      Public Utility Commission of Texas\n    Patrick Rhode\n    Commissioner\n\n\n\n\n          December 17, 2026\n\n\n\n\n          Central Records\n\n                       This letter is to request Central Records to void AIS Item No. 6693 in Docket No. 59475.\n\n          A correction was made and another order will be filed.\n\n\n\n\n          Thanks\n\n\n\n\n~   Printed on recycled paper                                                                         An Equal Opportunity Employer\n\n1701 N. Congress Avenue PO Box 13326 Austin, TX 78711 512/936-7000 Fax: 512/936-7003 website: www. puc.texas. gov\n\f"
+  }
+ ]
+}
