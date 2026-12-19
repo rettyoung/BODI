@@ -1,6 +1,6 @@
 ---
 name: "grid-docket-manual-pass"
-description: "Run the Grid Docket manual pass on this computer: read new filings and new cases from the commissions that block automation (VA, NC, SC, IL, OH, WV, NV), plus Arizona documents, the Arizona governor page and the NYISO ICAP page the cloud cannot open, catching up from the last run, and drop them in OneDrive for the Monday Sweep. Also runs the store audit."
+description: "Run the Grid Docket (Utility Tracker) manual pass: read blocked state commission dockets in the browser on Rett's computer, drop results in OneDrive, and run the store audit."
 ---
 
 # Grid Docket — manual pass
@@ -51,7 +51,10 @@ Every OneDrive write this pass makes — state files, the progress file, the man
 FILE REFERENCE. Build the file locally, then call sharepoint_upload_file or sharepoint_update_file with
 contentBase64 set to the literal string `sha256:<the file's sha256, 64 lowercase hex>:<its absolute path, with /
 between folders>` and expectedBytes set to its size in bytes. The connector reads the bytes from disk itself:
-nothing is retyped, the upload is exact at any size, and it costs nothing to send. Wherever a step below says to
+nothing is retyped, the upload is exact at any size, and it costs nothing to send. The connector refuses a path on Rett's
+computer: first copy the file into this session with `device_stage_files` (the `~/mnt/<folder>/…` spelling
+works), then reference the staged path under `/mnt/user-data/uploads/<folder>/…`, with its sha256 and size
+computed there. Wherever a step below says to
 upload "the text of a local file", this is how. Only if the tool refuses the reference, record the exact error
 in the progress file and type the text as the step describes.
 
@@ -299,7 +302,7 @@ OneDrive driveId `b!2OnbGRjzpEKUL9fVRRC4Lv4LSN1Bpb1PmI1aJZgbWGvvNTw6Z-6ISI31RRmm
       in-page Tesseract.js is the last resort. Visually read or OCR'd numbers are never treated as fact
       downstream (Reported at most), so transcribe the passages with MW, $, terms and dates carefully and say
       in `why` which page they came from. Record the pages read (`"pages_read": "1-4, 7-9, 12-14"`).
-      **Upgrade route:** when a document could only be read visually but the viewer shows a real PDF (NCUC,
+      **Upgrade route** (PUCO: this is now the standard, see the portal notes): when a document could only be read visually but the viewer shows a real PDF (NCUC,
       PUCO), ask Rett to click the viewer's download icon and save it into a folder connected to the session;
       extract its text layer there, check the transcription against it, and rewrite the document with
       `text_source: "pdf_text_layer"`.
@@ -591,10 +594,18 @@ Manifest `manual_<run_id>.json`:
 - **WV PSC:** http:// and `/scripts/WebDocket/`. `ViewText.cfm` only works while the tab is on that case's
   `tblCaseActivitiesList.cfm?CaseID=` page (from elsewhere it returns "Bad Request"); page lists with
   `&Page=N` (MaxRecs is rejected). ViewText is the Commission's OCR (`ocr: true`). New cases:
-  `viewCaseForWebList.cfm` with `dteOriginalFilingOperator=GREATER_THAN`.
+  `viewCaseForWebList.cfm` with `dteOriginalFilingOperator=GREATER_THAN`. **Closed cases** drop off the
+  active list: search with `chkActiveCriteria=` (blank), `txtCaseNumberOperator=BEGINS_WITH`,
+  `txtCaseNumberCriteria=<nn-nnnn>` and every other operator field filled (a missing operator returns
+  400 Bad Request).
 - **SC PSC:** `/Web/Dockets/Detail/<id>`; matter attachments via `/Web/Matters/Detail2/<matter id>`; new
   dockets `/Web/Dockets/Search?NumberYear=…&StartDate=MM/DD/YYYY&EndDate=…`.
-- **NC NCUC:** Cloudflare challenge on arrival (Rett's to clear). Docket search form, then
+- **NC NCUC:** Cloudflare challenge on arrival (Rett's to clear; it sometimes passes by itself, and it
+  re-appears mid-run — when it does, front the NCUC tab with `tabs_select` before asking him). Docket
+  search: type the number with SUB (`E-2 SUB 1380`) into the field ending `docketNumberTextBox` and click
+  `searchButton` from a script (an in-page POST of the form returns nothing). While unchallenged,
+  `fetch('/NCUC/ViewFile.aspx?Id=<guid>')` in page returns the PDF for pdf.js. A docket whose list shows
+  "{0} documents" has no public documents. Docket search form, then
   `/NCUC/page/docket-docs/PSC/DocketDetails.aspx?DocketId=<guid>`. `ViewFile.aspx` opens only by navigating
   the tab (in-page fetch and the cloud get 403), so read visually; the portal may re-challenge mid-run.
   Clicks inside the PDF viewer are refused; jump pages by navigating to
@@ -603,8 +614,17 @@ Manifest `manual_<run_id>.json`:
   list, not just its first link. New dockets: portal form ids end in `filedOnOrAfterTextBox`,
   `filedOnOrBeforeTextBox`, `docketNumberTextBox`, `searchButton` (set values in page, click after a delay).
 - **OH PUCO:** case records and `DailyReport.aspx?Link=0..4` open; document images (`ViewImage.aspx`) run
-  an invisible reCAPTCHA — ask Rett to click "View Document" himself, then read the PDF in the viewer
-  (scroll, wait, screenshot as separate calls; re-fetching the URL returns the challenge page). For new
+  an invisible reCAPTCHA. **Standard since 2026-12-19 — the Downloads route:** at step 0a also ask for Rett's
+  `Downloads` folder (read-only; `device_request_folder_access` with `read_only: true`). Load each document
+  record in a tab, ask Rett to click "View Document" and then the viewer's **download icon** (the viewer
+  toolbar is an embedded frame Claude cannot click). The file always saves as `Downloads/ViewImage.pdf` and
+  **overwrites the previous one**, so after each download check its timestamp, `cp` it at once to
+  `work/<run_id>/pdf/<case>_<what>.pdf` and extract it with `pdftotext -layout` (`text_source:
+  "pdf_text_layer"`). Ask for the next document only after the copy. Touch nothing else in Downloads. Only
+  if Rett cannot download, fall back to reading the PDF in the viewer
+  (scroll, wait, screenshot as separate calls; re-fetching the URL returns the challenge page). To find a
+  case's documents beyond the first 15, fetch `CaseRecord.aspx?Caseno=<nn-nnnn>&link=DIVA` in page (all
+  rows, with each `DocumentRecord.aspx?DocID=` link). For new
   cases older than five business days use Advanced Search (`AdvS.aspx`: dates as yyyy-mm-dd, industry EL).
   Daily reports return an empty shell unless the DIS home page was loaded in that tab first.
 - **IL ICC:** docket pages serve an image reCAPTCHA — needs Rett. Once passed, document pages and
@@ -613,7 +633,15 @@ Manifest `manual_<run_id>.json`:
 - **NV PUCN:** captions at `pucweb1.state.nv.us/puc2/Dktinfo.aspx?Util=All`; filings at `puc-onbase.nv.gov`
   (Search Type "PUC - Public Search - Dockets", docket number with `*` wildcard, From Date). Documents open
   from the results grid into an OnBase PDF iframe; render with pdf.js after polyfilling
-  `Promise.withResolvers` on that origin.
+  `Promise.withResolvers` on that origin. Set OnBase date fields with `form_input` on their refs (typed
+  dates land in the wrong field). New cases: `Dktinfo.aspx` lists recent dockets with captions.
+- **NM PRC:** the public e360 portal (`e360.prc.nm.gov`) serves documents through a `downloadToken` call
+  followed by a `previewDocument` fetch in page; its case search covers new cases by filing date.
+- **TX / ERCOT:** ERCOT meeting zips fetch in page on `ercot.com`; unpack with JSZip from cdnjs
+  (`jszip/3.10.1`, with `window.define` unset) and read a .pptx inside from its `ppt/slides/slide*.xml`
+  `<a:t>` text. PUCT dockets are read by the cloud collector, so no PUCT new-case search is owed here.
+- **VA SCC IRP appendices:** pages whose text layer is garbled render cleanly with pdf.js onto a canvas
+  that replaces the page body; screenshot or zoom that canvas for a visual read.
 - **AZ ACC:** `GET https://efiling.azcc.gov/api/edocket/docket/<docketID>` from an edocket.azcc.gov page lists
   every document (documentID, imageNumber, filedFor); open `/search/document-search/item-detail/<documentID>`
   and follow its View PDF link (navigate the tab to `docket.images.azcc.gov/<imageNumber>.pdf`, then pdf.js
@@ -637,6 +665,17 @@ Manifest `manual_<run_id>.json`:
   appearances, service lists and comments by individuals. If eLibrary turns Rett's browser away too (a 403
   page or a challenge), the CAPTCHA rule applies: ask Rett, else record `site_down` or `captcha` and move on —
   never retry through another route.
+  **Learned 2026-12-19:** the docket-sheet route returned 503. What worked: replay
+  `POST /eLibraryWebAPI/api/Search/AdvancedSearch` in page with the body the search page sends (searchText,
+  searchFullText, searchDescription, `dateSearches:[{dateType:"filed_date",startDate,endDate}]`,
+  `docketSearches:[{docketNumber,subDocketNumbers:[]}]`, accessionNumber, resultsPerPage 100, curPage);
+  a hit's `transmittals` give fileIds. PDFs: `POST /eLibraryWebAPI/api/File/DownloadPDF?accesssionNumber=<acc>`
+  (three s's) with body `{FileID:[<fileId>]}` returns the whole filing combined, so huge filings (MISO, NYTOs
+  compliance packages) time out — read the transmittal's first 15-30 pages only. The search backend fails
+  intermittently with "Could not create SSL/TLS secure channel" (HTTP 200, success:false): retry a few times
+  a few seconds apart; if every call fails for 20+ minutes, it is `site_down` — ask Rett whether to wait.
+  Run long loops in the background (start an async function, store results on `window`, poll), since one
+  javascript call times out after 45 s.
 
 ## Fallback lists (used only if manual_queue.json is missing, and as a floor otherwise)
 
