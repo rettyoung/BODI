@@ -1,0 +1,42 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A111726-02",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-A111726-02 ERCOT release of Large Load portal is complete",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-A111726-02",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A111726-02"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-19T01:44:56Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [
+  "ESA",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A111726-02",
+   "name": null,
+   "bytes": 7353,
+   "sha256": "1a47e850c1c77137e8b2fc1d4020168ab616a452dd0989ad4427e249fd9ea175",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Operations@lists.ercot.com,Notice_Release_Retail@lists.ercot.com,Notice_Release_Wholesale@lists.ercot.com,Notice_Extracts_Retail@lists.ercot.com,Notice_Extracts_Wholesale@lists.ercot.com\n\nSent:\n\n12/18/26, 3:15 PM\n\nSubject:\n\nM-A111726-02 ERCOT release of Large Load portal is complete\n\nNOTICE DATE:\n December 18, 2026\n\nNOTICE TYPE:\n M-A111726-02 Operations\n\nSHORT DESCRIPTION:\n ERCOT release of Large Load portal is complete\n\nINTENDED AUDIENCE:\n All Market Participants and Interconnecting Large Load Entities\n\nDAYS AFFECTED:\n December 18, 2026\n\nLONG DESCRIPTION: \nAs described in the November 17, 2026 Market Notice, \nM-A111726-01 ERCOT initial release of Large Load portal\n, ERCOT developed and deployed an initial version of a new Large Load portal as part of the Large Load Integration and Ongoing Operations (LIOO) system, that gives Interconnecting Large Load Entities (ILLEs) and Transmission/Distribution Service Providers (TSPs/DSPs) access to a centralized ERCOT location for key information on Large Load projects and creates transparency about those projects.\n\nThe Large Load portal has been released and is now available.  Instructions for accessing the new system are posted in two key documents on the \nLargeLoadIntegration\n page:\n\nPortal Training PowerPoint slides\n\nPortal User Guide document\n\nThe posted documentation provides details on gaining access to the portal as well as how to report any data and/or technical issues.\n\nAs stated in the previous Market Notice, ERCOT considers the LIOO portal implementation to be a soft launch (or \"pilot project\") due to the limited initial functionality and manual data consolidation and has been deployed as a \"read-only\" version for ILLEs to view their specific Large Load project data and for TSPs/DSPs to view their service area Large Load projects.  ERCOT encourages ILLEs and/or TSPs/DSPs to access the portal and contact ERCOT with any issues or inconsistencies they identify.\n\nIn 2027, ERCOT will further develop revision requests and process workflows for the LIOO portal related to Large Load Batch and other processes taking into consideration the policy framework discussions with the Comprehensive Transmission Planning / Batch1+ initiatives.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}

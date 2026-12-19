@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60611",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60611",
+ "title": "APPLICATION OF SOUTHWESTERN PUBLIC SERVICE COMPANY FOR PUBLIC UTILITY COMMISSION OF TEXAS CONSULTING FEE RIDER",
+ "filed": null,
+ "entity": "SOUTHWESTERN PUBLIC SERVICE COMPANY",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60611&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60611",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-19T02:07:05Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60611_1_1711442.ZIP",
+   "name": null,
+   "bytes": 258740,
+   "sha256": "555bdb2a4c4144a5b72712e53f19cf71f2d431db6c70bc7d09530c2ff372c9f3",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Docket Request for Public Utility Commission of Texas Consulting Fee Rider.pdf ===\nDecember 17, 2026\n\nFiling Clerk\nPublic Utility Commission of Texas\n1701 N. Congress Avenue\nP.O. Box 13326\nAustin, TX 78711-3326\n\nRE: Request for Public Utility Commission of Texas Consulting Fee Rider Docket Number and\nStyle\n\nSouthwestern Public Service Company (“SPS”) requests a Docket Number with the associated\nstyle assigned as follows: APPLICATION OF SOUTHWESTERN PUBLIC SERVICE\nCOMPANY FOR PUBLIC UTILITY COMMISSION OF TEXAS CONSULTING FEE\nRIDER.\n\nSPS intends to file its PCFR Application within the next week.\n\nThank you for your attention to this matter.\n\nSincerely,\n\n\n\nChau Ta\nCase Specialist\n\n\n\n\n                                                         Connected • Committed • Trustworthy • Safe\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60611_1_1711443.PDF",
+   "name": null,
+   "bytes": 92666,
+   "sha256": "ff0ab06804daa0231e45207f7ed6a9cfb665057a64425b0d97c335cf1dd0ac04",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-18 09:06:03 AM\n\nControl Number - 60611\n\nItem Number - 1\n\f  „ Xcel Energy®\n\nDecember 17, 2026\n\nFiling Clerk\nPublic Utility Commission of Texas\n1701 N. Congress Avenue\nP.O. Box 13326\nAustin, TX 78711-3326\n\nRE: Request for Public Utility Commission of Texas Consulting Fee Rider Docket Number and\nStyle\n\nSouthwestern Public Service Company (\"SPS\") requests a Docket Number with the associated\nstyle assigned as follows: APPLICATION OF SOUTHWESTERN PUBLIC SERVICE\nCOMPANY FOR PUBLIC UTILITY COMMISSION OF TEXAS CONSULTING FEE\nRIDER\n\nSPS intends to file its PCFR Application within the next week.\n\nThank you for your attention to this matter.\n\nSincerely,\n\n  <R\n  8'\nChau Ta\nCase Specialist\n\n\n\n\n                                                          Connected o Committed o Trustworthy o Safe\n\f"
+  }
+ ]
+}

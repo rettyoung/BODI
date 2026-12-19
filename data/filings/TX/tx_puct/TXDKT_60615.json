@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60615",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60615",
+ "title": "CY 2027 ELECTRIC GENERATING CAPACITY REPORTS PURSUANT TO 16 TAC § 25.91",
+ "filed": null,
+ "entity": "PUC MARKET ANALYSIS",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60615&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60615",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-19T02:07:14Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60615_1_1711640.ZIP",
+   "name": null,
+   "bytes": 16178,
+   "sha256": "ba7aa61cc83b15df951e565e1477430a9e1b4d04a896e74abb3def2c18f6a10e",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== ControlRequestForm.pdf ===\n                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n                                              12/18/2026\nDATE REQUEST FILED OR INITIATED: ________________                             CONTROL NO. ___________________________\n\n\nCompleted by Requesting Staff:\n\n                      CY 2027 Electric Generating Capacity Reports Pursuant to 16 TAC § 25.91\nSTYLE:\n\n                  ____________________________________________________________________________________________\n\n\nUTILITY TYPE:             TELEPHONE __________ELECTRIC __________ WATER__________OTHER ____________\n\nUTILITY INVOLVED (if any) or PUC: ________________________________________________________________________\n\nKEY PUC STAFF:\n                                 Tyler Nicholson\n                                 _________________           DIVISION:\n                                                                                   Market Analysis\n                                                                                  _________________\n                                 Chris Brown\n                                 _________________\n                                                                                   Market Analysis\n                                                                                  _________________\n                                 Julie Gauldin\n                                 _________________\n                                                                                   Market Analysis\n                                                                                  _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\nCOMMENTS:\n                      Replacing 59141\n\n                  ____________________________________________________________________________________________\n\nREQUESTED BY:             Tyler Nicholson\n                          _______________________            EXTENSION:\n                                                                               7194\n                                                                               ____________________\n\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classification, refer to AIS Classification Chart and/or SubClass Definitions Guide]\n\n\n\n              P\nAIS: CATEGORY _____________                CLASS      REG\n                                                      _______________                  REPORT\n                                                                              SUBCLASS ______________\n              121\nSTRATEGY CODE _____________\n\nAPPROVED BY:             Harika Basaran\n                         _______________________________        EXTENSION:             7143\n                                                                                       ____________________________\n\n\n\n\nCreated on 04/07/15\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60615_1_1711641.PDF",
+   "name": null,
+   "bytes": 95723,
+   "sha256": "2dcf8642d9c8f576618c40d8dd985b113023550de1716ae758cbb28e1fd3e095",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-18 02:16:25 PM\n\nControl Number - 60615\n\nItem Number - 1\n\f                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED:\n                                               12/18/2026                     CONTROL NO.\n\n\nCompleted by Requesting Staff:\n\n                      CY 2027 Electric Generating Capacity Reports Pursuant to 16 TAC § 25.91\nSTYLE:\n\n\n\n\nUTILITY TYPE:               TELEPHONE       ~       ELECTRIC        ~         WATER        El       OTHER\n\nUTILITY INVOLVED (if any) or PUC:\n\nKEY PUC STAFF:\n                                 Tyler Nicholson             DIVISION:\n                                                                                   Market Analysis\n\n                                 Chris Brown                                       Market Analysis\n\n                                 Julie Gauldin                                     Market Analysis\n\n\n\n\nCOMMENTS:\n                      Replacing 59141\n\n\n\nREQUESTED BY:               Tyler Nicholson                  EXTENSION:\n                                                                               7194\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classijication, refer to AIS Classijication Chart and/or SubCLass Definitions Guidel\n\n\n\n\nAIS: CATEGORY           P                  CLASS       REG                    SUBCLASS       REPORT\nSTRATEGY CODE           121\nAPPROVED BY:             Harika Basaran                         EXTENSION:              7143\n\n\n\n\nCreated on 04/07/15\n\f"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "ERCOTLL:https://www.ercot.com/files/docs/2026/12/18/LIOO-Market-Training-20261217.pptx",
+ "jur": "TX",
+ "source": "ercot_large_load",
+ "kind": "report",
+ "docket": null,
+ "title": "ERCOT — LIOO Portal Training",
+ "filed": "2026-12-18",
+ "url": "https://www.ercot.com/files/docs/2026/12/18/LIOO-Market-Training-20261217.pptx",
+ "entity": "ERCOT",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/files/docs/2026/12/18/LIOO-Market-Training-20261217.pptx"
+  }
+ ],
+ "meta": {
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/rq/large-load-integration",
+  "postprocess": "ercot_ll_table",
+  "table_rows": [],
+  "table_metrics": {},
+  "summary": "",
+  "ocr": false
+ },
+ "collected_at": "2026-12-19T02:01:48Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [
+  "large-load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/files/docs/2026/12/18/LIOO-Market-Training-20261217.pptx",
+   "name": null,
+   "bytes": 4471738,
+   "sha256": "f28b7e03238a9e1762bd5d6bbe4ca815931aab0fa5f1aeaba6a710f6338859d4",
+   "ctype": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": ""
+  }
+ ]
+}

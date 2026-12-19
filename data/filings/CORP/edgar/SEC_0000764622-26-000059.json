@@ -1,0 +1,47 @@
+{
+ "id": "SEC:0000764622-26-000059",
+ "jur": "CORP",
+ "source": "edgar",
+ "kind": "disclosure",
+ "docket": null,
+ "title": "Pinnacle West 8-K 8-K items 8.01,9.01",
+ "filed": "2026-12-18",
+ "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/",
+ "entity": "Pinnacle West",
+ "fetch": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/pnw-20261217.htm"
+  }
+ ],
+ "meta": {
+  "form": "8-K",
+  "items": [
+   "8.01",
+   "9.01"
+  ],
+  "cik": "0000764622",
+  "market_participant": false
+ },
+ "collected_at": "2026-12-19T02:06:13Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [
+  "cost allocation",
+  "cost shift",
+  "electric service agreement"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/pnw-20261217.htm",
+   "name": null,
+   "bytes": 41873,
+   "sha256": "3fe2e9ecd69dbce0562182f1d7030a7b0ce6f0587bd189f29cb841c7eccbacca",
+   "ctype": "text/html",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "pnw-20261217\n0000764622\nfalse\nAZ\n0000007286\n8-K\nDecember 17, 2026\nfalse\nAZ\nfalse\nfalse\nfalse\nfalse\nfalse\n0000764622\n2026-12-17\n2026-12-17\n0000764622\npnw:ArizonaPublicServiceCompanyMember\n2026-12-17\n2026-12-17\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, DC 20549\n\nFORM \n8-K\n\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of report (Date of earliest event reported):\nDecember 17, 2026\nCommission File\nNumber\nExact Name of Each Registrant as specified in its\ncharter; State of Incorporation; Address; and\nTelephone Number\nIRS Employer\nIdentification No.\n1-8962\nPINNACLE WEST CAPITAL CORPORATION\n86-0512431\n(an Arizona corporation)\n400 North Fifth Street, P.O. Box 53999\nPhoenix\nArizona\n85072-3999\n(602)\n250-1000\n1-4473\nARIZONA PUBLIC SERVICE COMPANY\n86-0011170\n(an Arizona corporation)\n400 North Fifth Street, P.O. Box 53999\nPhoenix\nArizona\n85072-3999\n(602)\n250-1000\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading Symbol(s)\nName of each exchange on which registered\nCommon Stock\nPNW\nThe New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \n¨\nThis combined Form 8-K is separately filed or furnished by Pinnacle West Capital Corporation and Arizona Public Service Company.  Each registrant is filing or furnishing on its own behalf all of the information contained in this Form 8-K that relates to such registrant and, where required, its subsidiaries.  Except as stated in the preceding sentence, neither registrant is filing or furnishing any information that does not relate to such registrant, and therefore makes no representation as to any such information.\nItem 8.01    Other Events.\nAs previously disclosed by Pinnacle West Capital Corporation (the “Company”) and Arizona Public Service Company (“APS”), APS filed an application with the Arizona Corporation Commission (the “ACC”) on June 13, 2025, seeking an increase in annual retail base rates. On November 27, 2026, an Administrative Law Judge issued a Recommended Opinion and Order (the “2025 Rate Case ROO”), which was approved by the ACC on December 17, 2026 with various amendments.  In summary, the 2025 Rate Case ROO, as amended and approved, included the following:\n•\nAn approximately $453.4 million increase in the annual base rate revenue requirement, which includes approximately $12.7 million recovered through surcharges;\n•\nA 9.50% return on equity and no return on the fair value increment;\n•\nAn effective fair value rate of return of approximately 4.20%;\n•\nTwelve months of post-test year plant (“PTYP”);\n•\nApproval of APS’s proposed Formula Rate Adjustment Mechanism (renamed to “Annual Rate Adjustment Mechanism”), which provides for annual updates with six months of PTYP, a +/- 50 basis point earned return deadband, and a requirement that the ACC approve each annual update;\n•\nAdoption of growth-based cost allocation and additional protections against cost shifts from large, high load factor customers, including revisions to Rate Schedule XHLF, approval of minimum customer electric service agreement provisions, and a new option for such customers to procure alternative generation supplies; and\n•\nExpansion of the available support tiers within APS’s Energy Support Program for limited-income customers.\nAPS expects that the ACC’s decision results in a total net annual revenue increase of approximately $370.4 million.  APS expects the new rates to become effective on and after January 1, 2027.\nFor additional information, see “2025 Rate Case” in Note 7 of the Condensed Consolidated Financial Statements of the Company/APS Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, filed on November 3, 2026.\nForward-Looking Statements\nThis Report on Form 8-K contains forward-looking statements based on current expectations. These forward-looking statements are often identified by words such as “estimate,” “predict,” “may,” “believe,” “plan,” “expect,” “require,” “intend,” “assume” and similar words. Because actual results may differ materially from expectations, we caution you not to place undue reliance on these statements. A number of factors could cause future results to differ materially from historical results, or from outcomes currently expected or sought by us. A discussion of some of these risks and uncertainties is contained in our most recent Annual Report on Form 10-K and Quarterly Reports on Form 10-Q, which are available on our website at http://www.pinnaclewest.com and which you should review carefully before placing any reliance on our forward-looking statements or disclosures. We assume no obligation to update any forward-looking statements, even if our internal estimates change, except as may be required by applicable law.\nSIGNATURES\n    Pursuant to the requirements of the Securities Exchange Act of 1934, each registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nPINNACLE WEST CAPITAL CORPORATION\n(Registrant)\nDated: December 18, 2026\nBy: /s/ Andrew Cooper    \nAndrew Cooper\nSenior Vice President and\nChief Financial Officer\nARIZONA PUBLIC SERVICE COMPANY\n(Registrant)\nDated: December 18, 2026\nBy: /s/ Andrew Cooper\nAndrew Cooper\nSenior Vice President and\nChief Financial Officer"
+  }
+ ]
+}

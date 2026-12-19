@@ -1,0 +1,43 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-D121826-01 Generation Resource Capacity Forecast in lieu of December 2026 Capacity, Demand, & Reserves in the ERCOT Region Report (CDR)",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-19T01:44:53Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [
+  "batch zero",
+  "load forecast",
+  "resource adequacy"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+   "name": null,
+   "bytes": 7712,
+   "sha256": "5d9837a273338460583a130abeb103b68e27e01859d7b3b23b1177ca208cbd45",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNOTICE_GENERAL@LISTS.ERCOT.COM,Notice_Operations@lists.ercot.com\n\nSent:\n\n12/18/26, 3:51 PM\n\nSubject:\n\nM-D121826-01 Generation Resource Capacity Forecast in lieu of December 2026 Capacity, Demand, & Reserves in the ERCOT Region Report (CDR)\n\nNOTICE DATE:\n December 18, 2026\n\nNOTICE TYPE:\n M-D121826-01 General\n\nSHORT DESCRIPTION:\n Generation Resource Capacity Forecast in lieu of December 2026 Capacity, Demand, & Reserves in the ERCOT Region Report (CDR)\n\nINTENDED AUDIENCE:\n All Market Participants\n\nDAYS AFFECTED:\n December 18, 2026\n\nLONG DESCRIPTION:\n On December 17, 2026, the \nPublic Utility Commission of Texas (PUCT) approved\n Electric Reliability Council of Texas, Inc.'s (ERCOT's) request for a good cause exception to not perform the December 2026 Capacity, Demand, & Reserves in the ERCOT Region Report (CDR).  Development of a CDR requires a long-term load forecast for the upcoming five-year horizon.  Due to the timeframe to finalize the Batch Zero load forecast, a finalized long-term load forecast will not be available until early 2027.\n\nAlthough a CDR cannot be provided, ERCOT has posted a Generation Resource Capacity Forecast to the \nResource Adequacy page\n of the ERCOT website under the Resource Adequacy Assessments tab in order to provide the generation-related information which is currently available (also attached to this Market Notice for ease of reference).\n\nADDITIONAL INFORMATION:\n Additional information is available in ERCOT's November 17, 2026 \nfiling in PUCT Project No. 55999\n to request a good cause exception.  The PUCT's discussion at the December 17, 2026 Open Meeting in granting ERCOT's request may be viewed on the \nPUCT's website\n under Agenda Item No. 15.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg\n\nAttachments:\n\nGeneration_Resource_Forecast_December2026.xlsx\n\nDec 18, 2026 - xlsx - 365.7 KB"
+  }
+ ]
+}

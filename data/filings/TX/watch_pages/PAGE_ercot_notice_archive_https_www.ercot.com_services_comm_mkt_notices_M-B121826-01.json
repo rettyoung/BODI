@@ -1,0 +1,41 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B121826-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-B121826-01 The Retail Market Test Environment (RMTE/CERT) will be down for maintenance",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121826-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121826-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-19T01:44:59Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [
+  "ESA"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B121826-01",
+   "name": null,
+   "bytes": 6924,
+   "sha256": "4ad3309f9da32aba06990d4eaf2a649461b0a8631e4a0ad51552f7b03db740bd",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Outages_Retail@lists.ercot.com,Notice_Outages_Wholesale@lists.ercot.com,Notice_Release_Retail@lists.ercot.com,Notice_Release_Wholesale@lists.ercot.com,Notice_Extracts_Retail@lists.ercot.com,Notice_Extracts_Wholesale@lists.ercot.com,Notice_Operations@lists.ercot.com\n\nSent:\n\n12/18/26, 9:34 AM\n\nSubject:\n\nM-B121826-01 The Retail Market Test Environment (RMTE/CERT) will be down for maintenance\n\nNOTICE DATE: \nDecember 18, 2026\n\nNOTICE TYPE:\n M-B121826-01 Outage\n\nSHORT DESCRIPTION:\n The Retail Market Test Environment (RMTE/CERT) will be down for maintenance\n\nINTENDED AUDIENCE:\n Existing and potential new Competitive Retailers (CRs) and Transmission and/or Distribution Service Providers (TDSPs)\n\nDAYS AFFECTED:\n January 14, 2027 - January 17, 2027\n\nLONG DESCRIPTION: \nIn preparation for the January 30, 2027 production release of PR518-01 Tech Refresh - Siebel RHEL Migration and eScript Conversion, \nERCOT will be performing planned maintenance Thursday, January 14, 2027 at 15:00 to Sunday, January 17, 2027 at 17:00. During the outage the following functions will be affected:\n\nMarket Participants utilizing RMTE NAESB to send/receive transactions to/from ERCOT will NOT be able to send/receive transactions to/from ERCOT during the outage. This includes all connectivity test transactions that go through ERCOT.\n\nFlighTrak will be unavailable for the duration of the outage. \n\nRMTE MarkeTrak will be unavailable for the duration of the outage.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}

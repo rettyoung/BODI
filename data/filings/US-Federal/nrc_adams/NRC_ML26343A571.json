@@ -1,0 +1,43 @@
+{
+ "id": "NRC:ML26343A571",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000255",
+ "title": "Palisades (Holtec restart): Palisades Withdrawal Acknowledgement Letter for Part 26 Exemption [['Letter']]",
+ "filed": "2026-12-18",
+ "entity": [
+  "NRC/NRR/DDLP/DLP1/ORLB3"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2634/ML26343A571.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2634/ML26343A571.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Palisades (Holtec restart)",
+  "accession": "ML26343A571",
+  "document_date": "2026-12-16"
+ },
+ "collected_at": "2026-12-19T02:02:21Z",
+ "run_id": "2026-12-19-0139",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2634/ML26343A571.pdf",
+   "name": null,
+   "bytes": 252394,
+   "sha256": "8775b7bcbe28cdb47daba4d06ab9d6c1ab121eae1ff86373edaa9df14ea2a75e",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 3,
+   "truncated": false,
+   "text": "                                        December 16, 2026\nSite Vice President\nPalisades Energy, LLC\nPalisades Nuclear Plant\n27780 Blue Star Memorial Highway\nCovert, MI 49043-9530\n\n\nSUBJECT:       PALISADES NUCLEAR PLANT – WITHDRAWAL OF REQUESTED LICENSING\n               ACTION RE: REQUEST FOR EXEMPTION FROM REQUIREMENTS OF TITLE\n               10 CODE OF FEDERAL REGULATIONS 26.205(d)(3) AND 26.205(d)(7)\n               (EPID L-2026-LLE-0037)\n\nDear Sir or Madam:\n\nBy letter dated November 18, 2026 (Agencywide Documents Access and Management System\n(ADAMS) Accession No. ML26322A187), Palisades Energy, LLC, submitted a request for\nexemption for Palisades Nuclear Plant. The proposed request for exemption would be a one-\ntime authorization to apply the less restrictive workhour controls of Title 10 of the Code of\nFederal Regulations (CFR) 26.205(d)(4) for personnel performing duties specified in 10 CFR\n26.4 (a)(1) [Operations], 10 CFR 26.4(a)(2) [Health Physics and Chemistry], and 10 CFR\n26.4(a)(4) [Maintenance and Projects] for a period not to exceed 60 days or until the unit is\nsynchronized to the electrical grid, whichever occurs first. The purpose of this letter is to provide\nthe results of the U.S. Nuclear Regulatory Commission (NRC) staff’s acceptance review of this\nrequest for exemption. The acceptance review was performed to determine if there is sufficient\ntechnical information in scope and depth to allow the NRC staff to complete its detailed\ntechnical review. The acceptance review is also intended to identify whether the application has\nany readily apparent information insufficiencies in its characterization of the regulatory\nrequirements or the licensing basis of the plant.\n\nIn accordance with 10 CFR, Section 26.9, the Commission may, upon application of any\ninterested person or on its own initiative, grant an exemption from the requirements of the\nregulations in 10 CFR 26 if it determines it is authorized by law and will not endanger life or\nproperty or the common defense and security, and are otherwise in the public interest.\n\nBy letter dated December 8, 2026 (ML26342A259), you requested to withdraw the application\nfrom NRC review. The NRC acknowledges your request to withdraw the application. The NRC\nstaff activities on the review have ceased and the associated EPID number has been closed.\n\nThe NRC staff notes that its review to date has identified that your application did not provide\nthe following technical information in sufficient detail to enable the staff to complete its detailed\nreview. Therefore, should you decide to re-submit the request, it must include the following\ninformation:\n\n           •   The specific activities for which this exemption is being sought,\n           •   The work hours of affected individuals and groups over the period of recent\n               exemptions and over the period since exemptions ended,\n           •   The anticipated impacts of not granting the exemption,\n\f                                               -2-\n\n\n           •   Any meaningful mitigative actions/commitments being taken to address\n               increased accumulation of cumulative fatigue during the proposed exemption\n               period,\n           •   Justification for why the waiver allowances of 26.207 are not sufficient to address\n               “unforeseen conditions,” and\n           •   Justification for why this exemption would be in the public interest\n\nIf you have any questions, please contact me at (301) 415-2048, or via email at\nJustin.Poole@nrc.gov.\n\n                                             Sincerely,\n\n\n                                             /RA/\n\n                                             Justin C. Poole, Senior Project Manager\n                                             Operating Reactor Licensing Branch 3\n                                             Division of Licensing Projects I\n                                             Office of Nuclear Reactor Regulation\n\nDocket No. 50-255\n\ncc: Listserv\n\f                                    -3-\n\n\nSUBJECT:    PALISADES NUCLEAR PLANT – WITHDRAWAL OF REQUESTED LICENSING\n            ACTION RE: REQUEST FOR EXEMPTION FROM REQUIREMNTS OF TITLE\n            10 CODE OF FEDERAL REGULATIONS 26.205(d)(3) AND 26.205(d)(7)\n            (EPID L-2026-LLE-0037) DATED DECEMBER 16, 2026\n\n\n\nDISTRIBUTION:\nPUBLIC\nRidsACRS_MailCTR Resource\nRidsNrrDlp1 Resource\nRidsNrrDlp1Orlb3 Resource\nRidsNrrLASLent Resource\nRidsNrrPMPalisades Resource\nRidsRgn3MailCenter Resource\nJAnderson, CNRI\nKMartin, CNRI\nTCox, CNRI\n\nADAMS Accession Nos.:\nPackage: ML26343A573\nLetter: ML26343A571\neConcurrence Case: 20261210-03761\n\f"
+  }
+ ]
+}
