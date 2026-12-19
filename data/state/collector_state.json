@@ -12679,11 +12679,23 @@
   "NM:DOC-000606362-26": "2026-12-19",
   "NMDKT:26-0000222": "2026-12-19",
   "NMDKT:26-0000221": "2026-12-19",
-  "NMDKT:26-0000220": "2026-12-19"
+  "NMDKT:26-0000220": "2026-12-19",
+  "PAGE:doe_news:https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate": "2026-12-19",
+  "PAGE:doe_news:https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid": "2026-12-19",
+  "BILL:US:119-HR-2916:2026-12-18": "2026-12-19",
+  "COURT:o:11451445": "2026-12-19",
+  "COURT:o:11451444": "2026-12-19",
+  "FR:2026-25908": "2026-12-19",
+  "FR:2026-25850": "2026-12-19",
+  "TX:59475-6696": "2026-12-19",
+  "TX:59142-110": "2026-12-19",
+  "TX:58000-91": "2026-12-19",
+  "MO:661537": "2026-12-19",
+  "MO:661536": "2026-12-19"
  },
  "sources": {
   "ferc": {
-   "consecutive_failures": 16,
+   "consecutive_failures": 17,
    "data": {},
    "last_ok": "2026-11-11",
    "last_error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
@@ -23079,10 +23091,10 @@
    "last_ok": "2026-12-19"
   },
   "ga_psc": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-18",
-   "last_error": "robots.txt disallows https://psc.ga.gov/search/service-facts-docket/ (ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='psc.ga.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='psc.ga.gov', port=443) )"
+   "last_ok": "2026-12-19",
+   "last_error": null
   },
   "la_lpsc": {
    "consecutive_failures": 0,
@@ -26276,7 +26288,7 @@
    "last_ok": "2026-12-19"
   },
   "ferc_forms": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "data": {},
    "last_error": "HTTP 403 for https://ecollection.ferc.gov/api/rssfeed",
    "last_ok": "2026-12-14"
@@ -26322,8 +26334,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 103,
- "last_run": "2026-12-19T02:11:44Z",
+ "runs": 104,
+ "last_run": "2026-12-19T22:10:47Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -26809,6 +26821,9 @@
    "AZ:473925",
    "AZ:473926",
    "AZ:473929",
+   "AZ:473961",
+   "AZ:473977",
+   "AZ:473983",
    "AZDKT:E-00000A-25-0235",
    "AZDKT:E-01345A-25-0257",
    "AZDKT:E-01345A-26-0006",
@@ -26883,6 +26898,7 @@
    "ERCOTLL:https://www.ercot.com/files/docs/2026/09/28/Large-Load-IROL-Mitigation-Plans_ROS.pptx",
    "ERCOTLL:https://www.ercot.com/files/docs/2026/10/27/10.-Large-Load-Issues.zip",
    "ERCOTLL:https://www.ercot.com/files/docs/2026/11/18/10.-Large-Load-Issues.zip",
+   "ERCOTLL:https://www.ercot.com/files/docs/2026/12/17/9.-ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17-FINAL.pptx",
    "FERC:20251110-5122",
    "FERC:20251114-5106",
    "FERC:20251114-5131",
@@ -29089,6 +29105,7 @@
    "TX:59475-6615",
    "TX:59475-6666",
    "TX:59475-6680",
+   "TX:59475-6693",
    "TX:59611-1",
    "TX:59611-19",
    "TX:59611-2",
@@ -29113,14 +29130,9 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "ERCOTLL:https://www.ercot.com/files/docs/2026/12/17/9.-ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17-FINAL.pptx": 2,
-   "TX:59475-6693": 2,
-   "AZ:473983": 2,
-   "AZ:473977": 2,
-   "AZ:473961": 2,
-   "ERCOTLL:https://www.ercot.com/files/docs/2026/12/18/LIOO-Market-Training-20261217.pptx": 1,
-   "AZ:474056": 1,
-   "AZ:474029": 1
+   "ERCOTLL:https://www.ercot.com/files/docs/2026/12/18/LIOO-Market-Training-20261217.pptx": 2,
+   "AZ:474056": 2,
+   "AZ:474029": 2
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -29436,28 +29448,29 @@
    "GA:229685": 4,
    "GA:229705": 4,
    "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A121426-01": 1,
-   "MO:661514": 1,
-   "MO:661517": 1
+   "MO:661514": 2,
+   "MO:661517": 2,
+   "MO:661537": 1
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-19-0139",
-  "started": "2026-12-19T01:39:08Z",
-  "finished": "2026-12-19T02:11:44Z",
+  "run_id": "2026-12-19-2140",
+  "started": "2026-12-19T21:40:47Z",
+  "finished": "2026-12-19T22:10:47Z",
   "event": "schedule",
-  "cron": "41 22 * * *"
+  "cron": "43 18 * * *"
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 28,
-  "legistar/pwcgov": 16,
-  "legistar/maricopa": 16,
-  "legistar/phoenix": 16,
-  "legistar/mesa": 16,
-  "legistar/columbus": 16,
-  "legistar/sanantonio": 16,
-  "legistar/fortworthgov": 16,
-  "legistar/kansascity": 16,
-  "legistar/washoe-nv": 16
+  "watch_pages/ferc_news": 29,
+  "legistar/pwcgov": 17,
+  "legistar/maricopa": 17,
+  "legistar/phoenix": 17,
+  "legistar/mesa": 17,
+  "legistar/columbus": 17,
+  "legistar/sanantonio": 17,
+  "legistar/fortworthgov": 17,
+  "legistar/kansascity": 17,
+  "legistar/washoe-nv": 17
  },
  "yield_failures": {
   "AZ": 21
