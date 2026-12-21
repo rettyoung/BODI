@@ -1,0 +1,26 @@
+{
+ "id": "RSS:canary:https://www.canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
+ "jur": null,
+ "source": "rss:canary",
+ "kind": "news",
+ "docket": null,
+ "title": "Could Virginia make data centers pay for their carbon pollution?",
+ "filed": "2026-12-21",
+ "url": "https://www.canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:canary",
+  "rto": null,
+  "summary": "Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted anywhere in the U.S.  The idea is for the payments to be made through the Regional Greenhouse Gas Initiative, a carbon market of 11…",
+  "feed": "canary",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-21T12:20:03Z",
+ "run_id": "2026-12-21-1219",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

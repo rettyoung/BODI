@@ -1,0 +1,29 @@
+{
+ "id": "AZ:474108",
+ "jur": "AZ",
+ "source": "az_acc",
+ "kind": "filing",
+ "docket": "E-01773A-26-0425",
+ "title": "Open Meeting Comment (RTS)",
+ "filed": "2026-12-21",
+ "url": "https://edocket.azcc.gov/search/docket-search/item-detail/30171",
+ "entity": "RTS Comments",
+ "fetch": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/C000000308.pdf"
+  }
+ ],
+ "meta": {
+  "docketID": 30171
+ },
+ "collected_at": "2026-12-21T12:41:32Z",
+ "run_id": "2026-12-21-1219",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/C000000308.pdf",
+   "error": "blocked: robots.txt disallows https://images.edocket.azcc.gov/docketpdf/C000000308.pdf (SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'images.edocket.azcc.gov\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_V)"
+  }
+ ]
+}
