@@ -320,6 +320,15 @@ def test_ferc_combined_notice_entries_are_parsed_and_filtered_to_the_beat():
     assert "(catch-up run)" not in ctx.sub["ferc_combined_notices"]["note"]
 
 
+
+def test_doc_yield_tags_jurisdictions_routed_to_the_manual_pass():
+    # 2026-12-22: Arizona's documents are the manual pass's job (watchlist.yaml documents: manual)
+    state, health = {}, {"doc_yield": {"AZ": {"docs": 3, "text": 0, "blocked": 3, "error": 0},
+                                       "GA": {"docs": 2, "text": 0, "blocked": 2, "error": 0}}}
+    run.note_doc_yield(state, health, routed={"AZ"})
+    by = {p["jur"]: p for p in health["doc_yield_problems"]}
+    assert by["AZ"].get("routed") == "manual" and "routed" not in by["GA"] and state["yield_failures"]["AZ"] == 1
+
 if __name__ == "__main__":
     n = 0
     for name, fn in sorted(globals().items()):

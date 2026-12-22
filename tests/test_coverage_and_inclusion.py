@@ -1,6 +1,6 @@
 """Unit tests for the changes of 2026-12-22 (Rett's review of the 21 Dec brief): manual-route cover
 (coverage.py), must-include events in the email (brief_input.py, brief_check.py) and primary tariff documents
-(check_run.py TARIFF_DOCS), plus the collector's routed document-yield tag. Run: python tests/test_coverage_and_inclusion.py"""
+(check_run.py TARIFF_DOCS). The collector's routed document-yield tag is in test_collector_units.py. Run: python tests/test_coverage_and_inclusion.py"""
 import json
 import os
 import sys
@@ -60,16 +60,6 @@ def test_arizona_is_covered_two_days_after_the_pass_and_lapses_after_fourteen():
         # pending until the run record exists, for the Sweep-reader route
         pend = C.classify(["watch_pages/ferc_news"], routes, reads, date(2026, 12, 21), 14, None)
         assert pend["pending"] and not pend["covered"]
-
-
-def test_collector_tags_routed_jurisdictions():
-    sys.path.insert(0, os.path.join(ROOT, "collector"))
-    import run as R  # noqa
-    state, health = {}, {"doc_yield": {"AZ": {"docs": 3, "text": 0, "blocked": 3, "error": 0},
-                                       "GA": {"docs": 2, "text": 0, "blocked": 2, "error": 0}}}
-    R.note_doc_yield(state, health, routed={"AZ"})
-    by = {p["jur"]: p for p in health["doc_yield_problems"]}
-    assert by["AZ"].get("routed") == "manual" and "routed" not in by["GA"]
 
 
 def ev(**k):
