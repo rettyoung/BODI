@@ -1,0 +1,29 @@
+{
+ "id": "RSS:rtoinsider://www.rtoinsider.com/?p=153834",
+ "jur": null,
+ "source": "rss:rtoinsider",
+ "kind": "news",
+ "docket": null,
+ "title": "X-energy, Vistra Seek to Co-locate SMRs with Existing Nuclear Plant",
+ "filed": "2026-12-21",
+ "url": "//www.rtoinsider.com/153834-vistra-amazon-x-energy-nuclear-deal/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:rtoinsider",
+  "rto": null,
+  "summary": "",
+  "feed": "rtoinsider",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-22T04:00:19Z",
+ "run_id": "2026-12-22-0330",
+ "keywords": [
+  "SMR",
+  "nuclear"
+ ],
+ "party_hits": [
+  "Vistra"
+ ],
+ "documents": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60629",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60629",
+ "title": "YEAR-END 2026 ELECTRIC UTILITY EARNINGS REPORTS IN ACCORDANCE WITH 16 TAC § 25.73",
+ "filed": null,
+ "entity": "PUC RATE REGULATION DIVISION",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60629&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60629",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-22T03:51:25Z",
+ "run_id": "2026-12-22-0330",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60629_1_1712210.ZIP",
+   "name": null,
+   "bytes": 24072,
+   "sha256": "29dec32f89826cc5aa0a7f6ad3d6ddd5c3cac79f69c3d7a4be01531b3993f79a",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== 2026 Electric EMR Project Number Request Form.pdf ===\n                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED: ________________                             CONTROL NO. ___________________________\n\n\nCompleted by Requesting Staff:\n\n                      YEAR-END 2026 ELECTRIC UTILITY EARNINGS REPORTS IN ACCORDANCE\nSTYLE:                WITH 16 TAC § 25.73\n                  ____________________________________________________________________________________________\n\n\nUTILITY TYPE:             TELEPHONE __________ELECTRIC __________ WATER__________OTHER ____________\n\nUTILITY INVOLVED (if any) or PUC: ________________________________________________________________________\n\nKEY PUC STAFF:                   Anna Givens\n                                 _________________           DIVISION:\n                                                                                   Rate Regulation\n                                                                                  _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\nCOMMENTS:\n                      Replacing 59188\n\n                  ____________________________________________________________________________________________\n\nREQUESTED BY:             Anna Givens\n                          _______________________            EXTENSION:        6-7462\n                                                                               ____________________\n\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classification, refer to AIS Classification Chart and/or SubClass Definitions Guide]\n\n\n\n              P\nAIS: CATEGORY _____________                CLASS      REG\n                                                      _______________                  SUBM\n                                                                              SUBCLASS ______________\n              111\nSTRATEGY CODE _____________\n\nAPPROVED BY:             /s/ Anna Givens\n                         _______________________________        EXTENSION:             6-7462\n                                                                                       ____________________________\n\n\n\n\nCreated on 04/07/15\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60629_1_1712211.PDF",
+   "name": null,
+   "bytes": 94494,
+   "sha256": "42f22b31c509d3c64d436702286e612649ab58adf2890f55dc5cb7c493cac432",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-21 02:00:17 PM\n\nControl Number - 60629\n\nItem Number - 1\n\f                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED:                                              CONTROL NO.\n\n\nCompleted by Requesting Staff:\n\n                      YEAR-END 2026 ELECTRIC UTILITY EARNINGS REPORTS IN ACCORDANCE\nSTYLE:                WITH 16 TAC § 25.73\n\n\n\nUTILITY TYPE:               TELEPHONE       ~       ELECTRIC        ~         WATER        L-1      OTHER\n\nUTILITY INVOLVED (if any) or PUC:\n\nKEY PUC STAFF:\n                                 Anna Givens                 DIVISION:\n                                                                                   Rate Regulation\n\n\n\n\nCOMMENTS:\n                      Replacing 59188\n\n\n\nREQUESTED BY:               Anna Givens                      EXTENSION:        6-7462\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classijication, refer to AIS Classijication Chart and/or SubCLass Definitions Guidel\n\n\n\n\nAIS: CATEGORY           P                  CLASS       REG                    SUBCLASS       SUBM\nSTRATEGY CODE           111\nAPPROVED BY:             /s/ Anna Givens                        EXTENSION:              6-7462\n\n\n\n\nCreated on 04/07/15\n\f"
+  }
+ ]
+}
