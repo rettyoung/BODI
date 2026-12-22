@@ -1,0 +1,32 @@
+{
+ "id": "REGS:comment:EPA-HQ-OAR-2025-0163-0606",
+ "jur": "US-Federal",
+ "source": "regulations_gov",
+ "kind": "filing",
+ "docket": "EPA-HQ-OAR-2025-0163",
+ "title": "Mass comment campaign sponsored by Sierra Club (EPA-HQ-OAR-2025-0163)",
+ "filed": "2026-12-22",
+ "entity": "Mass comment campaign sponsored by Sierra Club",
+ "url": "https://www.regulations.gov/comment/EPA-HQ-OAR-2025-0163-0606",
+ "fetch": [
+  {
+   "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2025-0163-0606/attachment_1.docx"
+  }
+ ],
+ "meta": {
+  "docket": "EPA-HQ-OAR-2025-0163",
+  "agency": "EPA"
+ },
+ "collected_at": "2026-12-22T17:48:19Z",
+ "run_id": "2026-12-22-1720",
+ "keywords": [],
+ "party_hits": [
+  "Sierra Club"
+ ],
+ "documents": [
+  {
+   "url": "https://downloads.regulations.gov/EPA-HQ-OAR-2025-0163-0606/attachment_1.docx",
+   "error": "blocked: HTTP 403 for https://downloads.regulations.gov/EPA-HQ-OAR-2025-0163-0606/attachment_1.docx"
+  }
+ ]
+}

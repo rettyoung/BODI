@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60639",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60639",
+ "title": "APPLICATION OF ONCOR ELECTRIC DELIVERY COMPANY LLC TO AMEND CERTIFICATE OF CONVENIENCE AND NECESSITY FOR THE LIGGETT SWITCH - SKYVIEW SWITCH 345-KV TRANSMISSION LINE PROJECT IN DALLAS AND TARRANT COUNTIES",
+ "filed": null,
+ "entity": "ONCOR ELECTRIC DELIVERY COMPANY LLC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60639&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60639",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-22T17:52:28Z",
+ "run_id": "2026-12-22-1720",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60639_1_1712539.ZIP",
+   "name": null,
+   "bytes": 549817,
+   "sha256": "4b3f076599beab0641b91281de5349010f53f18c7e09989f7194007231661073",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Docket No. Request - Liggett-Skyview.pdf ===\n                                                                                             Zelalem Gebeto\n                                                                           Regulatory Senior Project Manager\n                                                                        Regulatory Transmission and Planning\n\n\n\n\nDecember 22, 2026\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue\nAustin, Texas 78711-3326\n\nDear Filing Clerk:\n\nPursuant to 16 Tex. Admin. Code § 22.52(a)(1), Oncor Electric Delivery Company LLC requests the\nissuance of a docket number with the following style:\n\nApplication of Oncor Electric Delivery Company LLC to Amend Certificates of Convenience and\nNecessity for The Liggett Switch - Skyview Switch 345 kV Transmission Line Project in Dallas and\nTarrant Counties, Texas\n\nPlease contact me if there are any additional questions.\n\nSincerely,\n\n\n\nZelalem Gebeto\nRegulatory Senior Project Manager\n\n\n\n\n1616 Woodall Rodgers Freeway\nDallas, Texas 75202\n817.215.6653 | Zelalem.Gebeto@Oncor.com\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60639_1_1712540.PDF",
+   "name": null,
+   "bytes": 92751,
+   "sha256": "4bf6c30a9c3e36a51d139ace25c96fa21edb858d7482e4c28935ede445e1fead",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-22 10:53:02 AM\n\nControl Number - 60639\n\nItem Number - 1\n\f                                                                                              Zelalem Gebeto\n(€$)R.                                                                      Regulatory Senior Project Manager\n                                                                         Regulatory Transmission and Planning\n\n\n\n\nDecember 22,2026\n\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue\nAustin, Texas 78711-3326\n\n\nDear Filing Clerk:\n\n\nPursuant to 16 Tex. Admin. Code § 22.52(a)(1), Oncor Electric Delivery Company LLC requeststhe\nissuance of a docket number with the following style:\n\nApplication of Oncor Electric Delivery Company LLC to Amend Certificates of Convenience and\nNecessity for The Liggett Switch - Skyview Switch 345 kV Transmission Line Project in Dallas and\nTarrant Counties, Texas\n\n\nPlease contact me if there are any additional questions.\n\n\nSincerely,\n\n\n\n\nZelalem Gebeto\nRegulatory Senior Project Manager\n\n\n\n\n1616 Woodall Rodgers Freeway\nDallas, Texas 75202\n817.215.6653 I Zelalem.Gebeto@Oncor.corn\n\f"
+  }
+ ]
+}

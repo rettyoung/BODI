@@ -1,0 +1,31 @@
+{
+ "id": "RSS:utilitydive:https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+ "jur": null,
+ "source": "rss:utilitydive",
+ "kind": "news",
+ "docket": null,
+ "title": "Texas approves Amazon-Vistra nuclear co-location deal",
+ "filed": "2026-12-22",
+ "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:utilitydive",
+  "rto": null,
+  "summary": "      Conditions on the deal require the data center to reduce load and Vistra to make its plant available to the Electric Reliability Council of Texas system during emergencies. ",
+  "feed": "utilitydive",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-22T18:01:49Z",
+ "run_id": "2026-12-22-1720",
+ "keywords": [
+  "co-location",
+  "data center",
+  "nuclear"
+ ],
+ "party_hits": [
+  "Amazon",
+  "Vistra"
+ ],
+ "documents": []
+}

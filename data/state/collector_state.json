@@ -12742,11 +12742,28 @@
   "RSS:rtoinsider://www.rtoinsider.com/?p=153826": "2026-12-22",
   "RSS:canary:https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award": "2026-12-22",
   "RSS:canary:https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open": "2026-12-22",
-  "RSS:canary:https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto": "2026-12-22"
+  "RSS:canary:https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto": "2026-12-22",
+  "BILL:US:119-HR-11600:2026-12-21": "2026-12-22",
+  "COURT:o:11452914": "2026-12-22",
+  "COURT:o:11452719": "2026-12-22",
+  "REGS:comment:EPA-HQ-OAR-2025-0163-0606": "2026-12-22",
+  "FR:2026-26047": "2026-12-22",
+  "FR:2026-26067": "2026-12-22",
+  "TXDKT:60639": "2026-12-22",
+  "TXDKT:60640": "2026-12-22",
+  "PAGE:gov_ga:https://gov.georgia.gov/press-releases/2026-12-22/gov-kemp-announces-44-million-invested-five-community-site-development": "2026-12-22",
+  "PAGE:gov_nc:https://governor.nc.gov/news/press-releases/2026/12/22/governor-offers-reward-information-rockingham-county-murders": "2026-12-22",
+  "PAGE:gov_nc:https://governor.nc.gov/news/press-releases/2026/12/22/governor-offers-reward-information-columbus-county-murder": "2026-12-22",
+  "PAGE:gov_nc:https://governor.nc.gov/news/press-releases/2026/12/22/renew-nc-opens-second-round-applications-commercial-district-revitalization-program-western-north": "2026-12-22",
+  "RSS:google_blog:https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/": "2026-12-22",
+  "RSS:utilitydive:https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588/": "2026-12-22",
+  "RSS:utilitydive:https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/": "2026-12-22",
+  "RSS:utilitydive:https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/": "2026-12-22",
+  "RSS:canary:https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural": "2026-12-22"
  },
  "sources": {
   "ferc": {
-   "consecutive_failures": 17,
+   "consecutive_failures": 18,
    "data": {},
    "last_ok": "2026-11-11",
    "last_error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
@@ -26339,7 +26356,7 @@
    "last_ok": "2026-12-22"
   },
   "ferc_forms": {
-   "consecutive_failures": 7,
+   "consecutive_failures": 8,
    "data": {},
    "last_error": "HTTP 403 for https://ecollection.ferc.gov/api/rssfeed",
    "last_ok": "2026-12-14"
@@ -26385,8 +26402,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 107,
- "last_run": "2026-12-22T04:00:20Z",
+ "runs": 108,
+ "last_run": "2026-12-22T18:05:49Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -26879,6 +26896,7 @@
    "AZ:474056",
    "AZ:474102",
    "AZ:474103",
+   "AZ:474108",
    "AZDKT:E-00000A-25-0235",
    "AZDKT:E-01345A-25-0257",
    "AZDKT:E-01345A-26-0006",
@@ -29186,9 +29204,9 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "AZ:474108": 2,
-   "AZ:474171": 1,
-   "GA:229830": 1
+   "AZ:474171": 2,
+   "GA:229830": 2,
+   "REGS:comment:EPA-HQ-OAR-2025-0163-0606": 1
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -29510,26 +29528,28 @@
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-22-0330",
-  "started": "2026-12-22T03:30:10Z",
-  "finished": "2026-12-22T04:00:20Z",
-  "event": "schedule",
-  "cron": "41 22 * * *"
+  "run_id": "2026-12-22-1720",
+  "started": "2026-12-22T17:20:43Z",
+  "finished": "2026-12-22T18:05:49Z",
+  "event": "push",
+  "cron": null
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 32,
-  "legistar/pwcgov": 20,
-  "legistar/maricopa": 20,
-  "legistar/phoenix": 20,
-  "legistar/mesa": 20,
-  "legistar/columbus": 20,
-  "legistar/sanantonio": 20,
-  "legistar/fortworthgov": 20,
-  "legistar/kansascity": 20,
-  "legistar/washoe-nv": 20
+  "watch_pages/ferc_news": 33,
+  "legistar/pwcgov": 21,
+  "legistar/maricopa": 21,
+  "legistar/phoenix": 21,
+  "legistar/mesa": 21,
+  "legistar/columbus": 21,
+  "legistar/sanantonio": 21,
+  "legistar/fortworthgov": 21,
+  "legistar/kansascity": 21,
+  "legistar/washoe-nv": 21,
+  "watch_pages/nyiso_press": 1,
+  "watch_pages/gov_tx": 1
  },
  "yield_failures": {
   "AZ": 24,
-  "GA": 1
+  "US-Federal": 1
  }
 }
