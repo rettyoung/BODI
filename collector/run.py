@@ -166,15 +166,21 @@ def note_subsources(state, health, name, rec):
             track.pop(key, None)
 
 
-def note_doc_yield(state, health):
+def note_doc_yield(state, health, routed=None):
     """Jurisdictions where no document could be read tonight: at least one was refused, or two or more failed,
     and none yielded text. "nights" counts the nights on which documents were tried and none was read (a quiet
-    jurisdiction has no documents on most nights, so it is not a count of calendar nights)."""
+    jurisdiction has no documents on most nights, so it is not a count of calendar nights). A jurisdiction in
+    `routed` (watchlist.yaml "documents: manual", 2026-12-22) is still counted but tagged "routed": "manual": its
+    documents are the manual pass's job, so it is not a collector failure; the Sweep checks the pass read them."""
     track = state.setdefault("yield_failures", {})
+    routed = set(routed or ())
     for jur, y in (health.get("doc_yield") or {}).items():
         if y["text"] == 0 and (y["blocked"] >= 1 or y["error"] >= 2):
             track[jur] = track.get(jur, 0) + 1
-            health.setdefault("doc_yield_problems", []).append({"jur": jur, **y, "nights": track[jur]})
+            p = {"jur": jur, **y, "nights": track[jur]}
+            if jur in routed:
+                p["routed"] = "manual"
+            health.setdefault("doc_yield_problems", []).append(p)
         elif y["text"]:
             track.pop(jur, None)
 
@@ -562,7 +568,8 @@ def main(only=None):
                                   **health["trigger"]}
     checkpoint()
     if full_run:
-        note_doc_yield(state, health)
+        note_doc_yield(state, health, routed={j for j, c in (cfg.get("jurisdictions") or {}).items()
+                                              if (c or {}).get("documents") == "manual"})
     checkpoint(final=True)
     bad = [k for k, v in health["sources"].items() if v.get("status") not in ("ok",)]
     print("DONE new_items", health["new_items"], "docs", health["docs_fetched"], "problem sources:", bad)

@@ -7,6 +7,10 @@
 #   webfetch   - the Sweep reads primary filings with Claude's web reader (cloud)
 #   manual     - the agency refuses automated access; primary filings come from the
 #                manual pass on Rett's computer, plus cloud fallbacks (mirrors, mail, search)
+# documents: manual (2026-12-22) - the collector lists the filings but the documents come from the manual pass.
+#                The collector still counts the refused documents (health doc_yield_problems, tagged
+#                "routed": "manual") but opens no GitHub issue for them; whether the manual pass is actually
+#                reading them is checked each week against config/accepted_degradations.yaml manual_routes.
 
 user_agent: "BlueOwl-RegTracker/4.0 (rett.young@blueowl.com)"
 
@@ -22,7 +26,7 @@ keywords: [large load, large-load, data center, data centre, hyperscale, colocat
 
 jurisdictions:
   FERC: {route: collector, adapter: ferc}
-  AZ:   {route: collector, adapter: az_acc}
+  AZ:   {route: collector, adapter: az_acc, documents: manual, note: "listings by the collector; documents by the Friday manual pass (images.edocket.azcc.gov presents another host's certificate since 2026-10-03)"}
   GA:   {route: collector, adapter: ga_psc}
   TX:   {route: collector, adapter: tx_puct}
   LA:   {route: collector, adapter: la_lpsc}

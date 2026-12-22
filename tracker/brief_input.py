@@ -16,6 +16,16 @@ usage
     "BRIEF_INPUT 9 new events (14 rows; 4 high) · 3 changes on older events · 12 milestones (2 URGENT,
      1 outcome needed) · quiet=False -> work/brief_input.json".
   exit 0 always when the store loads; 2 when it cannot.
+
+  (2026-12-22) Two additions, both for Rett's 22 Dec review of the 21 Dec brief:
+  "must_include"  events the email may not leave out (brief.md Step 7 items 3-4): a rate case filed, settled,
+                  recommended or decided, and a commission (or ALJ / Staff) approval of large-load terms - a
+                  tariff, rate schedule, rider, ESA or special contract - or of a large-load project of 300 MW or
+                  more. Each new event carries "must_include": <reason> or null; brief_check.py fails an email that
+                  leaves one out. The rule is must_include_reason() below; the Sweep classifies these High (8.3).
+  "access"        tracker/coverage.py's verdict on every refusal in the newest run record and health file:
+                  covered (the manual pass or the Sweep's reader collects it: not RED, not AMBER), lapsed,
+                  flagged. The Brief's status level uses it (STATUS LEVELS).
 """
 import argparse
 import re
@@ -53,7 +63,60 @@ def compact(e, rows):
             "document": e["document"], "headline": e["headline"], "takeaway": e["takeaway"], "status": e["status"],
             "next": e["nm"], "next_date": e["nd"], "materiality": e["mat"], "confidence": e["conf"],
             "appeal": e["appeal"], "levers": e["levers"], "url": e["url"],
-            "entities": [f"{u} ({j})" for u, j in e["ents"]], "rows": len(e["ents"])}
+            "entities": [f"{u} ({j})" for u, j in e["ents"]], "rows": len(e["ents"]),
+            "must_include": e.get("must_include")}
+
+
+RATE_CASE = re.compile(r"\brate[- ]case\b|\bgeneral rate\b|\bbase[- ]rate (case|increase|proceeding|review|filing)\b|"
+                       r"\brate review\b|\brevenue requirement\b|\bGRC\b", re.I)
+PARTY_POSITION = re.compile(r"\b(testimony|brief|sur-?reply|comments?|motion|protests?|exceptions|asks?|seeks?|urges?|"
+                            r"challenges?|opposes?|contests?|intervenes?|intervention)\b", re.I)
+APPROVAL = re.compile(r"\b(approv\w*|adopt\w*|accept\w*|recommend\w*|grant\w*|authori[sz]\w*|certif\w*|"
+                      r"creates?|establish\w*)\b", re.I)
+DECISION_INSTRUMENTS = {"Final Order", "Rule", "Tariff", "Contract", "Settlement / Stipulation", "Directive",
+                        "Procedural Order"}
+TERMS_INSTRUMENTS = {"Tariff", "Contract", "Settlement / Stipulation"}
+LARGE_LOAD = re.compile(r"\blarge[- ]loads?\b|\bdata[- ]cent(?:er|re)s?\b|\bhyperscale\w*|\bcampus\b|\bco-?located\b", re.I)
+NEGATIVE = re.compile(r"\b(deny|denying|denied|denial|reject\w*|dismiss\w*|withdr[ae]w\w*)\b", re.I)
+LATER_RATE_CASE = re.compile(r"\b(next|future|upcoming|subsequent)\s+(general\s+)?rate[- ]case", re.I)
+MW = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s?(GW|MW)\b")
+
+
+def biggest_mw(text):
+    vals = []
+    for n, u in MW.findall(text or ""):
+        try:
+            v = float(n.replace(",", ""))
+        except ValueError:
+            continue
+        vals.append(v * 1000 if u.upper() == "GW" else v)
+    return max(vals) if vals else 0
+
+
+def must_include_reason(e):
+    """Why the email may not leave this event out, or None (Rett, 2026-12-22: "a new rate case and a major large
+    load project tariff approval are high impact and should rise to the level of email summary inclusion").
+    A party's own position (testimony, a motion, a request), a denial and a rate case only promised for later
+    are never a reason on their own."""
+    head = e.get("headline") or ""
+    hay = f"{head} {e.get('document') or ''}"
+    inst = e.get("instrument") or ""
+    if PARTY_POSITION.search(head) and not re.search(r"\b(stipulation|settlement)\b", head, re.I):
+        return None
+    approves = bool(APPROVAL.search(head)) and not NEGATIVE.search(head)
+    why = []
+    if approves and inst in DECISION_INSTRUMENTS and \
+            not (inst == "Procedural Order" and not re.search(r"proposed order|recommend", head, re.I)):
+        if e.get("subject") == "Large Load Customer Terms" or inst in TERMS_INSTRUMENTS:
+            why.append("large-load terms approved or recommended")
+        elif biggest_mw(head) >= 300 and LARGE_LOAD.search(f"{head} {e.get('takeaway') or ''}"):
+            why.append("large-load project of 300 MW or more approved")
+        elif LARGE_LOAD.search(head) and inst in ("Rule", "Final Order"):
+            why.append("large-load rule or order adopted")
+    if RATE_CASE.search(hay) and not LATER_RATE_CASE.search(hay) and inst != "Disclosure":
+        why.append("rate case " + ("decided or recommended" if approves or inst == "Final Order"
+                                   else "settled" if inst == "Settlement / Stipulation" else "filed or moving"))
+    return "; ".join(why) or None
 
 
 def last_delivered(bdir, asof):
@@ -160,6 +223,9 @@ def main():
     ap.add_argument("--full", action="store_true",
                     help="hand over the whole pipeline and tariff tables and every overdue milestone (before "
                          "2026-11-30 this was the only behaviour; the file was 167 KB on a four-week window)")
+    ap.add_argument("--manual-dir", action="append", default=[],
+                    help="folder(s) holding manual-pass manifests (default <store>/manual and work/manual), for 'access'")
+    ap.add_argument("--health", help="collector health file or folder for 'access' (default data/health, ../BODI/data/health)")
     ap.add_argument("--ids-out", help="also write the ids the email cites to this file (the window's event ids, "
                                       "High first), so no second pass over the store is needed to collect them")
     a = ap.parse_args()
@@ -183,7 +249,12 @@ def main():
     evs = rowstore.events(rows)
     live = [e for e in evs if e["sup"] != "Yes"]
     new = [e for e in live if e["id"][2:10] > since_c]
-    new_sorted = sorted(new, key=lambda e: (e["mat"] != HIGH, e["subject"], e["date"]), reverse=False)
+    for e in new:
+        e["must_include"] = must_include_reason({"headline": e["headline"], "document": e["document"],
+                                                 "instrument": e["instrument"], "subject": e["subject"],
+                                                 "takeaway": e["takeaway"]})
+    new_sorted = sorted(new, key=lambda e: (e["mat"] != HIGH and not e["must_include"], not e["must_include"],
+                                            e["subject"], e["date"]), reverse=False)
 
     # changes on older events since the last brief: overlays and supersessions written by parts after `since`
     changes = []
@@ -239,11 +310,12 @@ def main():
                       and d(m.get("date")) < cut
                       and not re.match(r"\s*(resolved|closed|passed|done|superseded)", str(m.get("status") or ""), re.I))
 
-    run = None
+    run, run_full = None, None
     rp = a.run or (sorted(glob.glob(os.path.join(a.store, "runs", "*.json")))[-1:] or [None])[0]
     if rp and os.path.exists(rp):
         try:
             r = json.load(open(rp, encoding="utf-8"))
+            run_full = r
             run = {k: r.get(k) for k in ("run_id", "status", "mode", "events_found", "rows_written", "rows_superseded",
                                           "documents_read", "DEFERRED_NEEDS_MANUAL", "CANARY_MISS", "SUSPECT_ZERO",
                                           "ACCESS_REGRESSION", "CIRCUIT_OPEN", "read_backlog_size", "usage", "models")}
@@ -268,6 +340,17 @@ def main():
         metrics = json.load(open(mp, encoding="utf-8"))
 
     high = [e for e in new if e["mat"] == HIGH]
+    try:
+        import coverage as cov
+        max_age, routes, _ = cov.load_routes(cov.default_config())
+        hp = cov.newest_health([a.health, os.path.join("data", "health"), os.path.join("..", "BODI", "data", "health")])
+        health = json.load(open(hp, encoding="utf-8")) if hp else None
+        access = cov.classify(cov.sources_from(run_full, health), routes,
+                              cov.manual_reads(a.manual_dir or [os.path.join(a.store, "manual"), os.path.join("work", "manual")]),
+                              asof, max_age, run_full)
+        access["health_file"] = hp
+    except Exception as e:  # noqa
+        access = {"error": f"coverage not computed: {e}"}
     stale = stale_pipeline(metrics, asof)
     overdue_cut = None
     if not a.full:
@@ -287,6 +370,8 @@ def main():
                    "changes_on_older_events": len([c for c in changes if "error" not in c])},
         "quiet": not new and not [c for c in changes if "error" not in c],
         "new_events": [compact(e, rows) for e in new_sorted],
+        "must_include": [{"id": e["id"], "why": e["must_include"], "materiality": e["mat"]} for e in new_sorted if e["must_include"]],
+        "access": access,
         "changes": changes,
         "milestones": ms, "milestones_stale": {"events_past_30d": stale_rows, "state_past_30d": stale_state,
                                                 **({"overdue_not_listed": overdue_cut} if overdue_cut else {})},
@@ -312,7 +397,9 @@ def main():
     need = sum(1 for m in ms if m["flag"] == "outcome needed")
     print(f"BRIEF_INPUT {len(new)} new events ({out['counts']['new_rows']} rows; {len(high)} high) · "
           f"{out['counts']['changes_on_older_events']} changes on older events · {len(ms)} milestones "
-          f"({urgent} URGENT, {need} outcome needed) · quiet={out['quiet']} · {os.path.getsize(a.out):,} bytes -> {a.out} · window since {since} ({since_from})"
+          f"({urgent} URGENT, {need} outcome needed) · {len(out['must_include'])} must-include · "
+          f"access {len((access or {}).get('covered') or [])} covered/{len((access or {}).get('lapsed') or [])} lapsed/"
+          f"{len((access or {}).get('flagged') or [])} flagged · quiet={out['quiet']} · {os.path.getsize(a.out):,} bytes -> {a.out} · window since {since} ({since_from})"
           + (f" · STALE PIPELINE: {', '.join(x['issuer'] + ' ' + x['latest_period'] for x in stale)}" if stale else ""))
 
 

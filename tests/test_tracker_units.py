@@ -110,7 +110,7 @@ def test_brief_check_passes_a_sound_email_and_names_each_fault():
     assert brief_check.check(GOOD.replace("signed ESAs 7.8 GW", "signed ESAs 7.8 GW (Q2 2026)"), stale) == []
     nolinks = GOOD.replace(f'<p><a href="{C}#dl.xlsx">Excel tracker (.xlsx)</a></p>', "")
     assert any(p.startswith("LINKS") for p in brief_check.check(nolinks, INPUT))
-    assert any(p.startswith("LENGTH") for p in brief_check.check(GOOD + "<p>" + "word " * 700 + "</p>", INPUT))
+    assert any(p.startswith("LENGTH") for p in brief_check.check(GOOD + "<p>" + "word " * 800 + "</p>", INPUT))
 
 
 def test_proposals_parse_both_shapes_and_skip_unnumbered_ones():

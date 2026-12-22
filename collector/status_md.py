@@ -82,7 +82,11 @@ def build(today=None):
     docs = h.get("doc_yield_problems") or []
     out += ["", "## Jurisdictions where no document could be read", ""]
     out += ([f"- {p['jur']}: none of {p.get('docs')} read ({p.get('blocked')} refused, {p.get('error')} failed), "
-             f"{p.get('nights')} such night(s)" for p in docs] or ["None."])
+             f"{p.get('nights')} such night(s)" for p in docs if p.get("routed") != "manual"] or ["None."])
+    routed = [p for p in docs if p.get("routed") == "manual"]
+    if routed:
+        out += ["", "Routed to the Friday manual pass (not counted above; the Sweep checks the pass read them): " +
+                "; ".join(f"{p['jur']} ({p.get('docs')} document(s) tonight)" for p in routed) + "."]
     yl = h.get("doc_yield") or {}
     if yl:
         out += ["", "Documents read last run: " + ", ".join(

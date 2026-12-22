@@ -28,6 +28,7 @@ data.json also carries what the console's change, coverage and party views need:
 Every addition is optional for the page: a build without them (the Brief's repo-less path) still renders.
 """
 import argparse
+import datetime
 import glob
 import json
 import sys as _sys
@@ -110,6 +111,10 @@ def _jur_of(text):
     return None
 
 
+def _date(s):
+    return datetime.date.fromisoformat(str(s)[:10])
+
+
 def coverage(state, manual_dir, asof):
     wl = watchcfg.load()
     cs_path = os.path.join(ROOT, "data", "state", "collector_state.json")
@@ -164,7 +169,16 @@ def coverage(state, manual_dir, asof):
         if route == "collector":
             e["last_read"], e["failures"], e["last_error"] = adapter_read([cfg.get("adapter")])
             e["read_by"] = "Nightly collector"
-            if doc_block.get(code):
+            mm = manual.get(code) or {}
+            if cfg.get("documents") == "manual":
+                # (2026-12-22) listings by the collector, documents by the Friday manual pass (Arizona): the
+                # documents count as read while the pass read this state within 14 days (coverage.py's rule)
+                e["read_by"] = "Nightly collector (listings) · Friday manual pass (documents)"
+                e["docs_last_read"] = mm.get("last_ok")
+                fresh = bool(mm.get("last_ok")) and (_date(asof) - _date(mm["last_ok"])).days <= 14
+                if doc_block.get(code) and not fresh:
+                    e["docs_refused_nights"] = doc_block[code]
+            elif doc_block.get(code):
                 # the listing works and the documents behind it are refused: not "read on schedule"
                 e["docs_refused_nights"] = doc_block[code]
         elif route == "webfetch":

@@ -6,14 +6,14 @@ HTML the Brief is about to put in the outbox and the writer's input, and fails o
 
 usage:
     python tracker/brief_check.py --email out/email.html --input work/brief_input.json
-                                  [--console https://claude.ai/artifact/...] [--max-words 600] [--json]
+                                  [--console https://claude.ai/artifact/...] [--max-words 750] [--json]
 exit 0 = nothing found; 1 = problems (printed; fix the email, run again); 2 = could not read an input.
 
 What it fails
   LINKS     the Excel, PDF and Console links are missing or not the first three links of the body
             (the PDF link may be absent when the body says no PDF was built).
   SECTIONS  no "Upcoming milestones" heading; "Status check" present but not the last section.
-  LENGTH    more than --max-words words after the links block.
+  LENGTH    more than --max-words words after the links block (750 by default).
   FIGURES   a number with a unit (GW, MW, MWh, kW, %, $ ... million/billion) that appears nowhere in
             brief_input.json. A figure the writer derived or recalled is exactly what I5 forbids; the fix is to
             quote the row's own figure or drop the number. Counts of events and rows, dates, docket numbers and
@@ -23,6 +23,12 @@ What it fails
             figure is older than the quarter it has since reported) quoted without its period ("Q2 2026",
             "as of 31 July"). The 30 Nov narrative gave Dominion's December 2025 total as current.
   TITLE     no <title>, or a <title> with an HTML entity in it (the mail flow takes the subject from the title).
+  MUST_INCLUDE (2026-12-22) an event listed in brief_input.json "must_include" (a rate case filed, settled,
+            recommended or decided; a large-load tariff, ESA, contract or 300 MW+ project approved or
+            recommended) that no item of THIS WEEK or ALSO MOVING carries. Each item names its events in a
+            data-event="E-... E-..." attribute on its element (brief.md Step 7); an item whose link is the
+            event's own Source URL counts too. The 21 Dec email left out both Arizona events this way.
+The word ceiling is 750 from 2026-12-22 (was 600), to leave room for ALSO MOVING's one-liners.
 """
 import argparse
 import html
@@ -45,7 +51,19 @@ def norm_num(s):
     return m.group(0).replace(",", "").rstrip("0").rstrip(".") if m and "." in m.group(0) else (m.group(0).replace(",", "") if m else "")
 
 
-def check(email_html, brief_input, console=None, max_words=600):
+def cited_events(email_html):
+    """Event ids named by data-event attributes, and hrefs, in the body before the status check."""
+    low = email_html.lower()
+    cut = low.rfind("status check")
+    part = email_html[:cut] if cut > 0 else email_html
+    ids = set()
+    for v in re.findall(r'(?i)data-events?\s*=\s*"([^"]*)"', part):
+        ids |= set(re.findall(r"E-\d{8}-\d{3}", v))
+    hrefs = {html.unescape(u).strip() for u in re.findall(r'(?i)<a[^>]+href="([^"]+)"', part)}
+    return ids, hrefs
+
+
+def check(email_html, brief_input, console=None, max_words=750):
     problems = []
     body = text_of(email_html)
     links = re.findall(r'(?i)<a[^>]+href="([^"]+)"', email_html)
@@ -95,6 +113,15 @@ def check(email_html, brief_input, console=None, max_words=600):
             if quoted and not label.search(para):
                 problems.append(f"STALE: {st['issuer']} {quoted[0].strip()} is its {st['latest_period']} figure and the "
                                 f"{st.get('expected_period')} figure is not recorded; give the period with it")
+    must = brief_input.get("must_include") or []
+    if must:
+        ids, hrefs = cited_events(email_html)
+        urls = {e.get("id"): (e.get("url") or "").strip() for e in brief_input.get("new_events") or []}
+        for m in must:
+            if m.get("id") in ids or (urls.get(m.get("id")) and urls[m["id"]] in hrefs):
+                continue
+            problems.append(f"MUST_INCLUDE: {m.get('id')} ({m.get('why')}) is in no item of THIS WEEK or ALSO MOVING "
+                            f"(give it an item, or a one-line entry, with data-event=\"{m.get('id')}\")")
     tm = re.search(r"(?is)<title>(.*?)</title>", email_html)
     if not tm or not tm.group(1).strip():
         problems.append("TITLE: the email file has no <title> (the mail flow reads the subject from it)")
@@ -110,7 +137,7 @@ def main(argv=None):
     ap.add_argument("--email", required=True)
     ap.add_argument("--input", required=True)
     ap.add_argument("--console")
-    ap.add_argument("--max-words", type=int, default=600)
+    ap.add_argument("--max-words", type=int, default=750)
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
     try:

@@ -22,6 +22,7 @@ jobs:
       - run: python tests/test_manual_check.py
       - run: python tests/test_ir_ledger.py
       - run: python tests/test_tracker_units.py
+      - run: python tests/test_coverage_and_inclusion.py
       - name: No test is stranded below a file's __main__ block (two shortlist tests never ran until 2026-11-30)
         run: |
           python - <<'EOF'

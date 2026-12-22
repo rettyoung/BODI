@@ -7,10 +7,12 @@ with a mechanical check. A failing check means the run is INCOMPLETE: the run re
 
 usage:
     python tracker/check_run.py --run RUN.json --obligations obligations.json
-                                [--part rows_pN.json] [--store DIR] [--json]
+                                [--part rows_pN.json] [--store DIR] [--manual-dir work/manual] [--json]
 
     --part   this run's rows part (omit only if the run wrote none; then steps 8.5 needs no rows check)
     --store  folder holding tariff_terms_p*.json deltas (store_live in the Sweep and the Brief)
+    --manual-dir  folder holding the manual-pass files this run ingested (the Sweep's work/manual, Step 5.2b);
+             enables the TARIFF_DOCS check
 exit 0 = complete; 1 = record problems (fix the work, or the record); 3 = honest but incomplete (steps
 BLOCKED with evidence remain — write status "incomplete"); 2 = could not read an input.
 Verdict JSON: ok (record is honest and rule-abiding), complete (ok and no BLOCKED step), status_should_be,
@@ -31,6 +33,15 @@ What it fails:
   4. TARIFFS  a row in this run's part that carries tariff or settlement terms whose event is neither in
               an upsert of this run's tariff_terms_pN.json delta nor listed in steps["8.5"]["no_terms"]
               with a reason; or an invalid delta.
+  4b. TARIFF_DOCS (2026-12-22; runs dated from 2026-12-23, and only when --manual-dir is given) a manual-pass
+              document ingested by this run that sets out large-load tariff, rate-schedule or contract terms (an
+              order, recommended or proposed order, amendment, stipulation, tariff sheets, form ESA or special
+              contract whose text states at least two of: minimum bill/demand, load factor, contract term, exit
+              fee or termination charge, collateral, CIAC/AIAC, ramp, curtailment, demand charge) that no row and
+              no tariff_terms entry in the store cites by its own document URL or native id, and that has no
+              reason in steps["8.5"].no_terms_docs {<url or native id>: <reason>}. The 21 Dec run ingested the
+              ALJ's 603-page APS recommended order and the five XHLF amendments and recorded neither; its only
+              APS row was the 8-K, which said the terms were unread.
   5. HONESTY  the record says "completed" while anything above fails or any step is BLOCKED; a report that does not open with
               "Sweep incomplete:" when it should.
 Notes (never a failure): a missing or malformed "usage" block (tracker/usage.py, added 2026-11-02).
@@ -249,7 +260,94 @@ def check_tariffs(part, store, run_id, steps, probs):
                      f"for {run_id} and has no reason in steps[\"8.5\"].no_terms")
 
 
-def check(run, obl, part=None, store=None):
+TARIFF_DOCS_SINCE = "2026-12-23"
+TERMS_TITLE = re.compile(r"recommended opinion|proposed order|proposal for decision|\border\b|decision|amendment|tariff|"
+                         r"rate schedule|\bschedule\b|\brider\b|stipulation|settlement|service agreement|\bESA\b|"
+                         r"special contract|form agreement|compliance", re.I)
+PARTY_TITLE = re.compile(r"\b(motion|testimony|comments?|brief|letter|notice of appearance|protest|petition to intervene)\b", re.I)
+TERM_SIGNALS = {
+    "minimum bill/demand": r"minimum (monthly )?(bill|demand|charge|take|contract)",
+    "load factor": r"load factor",
+    "contract term": r"(initial|minimum|contract|baseline) (contract )?term|\b\d{1,2}[- ]year (contract |initial )?term",
+    "exit fee": r"exit fee|early termination|termination (charge|fee|liabilit)",
+    "collateral": r"collateral|letter of credit|security (deposit|requirement)",
+    "CIAC/AIAC": r"\bCIAC\b|\bAIAC\b|contribution in aid",
+    "ramp": r"\bramp\b",
+    "curtailment": r"curtail",
+    "demand charge": r"demand charges?",
+}
+LANDING = re.compile(r"item-detail|docket-search|CaseX|tblCaseActivitiesList|#/public|/portal\.aspx|DocketSearch|search\?", re.I)
+
+
+def terms_doc_signals(doc):
+    title = doc.get("title") or ""
+    if not TERMS_TITLE.search(title):
+        return []
+    if PARTY_TITLE.search(title) and not re.search(r"stipulation|settlement|tariff|schedule|\bESA\b", title, re.I):
+        return []
+    txt = f"{doc.get('text') or ''} {doc.get('excerpt') or ''}"
+    sig = [k for k, rx in TERM_SIGNALS.items() if re.search(rx, txt, re.I)]
+    return sig if len(sig) >= 2 else []
+
+
+def doc_keys(doc):
+    keys = []
+    u = (doc.get("url") or "").strip()
+    if u and not LANDING.search(u):
+        keys.append(u)
+    for t in re.split(r"[;,/\s]+", str(doc.get("native_id") or "")):
+        if len(t) >= 6 and re.search(r"\d", t):
+            keys.append(t)
+    return keys
+
+
+def check_tariff_docs(run, store, manual_dir, steps, probs):
+    """TARIFF_DOCS (see the module docstring)."""
+    ingested = set(run.get("manual_runs_ingested") or [])
+    files = glob.glob(os.path.join(manual_dir, "**", "manual_*_*.json"), recursive=True)
+    if not files:
+        return
+    cite = ""
+    if store:
+        try:
+            import rowstore
+            _, rows = rowstore.load(store)
+            # an Unverified row (text not read) does not record the terms, even if it cites the document
+            cite = "\n".join(f"{r[7]}\n{r[25]}" for r in rows if r[14] != "Unverified")
+        except Exception as e:  # noqa
+            probs.append(f"TARIFF_DOCS: could not load the row store from {store} ({e})")
+            return
+        try:
+            cite += "\n" + "\n".join(str(x.get("source_url") or "") for x in (subtables.merge(store).get("data") or []))
+        except Exception:  # noqa
+            pass
+    no_docs = ((steps or {}).get("8.5") or {}).get("no_terms_docs") or {}
+    seen = set()
+    for f in sorted(files):
+        m = re.match(r"^manual_(\d{4}-\d{2}-\d{2}-\d{4})_([A-Z]+)", os.path.basename(f))
+        if not m or (ingested and m.group(1) not in ingested) or m.group(2) == "EXTRA":
+            continue
+        try:
+            d = json.load(open(f, encoding="utf-8"))
+        except Exception:  # noqa
+            continue
+        for doc in d.get("documents") or []:
+            sig = terms_doc_signals(doc)
+            keys = doc_keys(doc)
+            if not sig or not keys or tuple(keys) in seen:
+                continue
+            seen.add(tuple(keys))
+            if any(re.search(rf"(?<![\w-]){re.escape(k)}(?![\w-])", cite) for k in keys):
+                continue
+            why = next((no_docs.get(k) for k in keys if isinstance(no_docs, dict) and no_docs.get(k)), None)
+            if why and len(why.strip()) >= 10 and not (CHOICE_RE.search(why) and not HARD_RE.search(why)):
+                continue
+            probs.append(f"TARIFF_DOCS: manual {m.group(1)} {m.group(2)} {doc.get('docket')}: "
+                         f"{(doc.get('title') or '')[:90]!r} states tariff terms ({', '.join(sig[:4])}) but no row or "
+                         f"tariff_terms entry cites {keys[0]} and steps[\"8.5\"].no_terms_docs gives no reason")
+
+
+def check(run, obl, part=None, store=None, manual_dir=None):
     probs = []
     run_id = run.get("run_id") or ""
     run_date = run_id[:10] or (run.get("started") or "")[:10]
@@ -259,6 +357,8 @@ def check(run, obl, part=None, store=None):
     steps = check_steps(run, duration, probs, run_date)
     check_obligations(obl, run_id, run_date, duration, probs)
     check_tariffs(part, store, run_id, steps, probs)
+    if manual_dir and run_date >= TARIFF_DOCS_SINCE:
+        check_tariff_docs(run, store, manual_dir, steps, probs)
     # anything elsewhere in the record that calls a choice a constraint
     # corrections_processed should be {"<id>": count or note} (sweep.md Step 11), but a run that wrote a list
     # (["C-07 x25", ...], 2026-11-02-1157) or a string must still get a verdict, not a crash.
@@ -299,6 +399,7 @@ def main():
     ap.add_argument("--obligations", required=True)
     ap.add_argument("--part")
     ap.add_argument("--store")
+    ap.add_argument("--manual-dir")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     try:
@@ -308,7 +409,7 @@ def main():
     except Exception as e:
         print(f"cannot read input: {e}", file=sys.stderr)
         sys.exit(2)
-    res = check(run, obl, part, a.store)
+    res = check(run, obl, part, a.store, a.manual_dir)
     if a.json:
         print(json.dumps(res, ensure_ascii=False, indent=1))
     else:

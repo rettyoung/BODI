@@ -8,6 +8,8 @@ files itself, one tool call and one read-back each. This runs them in order and 
   3. collector freshness and gaps            (sweep.md 0.5)
   4. health over the window                  (2.1, 2.2: adapters failing on consecutive nights, sub-sources,
                                               document yield, dockets the collector put on watch itself)
+  4a. manual-route cover (coverage.py)       (2.1, 2026-12-22: refusals the manual pass is collecting are
+                                              COVERED, not access regressions)
   5. shortlist.py candidates                 -> work/shortlist.json, work/excerpts/, work/shortlist.txt
   6. ir_ledger.py (first pass)               -> work/ir_ledger.json, work/ir_ledger.txt
   7. obligations due                         (1.6)
@@ -29,6 +31,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 
 
 def run(args, log):
@@ -128,6 +131,17 @@ def main(argv=None):
                read_backlog=len(state.get("read_backlog") or []),
                manual_ingested=len(state.get("manual_ingested") or []))
     res["health"] = health_digest(a.data, str(window_start)[:10], now)
+    # (2026-12-22) which of those refusals the manual pass (or the Sweep's own reader) already collects
+    try:
+        import coverage as cov
+        max_age, routes, _ = cov.load_routes(cov.default_config())
+        hp = cov.newest_health([os.path.join(a.data, "health")])
+        last_h = _load(hp, {}) if hp else {}
+        res["coverage"] = cov.classify(cov.sources_from(None, last_h), routes,
+                                       cov.manual_reads([S("manual"), W("manual")]),
+                                       dt.date.fromisoformat(today), max_age, run=None)
+    except Exception as e:  # noqa
+        res["coverage"] = {"error": str(e)}
     # the newest candidates file there is, so the caller can see what the cursor will move to
     cands = sorted(os.path.basename(f)[:10] for f in glob.glob(os.path.join(a.data, "candidates", "20*.jsonl")))
     res["candidate_files_after_cursor"] = [c for c in cands if c > collector_from]
@@ -164,8 +178,17 @@ def main(argv=None):
         print(f"  SUB-SOURCE {p.get('id')}: {p.get('status')} for {p.get('nights')} nights — {str(p.get('note') or '')[:110]}")
     if h.get("subsource_problems_under_3_nights"):
         print(f"  ({h['subsource_problems_under_3_nights']} sub-source problems under three nights: not yet reported)")
+    cv = res.get("coverage") or {}
     for p in h["doc_yield_problems"]:
-        print(f"  NO DOCUMENTS READ {p.get('jur')}: {p.get('blocked')} refused, {p.get('error')} failed, {p.get('nights')} night(s) -> manual queue (5.5)")
+        c = next((x for x in cv.get("covered") or [] if x["source"] == f"doc_yield:{p.get('jur')}"), None)
+        print(f"  NO DOCUMENTS READ {p.get('jur')}: {p.get('blocked')} refused, {p.get('error')} failed, {p.get('nights')} night(s) -> manual queue (5.5)"
+              + (f"; COVERED by the manual pass ({c['why']}): not an access regression" if c else ""))
+    if cv.get("error"):
+        print(f"  COVERAGE not computed ({cv['error'][:120]}): apply config/accepted_degradations.yaml manual_routes by hand (2.1)")
+    for k, lbl in (("covered", "MANUAL-COVERED"), ("lapsed", "COVER LAPSED"), ("pending", "COVER PENDING")):
+        for c in cv.get(k) or []:
+            if not str(c["source"]).startswith("doc_yield:"):
+                print(f"  {lbl} {c['source']}: {c['why']}")
     for e in h["auto_watched"]:
         print(f"  AUTO-WATCHED {e['jur']} {e['docket']} since {e['since']} ({e['why']}) -> propose in watchlist_additions")
     if h["doc_retry"]:

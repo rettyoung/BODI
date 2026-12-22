@@ -9,3 +9,27 @@ accepted:
     accepted: "2026-11-30"
     until: "2026-12-28"
     covered_by: "Friday manual pass (manual_queue states.FERC), eSubscription mail, RTO sites' own copies"
+
+# SOURCES THE MANUAL PASS COLLECTS IN PLACE OF THE CLOUD (2026-12-22, Rett: "health should not flag things
+# already addressed by the manual pass that are being successfully collected"). Unlike `accepted` above these have
+# no `until`: the cover is checked every run against what was actually read. A refusal whose source matches a route
+# below is COVERED — not an ACCESS_REGRESSION, not RED, not AMBER — while the newest complete manual pass that worked
+# `manual_state` finished no more than `max_age_days` before the run and read that state with result ok or partial
+# (and, where the pass's per-state file is at hand, at least one document). A `run_count` route is covered when that
+# counter in the Sweep's run record is 1 or more. Past the age, or a pass that read nothing there, the normal rules
+# apply again (RED), so a lapsed manual pass is never hidden. tracker/coverage.py applies this; the Sweep (Step 2.1),
+# the Brief (STATUS LEVELS) and the console read its verdict. `match` lists the names a refusal is recorded under:
+# a Sweep access_regressions "source", the text before " (" in the run record's ACCESS_REGRESSION list, a collector
+# source or sub-source id, or "doc_yield:<JUR>" for a jurisdiction in data/health doc_yield_problems.
+manual_routes:
+  max_age_days: 14
+  routes:
+    - what: "Arizona ACC documents (images.edocket.azcc.gov presents another host's certificate since 2026-10-03; docket.images.azcc.gov is robots-disallowed)"
+      match: ["AZ documents", "az_documents", "az_acc documents", "AZ ACC documents", "doc_yield:AZ"]
+      manual_state: AZ
+    - what: "FERC eLibrary search API and ecollection RSS (HTTP 403 to the collector since 2026-11-12)"
+      match: ["ferc", "ferc_forms", "doc_yield:FERC"]
+      manual_state: FERC
+    - what: "www.ferc.gov news page (HTTP 403 to the collector; the Sweep's own web reader opens it, Step 6.3a)"
+      match: ["watch_pages/ferc_news", "ferc_news"]
+      run_count: "6.ferc_news.listed"

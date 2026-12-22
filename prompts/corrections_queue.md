@@ -12,9 +12,40 @@ added here must be added to obligations.json by the next Sweep (Step 1.6a).
 
 One-off items C-01 to C-06 are all in `state.corrections_done` (closed between 5 Oct and 14 Nov 2026) and were
 removed from this file on 2026-11-30; their text is in the repository history (`git log -- prompts/corrections_queue.md`)
-and what they produced is in the row store. Only the two standing backfills remain.
+and what they produced is in the row store. C-09 is done; C-10 is open.
 
 ---
+
+## C-10 — Tariff terms read by the 19 Dec manual pass and never recorded (added 2026-12-22; due the first Sweep on or after 2026-12-28)
+
+The 21 Dec Sweep ingested manual runs 2026-12-19-0008 and 2026-12-19-0046 and wrote no row and no tariff_terms entry
+for the documents below, although each states large-load tariff or contract terms (sweep.md 8.2a, added the same
+day; `check_run.py --manual-dir` lists them as TARIFF_DOCS from the 28 Dec run). Their text is in the manual files
+in /GridDocket/manual/ (manual_<run_id>_<STATE>.json); read it there — nothing below is a term to copy.
+
+- **AZ, APS rate case, Docket E-01345A-25-0105.** (a) The Hearing Division's Recommended Opinion and Order of
+  2026-11-27 (ACC image E000056014, manual run 0008; OCR text layer, so figures are Reported unless re-read from a
+  clean copy): the ordering paragraphs on Rate Schedule XHLF and the pro forma Load Commitment Agreement / ESA.
+  (b) The large-load amendments filed 14-18 Dec (images E000056424, E000056416, E000056461, E000056480,
+  E000056611, E000056582; manual run 0046): ALJ Amendment 3, Marquez Peterson Amendment 4, Myers Amendment 3,
+  Lopez Amendment 7, Thompson Amendment 2 — record which the filings say were adopted (only Thompson 2 is
+  memorialized as adopted) and "outcome not stated" for the rest. Write one Verified event for the recommended
+  order's XHLF terms and one for the amendments, and a tariff_terms upsert for APS / AZ / Rate Schedule XHLF with
+  status "recommended" and the terms the documents state. Then overlay E-20261221-011 (the 8-K row): its Takeaway
+  cannot change, so add the new Event IDs to its Status ("terms recorded in E-…; decision text unread since
+  2026-12-18"). Its priority_documents request for the final Decision stays.
+- **NC, DEC rate case, Docket E-7 Sub 1329 / 1355.** The 2026-11-16 Order Accepting Stipulations in Part
+  (starw1 ViewFile fcdece3e-d1ad-430a-b37d-93a1fedca3c9) and its Appendix B, the Interim Standard Form ESA. If
+  E-20261221-016 already holds these terms from another copy of the same order, list the document under
+  steps["8.5"].no_terms_docs naming that Event ID; otherwise record them.
+- **NM, EPE rate case, Case 25-00082-UT.** The Comprehensive Stipulation (Advice Notice 317, e360
+  DOC-000594102-26), including its large-load provisions.
+- **WV, Case 24-0854-E-42T.** The compliance tariff sheets effective 2026-12-01 (WebDocket 675245, 675968,
+  674646): record the large-load schedule's terms, or name the entry that already holds them.
+
+Also: E-20261221-020 (DENC's rate-case stipulation creating Schedule 6LX) was classified Medium; under 8.3 (a)-(b)
+it is High. Materiality cannot be overlaid (7.2), so say so in the report; brief_input.py's must_include list
+carries it into the email regardless.
 
 ## C-09 — Third-quarter 2026 pipeline figures for Duke, Dominion and Entergy (added 2026-11-30; due the first Sweep on or after 2026-12-07)
 

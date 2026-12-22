@@ -1098,6 +1098,7 @@ function coverage(){
     <dl class="kv">
       <dt>Read by</dt><dd>${esc(j.read_by||'')}${j.last_try&&j.last_result!=='ok'?` · last attempt ${fmtD(j.last_try)}: ${esc(j.last_result)}`:''}</dd>
       <dt>Last read</dt><dd>${j.last_read?fmtD(j.last_read)+` (${j.st.age} day${j.st.age===1?'':'s'} ago)`:'Never'}${j.last_error?`<br><span class="eid">${esc(j.last_error)}</span>`:''}</dd>
+      ${'docs_last_read' in j?`<dt>Documents</dt><dd>${j.docs_last_read?'Read at source by the manual pass '+fmtD(j.docs_last_read):'Not yet read by the manual pass'}</dd>`:''}
       ${note?`<dt>How</dt><dd>${esc(note)}</dd>`:''}
       <dt>Events</dt><dd>${s.n30} in 30 days · ${s.n90} in 90 · ${s.ev.length} in all</dd>
       <dt>Confidence</dt><dd>${cm.Verified} verified · ${cm.Reported} reported · ${cm.Unverified} unverified

@@ -1,6 +1,6 @@
 ---
 name: utility-tracker-tools
-description: The Utility Tracker (Grid Docket) tracker scripts — sweep_prepare, store_sync, rowstore, subtables, check_run, manual_check, manual_prep, shortlist, ir_ledger, brief_input, brief_check, proposals, usage, build_console, build_tracker, narrative — with the console template, the watch list and a fallback copy of the prompts. Load this whenever a Sweep, Brief or manual-pass run, or BODI/prompts/*.md, says to run a tracker/*.py script; it runs these packaged copies instead of code cloned from GitHub.
+description: The Utility Tracker (Grid Docket) tracker scripts — sweep_prepare, store_sync, rowstore, subtables, check_run, manual_check, manual_prep, shortlist, ir_ledger, brief_input, brief_check, coverage, proposals, usage, build_console, build_tracker, narrative — with the console template, the watch list and a fallback copy of the prompts. Load this whenever a Sweep, Brief or manual-pass run, or BODI/prompts/*.md, says to run a tracker/*.py script; it runs these packaged copies instead of code cloned from GitHub.
 ---
 
 # Utility Tracker tools
@@ -74,6 +74,13 @@ or work around it: apply that script's rules by hand as the task prompt's hand-c
   `stale_pipeline` list, `brief_check.py` STALE and TITLE checks.
 - From 0.5.3 (2026-12-01): `store_sync.py changed <dir>` lists the store files a run must upload, in commit
   order, with their file references.
+- From 0.6.0 (2026-12-22): `coverage.py` (which refusals the manual pass or the Sweep's reader already collects —
+  config/accepted_degradations.yaml `manual_routes`; `sweep_prepare.py` prints its verdicts as MANUAL-COVERED /
+  COVER LAPSED lines and `brief_input.py` writes them as "access"); `brief_input.py` "must_include" (rate cases and
+  large-load approvals the email may not leave out) and its `--manual-dir` / `--health` options; `brief_check.py`
+  MUST_INCLUDE check and a 750-word ceiling; `check_run.py --manual-dir` (TARIFF_DOCS: a manual-pass document
+  stating tariff terms that no row records). `coverage.py` reads `../BODI/config/accepted_degradations.yaml` when a
+  clone is there, so a route added to the repo works without a new plugin.
 - `bodi/prompts/` (from 0.5.2) is a copy of the repo's prompts as they stood when this plugin was built. A run with
   a clone reads the clone's prompts, always. Only when the repository could not be cloned at all: read
   `bodi/prompts/sweep.md` or `brief.md` here and follow it in DEGRADED mode (no collector data; mail, manual drops
