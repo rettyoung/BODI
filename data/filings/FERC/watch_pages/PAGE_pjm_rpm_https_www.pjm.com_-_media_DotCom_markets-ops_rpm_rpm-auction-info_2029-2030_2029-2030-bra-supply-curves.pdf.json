@@ -1,0 +1,41 @@
+{
+ "id": "PAGE:pjm_rpm:https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-supply-curves.pdf",
+ "jur": "FERC",
+ "source": "page:pjm_rpm",
+ "kind": "news",
+ "docket": null,
+ "title": "BRA Supply Curves&nbsp PDF",
+ "filed": null,
+ "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-supply-curves.pdf",
+ "fetch": [
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-supply-curves.pdf"
+  }
+ ],
+ "meta": {
+  "bkey": "page:pjm_rpm",
+  "rto": "PJM",
+  "page": "https://www.pjm.com/markets-and-operations/rpm",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-23T12:18:38Z",
+ "run_id": "2026-12-23-1150",
+ "keywords": [
+  "interconnection"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-supply-curves.pdf",
+   "name": null,
+   "bytes": 252144,
+   "sha256": "60857a7d3b030be723f25c7904ca4ad00a739a887c748bf4c2e543a2f213b9e6",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "2029/2030 BRA Supply Curves\nPJM Interconnection\n12/22/2026\n\n\n\n\n                              For Public Use\n\f                                                                                                                              2029/2030 BRA Supply Curves\n\n\nIntroduction: The graphs below represent a smoothed supply curve of sell offers offered into the RTO and constrained LDAs as described in the OATT\nAttachment DD Section 5.11(e)\n\n          RTO Smoothed Supply (2029/2030 Base Residual Auction RTP Supply Curve)\n\n\n\n\n                                                                                                                               • RTO supply curve includes sell\n                                                                                                                                 offers from all LDAs\n                                                                                                                               • The VRR Curve is adjusted for\n                                                                                                                                 Price Responsive Demand (PRD)\n                                                                                                                                 in this auction\n                                                                                                                               • Sell offers within Constrained\n                                                                                                                                 LDAs that cleared at a price\n                                                                                                                                 higher than the RTO resource\n                                                                                                                                 clearing price were assumed to\n                                                                                                                                 be zero in graphing the RTO\n                                                                                                                                 supply curve\n\n\n\n\n                                           PJM © 2026                                  www.pjm.com | For Public Use                                  1|P a g e\n\f"
+  }
+ ]
+}

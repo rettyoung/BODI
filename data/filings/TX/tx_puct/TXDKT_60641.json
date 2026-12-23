@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60641",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60641",
+ "title": "CY 2026 ELECTRIC UTILITY SERVICE QUALITY REPORT UNDER 16 TAC § 25.81",
+ "filed": null,
+ "entity": "PUC INFRASTRUCTURE",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60641&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60641",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-23T12:10:48Z",
+ "run_id": "2026-12-23-1150",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60641_1_1712627.ZIP",
+   "name": null,
+   "bytes": 16174,
+   "sha256": "6ac2308d8300393ce859e811a889ca84048d78f57912685a3a16d85fbe614965",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== CY 2026 Electric Service Quality Report.pdf ===\n                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED: ________________                             CONTROL NO. ___________________________\n\n\nCompleted by Requesting Staff:\n\n                      CY 2026 ELECTRIC UTILITY SERVICE QUALITY REPORT UNDER 16 TAC § 25.81\nSTYLE:\n\n                  ____________________________________________________________________________________________\n\n\nUTILITY TYPE:             TELEPHONE __________ELECTRIC __________ WATER__________OTHER ____________\n\nUTILITY INVOLVED (if any) or PUC: ________________________________________________________________________\n\nKEY PUC STAFF:\n                                 Joseph Cooper\n                                 _________________           DIVISION:            Infrastructure\n                                                                                  _________________\n                                 Chris Roelse\n                                 _________________                                Infrastructure\n                                                                                  _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\n                                 _________________                                _________________\n\nCOMMENTS:\n                      Replacing Control No. 59163.\n\n                  ____________________________________________________________________________________________\n\nREQUESTED BY:             _______________________            EXTENSION:        ____________________\n\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classification, refer to AIS Classification Chart and/or SubClass Definitions Guide]\n\n\n\n              P\nAIS: CATEGORY _____________                CLASS      REG\n                                                      _______________                  SUBM\n                                                                              SUBCLASS ______________\n              121\nSTRATEGY CODE _____________\n\nAPPROVED BY:             Chris Roelse\n                         _______________________________        EXTENSION:             x67377\n                                                                                       ____________________________\n\n\n\n\nCreated on 04/07/15\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60641_1_1712628.PDF",
+   "name": null,
+   "bytes": 94689,
+   "sha256": "179bc8bd322d87f1e035748ae3b62f79a474c5aa6d67c7d2e70c57a9b714978c",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-22 01:29:27 PM\n\nControl Number - 60641\n\nItem Number - 1\n\f                                       CONTROL NUMBER REQUEST FORM\n\n\nCompleted by Central Records:\n\nDATE REQUEST FILED OR INITIATED:                                              CONTROL NO.\n\n\nCompleted by Requesting Staff:\n\n                      CY 2026 ELECTRIC UTILITY SERVICE QUALITY REPORT UNDER 16 TAC § 25.81\nSTYLE:\n\n\n\n\nUTILITY TYPE:               TELEPHONE       ~       ELECTRIC        ~         WATER        El       OTHER\n\nUTILITY INVOLVED (if any) or PUC:\n\nKEY PUC STAFF:\n                                 Joseph Cooper               DIVISION:\n                                                                                   Infrastructure\n                                 Chris Roelse                                      Infrastructure\n\n\n\n\nCOMMENTS:\n                      Replacing Control No. 59163.\n\n\n\nREQUESTED BY:                                                EXTENSION:\n\n\nCompleted/Approved by Division Director or designee:\n[To ensure proper classijication, refer to AIS Classijication Chart and/or SubCLass Definitions Guidel\n\n\n\n\nAIS: CATEGORY           P                  CLASS       REG                    SUBCLASS       SUBM\nSTRATEGY CODE           121\nAPPROVED BY:             Chris Roelse                           EXTENSION:              x67377\n\n\n\n\nCreated on 04/07/15\n\f"
+  }
+ ]
+}

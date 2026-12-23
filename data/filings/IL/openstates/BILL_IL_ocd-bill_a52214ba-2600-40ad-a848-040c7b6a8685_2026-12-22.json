@@ -1,0 +1,23 @@
+{
+ "id": "BILL:IL:ocd-bill/a52214ba-2600-40ad-a848-040c7b6a8685:2026-12-22",
+ "jur": "IL",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 5849",
+ "title": "DATA CENTERS",
+ "filed": "2026-12-22",
+ "url": "https://openstates.org/il/bills/104th/HB5849/",
+ "fetch": [],
+ "meta": {
+  "session": "104th",
+  "latest_action": "Filed with the Clerk by Rep. Dave Vella",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-23T11:58:18Z",
+ "run_id": "2026-12-23-1150",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

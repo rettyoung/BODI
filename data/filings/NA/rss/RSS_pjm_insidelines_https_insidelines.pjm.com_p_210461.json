@@ -1,0 +1,28 @@
+{
+ "id": "RSS:pjm_insidelines:https://insidelines.pjm.com/?p=210461",
+ "jur": null,
+ "source": "rss:pjm_insidelines",
+ "kind": "news",
+ "docket": null,
+ "title": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+ "filed": "2026-12-22",
+ "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:pjm_insidelines",
+  "rto": "PJM",
+  "summary": " PJM Interconnection today announced the results of its 2029/2030 Base Residual Auction, which secured 131,466 MW of unforced capacity generation (UCAP) and Demand Response to meet projected electricity needs. While prices remained at the federally approved cap, the auction results revealed a significant and growing shortfall in the resources needed to reliably serve the region. [&#8230;]",
+  "feed": "pjm_insidelines",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-23T12:19:53Z",
+ "run_id": "2026-12-23-1150",
+ "keywords": [
+  "capacity auction",
+  "demand response",
+  "interconnection"
+ ],
+ "party_hits": [],
+ "documents": []
+}

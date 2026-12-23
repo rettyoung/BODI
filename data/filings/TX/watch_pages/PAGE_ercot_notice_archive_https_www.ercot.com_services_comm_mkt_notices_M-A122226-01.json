@@ -1,0 +1,43 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-A122226-01 Interim Backup-Supported Curtailable Loads (BSCL) Curtailment Plan",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-23T12:18:31Z",
+ "run_id": "2026-12-23-1150",
+ "keywords": [
+  "curtailment",
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "name": null,
+   "bytes": 10615,
+   "sha256": "3520682e49cca06936418bab415d7841205e3e01c4a88dd59e24a9e51802d50c",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Operations@lists.ercot.com\n\nSent:\n\n12/22/26, 12:32 PM\n\nSubject:\n\nM-A122226-01 Interim Backup-Supported Curtailable Loads (BSCL) Curtailment Plan\n\nNOTICE DATE:\n December 22, 2026\n\nNOTICE TYPE:\n M-A122226-01 Operations\n\nSHORT DESCRIPTION:\n Interim Backup-Supported Curtailable Loads (BSCL) Curtailment Plan\n\nINTENDED AUDIENCE:\n ERCOT Market Participants\n\nDAYS AFFECTED:\n December 18, 2026\n\nLONG DESCRIPTION: \nTexas Senate Bill 6 introduced PURA section 37.0561(e), which authorizes ERCOT to direct curtailment of any Large Load customer with backup generation sufficient to serve at least 50% of the customer's load following deployment of all available market services other than frequency responsive services. This Market Notice describes how ERCOT will carry out this curtailment authority if and when necessary to ensure system reliability until revisions to ERCOT's Protocols that implement this authority are developed and implemented.   ERCOT has not yet identified any Large Load customers that meet the backup generation criteria for curtailment under section 37.0561(e) but issues this Market Notice to provide awareness of the curtailment actions it would plan to take during stressed grid conditions if and when any such customers are identified. \n\nFor purposes of this Market Notice and any communications relating to the process for curtailments described in this Notice, Large Loads that are subject to curtailment under PURA section 37.0561(e) are referred to as \"Backup-Supported Curtailable Loads\" (BSCL). When ERCOT has declared an EEA Level 2, and available market services other than frequency responsive services have been deployed, ERCOT may direct Transmission Operators (TO) with BSCLs via hotline call to curtail those BSCLs within 30 minutes of the instruction to the TO.  At this time, all BSCLs will be simultaneously deployed if ERCOT issues such a directive. Upon receiving such a directive, the TO must communicate the instruction to the BSCL to curtail without delay, and to achieve full curtailment no later than 30 minutes from the time of ERCOT's instruction to the TO.  Once ERCOT determines that PRC is expected to be maintained above 2,000 MW without the curtailment of BSCLs, ERCOT will notify TOs that curtailment is released, and BSCLs may resume consumption from the grid.  In the event of any BSCL curtailment, ERCOT will provide notice of the curtailment via an operations message posted to the ERCOT website and will adjust prices in the manner required by PURA section 37.0561(e). \n\nAll BSCLs that are subject to curtailment are identified in the BSCL Curtailment Plan (EMIL ID NP1-306-M | Report ID 28712), which is available only to TOs on the ERCOT Market Information System (MIS). The BSCL Curtailment Plan will be updated every Wednesday to reflect new BSCLs approved for energization in the upcoming week. TOs must notify each BSCL identified in the BSCL Curtailment Plan that it is subject to curtailment. \n\nERCOT is conducting a series of workshops to gather stakeholder input on how this and other curtailment processes should be implemented for a larger volume of Large Loads in the longer term.  ERCOT intends to file Protocol revisions to implement these processes following additional discussion and stakeholder feedback.  The interim BSCL curtailment procedure described in this Market Notice is intended to be only used until those Protocol revisions are implemented.  ERCOT will provide more information about this interim BSCL curtailment procedure at the January 13, 2027 SB6 Large Load Curtailment Workshop. \n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ],
+ "enriched_at": "2026-12-23T12:24:14Z"
+}

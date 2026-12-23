@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60645",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60645",
+ "title": "COMPLAINT OF TOTALENERGIES RENEWABLES LOADCO LLC AGAINST THE ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.",
+ "filed": null,
+ "entity": "TOTALENERGIES RENEWABLES LOADCO LLC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60645&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60645",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-23T12:11:06Z",
+ "run_id": "2026-12-23-1150",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60645_1_1712676.ZIP",
+   "name": null,
+   "bytes": 178843,
+   "sha256": "146817c24858abe581b78abcc71122567372d581750bdb73ab48de0e3e232ba9",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== TotalEnergies Request for a Docket Number.pdf ===\n                                                                          CHRIS KIRBY\n                                                                          t: +1 (512) 583-1714\n                                                                          f: +1 (512) 583-1799\n                                                                          e: ckirby@balch.com\n                                         December 22, 2026\n\nCentral Records\nPublic Utility Commission of Texas\nPO Box 13326\nAustin, TX 78711-3326\n\n       Re: Request of TotalEnergies Renewables LoadCo, LLC for a Docket Number and\n             Style\n\nTo Central Records:\n\n       TotalEnergies Renewables LoadCo, LLC requests assignment of a docket number with the\nfollowing style:\n\n              Complaint of TotalEnergies Renewables LoadCo, LLC Against the\n              Electric Reliability Council of Texas, Inc.\n\n       Please contact me if you have any questions or require additional information.\n\n       Thank you for your assistance with this matter.\n\n\n\n                                            Sincerely,\n\n\n\n\n                                            Chris Kirby\n                                            State Bar No. 24116620\n                                            Counsel for TotalEnergies Renewables LoadCo, LLC\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60645_1_1712677.PDF",
+   "name": null,
+   "bytes": 95519,
+   "sha256": "2ad8bfa4ad7285bf15fae87ea18cb8f36e81c26bc4df57920137d9d82b524f37",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-22 02:20:20 PM\n\nControl Number - 60645\n\nItem Number - 1\n\f&   BINGHAM               LLP\n\n                                                                                               CHRIS KIRBY\n                                                                                               t: +1 (512) 583-1714\n                                                                                               f: +1 (512) 583-1799\n                                                                                               e: ckirby@balch.com\n                                                December 22,2026\n\nCentral Records\nPublic Utility Commission of Texas\nPO Box 13326\nAustin, TX 78711-3326\n\n        Re: Request of TotalEnergies Renewables LoadCo, LLC for a Docket Number and\n                 Style\nTo Central Records:\n\n        TotalEnergies Renewables LoadCo, LLC requests assignment of a docket number with the\nfollowing style:\n\n                 Complaint of TotalEnergies Renewables LoadCo, LLC Against the\n                 Electric Reliability Council of Texas, Inc.\n\n       Please contact me if you have any questions or require additional information.\n\n        Thank you for your assistance with this matter.\n\n\n\n\n                                                    t Itt-\n                                                     Sincerely,\n\n\n\n\n                                                    Chris Kirby\n                                                    State Bar No. 24116620\n                                                    Counsel for TotalEnergies Renewables LoadCo, LLC\n\n\n\n\n    600 Congress Avenue\n    Suite 2700\n    Austin, TX 78701      ALABAMA I FLORIDA I GEORGIA I MISSISSIPPI I TEXAS I WASHINGTON, DC\n\n    balch.com\n\f"
+  }
+ ]
+}
