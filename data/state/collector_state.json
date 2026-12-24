@@ -12836,7 +12836,20 @@
   "RSS:rtoinsider://www.rtoinsider.com/?p=153987": "2026-12-24",
   "RSS:rtoinsider://www.rtoinsider.com/?p=153991": "2026-12-24",
   "RSS:rtoinsider://www.rtoinsider.com/?p=153985": "2026-12-24",
-  "RSS:canary:https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins": "2026-12-24"
+  "RSS:canary:https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins": "2026-12-24",
+  "FR:2026-26313": "2026-12-24",
+  "FERC:20261218-5359": "2026-12-24",
+  "AZ:474308": "2026-12-24",
+  "PAGE:gov_nc:https://governor.nc.gov/news/press-releases/2026/12/23/year-photos-governor-stein-reflects-2026": "2026-12-24",
+  "PAGE:gov_nc:https://governor.nc.gov/news/press-releases/2026/12/23/governor-and-first-lady-stein-wish-all-north-carolinians-happy-holidays": "2026-12-24",
+  "PAGE:gov_al:https://governor.alabama.gov/newsroom/2026/12/governor-kay-iveys-final-christmas-message-to-alabamians/": "2026-12-24",
+  "PAGE:doe_news:https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric": "2026-12-24",
+  "RSS:utilitydive:https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/": "2026-12-24",
+  "RSS:utilitydive:https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/": "2026-12-24",
+  "RSS:utilitydive:https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/": "2026-12-24",
+  "RSS:rtoinsider://www.rtoinsider.com/?p=154060": "2026-12-24",
+  "RSS:rtoinsider://www.rtoinsider.com/?p=154062": "2026-12-24",
+  "RSS:canary:https://www.canarymedia.com/articles/most-read-stories-2026": "2026-12-24"
  },
  "sources": {
   "ferc": {
@@ -23415,10 +23428,10 @@
    "last_error": null
   },
   "ks_kcc": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "data": {},
    "last_ok": "2026-12-24",
-   "last_error": null
+   "last_error": "robots.txt disallows https://www.kcc.ks.gov/minutesIndex.php (ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.kcc.ks.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kcc.ks.gov', po)"
   },
   "nm_prc": {
    "consecutive_failures": 0,
@@ -26481,8 +26494,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 110,
- "last_run": "2026-12-24T03:25:33Z",
+ "runs": 111,
+ "last_run": "2026-12-24T23:47:54Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -26977,6 +26990,9 @@
    "AZ:474103",
    "AZ:474108",
    "AZ:474171",
+   "AZ:474215",
+   "AZ:474222",
+   "AZ:474240",
    "AZDKT:E-00000A-25-0235",
    "AZDKT:E-01345A-25-0257",
    "AZDKT:E-01345A-26-0006",
@@ -29289,12 +29305,10 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "AZ:474240": 2,
-   "AZ:474215": 2,
-   "AZ:474222": 2,
-   "AZ:474294": 1,
-   "AZ:474291": 1,
-   "AZ:474279": 1
+   "AZ:474294": 2,
+   "AZ:474291": 2,
+   "AZ:474279": 2,
+   "AZ:474308": 1
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -29614,30 +29628,31 @@
    "MO:661517": 4,
    "MO:661537": 3,
    "MO:661833": 1,
-   "GA:229830": 1
+   "GA:229830": 2,
+   "REGS:comment:EPA-HQ-OAR-2025-0163-0606": 1
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-24-0255",
-  "started": "2026-12-24T02:55:00Z",
-  "finished": "2026-12-24T03:25:33Z",
+  "run_id": "2026-12-24-2315",
+  "started": "2026-12-24T23:15:05Z",
+  "finished": "2026-12-24T23:47:54Z",
   "event": "schedule",
-  "cron": "41 22 * * *"
+  "cron": "43 18 * * *"
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 35,
-  "legistar/pwcgov": 23,
-  "legistar/maricopa": 23,
-  "legistar/phoenix": 23,
-  "legistar/mesa": 23,
-  "legistar/columbus": 23,
-  "legistar/sanantonio": 23,
-  "legistar/fortworthgov": 23,
-  "legistar/kansascity": 23,
-  "legistar/washoe-nv": 23,
-  "rss/nrc_news": 2
+  "watch_pages/ferc_news": 36,
+  "legistar/pwcgov": 24,
+  "legistar/maricopa": 24,
+  "legistar/phoenix": 24,
+  "legistar/mesa": 24,
+  "legistar/columbus": 24,
+  "legistar/sanantonio": 24,
+  "legistar/fortworthgov": 24,
+  "legistar/kansascity": 24,
+  "legistar/washoe-nv": 24,
+  "rss/nrc_news": 3
  },
  "yield_failures": {
-  "AZ": 26
+  "AZ": 27
  }
 }

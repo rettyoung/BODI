@@ -1,0 +1,30 @@
+{
+ "id": "RSS:utilitydive:https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+ "jur": null,
+ "source": "rss:utilitydive",
+ "kind": "news",
+ "docket": null,
+ "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+ "filed": "2026-12-23",
+ "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:utilitydive",
+  "rto": null,
+  "summary": "      The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant. ",
+  "feed": "utilitydive",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-24T23:43:10Z",
+ "run_id": "2026-12-24-2315",
+ "keywords": [
+  "SMR",
+  "nuclear"
+ ],
+ "party_hits": [
+  "Amazon",
+  "Vistra"
+ ],
+ "documents": []
+}
