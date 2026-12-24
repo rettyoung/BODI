@@ -1,0 +1,31 @@
+{
+ "id": "FERC:20261218-5230",
+ "jur": "FERC",
+ "source": "federal_register",
+ "kind": "keyword_hit",
+ "docket": "ER26-3650",
+ "title": "Midcontinent Independent System Operator, Inc: Tariff Amendment: 2026-12-18_Deficiency Response to IRR for Large Loads to be effective 12/4/2026",
+ "filed": "2026-12-18",
+ "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_num=20261218-5230",
+ "entity": "Midcontinent Independent System Operator, Inc",
+ "fetch": [],
+ "meta": {
+  "why": "subject large load",
+  "via": "combined notice of filings",
+  "notice": "2026-26214",
+  "notice_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26214/combined-notice-of-filings-1",
+  "notice_published": "2026-12-23",
+  "comment_date": "5 p.m. ET 1/8/27",
+  "accession": "20261218-5230",
+  "summary": "Midcontinent Independent System Operator, Inc. Tariff Amendment: 2026-12-18_Deficiency Response to IRR for Large Loads to be effective 12/4/2026",
+  "new_docket": true,
+  "auto_watched": "subject: large load"
+ },
+ "collected_at": "2026-12-24T03:09:43Z",
+ "run_id": "2026-12-24-0255",
+ "keywords": [
+  "large load"
+ ],
+ "party_hits": [],
+ "documents": []
+}

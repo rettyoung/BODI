@@ -1,11 +1,11 @@
 # Collector status
 
-Generated 2026-12-23 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
+Generated 2026-12-24 by `collector/status_md.py` from `data/health/`. Do not edit; it is rewritten each night.
 
 ## Last run
 
-- Run `2026-12-23-1150`: started 2026-12-23T11:50:28Z, finished 2026-12-23T12:24:14Z (34 min), trigger schedule 43 4 * * *
-- 34 new items kept, 34 documents fetched, 17.7 h since the previous full run
+- Run `2026-12-24-0255`: started 2026-12-24T02:55:00Z, finished 2026-12-24T03:25:33Z (31 min), trigger schedule 41 22 * * *
+- 28 new items kept, 28 documents fetched, 14.5 h since the previous full run
 
 ## Adapters not ok
 
@@ -18,17 +18,17 @@ Generated 2026-12-23 by `collector/status_md.py` from `data/health/`. Do not edi
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 34 | HTTP 403 for https://www.ferc.gov/news-events/news |
-| legistar/pwcgov | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc&$to |
-| legistar/maricopa | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc&$ |
-| legistar/phoenix | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc&$t |
-| legistar/mesa | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc&$top= |
-| legistar/columbus | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc&$ |
-| legistar/sanantonio | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc |
-| legistar/fortworthgov | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate de |
-| legistar/kansascity | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc |
-| legistar/washoe-nv | blocked | 22 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-19'&$orderby=MatterIntroDate desc& |
-| rss/nrc_news | error | 1 | Blocked('HTTP 403 for https://www.nrc.gov/public-involve/rss?feed=news') |
+| watch_pages/ferc_news | blocked | 35 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| legistar/pwcgov | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc&$to |
+| legistar/maricopa | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc&$ |
+| legistar/phoenix | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc&$t |
+| legistar/mesa | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc&$top= |
+| legistar/columbus | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc&$ |
+| legistar/sanantonio | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc |
+| legistar/fortworthgov | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate de |
+| legistar/kansascity | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc |
+| legistar/washoe-nv | blocked | 23 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-20'&$orderby=MatterIntroDate desc& |
+| rss/nrc_news | error | 2 | Blocked('HTTP 403 for https://www.nrc.gov/public-involve/rss?feed=news') |
 
 Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
@@ -38,7 +38,7 @@ None.
 
 Routed to the Friday manual pass (not counted above; the Sweep checks the pass read them): AZ (3 document(s) tonight).
 
-Documents read last run: AZ 0/3, CORP 3/3, FERC 3/3, LA 3/3, NC 2/2, NM 2/2, TX 10/11, US-Federal 7/7.
+Documents read last run: AL 1/1, AZ 0/3, CORP 1/1, FERC 1/1, GA 2/2, LA 1/1, MO 4/5, NA 1/1, NC 1/1, NM 4/4, TX 3/4, US-Federal 2/4.
 
 ## Dockets the collector put on watch itself
 
@@ -53,20 +53,21 @@ Documents read last run: AZ 0/3, CORP 3/3, FERC 3/3, LA 3/3, NC 2/2, NM 2/2, TX 
 - FERC ER27-517 (since 2026-12-01; subject: large load): New York Independent System Operator, Inc: Sec. 205(d) Rate Filing: NYISO 205: Proposed Revisions re: Integration of Lar
 - FERC ER27-518 (since 2026-12-01; subject: large load): LS Power Grid New York Corporation I, New York Independent System Operator, Inc: Sec. 205(d) Rate Filing: New York Indep
 - FERC ER27-520 (since 2026-12-01; subject: co-locat): PECO Energy Company. [[Page 74552]]: Sec. 205(d) Rate Filing: PJM TOs Tariff Revisions for Service to Co-Located Loads a
+- FERC ER26-3650 (since 2026-12-24; subject: large load): Midcontinent Independent System Operator, Inc: Tariff Amendment: 2026-12-18_Deficiency Response to IRR for Large Loads t
 - TX 60557 (since 2026-12-04; party: Compass Datacenters): COMPLAINT OF COMPASS DATACENTERS, LLC AGAINST THE ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC.
 
 ## Last seven nights
 
 | Date | Started (UTC) | New items | Documents | Sub-source problems | Adapters not ok |
 |---|---|---|---|---|---|
-| 2026-12-17 | 15:22 | 17 | 9 | 12 | al_psc, ferc, ferc_forms |
 | 2026-12-18 | 10:47 | 68 | 56 | 10 | ferc, ferc_forms, ok_occ |
 | 2026-12-19 | 21:40 | 12 | 13 | 10 | ferc, ferc_forms |
 | 2026-12-20 | 14:48 | 3 | 2 | 13 | ferc, ferc_forms |
 | 2026-12-21 | 12:19 | 5 | 5 | 10 | ferc, ferc_forms |
 | 2026-12-22 | 17:20 | 10 | 12 | 12 | ferc, ferc_forms |
 | 2026-12-23 | 11:50 | 34 | 34 | 11 | ferc, ferc_forms |
+| 2026-12-24 | 02:55 | 28 | 28 | 11 | ferc, ferc_forms |
 
-Retention last ran 2026-12-23: text trimmed from 0 filing files older than 120 days (0.0 MB).
+Retention last ran 2026-12-24: text trimmed from 0 filing files older than 120 days (0.0 MB).
 
 The Sweep, the Brief and the manual pass report in the store mirror and the console, not here.

@@ -1,0 +1,45 @@
+{
+ "id": "NRC:ML26356A171",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000255",
+ "title": "Palisades (Holtec restart): Independent Spent Fuel Storage Installation Radioactive Effluent Release Report [['Letter', 'Periodic Monitoring Report (Radiological/Environmental)']]",
+ "filed": "2026-12-23",
+ "entity": [
+  "Entergy Nuclear Operations, Inc",
+  "Holtec Palisades, LLC"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2635/ML26356A171.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26356A171.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Palisades (Holtec restart)",
+  "accession": "ML26356A171",
+  "document_date": "2026-12-22"
+ },
+ "collected_at": "2026-12-24T03:07:03Z",
+ "run_id": "2026-12-24-0255",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26356A171.pdf",
+   "name": null,
+   "bytes": 194191,
+   "sha256": "824a63a9bf0ab3b4b6d9139f462cd9d5b29daab795f48056b172122a1d1cc7fd",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "                                                              27780 Blue Star Highway, Covert, MI 49043\n\n\n\n\nPNP 2026-066                                                                   10 CFR 72.44(d)(3)\n\nDecember 22, 2026\n\nATTN: Document Control Desk\nDirector, Division of Fuel Management,\nOffice of Nuclear Material Safety and Safeguards\nU.S. Nuclear Regulatory Commission\nWashington, DC 20555-0001\n\n               Palisades Nuclear Plant\n               Docket Nos. 50-255 and 72-007\n               Renewed Facility Operating License No. DPR-20\n\nSubject:       Independent Spent Fuel Storage Installation Radioactive Effluent Release Report\n\n\nIn accordance with the requirements of Title 10 of the Code of Federal Regulations Part 72,\nSection 44, License conditions, paragraph (d)(3), 10 CFR 72.44(d)(3), and Holtec HI-STORM\nFlood/Wind (FW) Multipurpose Canister (MPC) Certificate of Compliance, Appendix A,\nTechnical Specifications, Section 5.1, Holtec Palisades, LLC (Holtec Palisades) is submitting\nthe radioactive effluent release report for the independent spent fuel storage installation (ISFSI)\nlocated at the Palisades Nuclear Plant (PNP). The purpose of the report is to specify the\nquantity of each of the principal radionuclides released to the environment in liquid and gaseous\neffluents. This report addresses the operation of the ISFSI located at PNP from November 4,\n2025, through November 3, 2026.\n\nThe spent fuel storage cask systems employed at PNP do not create any radioactive material or\nhave any radioactive waste treatment components. There is no gaseous or liquid pathway\nattributed to the spent fuel stored in the independent spent fuel storage facility. Radiological\nsurveys and current postings were reviewed and demonstrated that no radionuclides were\nreleased to the environment in liquid or gaseous effluents during this reporting period. There is\nno impact to members of the public from the operation of the PNP ISFSI.\n\nThis fulfills the reporting requirements of 10 CFR 72.44(d)(3) and the HI-STORM FW MPC\nTechnical Specifications, Section 5.1.\n\nThis letter contains no new commitments and no revision to existing commitments.\n\nShould you have any questions or require additional information, please contact Kyle Steffic,\nRegulatory Assurance Manager, at (269) 764-2476.\n\fPNP 2026-066\nPage 2 of 2\n\n\n\nRespectfully,\n\n Kami J.\n                Digitally signed by Kami J. Miller\n                DN: C=US, CN=Kami J. Miller,\n                O=Holtec Palisades,\n\n Miller\n                E=kmiller1@holtec.com\n                Director: Regulatory\n                Date: 2026.12.22 10:41:37 -05'00'\n\n\n\n\nKami Miller\nDirector, Regulatory\nHoltec Palisades, LLC\n\n\ncc: NRC Region III Regional Administrator\n    NRC Senior Resident Inspector – Palisades Nuclear Plant\n    NRC Project Manager – Palisades Nuclear Plant\n\f"
+  }
+ ],
+ "enriched_at": "2026-12-24T03:25:27Z"
+}

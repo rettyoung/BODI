@@ -1,0 +1,47 @@
+{
+ "id": "SEC:0001104659-26-140294",
+ "jur": "CORP",
+ "source": "edgar",
+ "kind": "disclosure",
+ "docket": null,
+ "title": "NRG 8-K FORM 8-K items 8.01",
+ "filed": "2026-12-23",
+ "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/",
+ "entity": "NRG",
+ "fetch": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/tm2632522d1_8k.htm"
+  }
+ ],
+ "meta": {
+  "form": "8-K",
+  "items": [
+   "8.01"
+  ],
+  "cik": "0001013871",
+  "market_participant": true
+ },
+ "collected_at": "2026-12-24T03:11:41Z",
+ "run_id": "2026-12-24-0255",
+ "keywords": [
+  "capacity auction",
+  "interconnection"
+ ],
+ "party_hits": [
+  "NRG"
+ ],
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/tm2632522d1_8k.htm",
+   "name": null,
+   "bytes": 26116,
+   "sha256": "538f6334eeb9b8baa565f07a25fc696ba81081c52514aaf3808a6ad0f76e48fb",
+   "ctype": "text/html",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "false\n\n0001013871\n\n0001013871\n\n2026-12-22\n\n2026-12-22\n\n0001013871\n\nus-gaap:CommonStockMember\n\nexch:XNYS\n\n2026-12-22\n\n2026-12-22\n\n0001013871\n\nus-gaap:CommonStockMember\n\nnrg:NYSETexasMember\n\n2026-12-22\n\n2026-12-22\n\niso4217:USD\n\nxbrli:shares\n\niso4217:USD\n\nxbrli:shares\n\nUNITED STATES \n\nSECURITIES AND EXCHANGE COMMISSION \n\nWASHINGTON, D.C.\n20549\n\nFORM \n8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities\nExchange Act of 1934\n\nDate of Report (Date of earliest event\nreported): \nDecember 22, 2026\n\nNRG ENERGY, INC.\n\n(Exact name of registrant as specified in its\ncharter)\n\nDelaware\n\n(State or other jurisdiction of incorporation)\n\n001-15891\n\n(Commission File Number)\n\n41-1724239\n\n(IRS Employer \n\nIdentification No.)\n\n1301 McKinney Street\n, \nHouston\n, \nTexas\n\n77010\n\n(Address of principal executive offices, including\nzip code)\n\n(\n713\n)\n\n537-3000\n\n(Registrant’s telephone number, including area code)\n\nN/A\n\n(Former Name or Former Address, if Changed Since\nLast Report)\n\nCheck the appropriate box below if the Form 8-K filing\nis intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n\n¨\nWritten communications pursuant to Rule 425 under the Securities\nAct (17 CFR 230.425)\n\n¨\nSoliciting material pursuant to Rule 14a-12 under the Exchange\nAct (17 CFR 240.14a-12)\n\n¨\nPre-commencement communications pursuant to Rule 14d-2(b) under\nthe Exchange Act (17 CFR 240.14d-2(b))\n\n¨\nPre-commencement communications pursuant to Rule 13e-4(c) under\nthe Exchange Act (17 CFR 240.13e-4(c))\n\nSecurities registered pursuant\nto Section 12(b) of the Act:\n\nTitle of each class\n\nTrading Symbol(s)\n\nName of each exchange on which\n\n    registered\n\nCommon Stock, par value $0.01\n\nNRG\n\nNew York Stock Exchange\n\nCommon Stock, par value $0.01\n\nNRG\n\nNYSE\n Texas\n\nIndicate by check mark whether the registrant is an emerging\ngrowth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of\nthe Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\n\nEmerging growth company  \n¨\n\nIf an emerging\ngrowth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with\nany new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \n¨\n\nItem 8.01 Other Events.\n\nOn December 22, 2026, PJM Interconnection, L.L.C. (“PJM”)\nannounced the results of its capacity auction for the 2029-2030 delivery year. The total cleared power plant generation capacity of NRG\nEnergy, Inc. (the “Company”) in PJM was 6,203 MW at an average clearing price of $338 per MW-day.\n\nForward-Looking Statements\n\nThis Current Report on Form 8-K includes forward-looking statements\nwithin the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. Such forward-looking\nstatements are subject to certain risks, uncertainties and assumptions. Although the Company believes that its expectations are reasonable,\nit can give no assurance that these expectations will prove to be correct, and actual results may vary materially. Factors that could\ncause actual results to differ materially from those contemplated above include, among others, general economic conditions, hazards customary\nin the power industry, and the other risks and uncertainties detailed in the Company’s most recent Forms 10-K, 10-Q and 8-K filed\nwith or furnished to the SEC at \nwww.sec.gov\n. \n\nSIGNATURES\n\nPursuant to the requirements of the Securities\nExchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nNRG Energy, Inc.\n\n(Registrant)\n\nBy:\n\n/s/ Christine A. Zoino\n\nChristine A. Zoino\n\nCorporate Secretary\n\nDated: December 23, 2026"
+  }
+ ]
+}

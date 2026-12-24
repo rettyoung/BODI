@@ -1,0 +1,44 @@
+{
+ "id": "NRC:ML26350A073",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000331",
+ "title": "Duane Arnold (NextEra restart): FFC for L-2026-LLA-0108 - NEXTERA FLEET - LAR to Adopt Licensee-Administered Operating Tests [['E-Mail']]",
+ "filed": "2026-12-23",
+ "entity": [
+  "NRC/NRR/DDLP/DLP1/ORLB2"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2635/ML26350A073.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26350A073.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Duane Arnold (NextEra restart)",
+  "accession": "ML26350A073",
+  "document_date": "2026-09-25"
+ },
+ "collected_at": "2026-12-24T03:07:09Z",
+ "run_id": "2026-12-24-0255",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26350A073.pdf",
+   "name": null,
+   "bytes": 206481,
+   "sha256": "12abcb96d3d952603836f76c949ed9e47fb415a483c21e9a473899f51ae8f5a3",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 3,
+   "truncated": false,
+   "text": "From:          Ed Miller\nTo:            Ed Miller\nSubject:       FFC for L-2026-LLA-0108 - NEXTERA FLEET - LAR to Adopt Licensee-Administered Operating Tests\nDate:          Wednesday, December 16, 2026 4:56:45 AM\nAttachments:   ML26272A304 (4).pdf\n\n\nThe attached was used to establish the FFC for L-2026-LLA-0108 - NEXTERA FLEET -\nLAR to Adopt Licensee-Administered Operating Tests\n\fFrom:          Ed Miller\nTo:            ext_Maribel_Valdez\nSubject:       FW: Fixed Fee Caps for Ongoing Licensing Actions\nDate:          Friday, September 25, 2026 1:42:00 PM\n\n\n\nHello,\n\nIn accordance with 10 CFR 170.33, which becomes effective on October 1, 2026, this\ncommunication establishes the fixed cap on service fees (fixed fee cap) for the NextEra\nlicensing actions listed in the table below. The table lists the fixed fee caps for the NRC’s\nreview of ongoing licensing actions that have been accepted for review that will be within\nthe scope of 10 CFR 170.33. Fixed fee caps for other licensing actions, such as those\ncurrently under acceptance review, will be communicated by separate correspondence.\nThe NRC considered various factors when establishing these fixed fee caps, such as the\nquality and complexity of the application, technology type, and any pre-application\nengagement. The Professional Hourly Rate established at 10 CFR 170.20(a) applies to\nthese licensing actions.\n\n Application        Acceptance EPID                                                Fixed Fee\n Date (ADAMS        Date                                                           Cap\n Accession\n No.)\n 5/22/2026     6/30/2026                   L-2026-LLE-0026,                        $44000\n (ML26142A069)                             NEXTERA FLEET – Exemption from 10\n                                           CFR 55.40(b) re Licensee-Administered\n                                           Operating Tests\n 5/22/2026     6/30/2026                   L-2026-LLA-0108,                        $61000\n (ML26142A069)                             NEXTERA FLEET – LAR to Adopt\n                                           License-Administered Operating Tests\n\nThe fixed fee cap represents the maximum amount that the NRC may charge for service\nfees for each of the requested licensing actions following acceptance of the complete\napplication. The fixed fee cap will not be increased except in instances of applicant\nfailure, as defined in 10 CFR 170.3. If applicant failure occurs, the NRC will notify\nNextEra in writing of the new fixed fee cap, which will be set at the lowest practicable\namount determined by the NRC to account for the applicant failure and complete the\nreview.\n\nFor each licensing action, the NRC will track service fees against the fixed fee cap\nbeginning on the acceptance date listed above.\n\fDisputes associated with a fixed fee cap must be submitted in accordance with 10 CFR\n15.31 and 170.33(f) and NRC Form 529 procedures. If you have any questions, please\ncontact me.\n\nSincerely,\n\nG. Edward Miller, Project Manager\nOperating Reactor Licensing Branch 2\nDivision of Licensing Projects I\nOffice of Nuclear Reactor Regulation\nU.S. Nuclear Regulatory Commission\n\nDocket Nos. 50-331, 50-226, 50-301, 50-335, 50-389, 50-443, 50-250, and 50-251\n\f"
+  }
+ ],
+ "enriched_at": "2026-12-24T03:25:30Z"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "NRC:ML26357A056",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000331",
+ "title": "Duane Arnold (NextEra restart): RE: DAEC - Acceptance of Requested Licensing Action Re: Amendment Request to Adopt 50.69 (L-2026-LLA-0237) [['Acceptance Review Letter', 'E-Mail']]",
+ "filed": "2026-12-23",
+ "entity": [
+  "NRC/NRR/DDLP/DLP1/ORLB3"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2635/ML26357A056.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26357A056.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Duane Arnold (NextEra restart)",
+  "accession": "ML26357A056",
+  "document_date": "2026-12-18"
+ },
+ "collected_at": "2026-12-24T03:07:12Z",
+ "run_id": "2026-12-24-0255",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26357A056.pdf",
+   "name": null,
+   "bytes": 128288,
+   "sha256": "bdd744c496685990c4167c62a5b17e52aa2ad239a48418144b98ba47fec4bd16",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "From:           Justin Poole\nTo:             Murrell, Robert; Davis, James\nCc:             Ilka Berrios; Brent Ballard\nSubject:        RE: DAEC - Acceptance of Requested Licensing Action Re: Amendment Request to Adopt 50.69 (L-2026-LLA-\n                0237)\nDate:           Friday, December 18, 2026 11:36:00 AM\n\n\nMike/Bob,\n\nBy letter dated November 11, 2026, NextEra Energy Duane Arnold, LLC (ADAMS\nAccession No. ML26315A002), submitted a license amendment request for Duane Arnold\nEnergy Center. The proposed amendment would allow for the adoption of Title 10 of the\nCode of Federal Regulations (10 CFR), Section 50.69 “Risk-informed categorization and\ntreatment of structures, systems and components for nuclear power reactors,” which allow\nadjustment of the scope of equipment subject to special treatment controls (e.g., quality\nassurance, testing, inspection, condition monitoring, assessment, and evaluation). The\npurpose of this e-mail is to provide the results of the U.S. Nuclear Regulatory Commission\n(NRC) staff’s acceptance review of this amendment request. The acceptance review was\nperformed to determine if there is sufficient technical information in scope and depth to\nallow the NRC staff to complete its detailed technical review. The acceptance review is also\nintended to identify whether the application has any readily apparent information\ninsufficiencies in its characterization of the regulatory requirements or the licensing basis of\nthe plant.\n\nConsistent with Section 50.90 of Title 10 of the Code of Federal Regulations (10 CFR), an\napplication for an amendment to a license (including the technical specifications) must fully\ndescribe the changes requested, and following as far as applicable, the form prescribed for\noriginal applications. Section 50.34 of 10 CFR addresses the content of technical\ninformation required. This section stipulates that the submittal address the design and\noperating characteristics, unusual or novel design features, and principal safety\nconsiderations.\n\nThe NRC staff has reviewed your application and concluded that it does provide technical\ninformation in sufficient detail to enable the NRC staff to complete its detailed technical\nreview and make an independent assessment regarding the acceptability of the proposed\namendment in terms of regulatory requirements and the protection of public health and\nsafety and the environment. Given the lesser scope and depth of the acceptance review as\ncompared to the detailed technical review, there may be instances in which issues that\nimpact the NRC staff’s ability to complete the detailed technical review are identified\ndespite completion of an adequate acceptance review. If additional information is needed,\nyou will be advised by separate correspondence.\n\nBased on the information provided in your submittal and discussions during the pre-\nlicensing meeting on August 27, 2026, the NRC staff expects to complete this review within\n12 months from the date of this email. This estimate is based on the NRC staff’s initial\nreview of the application and they could change, due to several factors including requests\nfor additional information, unanticipated addition of scope to the review, and review by NRC\nadvisory committees or hearing-related activities.\n\nIn accordance with 10 CFR 170.33, this communication also establishes the fixed cap on\nservice fees (fixed fee cap) for the NRC’s review of this application. The fixed fee cap for\n\fthe NRC’s review of this requested activity is $251,000. The NRC considered various\nfactors when establishing this fixed fee cap, such as the quality and complexity of the\napplication, technology type, and any preapplication engagement. The Professional Hourly\nRate applies to this requested activity.\n\nThe fixed fee cap represents the maximum amount that the NRC may charge for service\nfees for this requested activity following acceptance of the complete application. The fixed\nfee cap will not be increased except in instances of applicant failure, as defined in 10 CFR\n170.3. If applicant failure occurs, the NRC will notify the licensee in writing of the new fixed\nfee cap, which will be set at the lowest practicable amount determined by the NRC to\naccount for the applicant failure and complete the review.\n\nThe NRC will track service fees against the fixed fee cap starting today, which is the date a\ncomplete application was accepted for review by the NRC for this requested activity.\nDisputes associated with a fixed fee cap must be submitted in accordance with 10 CFR\n15.31 and 170.33(f) and NRC Form 529 procedures.\n\nIf you have any questions, please contact me.\n\nJustin C. Poole\nSr. Project Manager\nPalisades, Crane, Duane Arnold Restart\nNRR/DLP-1/ORLB 3\nU.S. Nuclear Regulatory Commission\n(301)415-2048\n\f"
+  }
+ ]
+}

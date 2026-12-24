@@ -1,0 +1,41 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A102126-02",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-A102126-02 Impact Analysis for Error Identified in Settlement System for Settlement-Only Generators",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-A102126-02",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A102126-02"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-24T03:20:07Z",
+ "run_id": "2026-12-24-0255",
+ "keywords": [
+  "ESA"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A102126-02",
+   "name": null,
+   "bytes": 6232,
+   "sha256": "3e120faae23e6204542ea49cdf8453f795fd0cf456fd2e4162215ae0a37c4bc1",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_Settlements@lists.ercot.com,Notice_Operations@lists.ercot.com,Notice_Extracts_Retail@lists.ercot.com,Notice_Extracts_Wholesale@lists.ercot.com\n\nSent:\n\n12/23/26, 11:14 AM\n\nSubject:\n\nM-A102126-02 Impact Analysis for Error Identified in Settlement System for Settlement-Only Generators\n\nNOTICE DATE:\n\nDecember 23, 2026\n\nNOTICE TYPE:\n M-A102126-02 Settlement\n\nSHORT DESCRIPTION:\n Impact Analysis for Error Identified in Settlement System for Settlement-Only Generators\n\nINTENDED AUDIENCE:\n Resource Entities, Qualified Scheduling Entities\n\nDAYS AFFECTED:\n October 21, 2025 through April 24, 2026\n\nLONG DESCRIPTION: \nThis is an update to the Market Notice issued on October 21, 2026, regarding the 6 Settlement-Only generator sites that received Zonal pricing instead of Nodal pricing.  See Market Notice \nM-A102126-01\n.\n\nERCOT has completed the analysis for the impacted Operating Days that have passed True-Up Settlement, which includes Operating Days October 21, 2025 through April 24, 2026, and has determined that none of these Operating Days have met the threshold for resettlement per paragraph (2) of Section 9.5.6, RTM Resettlement Statement. The greatest impact to a single Market Participant for a single Operating day was approximately $6,500. Over the full analysis period, approximately 90% of Market Participants had a cumulative net impact of less than $100.  \n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg"
+  }
+ ]
+}
