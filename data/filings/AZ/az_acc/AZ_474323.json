@@ -1,0 +1,29 @@
+{
+ "id": "AZ:474323",
+ "jur": "AZ",
+ "source": "az_acc",
+ "kind": "filing",
+ "docket": "E-01345A-25-0105",
+ "title": "Motion/Request for Reconsideration of Ruling",
+ "filed": "2026-12-28",
+ "url": "https://edocket.azcc.gov/search/docket-search/item-detail/29551",
+ "entity": "James Scott",
+ "fetch": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/E000056732.pdf"
+  }
+ ],
+ "meta": {
+  "docketID": 29551
+ },
+ "collected_at": "2026-12-27T02:00:48Z",
+ "run_id": "2026-12-27-0153",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://images.edocket.azcc.gov/docketpdf/E000056732.pdf",
+   "error": "blocked: robots.txt disallows https://images.edocket.azcc.gov/docketpdf/E000056732.pdf (SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'images.edocket.azcc.gov\\', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_V)"
+  }
+ ]
+}
