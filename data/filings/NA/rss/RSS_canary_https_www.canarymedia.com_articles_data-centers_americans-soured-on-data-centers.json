@@ -1,0 +1,26 @@
+{
+ "id": "RSS:canary:https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+ "jur": null,
+ "source": "rss:canary",
+ "kind": "news",
+ "docket": null,
+ "title": "In 2026, Americans soured on data centers and their energy demands",
+ "filed": "2026-12-28",
+ "url": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+ "entity": null,
+ "fetch": [],
+ "meta": {
+  "bkey": "rss:canary",
+  "rto": null,
+  "summary": "If 2026 was a popularity contest, data centers lost. Badly. That growing public backlash promises to influence the scale of the AI buildout — and where it gets its energy from. It’s not that data centers were well-liked  to begin with . I mean, they’re giant, drab warehouses that run AI, a technology many fear will…",
+  "feed": "canary",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-28T13:56:54Z",
+ "run_id": "2026-12-28-1340",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

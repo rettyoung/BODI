@@ -1,0 +1,45 @@
+{
+ "id": "NRC:ML26357A116",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000289",
+ "title": "Crane Clean Energy Center / TMI-1 (Constellation restart): Constellation Energy Generation, LLC - Fleet Request - Acceptance of Alternative Request to Use Code Case OMN-35 (L-2026-LLR-0118) [['Acceptance Review Letter', 'E-Mail']]",
+ "filed": "2026-12-28",
+ "entity": [
+  "NRC/NRR/DDLP/DLP1/ORLB3"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2635/ML26357A116.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26357A116.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Crane Clean Energy Center / TMI-1 (Constellation restart)",
+  "accession": "ML26357A116",
+  "document_date": "2026-12-23"
+ },
+ "collected_at": "2026-12-28T13:43:17Z",
+ "run_id": "2026-12-28-1340",
+ "keywords": [
+  "nuclear"
+ ],
+ "party_hits": [
+  "Constellation"
+ ],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26357A116.pdf",
+   "name": null,
+   "bytes": 197542,
+   "sha256": "e7023887eeb51038a70b3f13cabebfc6b23bf82c06e77b5ec5dff38833a76a86",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "From:            Scott Wall\nTo:              Brown, Jesse S: (Constellation Nuclear)\nCc:              ext_Wendi_Para\nSubject:         Constellation Energy Generation, LLC – Fleet Request – Acceptance of Alternative Request to Use Code Case\n                 OMN-35 (EPID No. L-2026-LLR-0118)\nDate:            Wednesday, December 23, 2026 8:41:33 AM\n\n\nBy letter November 24, 2026 (Agencywide Documents Access and Management System\nAccession No. ML26328A179), Constellation Energy Generation, LLC (CEG, the licensee)\nsubmitted an alternative request for the following sites:\n\n        Braidwood Station, Units 1 and 2\n        Byron Station, Units 1 and 2\n        Calvert Cliffs Nuclear Power Plant, Units 1 and 2\n        Clinton Power Station, Unit 1\n        Christopher M. Crane Clean Energy Center\n        Dresden Nuclear Power Station, Units 1, 2, and 3\n        James A. FitzPatrick Nuclear Power Plant\n        LaSalle County Station, Units 1 and 2\n        Limerick Generating Station, Units 1 and 2\n        Nine Mile Point Nuclear Station, Units 1 and 2\n        Peach Bottom Atomic Power Station, Units 1, 2, and 3\n        Quad Cities Nuclear Power Station, Units 1 and 2\n        R.E. Ginna Nuclear Power Plant\n\nThe proposed alternative would implement the American Society of Mechanical Engineers\n(ASME) Operation and Maintenance of Nuclear Power Plants, Division 1, OM Code:\nSection IST [Inservice Testing] (OM Code) Code Case OMN-35, “Alternative To ISTC-\n3700,” issued February 24, 2026, for remote position indication verification, including\nsupplemental position verification, for performances every four (4) years for active valves\nand every eight (8) years for passive valves, unless historical data requires more frequent\ntesting.\n\nThe purpose of this email is to provide the results of the U.S. Nuclear Regulatory\nCommission (NRC) staff’s acceptance review of the licensee’s November 24, 2026,\napplication. The acceptance review was performed to determine if there is sufficient\ntechnical information in scope and depth to allow the NRC staff to complete its detailed\ntechnical review. The acceptance review is also intended to identify whether the application\nhas any readily apparent information insufficiencies in its characterization of the regulatory\nrequirements or the licensing basis of the plant.\n\nThe NRC staff has reviewed the licensee’s application and concluded that it provides\ntechnical information in sufficient detail to enable the staff to complete its detailed technical\nreview and make an independent assessment regarding the acceptability of the proposed\namendments in terms of regulatory requirements and the protection of public health and\nsafety and the environment. Given the lesser scope and depth of the acceptance review, as\ncompared to the detailed technical review, there may be instances in which issues that\nimpact the staff’s ability to complete the detailed technical review are identified despite\ncompletion of an adequate acceptance review. The licensee will be advised of any further\n\finformation needed to support the staff’s detailed technical review by separate\ncorrespondence.\n\nBased on the information provided in your submittal, the NRC staff expects to complete its\nreview of the application by March 26, 2027. This estimate is based on the staff’s initial\nreview of the application, and could change due to several factors, including requests for\nadditional information. The NRC staff will inform the licensee of any changes to the\nestimated completion date.\n\nIn accordance with 10 CFR 170.33, this communication also establishes a fixed fee cap of\n$21,000 for the NRC staff to complete its review of the application. The NRC considered\nvarious factors when establishing this fixed fee cap, such as the quality and complexity of\nthe application, technology type, and any pre-application engagement. The Professional\nHourly Rate applies to this requested activity.\n\nThe fixed fee cap represents the maximum amount that the NRC may charge for service\nfees for the staff’s review of the application following acceptance of the complete\napplication. The fixed fee cap will not be increased except in instances of applicant failure,\nas defined in 10 CFR 170.3. If applicant failure occurs, the NRC will notify the licensee in\nwriting of the new fixed fee cap, which will be set at the lowest practicable amount\ndetermined by the NRC to account for the applicant failure and complete the review.\n\nThe NRC will track service fees for the application against the fixed fee cap starting today,\nwhich is the date a complete application was accepted for review by the NRC for this\nrequested activity.\n\nDisputes associated with a fixed fee cap must be submitted in accordance with 10 CFR\n15.31 and 170.33(f) and NRC Form 529 procedures. If you have any questions, please\ncontact me.\n\nIf you have any questions, please contact me at (301) 415-2855 or e-mail at\nScott.Wall@nrc.gov.\n\nScott P. Wall\nSenior Project Manager\nDivision of Licensing Projects I\nOffice of Nuclear Reactor Regulation\n301.415.2855\nScott.Wall@nrc.gov\n\f"
+  }
+ ]
+}
