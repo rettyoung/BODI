@@ -1,0 +1,54 @@
+{
+ "id": "TXDKT:60655",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60655",
+ "title": "COMPLAINT OF SERENA POWER LLC AND SERENITY WIND, LLC REGARDING THE ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC. DISQUALIFICATION OF BZ-619 AND BZ-450 FROM BATCH ZERO AND REQUEST FOR GOOD CAUSE EXCEPTION",
+ "filed": null,
+ "entity": "SERENA POWER LLC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60655&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60655",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-29T04:30:12Z",
+ "run_id": "2026-12-29-0424",
+ "keywords": [
+  "batch zero"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60655_1_1713434.ZIP",
+   "name": null,
+   "bytes": 374376,
+   "sha256": "2f5e06b2b24d4fbc8611d2dbe4784e0c7e3bc3020fb8da624acde183f54a0026",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Sereana Power Docket No. Request Letter.pdf ===\n                                                  401 SOUTH 1ST STREET    AUSTIN         NEW YORK\n                                                  SUITE 1300              BRUSSELS       PALO ALTO\n                                                  AUSTIN, TEXAS           DALLAS         RIYADH\n                                                  78704-1296              DUBAI          SAN FRANCISCO\n                                                                          HOUSTON        SINGAPORE\n                                                  TEL +1 512.322.2500     LONDON         WASHINGTON\n                                                  FAX +1 512.322.2501\n                                                  BakerBotts.com\n\n\n\nDecember 28, 2026\n\n                                                                         Andrea Stover\n                                                                         TEL: 5123222695\n                                                                         FAX: 5123222501\n                                                                         Andrea.Stover@bakerbotts.com\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue, 7th Floor\nAustin, Texas 78701\n\n\n\nRe:    Request for Docket Number\n\n\nDear Filing Clerk:\n\n       Serena Power LLC requests the issuance of a docket number for an application with the\nfollowing style:\n\n       Complaint of Serena Power LLC and Serenity Wind, LLC Regarding ERCOT’s\n       Disqualification of BZ-619 and BZ-450 from Batch Zero and Request for Good Cause\n       Exception\n\n       Thank you for your attention to this matter. Please do not hesitate to contact me if you\nhave any questions about this request.\n\n\n                                             Respectfully,\n\n\n\n                                             Andrea Stover\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60655_1_1713435.PDF",
+   "name": null,
+   "bytes": 95591,
+   "sha256": "ba7b941d24df1fc263868ee5fc3f0130e2303eff10a8c27240bb7814c30604d4",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-28 03:12:17 PM\n\nControl Number - 60655\n\nItem Number - 1\n\f                                                  40 l SOUTH ]ST STREET   AUSTIN          1\\IEW YORK\n                                                  SUITE l 300             BRUSSELS        PALO ALTO\nBAKER BOTTS LLP                                   AUSTIN, TEXAS\n                                                  78704-] 296\n                                                                          DALLAS\n                                                                          DUBAI\n                                                                                          RIYADH\n                                                                                          SAN FRANCISCO\n                                                                          HOUSTON         SINGAPORE\n                                                  TEL +1 5]2.322.2500     LONDON          WASHINGTON\n                                                  FAX +1 5]2.322.250]\n                                                  BakerBotts.com\n\n\nDecember 28,2026\n\n                                                                          Andrea Stover\n                                                                          TEL: 5123222695\n                                                                          FAX: 5123222501\n                                                                          Andrea.Stover@bakerbotts.com\n\nFiling Clerk\nCentral Records\nPublic Utility Commission of Texas\n1701 North Congress Avenue, 7~h Floor\nAustin, Texas 78701\n\n\n\nRe:    Request for Docket Number\n\n\nDear Filing Clerk:\n\n        Serena Power LLC requests the issuance of a docket number for an application with the\nfollowing style:\n\n       Complaint of Serena Power LLC and Serenity Wind, LLC Regarding ERCOT's\n       Disqualification of BZ-619 and BZ-450 from Batch Zero and Request for Good Cause\n       Exception\n\n       Thank you for your attention to this matter. Please do not hesitate to contact me if you\nhave any questions about this request.\n\n\n                                             Respectfully,\n\n\n\n                                             Andrea Stover\n\f"
+  }
+ ]
+}

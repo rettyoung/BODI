@@ -1,0 +1,41 @@
+{
+ "id": "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B122826-01",
+ "jur": "TX",
+ "source": "page:ercot_notice_archive",
+ "kind": "news",
+ "docket": null,
+ "title": "M-B122826-01 Implementation details for NPRR1188 and related OBDRR046, NPRR1244 and related NOGRR263, and NPRR1336",
+ "filed": null,
+ "url": "https://www.ercot.com/services/comm/mkt_notices/M-B122826-01",
+ "fetch": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B122826-01"
+  }
+ ],
+ "meta": {
+  "bkey": "page:ercot_notice_archive",
+  "rto": "ERCOT",
+  "page": "https://www.ercot.com/services/comm/mkt_notices/archives",
+  "keyword_filter": true
+ },
+ "collected_at": "2026-12-29T04:38:10Z",
+ "run_id": "2026-12-29-0424",
+ "keywords": [
+  "NPRR"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-B122826-01",
+   "name": null,
+   "bytes": 8822,
+   "sha256": "ab0f6e0021887a24cab48576c15da7b33c3b81129a9249baa9651850f5a9c4bf",
+   "ctype": "text/html;charset=UTF-8",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "Market Notice Details\n\nTo:\n\nNotice_PRR_SCR@lists.ercot.com,Notice_Operations@lists.ercot.com,Notice_Settlements@lists.ercot.com\n\nSent:\n\n12/28/26, 11:50 AM\n\nSubject:\n\nM-B122826-01 Implementation details for NPRR1188 and related OBDRR046, NPRR1244 and related NOGRR263, and NPRR1336\n\nNOTICE DATE:\n December 28, 2026\n\nNOTICE TYPE:\n M-B122826-01 NPRR/SCR\n\nSHORT DESCRIPTION: \nImplementation details for NPRR1188 and related OBDRR046, NPRR1244 and related NOGRR263, and NPRR1336\n\nINTENDED AUDIENCE:\n\nAll Market Participants\n\nDAYS AFFECTED:\n January 29, 2027\n\nLONG DESCRIPTION: \nOn January 29, 2027, Nodal Protocol and Nodal Operating Guide language associated with the following Revision Requests will be implemented:\n\nNodal Protocol Revision Request (NPRR) 1188, Implement Nodal Dispatch and Energy Settlement for Controllable Load Resources (and related OBDRR046)\n\nNPRR1244, Clarification of Controllable Load Resource Primary Frequency Response Responsibilities (and related Nodal Operating Guide Revision Request (NOGRR) 263)\n\nNPRR1336, Language Clean-up for NPRR 1188 Implementation\n\nThese changes are effective from Operating Day January 29, 2027, in the Real -Time Market (RTM) and Operating Day January 30, 2027, in the Day- Ahead Market (DAM).\n\nNPRR1188 modifies the market participation model for Controllable Load Resources (CLRs) that are not Aggregate Load Resources (ALRs). ERCOT will dispatch CLRs using nodal Shift Factors and settle their energy consumption at nodal prices. The change also enables CLRs to submit energy bids into the DAM. \n\nNPRR1244 clarifies that a Load Resource may register as a CLR even if it cannot provide Primary Frequency Response. Specifically, this NPRR enables CLRs that are not capable of providing Primary Frequency Response to be eligible to provide ERCOT Contingency Reserve Service (ECRS) and Non-Spinning Reserve (Non-Spin) Ancillary Services.\n\nNPRR1336 aligns language related to the implementation of NPRR1188. \n\nACTION REQUIRED: \nQualified Scheduling Entities (QSEs) representing CLRs, and other affected Market Participants should review the NPRR1188 and NPRR1244 requirements associated with NPRR1188 and NPRR1244 and make any necessary updates to their systems, processes, and operational procedures prior to implementation.\n\nADDITIONAL INFORMATION: \nFor NPRR1188, there will be submission changes for Energy Bids submitted by CLRs through the MMSUI as well as via API.\n\nThe ERCOT Developer Portal contains the updated External Web Services (EWS) specification (\nhttps://developer.ercot.com/applications/ews/ews/\n) as well as the updated XML schema definition (XSD) files (\nGitHub: api-specs/ews_NPRR1188/xsds\n).\n\nTo \nfacilitate \n market participant testing, these changes have been deployed to the ERCOT Market Operations Testing Environment (MOTE) on December 18, 2026.\n\nIn accordance with Protocol Section 21.6, Nodal Protocol Revision Implementation, and Nodal Operating Guide Section 1.3.5, Nodal Operating Guide Revision Implementation, ERCOT provides notice as soon as practicable but no later than ten days prior to implementation.\n\nNPRR1188, NPRR1244, NPRR1336, NOGRR263 and OBDRR046 and associated documents can be found on the ERCOT website.\n\nCONTACT:\n If you have any questions, please contact your ERCOT Account Manager. You may also call the general ERCOT Client Services phone number at (512) 248-3900 or contact ERCOT Client Services via email at \nClientServices@ercot.com\n.\n\nIf you are receiving email from a public ERCOT distribution list that you no longer wish to receive, please follow this link in order to unsubscribe from this list: \nhttp://lists.ercot.com\n.\n\ndg/am"
+  }
+ ]
+}

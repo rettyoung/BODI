@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60657",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60657",
+ "title": "APPLICATION OF LONE STAR TRANSMISSION, LLC TO AMEND ITS CERTIFICATE OF CONVENIENCE AND NECESSITY FOR THE WRANGLER STATION TO ERATH COUNTY SOLAR 345-KV TRANSMISSION LINE IN ERATH COUNTY",
+ "filed": null,
+ "entity": "LONE STAR TRANSMISSION, LLC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60657&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60657",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-29T04:30:30Z",
+ "run_id": "2026-12-29-0424",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60657_1_1713503.ZIP",
+   "name": null,
+   "bytes": 182205,
+   "sha256": "78397841da3cfb5267bda684cf28fcba3a846361d8c63a6b74c42e1d45f1a8ce",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== 2026-12-28 LST Wrangler to Erath County Solar Request for Docket Number.pdf ===\nDecember 28, 2026\n\nCentral Records\nPublic Utility Commission of Texas\n1701 N. Congress Ave.\nAustin, TX 78711-3326\n\n\n         RE:       Request of Lone Star Transmission, LLC for a Transmission Line CCN Docket\n                   Number and Style\nTo whom it may concern:\nAs required by 16 Texas Administrative Code (“TAC”) § 22.52(a)(1), Lone Star Transmission,\nLLC (“Lone Star”) requests the issuance of a docket number for a transmission line certificate of\nconvenience and necessity case.\nThe requested style of the docket is:\n         Application of Lone Star Transmission, LLC to Amend Its Certificate of\n         Convenience and Necessity for the Wrangler Station to Erath County Solar 345-kV\n         Transmission Line in Erath County\nPlease let me know if you have any questions.\n                                                          Sincerely,\n\n\n\n\n                                                          Tracy C. Davis\n                                                          Managing Attorney\n                                                          Lone Star Transmission, LLC\n                                                          Telephone: (512) 236-3141\n                                                          Email: tracy.davis@lonestar-transmission.com\n\n\n\n\nLone Star Transmission, LLC\n\n5920 West William Cannon Drive, Building 2, Austin, Texas 78749\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60657_1_1713504.PDF",
+   "name": null,
+   "bytes": 96393,
+   "sha256": "ec2a8bc11428b60915623df390a81c91e9152b75c3e6655ff61a5262b2c550aa",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-28 04:26:12 PM\n\nControl Number - 60657\n\nItem Number - 1\n\f                                                                            L@NIEgta r\nDecember 28,2026\n\nCentral Records\nPublic Utility Commission of Texas\n1701 N. Congress Ave.\nAustin, TX 78711-3326\n\n\n         RE:       Request of Lone Star Transmission, LLC for a Transmission Line CCN Docket\n                   Number and Style\n\nTo whom it may concern:\n\nAs required by 16 Texas Administrative Code (\"TAC\") § 22.52(a)(1), Lone Star Transmission,\nLLC (\"Lone Star\") requests the issuance of a docket number for a transmission line certificate of\nconvenience and necessity case.\nThe requested style of the docket is:\n\n         Application of Lone Star Transmission, LLC to Amend Its Certificate of\n         Convenience and Necessity for the Wrangler Station to Erath County Solar 345-kV\n         Transmission Line in Erath County\n\nPlease let me know ifyou have any questions.\n\n                                                          Sincerely,\n\n\n\n\n                                                          Tracy C. Davis\n                                                          Managing Attorney\n                                                          Lone Star Transmission, LLC\n                                                          Telephone: (512) 236-3141\n                                                          Email: tracy.davis@lonestar-transmission.com\n\n\n\n\nLone Star Transmission, LLC\n\n5920 West William Cannon Drive, Building 2, Austin, Texas 78749\n\f"
+  }
+ ]
+}
