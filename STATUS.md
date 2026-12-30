@@ -4,8 +4,8 @@ Generated 2026-12-30 by `collector/status_md.py` from `data/health/`. Do not edi
 
 ## Last run
 
-- Run `2026-12-29-2356`: started 2026-12-29T23:56:12Z, finished 2026-12-30T00:28:42Z (32 min), trigger schedule 43 18 * * *
-- 43 new items kept, 43 documents fetched, 19.0 h since the previous full run
+- Run `2026-12-30-1629`: started 2026-12-30T16:29:51Z, finished 2026-12-30T17:04:10Z (34 min), trigger schedule 41 8 * * *
+- 19 new items kept, 10 documents fetched, 16.0 h since the previous full run
 
 ## Adapters not ok
 
@@ -18,28 +18,25 @@ Generated 2026-12-30 by `collector/status_md.py` from `data/health/`. Do not edi
 
 | Sub-source | Status | Nights | Detail |
 |---|---|---|---|
-| watch_pages/ferc_news | blocked | 43 | HTTP 403 for https://www.ferc.gov/news-events/news |
-| legistar/pwcgov | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc&$to |
-| legistar/maricopa | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc&$ |
-| legistar/phoenix | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc&$t |
-| legistar/mesa | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc&$top= |
-| legistar/columbus | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc&$ |
-| legistar/sanantonio | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc |
-| legistar/fortworthgov | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate de |
-| legistar/kansascity | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc |
-| legistar/washoe-nv | blocked | 31 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-26'&$orderby=MatterIntroDate desc& |
-| watch_pages/nyiso_press | error | 1 | HTTP 404 (an error page rendered) |
-| watch_pages/gov_la | error | 1 | HTTP 403 (an error page rendered) |
+| watch_pages/ferc_news | blocked | 44 | HTTP 403 for https://www.ferc.gov/news-events/news |
+| legistar/pwcgov | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/pwcgov/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc&$to |
+| legistar/maricopa | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/maricopa/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc&$ |
+| legistar/phoenix | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/phoenix/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc&$t |
+| legistar/mesa | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/mesa/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc&$top= |
+| legistar/columbus | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/columbus/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc&$ |
+| legistar/sanantonio | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/sanantonio/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc |
+| legistar/fortworthgov | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/fortworthgov/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate de |
+| legistar/kansascity | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/kansascity/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc |
+| legistar/washoe-nv | blocked | 32 | HTTP 403 for https://webapi.legistar.com/v1/washoe-nv/matters?$filter=MatterIntroDate ge datetime'2026-12-27'&$orderby=MatterIntroDate desc& |
+| watch_pages/gov_la | error | 2 | HTTP 403 (an error page rendered) |
 
-Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); watch_pages/gov_oh (refused_known).
+Known and routed around (not counted above): ir_decks/ir:BHE (refused_known); ir_decks/ir:Evergy (refused_known); ir_decks/ir:Exelon (refused_known); ir_decks/ir:OGE Energy (refused_known); ir_decks/ir:Oncor (refused_known); ir_decks/ir:PPL (refused_known); ir_decks/ir:Southern (refused_known); nyiso_icap/nyiso:library (refused_known); watch_pages/gov_oh (refused_known).
 
 ## Jurisdictions where no document could be read
 
 None.
 
-Routed to the Friday manual pass (not counted above; the Sweep checks the pass read them): AZ (2 document(s) tonight).
-
-Documents read last run: AL 1/1, AZ 0/2, FERC 1/1, GA 1/2, MO 4/4, NA 1/1, NV 1/1, OK 21/21, TX 9/9, US-Federal 1/1.
+Documents read last run: CORP 2/2, FERC 2/2, NV 1/1, TX 3/3, US-Federal 2/2.
 
 ## Dockets the collector put on watch itself
 
@@ -67,7 +64,7 @@ Documents read last run: AL 1/1, AZ 0/2, FERC 1/1, GA 1/2, MO 4/4, NA 1/1, NV 1/
 | 2026-12-27 | 22:39 | 0 | 0 | 11 | ferc, ferc_forms |
 | 2026-12-28 | 13:40 | 4 | 3 | 11 | ferc, ferc_forms, ks_kcc |
 | 2026-12-29 | 23:56 | 1 | 1 | 0 | ferc, ferc_forms |
-| 2026-12-30 | 23:56 | 43 | 43 | 12 | ferc, ferc_forms |
+| 2026-12-30 | 16:29 | 19 | 10 | 11 | ferc, ferc_forms |
 
 Retention last ran 2026-12-30: text trimmed from 0 filing files older than 120 days (0.0 MB).
 
