@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/1a6c1f5d-57eb-4881-bc9e-6e45470ddda7:2026-12-29T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 749",
+ "title": "Modifies provisions for energy costs savings contracts",
+ "filed": "2026-12-29",
+ "url": "https://openstates.org/mo/bills/2027/HB749/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled (H)",
+  "query": "electric service agreement"
+ },
+ "collected_at": "2026-12-30T00:23:27Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [
+  "electric service agreement"
+ ],
+ "party_hits": [],
+ "documents": []
+}

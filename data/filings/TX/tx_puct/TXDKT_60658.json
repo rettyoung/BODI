@@ -1,0 +1,52 @@
+{
+ "id": "TXDKT:60658",
+ "jur": "TX",
+ "source": "tx_puct",
+ "kind": "keyword_hit",
+ "docket": "60658",
+ "title": "APPLICATION OF WIND ENERGY TRANSMISSION TEXAS, LLC TO AMEND ITS CERTIFICATE OF CONVENIENCE AND NECESSITY FOR THE MULESHOE TO GAIL MOUNTAIN SOLAR 345-KV TRANSMISSION LINE IN BORDEN COUNTY",
+ "filed": null,
+ "entity": "WIND ENERGY TRANSMISSION TEXAS, LLC",
+ "url": "https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=60658&ItemMatch=0",
+ "fetch": [
+  {
+   "tx_item": [
+    "60658",
+    "1"
+   ]
+  }
+ ],
+ "meta": {
+  "new_docket": true
+ },
+ "collected_at": "2026-12-30T00:01:28Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60658_1_1713724.ZIP",
+   "name": null,
+   "bytes": 284389,
+   "sha256": "84567f34aeb880029a6f70de2390f5a91d4036c9432662dad82158088df6e6ee",
+   "ctype": "application/x-zip-compressed",
+   "quality": "zip",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "=== Gail Mountain - Letter to PUCT Requesting CCN Docket Number-1.pdf ===\n                                                                                   8310 N. Capital of Texas\n                                                                                   Highway, Suite 490\n                                                                                   Austin, Texas 78731\nDecember 29, 2026                                                                  (512) 479-0300\n                                                                                   Fax (512) 474-1901\n                                                                                   ___________________\nVia Electronic Filing                                                              Offices in:\n                                                                                   · Austin\nPublic Utility Commission of Texas                                                 · Fort Worth\nCentral Records\n                                                                                   · Houston\n1701 N. Congress Avenue\n                                                                                   · San Antonio\nAustin, Texas 78701\n                                                                                   · Waco\n                                                                                   ________________\n                                                                                   www.namanhowell.com\n       RE:    Request of Wind Energy Transmission Texas, LLC for a Transmission\n              Line CCN Docket Number and Style\n\nDear Central Records:\n\n       Wind Energy Transmission Texas, LLC (“WETT”) requests a docket number for an\napplication to amend its Certificate of Convenience and Necessity (“CCN”) for a new proposed\ntransmission line in accordance with 16 Tex. Admin. Code § 22.52(a)(1). The requested style of\nthe docket is:\n\n       Application of Wind Energy Transmission Texas, LLC to Amend its\n       Certificate of Convenience and Necessity for the Muleshoe to Gail Mountain\n       Solar 345 kV Transmission Line in Borden County\n\n       Please contact the undersigned at the telephone number listed above should you have any\nquestions regarding this request.\n\n\n                                           Very truly yours,\n\n                                           NAMAN HOWELL SMITH & LEE, PLLC\n\n\n                                           By:\n                                                      Dennis W. Donley, Jr.\n                                                      Stephanie S. Potter\n\n\n\n\n                                         Established 1917\n\f"
+  },
+  {
+   "url": "https://interchange.puc.texas.gov/Documents/60658_1_1713725.PDF",
+   "name": null,
+   "bytes": 98626,
+   "sha256": "fd993136f6143f84ca1e1a6714f353aedbb30cd205b3fd77574239d90feed73a",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 2,
+   "truncated": false,
+   "text": "               PUBL~ 4\n\n\n                         ~* TEX>~\n                         Filing Receipt\n\nFiled Date - 2026-12-29 11:30:34 AM\n\nControl Number - 60658\n\nItem Number - 1\n\f                 NN NAMAN HOWELL\n                                                                                     8310 N. Capital of Texas\n                                                                                     Highway, Suite 490\n                                                                                     Austin, Texas 78731\nDecember 29,2026                                                                     (512) 479-0300\n                                                                                     Fax (512) 474-1901\n\nVia Electronic Filing                                                                Offices in:\n\n                                                                                     · Austin\nPublic Utility Commission of Texas                                                   · Fort Worth\nCentral Records\n                                                                                     · Houston\n1701 N. Congress Avenue\n                                                                                     · San Antonio\nAustin, Texas 78701\n                                                                                     · Waco\n\n                                                                                     www.namanhowell.com\n        RE:      Request of Wind Energy Transmission Texas, LLC for a Transmission\n                 Line CCN Docket Number and Style\n\nDear Central Records:\n\n       Wind Energy Transmission Texas, LLC (\"WETT\") requests a docket number for an\napplication to amend its Certificate of Convenience and Necessity (\"CCN\") for a new proposed\ntransmission line in accordance with 16 Tex. Admin. Code § 22.52(a)(1). The requested style of\nthe docket is:\n\n        Application of Wind Energy Transmission Texas, LLC to Amend its\n        Certificate of Convenience and Necessity for the Muleshoe to Gail Mountain\n        Solar 345 kV Transmission Line in Borden County\n\n        Please contact the undersigned at the telephone number listed above should you have any\nquestions regarding this request.\n\n\n                                            Very truly yours,\n\n                                            NAMAN HOWELL SMITH & LEE, PLLC\n\n\n\n                                                       Dennis W. Donley,-L--1\n                                                       Stephanie S. Potter\n\n\n\n\n                                          Established 1917\n\f"
+  }
+ ]
+}

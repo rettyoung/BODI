@@ -1,0 +1,23 @@
+{
+ "id": "BILL:VA:ocd-bill/16c73643-460b-47b0-bfcf-bd45b7b87734:2026-12-29",
+ "jur": "VA",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 892",
+ "title": "Department of Environmental Quality; data centers use of evaporative cooling systems prohibited.",
+ "filed": "2026-12-29",
+ "url": "https://openstates.org/va/bills/2027/SB892/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Referred to Committee on Agriculture, Conservation and Natural Resources",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-30T00:23:27Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

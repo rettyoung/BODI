@@ -1,0 +1,23 @@
+{
+ "id": "BILL:VA:ocd-bill/8d864370-cbc7-4b99-8932-987750e42e79:2026-12-29",
+ "jur": "VA",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 891",
+ "title": "Electric utilities; cost recovery; electric transmission and distribution infrastructure serving data centers.",
+ "filed": "2026-12-29",
+ "url": "https://openstates.org/va/bills/2027/SB891/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Referred to Committee on Commerce and Labor",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-30T00:23:27Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

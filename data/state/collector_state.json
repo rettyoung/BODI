@@ -12876,7 +12876,57 @@
   "PAGE:gov_al:https://governor.alabama.gov/newsroom/2026/12/governor-ivey-announces-award-of-56-9-million-contract-for-final-i-59-northbound-reconstruction-in-dekalb-county/": "2026-12-29",
   "PAGE:gov_mo:https://governor.mo.gov/press-releases/archive/governor-kehoe-announces-appointment-missouri-court-appeals-eastern-0": "2026-12-29",
   "BILL:MO:ocd-bill/c3c0251e-9960-42c6-b10f-ff75a3119f77:2026-12-28T06:00:00+00:00": "2026-12-29",
-  "BILL:NV:ocd-bill/51befab8-e6b8-45a9-be28-b1079a46f430:2026-07-31": "2026-12-29"
+  "BILL:NV:ocd-bill/51befab8-e6b8-45a9-be28-b1079a46f430:2026-07-31": "2026-12-29",
+  "NRC:ML26351A164": "2026-12-29",
+  "TX:59475-6697": "2026-12-30",
+  "TXDKT:5609": "2026-12-30",
+  "TXDKT:60658": "2026-12-30",
+  "TXDKT:60659": "2026-12-30",
+  "AZ:474390": "2026-12-30",
+  "AZ:474389": "2026-12-30",
+  "GA:229887": "2026-12-30",
+  "OK:21886792": "2026-12-30",
+  "OK:21886765": "2026-12-30",
+  "OK:21886763": "2026-12-30",
+  "OK:21886730": "2026-12-30",
+  "OK:21886724": "2026-12-30",
+  "OK:21886715": "2026-12-30",
+  "OK:21886649": "2026-12-30",
+  "OK:21886647": "2026-12-30",
+  "OK:21886537": "2026-12-30",
+  "OK:21886488": "2026-12-30",
+  "OK:21886487": "2026-12-30",
+  "OK:21886484": "2026-12-30",
+  "OK:21886483": "2026-12-30",
+  "OK:21886481": "2026-12-30",
+  "OK:21886480": "2026-12-30",
+  "OK:21886437": "2026-12-30",
+  "OK:21886240": "2026-12-30",
+  "OK:21886234": "2026-12-30",
+  "OK:21885763": "2026-12-30",
+  "OK:21885744": "2026-12-30",
+  "OK:21885648": "2026-12-30",
+  "MODKT:EF-2025-0246": "2026-12-30",
+  "MODKT:EM-2025-0243": "2026-12-30",
+  "MODKT:EO-2023-0105": "2026-12-30",
+  "MO:662010": "2026-12-30",
+  "PAGE:ercot_news:https://www.ercot.com/news/release/12292026-ercot-implements-executive": "2026-12-30",
+  "PAGE:gov_ga:https://gov.georgia.gov/press-releases/2026-12-23/gov-kemp-announces-state-court-district-attorney-appointments-0": "2026-12-30",
+  "PAGE:pjm_rpm:https://www.pjm.com/markets-and-operations/-/media/5694F31CA0AD456C9478615F04061D7D.ashx": "2026-12-30",
+  "PAGE:gov_al:https://governor.alabama.gov/newsroom/2026/12/governor-ivey-reminds-alabamians-of-sba-disaster-assistance-for-counties-impacted-by-hurricane-isaias/": "2026-12-30",
+  "RSS:pjm_insidelines:https://insidelines.pjm.com/?p=210475": "2026-12-30",
+  "RSS:google_blog:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "2026-12-30",
+  "RSS:canary:https://www.canarymedia.com/articles/clean-energy/iran-war-energy-transition-solar-oil-electric-vehicles": "2026-12-30",
+  "RSS:canary:https://www.canarymedia.com/articles/clean-energy/top-10-best-stories-2026": "2026-12-30",
+  "BILL:US:119-HR-11624:2026-12-28": "2026-12-30",
+  "BILL:MO:ocd-bill/1a6c1f5d-57eb-4881-bc9e-6e45470ddda7:2026-12-29T06:00:00+00:00": "2026-12-30",
+  "BILL:OH:ocd-bill/4c0f15ec-456f-4b32-8706-0126e92aa5e0:2025-10-01T04:00:00+00:00": "2026-12-30",
+  "BILL:VA:ocd-bill/16c73643-460b-47b0-bfcf-bd45b7b87734:2026-12-29": "2026-12-30",
+  "BILL:VA:ocd-bill/48e73aa7-d92f-4f30-8690-f28d63cc3c16:2026-12-29": "2026-12-30",
+  "BILL:VA:ocd-bill/8d864370-cbc7-4b99-8932-987750e42e79:2026-12-29": "2026-12-30",
+  "BILL:VA:ocd-bill/7533e455-fe79-4bb3-b050-2638078cfb28:2026-12-29": "2026-12-30",
+  "TXSC:orders:2026-12-29": "2026-12-30",
+  "AGENDA:storey:https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01072027-1424": "2026-12-30"
  },
  "sources": {
   "ferc": {
@@ -23258,13 +23308,13 @@
     },
     "ciks_date": "2026-12"
    },
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "tx_puct": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "az_acc": {
@@ -23273,18 +23323,18 @@
     "az_docs_route": "docket/{did}"
    },
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "ga_psc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "la_lpsc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "ok_occ": {
@@ -23448,22 +23498,43 @@
      "21867144": "CASE PUD 2026-000046 ENTRY NO. 130 FILED IN OCC COURT CLERK'S OFFICE ON 12/18/2026 - PAGE 1 OF 16 ",
      "21867078": "CASE PUD 2026-000046 ENTRY NO. 129 FILED IN OCC COURT CLERK'S OFFICE ON 12/18/2026 - PAGE 1 OF 16 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD",
      "21867071": "CASE PUD 2026-000046 ENTRY NO. 128 FILED IN OCC COURT CLERK'S OFFICE ON 12/18/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
-     "21865603": "CASE PUD 2026-000046 ENTRY NO. 127 FILED IN OCC COURT CLERK'S OFFICE ON 12/18/2026 - PAGE 1 OF 5 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD "
+     "21865603": "CASE PUD 2026-000046 ENTRY NO. 127 FILED IN OCC COURT CLERK'S OFFICE ON 12/18/2026 - PAGE 1 OF 5 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD ",
+     "21886792": "CASE PUD 2026-000046 ENTRY NO. 152 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 15 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD )",
+     "21886765": "CASE PUD 2026-000046 ENTRY NO. 151 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 7 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) CASE NO. PUD 2026-000046 APPROVING NE",
+     "21886763": "CASE PUD 2026-000046 ENTRY NO. 150 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 7 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) CASE NO. PUD 2026-000046 APPROVING NE",
+     "21886730": "CASE PUD 2026-000046 ENTRY NO. 149 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 8 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) CASE NO. PUD 2026-000046 APPROVING NE",
+     "21886724": "CASE PUD 2026-000046 ENTRY NO. 148 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 8 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) CASE NO. PUD 2026-000046 APPROVING NE",
+     "21886715": "CASE PUD 2026-000046 ENTRY NO. 147 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 8 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) CASE NO. PUD 2026-000046 APPROVING NE",
+     "21886649": "CASE PUD 2026-000046 ENTRY NO. 146 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD ",
+     "21886647": "CASE PUD 2026-000046 ENTRY NO. 145 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD ",
+     "21886537": "CASE PUD 2026-000046 ENTRY NO. 144 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION ) OF OKLAHOMA GAS AND ELECTRIC ) COMPANY FOR AN ORDER OF THE ) COMMISSION APPROVING ITS NEW ) EXTRA LARGE LOAD ",
+     "21886488": "CASE PUD 2026-000046 ENTRY NO. 142 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21886487": "CASE PUD 2026-000046 ENTRY NO. 141 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21886484": "CASE PUD 2026-000046 ENTRY NO. 140 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21886483": "CASE PUD 2026-000046 ENTRY NO. 139 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21886481": "CASE PUD 2026-000046 ENTRY NO. 138 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 5 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21886480": "CASE PUD 2026-000046 ENTRY NO. 137 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21886437": "CASE PUD 2026-000046 ENTRY NO. 136 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 4 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF OKLAHOMA GAS AND ELECTRIC COMPANY FOR AN ORDER OF THE COMMISSION CASE NO. PUD 2026-000046 APPROVING ITS NEW ",
+     "21886240": "CASE PUD 2026-000046 ENTRY NO. 135 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 5 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF OKLAHOMA GAS AND ELECTRIC COMPANY FOR AN ORDER OF THE COMMISSION CASE NO. PUD 2026-000046 APPROVING ITS NEW ",
+     "21886234": "CASE PUD 2026-000046 ENTRY NO. 134 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 9 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE ) APPLICATION OF OKLAHOMA GAS ) AND ELECTRIC COMPANY FOR AN ) CASE NO. PUD 2026-000046 ORDER OF THE COMMISSION ) APPROVING ",
+     "21885763": "CASE PUD 2026-000046 ENTRY NO. 133 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 3 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21885744": "CASE PUD 2026-000046 ENTRY NO. 132 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 2 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) FOR AN ORDER OF THE COMMISSION ) APPROVING ITS NEW EXTRA LARGE LOAD ) ",
+     "21885648": "CASE PUD 2026-000046 ENTRY NO. 131 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 6 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) CASE NO. PUD2026-000046 FOR AN ORDER OF THE COMMISSION ) APPROVING ITS"
     }
    },
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "ks_kcc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "nm_prc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "mo_efis": {
@@ -24218,40 +24289,43 @@
      "ET-2027-0174": "111414",
      "EX-2027-0179": "111507",
      "EO-2019-0046": "10826",
-     "ET-2019-0029": "11504"
+     "ET-2019-0029": "11504",
+     "EF-2025-0246": "94148",
+     "EM-2025-0243": "93980",
+     "EO-2023-0105": "11087"
     }
    },
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "al_psc": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-28",
-   "last_error": "robots.txt disallows https://www.pscpublicaccess.alabama.gov/pscpublicaccess/RSS/PSC/DocumentSearchRssfeed.aspx (ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.pscpublicaccess.alabama.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnec"
+   "last_ok": "2026-12-30",
+   "last_error": null
   },
   "watch_pages": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "rss": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "ir_decks": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "mirrors": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "last_error": null
   },
   "eia": {
@@ -24261,25 +24335,25 @@
     "last_period": "2026-10"
    },
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "congress": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "openstates": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "courtlistener": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "queues": {
    "consecutive_failures": 0,
@@ -26134,13 +26208,13 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "legistar": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "courts_state": {
    "consecutive_failures": 0,
@@ -26167,11 +26241,12 @@
      "2026-12-04",
      "2026-12-10",
      "2026-12-11",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-29"
     ]
    },
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "agendas": {
    "consecutive_failures": 0,
@@ -26234,6 +26309,7 @@
     "storey": {
      "known": [
       "https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01062026-1367",
+      "https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01072027-1424",
       "https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01142026-1366",
       "https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01202026-1368",
       "https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01212020-852",
@@ -26433,7 +26509,7 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "ercot_large_load": {
    "consecutive_failures": 0,
@@ -26462,7 +26538,7 @@
     "ercot_api_large_load_products": []
    },
    "last_error": null,
-   "last_ok": "2026-12-29"
+   "last_ok": "2026-12-30"
   },
   "nyiso_icap": {
    "consecutive_failures": 0,
@@ -26523,8 +26599,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 117,
- "last_run": "2026-12-29T04:54:31Z",
+ "runs": 118,
+ "last_run": "2026-12-30T00:28:42Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -29339,7 +29415,10 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-C122826-01": 1
+   "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-C122826-01": 2,
+   "AZ:474390": 1,
+   "AZ:474389": 1,
+   "GA:229887": 1
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -29664,26 +29743,27 @@
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-29-0424",
-  "started": "2026-12-29T04:24:39Z",
-  "finished": "2026-12-29T04:54:31Z",
+  "run_id": "2026-12-29-2356",
+  "started": "2026-12-29T23:56:12Z",
+  "finished": "2026-12-30T00:28:42Z",
   "event": "schedule",
-  "cron": "41 22 * * *"
+  "cron": "43 18 * * *"
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 42,
-  "legistar/pwcgov": 30,
-  "legistar/maricopa": 30,
-  "legistar/phoenix": 30,
-  "legistar/mesa": 30,
-  "legistar/columbus": 30,
-  "legistar/sanantonio": 30,
-  "legistar/fortworthgov": 30,
-  "legistar/kansascity": 30,
-  "legistar/washoe-nv": 30,
-  "rss/nrc_news": 1
+  "watch_pages/ferc_news": 43,
+  "legistar/pwcgov": 31,
+  "legistar/maricopa": 31,
+  "legistar/phoenix": 31,
+  "legistar/mesa": 31,
+  "legistar/columbus": 31,
+  "legistar/sanantonio": 31,
+  "legistar/fortworthgov": 31,
+  "legistar/kansascity": 31,
+  "legistar/washoe-nv": 31,
+  "watch_pages/nyiso_press": 1,
+  "watch_pages/gov_la": 1
  },
  "yield_failures": {
-  "AZ": 28
+  "AZ": 29
  }
 }

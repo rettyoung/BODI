@@ -1,0 +1,44 @@
+{
+ "id": "NRC:ML26351A164",
+ "jur": "US-Federal",
+ "source": "nrc_adams",
+ "kind": "filing",
+ "docket": "05000255",
+ "title": "Palisades (Holtec restart): Palisades Nuclear Plant - Milestone Schedule Update for Generic Letter 2004-02 Remaining Actions [['Letter', 'Schedule and Calendars']]",
+ "filed": "2026-12-29",
+ "entity": [
+  "Holtec Palisades, LLC"
+ ],
+ "url": "https://www.nrc.gov/docs/ML2635/ML26351A164.pdf",
+ "fetch": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26351A164.pdf"
+  }
+ ],
+ "meta": {
+  "project": "Palisades (Holtec restart)",
+  "accession": "ML26351A164",
+  "document_date": "2026-12-17"
+ },
+ "collected_at": "2026-12-29T23:56:49Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [
+  "emergency",
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.nrc.gov/docs/ML2635/ML26351A164.pdf",
+   "name": null,
+   "bytes": 165004,
+   "sha256": "1695ab3cdd2b8fee9920146c90d3f5f3282f1f1ab3cd1f6c2e7d4d80480044b0",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 3,
+   "truncated": false,
+   "text": "                                                         27780 Blue Star Highway, Covert, MI 49043\n\n\n\n\nPNP 2026-070\n                                                                                    GL 2004-02\n\nDecember 17, 2026\n\n\nATTN: Document Control Desk\nU.S. Nuclear Regulatory Commission\nWashington, DC 20555-0001\n\n                Palisades Nuclear Plant\n                NRC Docket No. 50-255\n                Renewed Facility Operating License No. DPR-20\n\nSubject:        Palisades Nuclear Plant – Milestone Schedule Update for Generic Letter 2004-02\n                Remaining Actions\n\nIn Reference 1, Holtec Palisades submitted a closure plan summary and proposed milestone\nschedule for closure of GL 2004-02, Potential Impact of Debris Blockage on Emergency\nRecirculation During Design Basis Accidents at Pressurized-Water Reactors for the Palisades\nNuclear Plant (PNP). In Reference 2, PNP submitted an updated milestone schedule update.\nThis letter provides an update to the milestone schedule.\n\nSince the Reference 2 update, PNP has completed a significant amount of insulation\nreplacements in the containment building and has also revised the debris generation, debris\ntransport and chemical effects calculations. In addition, specifications for completing\ncontainment sump strainer head loss and debris penetration testing, as well as chemical effects\ntesting, have been completed.\n\nPNP is in the process of finalizing contracts with the vendors who will oversee and perform the\nnecessary strainer head loss, debris penetration and chemical effects testing. Attachment 1\nprovides an updated closure plan summary and milestone schedule which reflects the\nanticipated testing schedule.\n\nShould you have any questions or require additional information, please contact Kyle Steffic,\nRegulatory Assurance Manager, at (269) 290-8915.\n\nThis letter contains no new regulatory commitments and no revisions to existing regulatory\ncommitments.\n\nRespectfully,\n\n Michael\n                Digitally signed by Michael Schultheis\n                DN: C=US, CN=Michael Schultheis,\n                O=Holtec - Palisades, OU=Site Vice\n\n\nSchultheis\n                President, E=m.schultheis@holtec.com\n                Reason: I am approving this document\n                Date: 2026.12.17 10:47:26 -05'00'\n\n\n\n\nMichael Schultheis\nSite Vice President\nHoltec Palisades\n\fPNP 2026-070\nPage 2 of 2\n\n\n\nReferences:   1. Holtec Palisades letter to NRC, Palisades Nuclear Plant – Milestone\n                 Schedule for Generic Letter 2004-02 Remaining Actions, dated December\n                 11, 2024 (ADAMS Accession No. ML24346A171)\n\n              2. Holtec Palisades letter to NRC, Palisades Nuclear Plant – Milestone\n                 Schedule Update for Generic Letter 2004-02 Remaining Actions, dated May\n                 28, 2026 (ADAMS Accession No. ML26149A013)\n\n\nAttachment:   Closure Plan Summary and Milestone Schedule for Generic Letter 2004-02\n              Resolution\n\n\ncc:   NRC Region III Regional Administrator\n      NRC Senior Resident Inspector – Palisades Nuclear Plant\n      NRC Project Manager – Palisades Nuclear Plant\n\f                                      ATTACHMENT 1\n                      Closure Plan Summary and Milestone Schedule for\n                              Generic Letter 2004-02 Resolution\n\nPNP has selected the risk-informed conditional failure probability (CFP) option for resolution of\nGL 2004-02. The CFP risk informed approach was selected for PNP because it most accurately\nevaluates PNP post-Loss of Coolant Accident (LOCA) conditions. This approach has been\nutilized by other licensees for successful resolution of GL 2004-02.\n\nPNP will evaluate if the CFP option remains preferred or if another option such as the alternate\nbreak methodology should be used to evaluate PNP post-LOCA conditions.\n\nPNP plans to evaluate in-vessel effects related to particulate, fibrous and chemical debris\nutilizing industry guidance documents. PNP will draw off industry operating experience to inform\nthe overall GL 2004-02 assessment.\n\nThe schedule provided below contains the major milestones for completion of the GL 2004-02\nresolution path activities at PNP.\n\n                               Milestone                                Milestone Completion\n                                                                                Date1\n NRC Public Meeting – Palisades Nuclear Plant GL 2004-02 / GSI-        Complete October 24,\n 191 Closure Plan                                                      2024\n Submit Updated GL 2004-02 Closure Plan to the Nuclear                 Complete December 11,\n Regulatory Commission (NRC)                                           2024 (ML24346A171)\n Develop calculations (debris generation, transport, chemical          Complete 1Q2026\n effects)\n Replace primary coolant system (PCS) insulation                       Complete 4Q2026\n Update calculations (debris generation, transport, chemical effects) Complete 4Q2026\n for replaced insulation\n Finalize strainer and chemical effects testing specifications and     Complete 4Q2026 per\n share updated milestone schedule with the NRC                         PNP 26-070\n Construct strainer and chemical effects test loops                    1Q2027\n Provide NRC detailed strainer and chemical effects testing            2Q2027\n schedule to facilitate NRC observations\n Conduct strainer head loss & penetration, chemical effects testing    2Q2027-3Q2027\n Decision Point – Use of Conditional Failure Probability or Alternate 3Q2027\n Break approach\n Finalize calculations (strainer structural qualification, in-vessel   4Q2027\n effects, Probabilistic Risk Assessment (PRA) inputs, Seismic\n LOCA frequency calculation, risk/uncertainty quantification)\n NRC Pre-submittal Meeting                                             4Q2027\n Submit Final Response and Close-out to GL 2004-02 per Revised 1Q2028\n Content Guide for Generic Letter 2004-02 Supplemental\n Responses, November 2007 (ML073110278)\nNotes:\n(1) Milestone dates are subject to change as implementation progresses.\n\f"
+  }
+ ]
+}

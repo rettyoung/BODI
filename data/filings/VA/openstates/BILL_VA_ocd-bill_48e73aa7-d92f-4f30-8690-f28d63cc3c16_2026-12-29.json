@@ -1,0 +1,23 @@
+{
+ "id": "BILL:VA:ocd-bill/48e73aa7-d92f-4f30-8690-f28d63cc3c16:2026-12-29",
+ "jur": "VA",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 890",
+ "title": "Siting of data centers; local referendum required.",
+ "filed": "2026-12-29",
+ "url": "https://openstates.org/va/bills/2027/SB890/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Referred to Committee on Local Government",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-30T00:23:27Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

@@ -1,0 +1,23 @@
+{
+ "id": "BILL:OH:ocd-bill/4c0f15ec-456f-4b32-8706-0126e92aa5e0:2025-10-01T04:00:00+00:00",
+ "jur": "OH",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 231",
+ "title": "Establish community energy program and pilot program",
+ "filed": "2025-10-01",
+ "url": "https://openstates.org/oh/bills/136/SB231/",
+ "fetch": [],
+ "meta": {
+  "session": "136",
+  "latest_action": "Referred to committee",
+  "query": "electric service agreement"
+ },
+ "collected_at": "2026-12-30T00:23:27Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [
+  "electric service agreement"
+ ],
+ "party_hits": [],
+ "documents": []
+}

@@ -1,0 +1,23 @@
+{
+ "id": "BILL:VA:ocd-bill/7533e455-fe79-4bb3-b050-2638078cfb28:2026-12-29",
+ "jur": "VA",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "SB 893",
+ "title": "Retail sales and use tax; data center exemption expiration.",
+ "filed": "2026-12-29",
+ "url": "https://openstates.org/va/bills/2027/SB893/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Referred to Committee on Finance and Appropriations",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-30T00:23:27Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

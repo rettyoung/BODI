@@ -1,0 +1,26 @@
+{
+ "id": "GA:229887",
+ "jur": "GA",
+ "source": "ga_psc",
+ "kind": "filing",
+ "docket": "56002",
+ "title": "Data Request from Commission Staff (STF-DEA-10)",
+ "filed": "2026-12-29",
+ "entity": "Staff",
+ "url": "https://psc.ga.gov/search/facts-document/?documentId=229887",
+ "fetch": [
+  {
+   "ga_document": 229887
+  }
+ ],
+ "collected_at": "2026-12-30T00:02:17Z",
+ "run_id": "2026-12-29-2356",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "{'ga_document': 229887}",
+   "error": "blocked: block page (captcha) at https://psc.ga.gov/search/facts-document/?documentId=229887"
+  }
+ ]
+}
