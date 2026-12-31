@@ -1,0 +1,25 @@
+{
+ "id": "MO:662105",
+ "jur": "MO",
+ "source": "mo_efis",
+ "kind": "filing",
+ "docket": "EA-2027-0113",
+ "title": "28",
+ "filed": "2026-12-30",
+ "url": "https://www.efis.psc.mo.gov/Case/FilingDisplay/662105",
+ "fetch": [
+  {
+   "mo_filing": "662105"
+  }
+ ],
+ "collected_at": "2026-12-31T12:53:17Z",
+ "run_id": "2026-12-31-1243",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904237",
+   "error": "blocked: block page (incapsula) at https://www.efis.psc.mo.gov/Document/Display/904237"
+  }
+ ]
+}

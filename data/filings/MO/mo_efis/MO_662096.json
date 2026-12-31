@@ -1,0 +1,38 @@
+{
+ "id": "MO:662096",
+ "jur": "MO",
+ "source": "mo_efis",
+ "kind": "filing",
+ "docket": "EA-2027-0113",
+ "title": "19 — Assumptions for Energy Capability Positions New Resources Simple Cycle Gas Capacity Factors • Base Permitting (e.g., Castle Bluff) – 30% • Constrained Permitting (e.g., Big Hollow) – 20% Combined Cycle Gas Capacity Facto",
+ "filed": "2026-12-30",
+ "url": "https://www.efis.psc.mo.gov/Case/FilingDisplay/662096",
+ "fetch": [
+  {
+   "mo_filing": "662096"
+  }
+ ],
+ "collected_at": "2026-12-31T12:54:31Z",
+ "run_id": "2026-12-31-1243",
+ "keywords": [
+  "IRP",
+  "battery storage",
+  "combined cycle",
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904206",
+   "name": null,
+   "bytes": 1154773,
+   "sha256": "01d117f4dc81c3aaafb6663bcf6fd74f1517cc1dff9f66d28e0994d5f6cdd92f",
+   "ctype": "application/pdf",
+   "quality": "text_layer",
+   "ocr": false,
+   "pages": 1,
+   "truncated": false,
+   "text": "Assumptions for Energy Capability Positions\n\nNew Resources\n\nSimple Cycle Gas Capacity Factors\n   • Base Permitting (e.g., Castle Bluff) – 30%\n   • Constrained Permitting (e.g., Big Hollow) – 20%\nCombined Cycle Gas Capacity Factor – 80%\nWind Capacity Factor – 42%\nSolar Capacity Factor – 26%\nBattery Storage Net Energy – As modeled with IRP assumptions\nNuclear – As modeled with IRP assumptions\n\nExisting Resources\n\nLabadie Capacity Factor – 75%\nSioux Generation – As modeled with IRP assumptions and under low carbon price\nNuclear – As modeled with IRP assumptions\nHydro – As modeled with IRP assumptions\nPumped Hydro – As modeled with IRP assumptions\n\nCTG Fleet – Operating hours based on permit limits as follows (per unit):\n\nAudrain – 2,500 hours\nPeno Creek – 1,000 hours\nGoose Creek – 58 hours (average)*\nKinmundy – 71 hours (average)*\nPinckneyville 1-4 – 590 hours (average)*\nPinckneyville 5-8 – 32 hours (average)*\nRaccoon Creek – 26 hours (average)*\nVenice – 142 hours (average)*\n\n* Note: Illinois CTG limits based on 2018-2020 actual production as required by the 2021\nClimate and Equitable Jobs Act.\n\n\n\n\n                                                                   SCHEDULE MM-D2\n\f"
+  }
+ ]
+}

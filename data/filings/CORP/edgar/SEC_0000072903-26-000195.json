@@ -1,0 +1,48 @@
+{
+ "id": "SEC:0000072903-26-000195",
+ "jur": "CORP",
+ "source": "edgar",
+ "kind": "disclosure",
+ "docket": null,
+ "title": "Xcel 8-K 8-K items 7.01",
+ "filed": "2026-12-31",
+ "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/",
+ "entity": "Xcel",
+ "fetch": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+  }
+ ],
+ "meta": {
+  "form": "8-K",
+  "items": [
+   "7.01"
+  ],
+  "cik": "0000072903",
+  "market_participant": false
+ },
+ "collected_at": "2026-12-31T12:47:36Z",
+ "run_id": "2026-12-31-1243",
+ "keywords": [
+  "data center",
+  "electric service agreement",
+  "hyperscale",
+  "large load",
+  "nuclear"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+   "name": null,
+   "bytes": 30595,
+   "sha256": "b563ae5044f961a73e21dcd4b3b647741f01e465c5328bb8245de0eda41f762f",
+   "ctype": "text/html",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "xel-20261230\nFALSE\nXCEL ENERGY INC\n0000072903\nMN\n0000072903\n2026-12-30\n2026-12-30\n0000072903\nus-gaap:CommonStockMember\n2026-12-30\n2026-12-30\n0000072903\nxel:A6.25JuniorSubordinatedNotesDue2085Member\n2026-12-30\n2026-12-30\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM \n8-K\n\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of\nthe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported) \nDecember 30, 2026\n\nXcel Energy Inc.\n(Exact name of registrant as specified in its charter)\nMinnesota\n(State or other jurisdiction of incorporation)\n001-3034\n41-0448030\n(Commission File Number)\n(IRS Employer Identification No.)\n414 Nicollet Mall\nMinneapolis\nMinnesota\n55401\n(Address of Principal Executive Offices)\n(Zip Code)\n612\n330-5500\n(Registrant’s Telephone Number, Including Area Code)\nN/A\n(Former Name, Former Address and Former Fiscal Year, if Changed Since Last Report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\n\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\n\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\n\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\n\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading Symbol(s)\nName of each exchange on which registered\nCommon Stock, $2.50 par value per share\nXEL\nNasdaq Stock Market LLC\n6.25% Junior Subordinated Notes due 2085\nXELLL\nNasdaq Stock Market LLC\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).\nEmerging growth company \n☐\n\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n\n☐\nItem 7.01    Regulation FD Disclosure\nIn December 2026, Xcel Energy, Inc., a Minnesota corporation (“Xcel Energy”), entered into a 20-year electric service agreement with a hyperscaler for a data center supported by approximately 4,400 MW (3,000 MW company-owned and 1,400 MW from power purchase agreements) of new generation resources with an incremental capital investment of approximately $8 billion. Under the agreement, the site customer will be responsible for the incremental costs associated with serving its new load for the duration of the agreement with relevant credit protections, consistent with applicable regulatory requirements. The regulatory filings seeking approval of the Electric Service Agreement and associated generation resources are expected in 2027.\nExcept for the historical statements contained in this report, the matters discussed herein are forward-looking statements that are subject to certain risks, uncertainties and assumptions. Such forward-looking statements, including those relating to our expectations and intentions regarding regulatory proceedings, as well as assumptions and other statements are intended to be identified in this document by the words “anticipate,” “believe,” “could,” “estimate,” “expect,” “intend,” “may,” “objective,” “outlook,” “plan,” “project,” “possible,” “potential,” “should,” “will,” “would” and similar expressions. Actual results may vary materially. Forward-looking statements speak only as of the date they are made, and we expressly disclaim any obligation to update any forward-looking information. The following factors, in addition to those discussed in Xcel Energy’s Annual Report on Form 10-K for the fiscal year ended Dec. 31, 2025 and subsequent filings with the SEC, could cause actual results to differ materially from management expectations as suggested by such forward-looking information: operational safety, including our nuclear generation facilities and other utility operations; successful long-term operational planning; risks associated with wildfires; commodity risks associated with energy markets and production; rising energy prices and fuel costs; qualified employee workforce and third-party contractor factors; reputational impacts of actions by employees, directors, or third-parties; our ability to recover costs and our subsidiaries’ ability to recover costs from customers; risks associated with the growth in large load customers; changes in regulation; reductions in our credit ratings and the cost of maintaining certain contractual relationships; general economic conditions, including recessionary conditions, inflation rates, monetary fluctuations, supply chain constraints and their impact on capital expenditures and/or the ability of Xcel Energy Inc. and its subsidiaries to obtain financing on favorable terms; availability or cost of capital; our customers’ and counterparties’ ability to pay their debts to us; assumptions and costs relating to funding our employee benefit plans and health care benefits; our subsidiaries’ ability to make dividend payments; tax laws; uncertainty regarding epidemics; effects of geopolitical events, including war and acts of terrorism; cybersecurity threats and data security breaches; seasonal weather patterns; changes in environmental laws and regulations; climate change and other weather events; natural disaster and resource depletion, including compliance with any accompanying legislative and regulatory changes; costs of potential regulatory penalties and wildfire damages in excess of liability insurance coverage; regulatory changes and/or limitations related to the use of natural gas as an energy source; challenging labor market conditions and our ability to attract and retain a qualified workforce; and our ability to execute on our strategies or achieve expectations related to environmental, social and governance matters including as a result of evolving legal, regulatory and other standards, processes, and assumptions, the pace of scientific and technological developments, increased costs, the availability of requisite financing and changes in carbon markets.\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nDecember 31, 2026\nXcel Energy Inc. \n(a Minnesota corporation)\n/s/ BRIAN J. VAN ABEL\nBrian J. Van Abel\nExecutive Vice President, Chief Financial Officer"
+  }
+ ]
+}

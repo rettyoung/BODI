@@ -1,0 +1,23 @@
+{
+ "id": "BILL:MO:ocd-bill/71fabd94-b360-4468-a4d4-67e7b799da05:2026-12-30T06:00:00+00:00",
+ "jur": "MO",
+ "source": "openstates",
+ "kind": "legislation",
+ "docket": "HB 780",
+ "title": "Provides for moratorium on data centers",
+ "filed": "2026-12-30",
+ "url": "https://openstates.org/mo/bills/2027/HB780/",
+ "fetch": [],
+ "meta": {
+  "session": "2027",
+  "latest_action": "Prefiled (H)",
+  "query": "data center"
+ },
+ "collected_at": "2026-12-31T13:13:05Z",
+ "run_id": "2026-12-31-1243",
+ "keywords": [
+  "data center"
+ ],
+ "party_hits": [],
+ "documents": []
+}

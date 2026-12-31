@@ -12947,11 +12947,67 @@
   "RSS:canary:https://www.canarymedia.com/articles/clean-energy/10-charts-us-energy-transition": "2026-12-30",
   "BILL:OK:ocd-bill/f6f4d6d8-6759-434b-bc78-940b2d4e397e:2027-02-01": "2026-12-30",
   "COURT:o:11457976": "2026-12-30",
-  "AGENDA:storey:https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01052027-1425": "2026-12-30"
+  "AGENDA:storey:https://www.storeycounty.org/AgendaCenter/ViewFile/Agenda/_01052027-1425": "2026-12-30",
+  "FR:2026-26624": "2026-12-31",
+  "FR:2026-26592": "2026-12-31",
+  "SEC:0000922224-26-000056": "2026-12-31",
+  "SEC:0000072903-26-000195": "2026-12-31",
+  "TX:59475-6699": "2026-12-31",
+  "TXDKT:60668": "2026-12-31",
+  "NM:DOC-000622437-26": "2026-12-31",
+  "NMDKT:26-0000227": "2026-12-31",
+  "NMDKT:26-0000226": "2026-12-31",
+  "NMDKT:26-0000225": "2026-12-31",
+  "MODKT:EO-2027-0184": "2026-12-31",
+  "MODKT:ER-2027-0183": "2026-12-31",
+  "MO:662109": "2026-12-31",
+  "MO:662108": "2026-12-31",
+  "MO:662107": "2026-12-31",
+  "MO:662106": "2026-12-31",
+  "MO:662105": "2026-12-31",
+  "MO:662104": "2026-12-31",
+  "MO:662103": "2026-12-31",
+  "MO:662102": "2026-12-31",
+  "MO:662101": "2026-12-31",
+  "MO:662100": "2026-12-31",
+  "MO:662099": "2026-12-31",
+  "MO:662098": "2026-12-31",
+  "MO:662097": "2026-12-31",
+  "MO:662096": "2026-12-31",
+  "MO:662095": "2026-12-31",
+  "MO:662094": "2026-12-31",
+  "MO:662093": "2026-12-31",
+  "MO:662092": "2026-12-31",
+  "MO:662091": "2026-12-31",
+  "MO:662090": "2026-12-31",
+  "MO:662089": "2026-12-31",
+  "MO:662088": "2026-12-31",
+  "MO:662087": "2026-12-31",
+  "MO:662086": "2026-12-31",
+  "MO:662085": "2026-12-31",
+  "MO:662084": "2026-12-31",
+  "MO:662083": "2026-12-31",
+  "MO:662082": "2026-12-31",
+  "MO:662081": "2026-12-31",
+  "MO:662080": "2026-12-31",
+  "MO:662079": "2026-12-31",
+  "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-B123026-01": "2026-12-31",
+  "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-A123026-01": "2026-12-31",
+  "PAGE:doe_news:https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands": "2026-12-31",
+  "PAGE:doe_news:https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance": "2026-12-31",
+  "RSS:amazon_news:https://www.aboutamazon.com/news/community/amazon-investment-wyoming-jobs-infrastructure-small-business": "2026-12-31",
+  "RSS:amazon_news:https://www.aboutamazon.com/news/community/amazon-investment-alabama-jobs-infrastructure-small-business": "2026-12-31",
+  "RSS:amazon_news:https://www.aboutamazon.com/news/community/amazon-investment-north-dakota-jobs-infrastructure-small-business": "2026-12-31",
+  "RSS:canary:https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news": "2026-12-31",
+  "IR:https://s202.q4cdn.com/586283047/files/doc_presentations/2026/12/XEL-Investor-Presentation-December-2026.pdf": "2026-12-31",
+  "BILL:US:119-HR-2916:2026-12-30": "2026-12-31",
+  "BILL:US:119-HRES-268:2025-03-27": "2026-12-31",
+  "BILL:MO:ocd-bill/71fabd94-b360-4468-a4d4-67e7b799da05:2026-12-30T06:00:00+00:00": "2026-12-31",
+  "COURT:o:11458638": "2026-12-31"
  },
  "sources": {
   "ferc": {
-   "consecutive_failures": 20,
+   "consecutive_failures": 21,
    "data": {},
    "last_ok": "2026-11-11",
    "last_error": "HTTP 403 for https://elibrary.ferc.gov/eLibraryWebAPI/api/Search/AdvancedSearch"
@@ -12961,7 +13017,7 @@
    "data": {
     "combined_notices_caught_up": "2026-12-01"
    },
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "edgar": {
@@ -23329,13 +23385,13 @@
     },
     "ciks_date": "2026-12"
    },
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "tx_puct": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "az_acc": {
@@ -23344,18 +23400,18 @@
     "az_docs_route": "docket/{did}"
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "ga_psc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "la_lpsc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "ok_occ": {
@@ -23543,19 +23599,19 @@
      "21885648": "CASE PUD 2026-000046 ENTRY NO. 131 FILED IN OCC COURT CLERK'S OFFICE ON 12/29/2026 - PAGE 1 OF 6 BEFORE THE CORPORATION COMMISSION OF THE STATE OF OKLAHOMA IN THE MATTER OF THE APPLICATION OF ) OKLAHOMA GAS AND ELECTRIC COMPANY ) CASE NO. PUD2026-000046 FOR AN ORDER OF THE COMMISSION ) APPROVING ITS"
     }
    },
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "ks_kcc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "nm_prc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "mo_efis": {
@@ -24313,40 +24369,42 @@
      "ET-2019-0029": "11504",
      "EF-2025-0246": "94148",
      "EM-2025-0243": "93980",
-     "EO-2023-0105": "11087"
+     "EO-2023-0105": "11087",
+     "EO-2027-0184": "111597",
+     "ER-2027-0183": "111595"
     }
    },
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "al_psc": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "watch_pages": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "rss": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "ir_decks": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "mirrors": {
    "consecutive_failures": 0,
    "data": {},
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_error": null
   },
   "eia": {
@@ -24356,25 +24414,25 @@
     "last_period": "2026-10"
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "congress": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "openstates": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "courtlistener": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "queues": {
    "consecutive_failures": 0,
@@ -26229,13 +26287,13 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "legistar": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "courts_state": {
    "consecutive_failures": 0,
@@ -26267,7 +26325,7 @@
     ]
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "agendas": {
    "consecutive_failures": 0,
@@ -26531,7 +26589,7 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "ercot_large_load": {
    "consecutive_failures": 0,
@@ -26560,22 +26618,22 @@
     "ercot_api_large_load_products": []
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "nyiso_icap": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "nrc_adams": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "ferc_forms": {
-   "consecutive_failures": 10,
+   "consecutive_failures": 11,
    "data": {},
    "last_error": "HTTP 403 for https://ecollection.ferc.gov/api/rssfeed",
    "last_ok": "2026-12-14"
@@ -26589,13 +26647,13 @@
     ]
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "studies": {
    "consecutive_failures": 0,
    "data": {},
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "regulations_gov": {
    "consecutive_failures": 0,
@@ -26613,7 +26671,7 @@
     }
    },
    "last_error": null,
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   }
  },
  "baselined": [
@@ -26621,8 +26679,8 @@
   "ir_decks",
   "mirrors"
  ],
- "runs": 119,
- "last_run": "2026-12-30T17:04:10Z",
+ "runs": 120,
+ "last_run": "2026-12-31T13:19:57Z",
  "baselined_keys": [
   "ir:AEP",
   "ir:Ameren",
@@ -27125,6 +27183,8 @@
    "AZ:474294",
    "AZ:474308",
    "AZ:474323",
+   "AZ:474389",
+   "AZ:474390",
    "AZDKT:E-00000A-25-0235",
    "AZDKT:E-01345A-25-0257",
    "AZDKT:E-01345A-26-0006",
@@ -27786,6 +27846,7 @@
    "GA:229685",
    "GA:229705",
    "GA:229830",
+   "GA:229887",
    "IR:https://d18rn0p25nwr6d.cloudfront.net/CIK-0001002910/5c9cd227-ab4a-4507-8099-0d0f9f6dfe17.pdf",
    "KS:minutes:20260915",
    "KS:minutes:20260917",
@@ -29438,9 +29499,16 @@
    "TX:59611-8"
   ],
   "attempts": {
-   "AZ:474390": 2,
-   "AZ:474389": 2,
-   "GA:229887": 2
+   "MO:662109": 1,
+   "MO:662108": 1,
+   "MO:662107": 1,
+   "MO:662106": 1,
+   "MO:662105": 1,
+   "MO:662104": 1,
+   "MO:662103": 1,
+   "MO:662102": 1,
+   "MO:662101": 1,
+   "MO:662087": 1
   },
   "doc_retries": {
    "TX:58482-36": 1,
@@ -29761,28 +29829,34 @@
    "MO:661537": 3,
    "MO:661833": 1,
    "GA:229830": 4,
-   "REGS:comment:EPA-HQ-OAR-2025-0163-0606": 4
+   "REGS:comment:EPA-HQ-OAR-2025-0163-0606": 4,
+   "MO:662097": 1,
+   "MO:662098": 1,
+   "MO:662099": 1,
+   "PAGE:ercot_notice_archive:https://www.ercot.com/services/comm/mkt_notices/M-C122826-01": 1
   }
  },
  "last_full_run": {
-  "run_id": "2026-12-30-1629",
-  "started": "2026-12-30T16:29:51Z",
-  "finished": "2026-12-30T17:04:10Z",
+  "run_id": "2026-12-31-1243",
+  "started": "2026-12-31T12:43:14Z",
+  "finished": "2026-12-31T13:19:57Z",
   "event": "schedule",
-  "cron": "41 8 * * *"
+  "cron": "43 4 * * *"
  },
  "sub_failures": {
-  "watch_pages/ferc_news": 44,
-  "legistar/pwcgov": 32,
-  "legistar/maricopa": 32,
-  "legistar/phoenix": 32,
-  "legistar/mesa": 32,
-  "legistar/columbus": 32,
-  "legistar/sanantonio": 32,
-  "legistar/fortworthgov": 32,
-  "legistar/kansascity": 32,
-  "legistar/washoe-nv": 32,
-  "watch_pages/gov_la": 2
+  "watch_pages/ferc_news": 45,
+  "legistar/pwcgov": 33,
+  "legistar/maricopa": 33,
+  "legistar/phoenix": 33,
+  "legistar/mesa": 33,
+  "legistar/columbus": 33,
+  "legistar/sanantonio": 33,
+  "legistar/fortworthgov": 33,
+  "legistar/kansascity": 33,
+  "legistar/washoe-nv": 33,
+  "watch_pages/gov_la": 3,
+  "watch_pages/nyiso_press": 1,
+  "rss/pjm_insidelines": 1
  },
  "yield_failures": {
   "AZ": 29

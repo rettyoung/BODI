@@ -1,0 +1,75 @@
+{
+ "id": "MO:662099",
+ "jur": "MO",
+ "source": "mo_efis",
+ "kind": "filing",
+ "docket": "EA-2027-0113",
+ "title": "22",
+ "filed": "2026-12-30",
+ "url": "https://www.efis.psc.mo.gov/Case/FilingDisplay/662099",
+ "fetch": [
+  {
+   "mo_filing": "662099"
+  }
+ ],
+ "meta": {
+  "docs_capped": {
+   "listed": 18,
+   "read": 6
+  }
+ },
+ "collected_at": "2026-12-31T12:54:08Z",
+ "run_id": "2026-12-31-1243",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904211",
+   "error": "blocked: block page (incapsula) at https://www.efis.psc.mo.gov/Document/Display/904211"
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904212",
+   "name": null,
+   "bytes": 32735,
+   "sha256": "d8586f71620bd5223113d518e40507b552e2098303c3d50408c2b64844c0f66a",
+   "ctype": "application/pdf",
+   "quality": "ocr",
+   "ocr": true,
+   "pages": 1,
+   "truncated": false,
+   "text": "EA-2027-0113\n\nSCHEDULE KD-D1\n\nCONFIDENTIAL IN ITS\nENTIRETY\n\n20 CSR 4240-2.135(2)(A)6,7\n"
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904213",
+   "error": "blocked: block page (incapsula) at https://www.efis.psc.mo.gov/Document/Display/904213"
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904214",
+   "name": null,
+   "bytes": 40135,
+   "sha256": "dfc1e0282085831c85cf632bb32612169b1c583df33f76b9a602edc2a43db4bc",
+   "ctype": "application/pdf",
+   "quality": "ocr",
+   "ocr": true,
+   "pages": 1,
+   "truncated": false,
+   "text": "EA-2027-0113\n\nSCHEDULE KD-D2\n\nCONFIDENTIALINITS\nENTIRETY\n\n20 CSR 4240-2.135(2)(A)6\n"
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904215",
+   "error": "blocked: block page (incapsula) at https://www.efis.psc.mo.gov/Document/Display/904215"
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904216",
+   "name": null,
+   "bytes": 53166,
+   "sha256": "5044a5fa13adedca9ab967a8edec4469bfa840dada895631cc2e45ef9d0d01d5",
+   "ctype": "application/pdf",
+   "quality": "ocr",
+   "ocr": true,
+   "pages": 1,
+   "truncated": false,
+   "text": "EA-2027-0113\n\nSCHEDULE KD-D5\n\nCONFIDENTIALINITS\nENTIRETY\n\n20 CSR 4240-2.135(2)(A)6,7\n"
+  }
+ ]
+}

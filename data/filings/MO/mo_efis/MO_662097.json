@@ -1,0 +1,37 @@
+{
+ "id": "MO:662097",
+ "jur": "MO",
+ "source": "mo_efis",
+ "kind": "filing",
+ "docket": "EA-2027-0113",
+ "title": "20",
+ "filed": "2026-12-30",
+ "url": "https://www.efis.psc.mo.gov/Case/FilingDisplay/662097",
+ "fetch": [
+  {
+   "mo_filing": "662097"
+  }
+ ],
+ "collected_at": "2026-12-31T12:54:26Z",
+ "run_id": "2026-12-31-1243",
+ "keywords": [],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904207",
+   "error": "blocked: block page (incapsula) at https://www.efis.psc.mo.gov/Document/Display/904207"
+  },
+  {
+   "url": "https://www.efis.psc.mo.gov/Document/Display/904208",
+   "name": null,
+   "bytes": 48176,
+   "sha256": "d7634985a3345729e451e6758e208ef105872c72eee14daff8c032271478378b",
+   "ctype": "application/pdf",
+   "quality": "ocr",
+   "ocr": true,
+   "pages": 1,
+   "truncated": false,
+   "text": "Scenarios\n(Used in Direct Testimony & Corporate\nFinancial Project Models)\nCastle Bluff Base Case\nEsther Base Case\nBailey Base Case\n\nTax\n\nTechnology Credit\n\nFuel Cell\nFuel Cell\nFuel Cell\n\nMethod\nTc\nIc\nITC\n\nHIGHLY CONFIDENTIAL\n\ni | |_| In-service\nMa: nA ™\n= =\n\nLites\nRate\n20% 1 Ml BE 0 BE 07\n20% 1 Mt BE Bb 2mm Bp\n20% oe ee ee ee\n\nSchedule MM-D3\nP\n\nAnnual\nMWhrs\n\n332,672\n486,837\n486,837\n"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "SEC:0000922224-26-000056",
+ "jur": "CORP",
+ "source": "edgar",
+ "kind": "disclosure",
+ "docket": null,
+ "title": "PPL 8-K 8-K items 8.01",
+ "filed": "2026-12-30",
+ "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000056/",
+ "entity": "PPL",
+ "fetch": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000056/ppl-20261230.htm"
+  }
+ ],
+ "meta": {
+  "form": "8-K",
+  "items": [
+   "8.01"
+  ],
+  "cik": "0000922224",
+  "market_participant": false
+ },
+ "collected_at": "2026-12-31T12:47:33Z",
+ "run_id": "2026-12-31-1243",
+ "keywords": [
+  "ESA"
+ ],
+ "party_hits": [],
+ "documents": [
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000056/ppl-20261230.htm",
+   "name": null,
+   "bytes": 48034,
+   "sha256": "05d7a8d92002faa1394d70fc74a6a097451f5c35aebcd2501c0bdc9481aff471",
+   "ctype": "text/html",
+   "quality": "html",
+   "ocr": false,
+   "pages": null,
+   "truncated": false,
+   "text": "ppl-20261230\nfalse\n0000922224\nfalse\n0000060549\nKentucky\nVirginia\nfalse\n0000055387\nKentucky\nVirginia\n0000922224\n2026-12-30\n2026-12-30\n0000922224\nppl:PplElectricUtilitiesCorpMember\n2026-12-30\n2026-12-30\n0000922224\nppl:LouisvilleGasAndElectricCoMember\n2026-12-30\n2026-12-30\n0000922224\nppl:KentuckyUtilitiesCoMember\n2026-12-30\n2026-12-30\n0000922224\nus-gaap:CommonStockMember\n2026-12-30\n2026-12-30\n0000922224\nppl:A2007SeriesADue2067Member\n2026-12-30\n2026-12-30\n0000922224\nppl:PPLCorporateUnitsMember\n2026-12-30\n2026-12-30\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n\nFORM \n8-K\n\nCURRENT REPORT\n\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 \nDate of Report (Date of earliest event reported):  \nDecember 30, 2026\n\nCommission File\nNumber\nRegistrant; \nState of Incorporation;\nAddress and Telephone Number\nIRS Employer\nIdentification No.\n1-11459\nPPL Corporation\n23-2758192\n(Exact name of Registrant as specified in its charter)\nPennsylvania\n645 Hamilton Street\nAllentown,\nPA\n18101\n(610)\n\n774-5151\n1-2893\nLouisville Gas and Electric Company\n61-0264150\n(Exact name of Registrant as specified in its charter)\nKentucky and Virginia\n820 West Broadway\nLouisville,\nKY\n40202\n(502)\n627-2000\n1-3464\nKentucky Utilities Company\n61-0247570\n(Exact name of Registrant as specified in its charter)\nKentucky and Virginia\nOne Quality Street\nLexington,\nKY\n40507-1462\n(502)\n627-2000\n\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading Symbol:\nName of each exchange on which registered\nCommon Stock of PPL Corporation\nPPL\nNew York Stock Exchange\nJunior Subordinated Notes of PPL Capital Funding, Inc.\n2007 Series A due 2067\nPPL/67\nNew York Stock Exchange\nCorporate Units of PPL Corporation\nPPLC\nNew York Stock Exchange\nIndicate by a check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\n☐\nPPL Corporation\n☐\nLouisville Gas and Electric Company\n☐\nKentucky Utilities Company\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nPPL Corporation\n☐\nLouisville Gas and Electric Company\n☐\nKentucky Utilities Company\nSection 8 - Other Events\nItem 8.01 Other Events\nOn December 30, 2026, Louisville Gas and Electric Company (\"LG&E\") and Kentucky Utilities Company (\"KU\", and collectively with LG&E, the \"Companies\") filed an application with the Kentucky Public Service Commission (\"KPSC\") for increases in annual electricity revenues at LG&E and KU and annual gas revenues at LG&E.\nThe application requests an increase in annual electricity revenues of approximately $107 million at LG&E and $210 million at KU, and an increase in annual gas revenues of approximately $40 million at LG&E. The proposed revenue increases would be an increase of 7.2% at LG&E and 9.4% at KU in electricity revenues, and an increase of 8.2% in gas revenues at LG&E.\nThe application is based on a forecasted test year ending July 31, 2028 and a requested authorized return-on-equity of 10.5% for base rates and relevant adjustment mechanisms. Subject to KPSC approval, the requested rates would become effective on August 1, 2027.\nThe application includes a request to make permanent the Companies' existing Pilot Generation Recovery Adjustment Clause, which relates primarily to recovery of certain costs of planned new generation assets at the Companies. The application also includes requests regarding certain accounting and regulatory treatments and other matters.\nThe requested revenue increases primarily reflect continued investments in infrastructure and information technology systems, increased depreciation expense and higher costs of capital.\nThe Companies' separate corporate legal entity merger transaction remains planned for January 1, 2027.  Consistent with prior regulatory proceedings and related transition processes, the current rate filing seeks approval for continued separate rate bases and tariffs for the Companies' respective service territories and customers, pending future rate harmonization applications or proceedings.\nThe KPSC proceedings have been designated as Case No. 2026-00337 for LG&E and KU.\nCautionary Statement on Forward-Looking Statements\nStatements in this report regarding future events and their timing, including statements as to future costs or expenses, regulation, corporate strategy and performance, are \"forward-looking statements\" within the meaning of the federal securities laws. Although PPL Corporation and the Companies believe that the expectations and assumptions reflected in these forward-looking statements are reasonable, these expectations, assumptions and statements are subject to a number of risks and uncertainties, and actual results may differ materially from the results discussed in the statements. The following are among the important factors that could cause actual results to differ materially from the forward-looking statements: subsequent phases of rate proceedings and regulatory cost recovery; market demand and prices for electricity and natural gas; political, regulatory or economic conditions in states and regions where the Companies conduct business; final negotiated terms and conditions in any prospective contracts and the progress of actual construction, purchase or installation of assets or operations. All forward-looking statements should be considered in light of these important factors and in conjunction with PPL Corporation's and the Companies' Form 10-K and other reports on file with the Securities and Exchange Commission.\nSIGNATURES\n\nPursuant to the requirements of the Securities Exchange Act of 1934, each Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\n\nPPL CORPORATION\nBy:\n/s/ Marlene C. Beers\nMarlene C. Beers\nVice President and Controller\nLOUISVILLE GAS AND ELECTRIC COMPANY\nBy:\n/s/ Marlene C. Beers\nMarlene C. Beers\nVice President and Controller\nKENTUCKY UTILITIES COMPANY\nBy:\n/s/ Marlene C. Beers\nMarlene C. Beers\nVice President and Controller\n\nDated:  December 30, 2026"
+  }
+ ]
+}
