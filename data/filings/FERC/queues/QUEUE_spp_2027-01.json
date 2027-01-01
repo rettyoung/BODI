@@ -1,0 +1,23 @@
+{
+ "id": "QUEUE:spp:2027-01",
+ "jur": "FERC",
+ "source": "queues",
+ "kind": "queue_delta",
+ "docket": null,
+ "title": "SPP interconnection queue — 2027-01: 1 new projects ≥100 MW in tracked states",
+ "filed": "2027-01-01",
+ "url": "https://opsportal.spp.org/Studies/GIActive",
+ "fetch": [],
+ "meta": {
+  "rto": "SPP",
+  "summary": "New projects:\nNM Roosevelt — 0 — GEN-2026-SR41 — 200 MW (queue id GEN-2026-SR41)\n\nTotals by state:\nKS: 27,054 -> 27,039 MW (-15); 117 projects\nLA: 2,299 -> 2,299 MW (+0); 9 projects\nMO: 8,644 -> 8,614 MW (-30); 47 projects\nNM: 6,974 -> 7,064 MW (+90); 37 projects\nOK: 39,305 -> 38,907 MW (-398); 188 projects\nTX: 17,445 -> 17,445 MW (-0); 70 projects"
+ },
+ "collected_at": "2027-01-01T13:52:08Z",
+ "run_id": "2027-01-01-1310",
+ "keywords": [
+  "interconnection",
+  "queue"
+ ],
+ "party_hits": [],
+ "documents": []
+}

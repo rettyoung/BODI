@@ -1,0 +1,23 @@
+{
+ "id": "QUEUE:pjm_serial:2027-01",
+ "jur": "FERC",
+ "source": "queues",
+ "kind": "queue_delta",
+ "docket": null,
+ "title": "PJM (serial and expedited) interconnection queue — 2027-01: 1 new projects ≥100 MW in tracked states",
+ "filed": "2027-01-01",
+ "url": "https://www.pjm.com/planning/service-requests/serial-service-request-status",
+ "fetch": [],
+ "meta": {
+  "rto": "PJM",
+  "summary": "New projects:\nIL Will — Aurora 138 kV — Storage — 1,056 MW (queue id AG1-513; Pending Termination / Generation Interconnection / ComEd / 6/1/2028)\n\nTotals by state:\nIL: 6,378 -> 7,334 MW (+956); 22 projects\nNC: 2,197 -> 2,197 MW (+0); 13 projects\nOH: 10,346 -> 9,815 MW (-531); 61 projects\nPA: 5,099 -> 5,004 MW (-95); 45 projects\nVA: 7,252 -> 6,928 MW (-324); 51 projects\nWV: 5,145 -> 5,065 MW (-80); 12 projects"
+ },
+ "collected_at": "2027-01-01T13:52:08Z",
+ "run_id": "2027-01-01-1310",
+ "keywords": [
+  "interconnection",
+  "queue"
+ ],
+ "party_hits": [],
+ "documents": []
+}
